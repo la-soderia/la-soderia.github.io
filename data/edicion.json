@@ -1,7 +1,7 @@
 {
- "id": "2026-11-29-11",
+ "id": "2026-11-29-15",
  "tipo": "curada",
- "generado": "2026-11-29T11:12-03:00",
+ "generado": "2026-11-29T15:11-03:00",
  "claves": [
   {
    "texto": "El Tribunal Internacional del Derecho del Mar rechazó el pedido argentino contra el proyecto petrolero Sea Lion y el Gobierno suma sanciones y pide la Ley Malvinas.",
@@ -204,7 +204,8 @@
    "alertas": [
     "La Nación informa que Milei llamó a Lula \"ladrón\" y \"corrupto\"; está en una sola nota, por eso no se incluye hasta contrastarla con el video de la entrevista.",
     "Diario de Cuyo titula que Milei acusó a Lula de financiar campañas en su contra; falta la cita textual y la fuente.",
-    "Falta la fecha de la asunción de Lula y confirmar si hubo una invitación formal, que los títulos no precisan."
+    "Falta la fecha de la asunción de Lula y confirmar si hubo una invitación formal, que los títulos no precisan.",
+    "Milei dijo a CNN que no felicitaría a Pedro Sánchez, presidente del Gobierno de España, si gana las elecciones del 29 de noviembre; falta la entrevista completa para citar el contexto."
    ],
    "idea_carrusel": {
     "formato": "satírico de lista",
@@ -412,6 +413,32 @@
    }
   },
   {
+   "id": "leal-arsat-excarcelacion",
+   "seccion": "Política",
+   "semaforo": "🟢",
+   "titulo": "Excarcelaron a Facundo Leal, el exjefe de Arsat investigado por drogas y corrupción",
+   "resumen": "Facundo Leal, extitular de la Empresa Argentina de Soluciones Satelitales (Arsat), fue excarcelado. La causa lo investiga por delitos de drogas y corrupción.",
+   "por_que_importa": "El caso involucra a una empresa estatal de telecomunicaciones que presta servicios de conectividad en todo el país.",
+   "fuentes": [
+    {
+     "medio": "Perfil",
+     "titulo": "Excarcelaron a Facundo Leal, el exjefe de Arsat investigado por drogas y corrupción",
+     "url": "https://www.perfil.com/politica/excarcelaron-a-facundo-leal-el-exjefe-de-arsat-investigado-por-drogas-y-corrupcion-aTr2y5v4aBZh",
+     "fecha": "2026-11-28T22:22:42-03:00"
+    },
+    {
+     "medio": "Clarín",
+     "titulo": "Excarcelaron a Facundo Leal, el extitular de Arsat investigado por coimas y drogas",
+     "url": "https://www.clarin.com/politica/excarcelaron-facundo-leal-extitular-arsat-investigado-coimas-drogas_0_0ne7Ir37yx.html",
+     "fecha": "2026-11-29T12:13:28-03:00"
+    }
+   ],
+   "alertas": [
+    "Los títulos no dicen qué juez o tribunal ordenó la excarcelación, en qué juzgado tramita la causa ni qué condiciones se le fijaron; falta el nombre del magistrado y la resolución.",
+    "Perfil habla de \"drogas y corrupción\" y Clarín de \"coimas y drogas\"; falta el expediente para precisar los delitos imputados."
+   ]
+  },
+  {
    "id": "fmi-crecimiento-2026",
    "seccion": "Economía",
    "semaforo": "🟢",
@@ -446,29 +473,28 @@
    ]
   },
   {
-   "id": "pobreza-trabajo",
+   "id": "transporte-tarifas-diciembre",
    "seccion": "Economía",
-   "semaforo": "🟡",
-   "titulo": "Cerca de 2 millones de argentinos con trabajo cayeron en la pobreza en diez años y el 72% de los ocupados no cubre la canasta básica",
-   "resumen": "La Nación publica que en los últimos diez años casi 2 millones de argentinos con trabajo cayeron en la pobreza. Infobae publica que el 72% de quienes tienen empleo no gana lo necesario para cubrir la canasta básica.",
-   "por_que_importa": "Tener trabajo no alcanza para salir de la pobreza, y eso define cómo arranca la vida laboral de los pibes y las pibas.",
+   "semaforo": "🟢",
+   "titulo": "Desde diciembre aumentan los colectivos, el subte y los peajes; el subte rozará los $2.000",
+   "resumen": "Los pasajes de colectivos, la tarifa del subte y los peajes aumentan desde diciembre, y el boleto del subte queda cerca de los $2.000.",
+   "por_que_importa": "Viajar a estudiar o a trabajar pesa cada mes en el bolsillo de los pibes y las pibas.",
    "fuentes": [
     {
-     "medio": "La Nación",
-     "titulo": "En los últimos diez años, casi 2 millones de argentinos con trabajo cayeron en la pobreza",
-     "url": "https://www.lanacion.com.ar/economia/en-los-ultimos-diez-anos-casi-2-millones-de-argentinos-con-trabajo-cayeron-en-la-pobreza-nid29112026/",
-     "fecha": "2026-11-29T01:00:00-03:00"
+     "medio": "Ámbito",
+     "titulo": "Viajar será más caro desde diciembre: el subte rozará los $2.000 y vuelven a subir los colectivos",
+     "url": "https://www.ambito.com/economia/viajar-sera-mas-caro-diciembre-el-subte-rozara-los-2000-y-vuelven-subir-los-colectivos-n6350473",
+     "fecha": "2026-11-29T09:44:59-03:00"
     },
     {
-     "medio": "Infobae",
-     "titulo": "Con trabajo, pero pobres: el 72% de quienes tienen empleo no ganan lo necesario para cubrir la canasta básica",
-     "url": "https://www.infobae.com/economia/2026/11/29/con-trabajo-pero-pobres-el-72-de-quienes-tienen-empleo-no-ganan-lo-necesario-para-cubrir-la-canasta-basica/",
-     "fecha": "2026-11-29T02:10:42-03:00"
+     "medio": "Perfil",
+     "titulo": "Aumentan los colectivos, el subte y los peajes: cuánto costará viajar desde diciembre",
+     "url": "https://www.perfil.com/sociedad/aumentan-los-colectivos-el-subte-y-los-peajes-cuanto-costara-viajar-desde-diciembre-ajWoR7t629d1",
+     "fecha": "2026-11-29T10:41:39-03:00"
     }
    ],
-   "otras": [],
    "alertas": [
-    "Cada cifra está en una sola nota y las dos miden cosas distintas; falta el estudio, el organismo y el período de cada una, por eso va a \"Para chequear\"."
+    "Los títulos no traen el valor exacto de cada tarifa, las líneas ni las jurisdicciones alcanzadas; falta la resolución oficial que fija los montos, y hasta tenerla no se publican cifras."
    ]
   },
   {
@@ -495,26 +521,6 @@
    "otras": [],
    "alertas": [
     "Falta el nombre del instructor náutico, el cargo que se le imputa y qué fiscal lleva la causa; los títulos no los traen."
-   ]
-  },
-  {
-   "id": "comisaria-femicidio-policial",
-   "seccion": "Sociedad y cultura",
-   "semaforo": "🟡",
-   "titulo": "Una joven murió en una comisaría porteña y su familia denuncia un \"femicidio policial\"",
-   "resumen": "Una joven murió en una comisaría de la Ciudad de Buenos Aires y su familia lo denuncia como un \"femicidio policial\". La denuncia figura en una sola nota de Página/12.",
-   "por_que_importa": "Las muertes bajo custodia policial y la violencia de género afectan de manera directa a las mujeres jóvenes.",
-   "fuentes": [
-    {
-     "medio": "Página/12",
-     "titulo": "Una joven murió en una comisaría porteña y la familia denuncia un “femicidio policial”",
-     "url": "https://www.pagina12.com.ar/2026/11/29/una-joven-murio-en-una-comisaria-portena-y-la-familia-denuncia-un-femicidio-policial/",
-     "fecha": "2026-11-29T10:14:19-03:00"
-    }
-   ],
-   "otras": [],
-   "alertas": [
-    "Falta el nombre de la joven, la comisaría, la fiscalía interviniente y la causa de muerte establecida por la autopsia; hay que buscarlos antes de publicar."
    ]
   },
   {
@@ -555,10 +561,28 @@
  ],
  "para_chequear": [
   {
-   "titulo": "Cerca de 2 millones de argentinos con trabajo cayeron en la pobreza en diez años y el 72% de los ocupados no cubre la canasta básica",
-   "resumen": "La Nación publica que en los últimos diez años casi 2 millones de argentinos con trabajo cayeron en la pobreza. Infobae publica que el 72% de quienes tienen empleo no gana lo necesario para cubrir la canasta básica.",
-   "falta": "Cada cifra está en una sola nota y las dos miden cosas distintas; falta el estudio, el organismo y el período de cada una, por eso va a \"Para chequear\".",
+   "titulo": "El 72% de los trabajadores argentinos no llega a cubrir la Canasta Básica Total",
+   "resumen": "El informe de la Universidad de Buenos Aires (UBA) que citan las notas indica que el 72% de los trabajadores ocupados no cubre la Canasta Básica Total (CBT); otra nota publica que casi 2 millones de argentinos con trabajo cayeron en la pobreza en diez años.",
+   "falta": "Las notas citan el informe de la UBA sin nombrar el instituto, el título ni el período; la cifra de 2 millones de La Nación mide otra cosa y no tiene el estudio identificado. Falta el informe original.",
    "fuentes": [
+    {
+     "medio": "Perfil",
+     "titulo": "El 72% de los trabajadores argentinos no llega a cubrir la Canasta Básica Total (CBT)",
+     "url": "https://www.perfil.com/economia/el-72-de-los-trabajadores-argentinos-no-llega-a-cubrir-la-canasta-basica-aCpTE4I1v7NT",
+     "fecha": "2026-11-29T12:37:40-03:00"
+    },
+    {
+     "medio": "Página/12",
+     "titulo": "El 72% de los trabajadores argentinos no llega a cubrir la canasta básica",
+     "url": "https://www.pagina12.com.ar/2026/11/29/el-72-de-los-trabajadores-argentinos-no-llega-a-cubrir-la-canasta-basica/",
+     "fecha": "2026-11-29T13:30:14-03:00"
+    },
+    {
+     "medio": "Rosario Finanzas",
+     "titulo": "El 72% de los trabajadores argentinos no ganan lo suficiente para cubrir la canasta básica, según informe de la UBA",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSy13c01uMjYtd2RVUFpsbG83QTdZd0c0Q3pseW5CQWMyS2ZmaVZZZ2JKN3pGSEJtMHZkdVdxekozandYT3QtY3NBUXROTHh0SWhYM2hkR0hhbVEzck5XbmNNN2d4eXY3MjJTWHd0c3l2UmdESElSMWI1bU13a2RKbDA3WkR6MjZQU1c1UEVQbm5NV3BaUkVERGEtVWl6TXR5WTZINklyWWVGN19xckVOVEJLVjktcG55QTJsdXdISktibmJORjV2MF9GcjRYZXJwTW40TW1XNEZDbm5RNTMxbzZ3aw?oc=5",
+     "fecha": "2026-11-29T02:10:42-03:00"
+    },
     {
      "medio": "La Nación",
      "titulo": "En los últimos diez años, casi 2 millones de argentinos con trabajo cayeron en la pobreza",
@@ -661,9 +685,9 @@
  ],
  "nota_x": "X todavía no está conectado.",
  "metricas": {
-  "notas_analizadas": 2657,
-  "grupos": 1704,
+  "notas_analizadas": 2693,
+  "grupos": 1738,
   "temas": 10
  },
- "nota": "Edición armada sin acceso directo a las notas completas de los medios (los sitios no están accesibles desde el entorno); los datos faltantes figuran en alertas. Salieron por antigüedad el Tribunal del Mar del 28 de noviembre (actualizado), la ley de ludopatía, la renuncia de Carlos Curci, el aumento de diciembre y el caso Tehuel. Sin carrusel de Ecofeminita porque no hubo informe nuevo en 72 h."
+ "nota": "Edición de las 15 h armada a partir de los títulos y las bajadas; los sitios de los medios no son accesibles desde el entorno, por eso los datos faltantes figuran en alertas. Se suman Facundo Leal (Arsat) y las tarifas de transporte; el tema de pobreza y trabajo pasa a Para chequear. Salen por antigüedad los datos de dólar y mercados, que no se cubren. Sin carrusel de Ecofeminita porque no hubo informe nuevo en 72 h."
 }

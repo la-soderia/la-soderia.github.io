@@ -1,153 +1,1187 @@
 {
- "generado": "2026-11-29T11:07:52-03:00",
- "total": 5563,
- "errores": [
-  {
-   "fuente": "rss El País",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss El Mundo",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss ABC",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss La Vanguardia",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss elDiario.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss El Confidencial",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss infoLibre",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss RTVE",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Europa Press",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Newtral",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Maldita.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss BBC Mundo",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Le Monde",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Politico Europe",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site efe.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site europapress.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site cadenaser.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site reuters.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site afp.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site theguardian.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site interior.gob.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site juntaelectoralcentral.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site boe.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site cis.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site lamoncloa.gob.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews elecciones generales 29N",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews elecciones generales España",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews campaña electoral Sánchez Feijóo",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews Vox Abascal elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews Sumar Podemos elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews encuesta elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews Junta Electoral Central",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews voto por correo elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews resultados elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews debate electoral elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews pactos investidura elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  }
- ],
+ "generado": "2026-11-29T12:05:49-03:00",
+ "total": 5719,
+ "errores": [],
  "notas": [
+  {
+   "id": "acfbb1a940",
+   "titulo": "El chef José Andrés se pronuncia sobre Feijóo: «Un PP fuerte es mejor para España. Se merece el apoyo para mostrar qué puede hacer»",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/chef-jose-andres-pronuncia-sobre-feijoo-pp-20261129160306-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T12:03:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "29d36213d7",
+   "titulo": "¿Cómo van las elecciones generales del 29N? España bate a las 14:00 el récord de participación de 1993 y Madrid alcanza el 47,19%",
+   "medio": "El Periódico de España",
+   "dominio": "epe.es",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUkNRd0NyQWlKUk4wa2YwemdDZ1Z1VVZkOWVlU2liQzhKLWNtajY3a3ZXNHRfNWp0UTlBMGdFRDRwM1dVdXdkRFdra0hncGRldHN1X3loWHg5ZXZKcmlrYnBNVHlUTUdHYjNEbGxvWkZ5cXpJTk5ubUlEVm1lUUpPcnpMcnMyZS1aVnN3aWtsbDl3LW9DN1NuZU5hU2hIa1VQTlo00gGjAUFVX3lxTE43NF9VcG96WGgtUElFMjRqUndUYlZIM1JvR2o0X0ZqYWUtQjRQcHlOdWR5clRaWXNVV1RsbGEyTXdZTXJ3dGt5T1h1TUpRektrRDVYOEFfZFNUX0cwVGh2eXc0MlN5cWdKNWozekRORUNGaVFRYjJ5NExYWmYtZU9RU0hFLXJCSzF2R2psc3RELW5aVmpxUmVHbi0xb195SWhhaEk?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T12:00:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "1edd66d84b",
+   "titulo": "Qué pasa si estoy en la cola a las ocho de la tarde: ¿me dejan votar este 29N?",
+   "medio": "Onda Cero",
+   "dominio": "ondacero.es",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQThSLUdnTncwTk1DU05nNFBJeEd5U0JPQWdUdUNNQzhiNnNJVF9TS1lFMlRzdkozYi0wQXJsMzhrTW5ldmp0aDVBbnBjRmhTbUkyTDNoVURuQVRDTUdVUTI3aHBSOVNhSmw5NWsxSmpRTEVOR1VEN3U3Zm5kNV9NOVhRTjhmaGw5YTNXemZVQ05DRHI2Wkc0MDFZYnNZZ2NuaFNmLS1hU1V1MWF4NFBGYlFNcVliSlFyY3l6YVp0RWRPY3FsZ3AtUWlvNUJrNFXSAc8BQVVfeXFMTS1FZThsalJIVzZ5MVVZZzRTODBFZHM4Zm5VRTdzdU14MXJoLXFsMUY3blAtc29NT3ZnQWpWV29NWGZjcVhtcUZYc0ZtMXNyTkw5U3NNS19MUlQ3Umx5TExQdl9Nek1oNnlQX0ZYZzhQUjU1U1lCNjFoNlN5dnNUM1J5ek9VcmJfU3ZUbmZYNk1kRktrckU3VXBCUVk1MWVETVp3elJ0UmU1LWg0R0x3LW9nQmJmNDZZWnl1OXhzb3RsanM4T2puR0Rvc196UEVv?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T12:00:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f58a067fd1",
+   "titulo": "Ver en directo \"Al Rojo Vivo: Objetivo Moncloa\" en laSexta con los resultados y el escrutinio de las elecciones 29N en streaming",
+   "medio": "LaSexta",
+   "dominio": "lasexta.com",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSmpwYWFKQklwSUhfaE9JNEFJTGJUMmRocHdZN1UxN2dhZjVUTWFOSmxyMWR3SDBYTFljdFFJUFFQUllkZnhHSFh1V1JjLUkxZUlLaHR2dEU0b0E1dlBpSjQ1T0VDTUg1VGZNQ0NUNGhZVXRkWFBOTXBHa2ZHODZBdkJtZWFMVnpPNk1jTElYZGdTM3dmaEUzN0phczdkYVRNVnFLa0Z6bXdzeWxwSFJBR2dldExfS2ZFemwxbTgtQ1FkSklVRjhhejBQTlFnMnBsdGtlQnhaOHdHOEJXd0l3ZWlkc1JOU1gxUlRzb2hfcS1pc2pyWUlzbkdKUVBEVENNZFpjeG5OY9IBhwJBVV95cUxPaDB0VzlaeXBkVm1NZmVjOHBHR0tjdzB0enVOdHdDTjhKZGZPSmNSMjJRQjFzSVVmeEYtTzEweURjYVBYcUNQaWhScWRlRVk1YjZmODJtR3R4YXVzNmZKUTM3WG9zemVJaVlBb2wyamFmZEZFSXBvMGpDVzM5MVZEVkdsWGRfMjFGY1dOVFozT2RIUFd3a2ZPZ1dfRGowNTJxU1Z5Yk1rRDNhVzhZaXlUUzNWU2dwbHRiaEllMlFBMWlRMkJScVhtS0pUV0ZCS2VYN0JHTEYtRGctQkNGN2xnbXJPQjFlVTc5dWZwaGU3Q25wMTVhR01pM2RkWUhSX2hoZGd1Y1dNNA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T12:00:14-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "611930db57",
+   "titulo": "Este es el programa electoral de Pedro Sánchez con el PSOE para las elecciones generales del 29N",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/programa-electoral-pedro-sanchez-psoe-elecciones-generales-20261129160000-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T12:00:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "533dcc34fe",
+   "titulo": "Los ceutíes abarrotan los colegios electorales: «Tengo la esperanza de que todo mejorará»",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/colegios-electorales-abarrotados-ceuta-esperanza-mejorara-20261129155214-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:55:07-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "edff02f3f6",
+   "titulo": "29N: Sevilla y Valencia cambiaron sedes electorales hace una semana",
+   "medio": "RTVE",
+   "dominio": "rtve.es",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUER2SVd6M0Z6SmRGNGtrc1VQdWR3b0loTFJlYlY0b3JrRjZqUmpTSUVnUllKTUhPZGM1X1U0UmN5TmVUVDl1R254TFI4SGlxOG0yMXlLTTRPUGtTMERKcnVTOElXa1dPa0JvLWdZdW52T1kxS2JaMnBJMjVpSTN5dkQwTWNGRmMwSU5WOWd1MDNsT3VwdFMxZldJT1htVkY2YzE0Zm4zUGxUWTFsdnRFUE14VjZGdnBja1AydFhCdlpMTUNHbVpCLWpZa3hCV2hOOTdfOWdnRlU4TXJTbFZpLXRxVGtqaGs?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:53:01-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "b70b3cce7f",
+   "titulo": "29N: La participación a las 14.00 horas aumenta 4,5 puntos en Palencia",
+   "medio": "Tribuna de Palencia.",
+   "dominio": "tribunapalencia.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNME5xQUhQa2VXREJaOFg2UVZHTFFLcFc2NmZseWJHSFRoVzhtZzl4QXMzTnhQMlU3Rm5MZUg5WXVWeHRVWmd1eEplQ3Q4d1VPbV9tcDloM2plcnpSbjZ2M2U5MXBqRV9NazZCbzhiMWJnSXIyT3FpemJiY1A0RlVKclNvWUlnZXpmQmFOMVlqdUhES3JhVThESWxzUTlRTkZKMHV0U1ZabjJiZUd0TUF0VXZsVE1fRU01?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:51:02-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "2393d48935",
+   "titulo": "Así te hemos contado las primeras horas de la jornada electoral del 29N: vuelve a escuchar el programa especial de 'Hora 14'",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOci1SaHlaaVduMUpqN0hfS0RlZmllazRfUTBlZDd4b3FrZzhjWHdTZFRLbm1NR3BYVGdyQXZZVUtzcFJsSFFCeDU2TG5LbUEzODVmeDFMSWQ4Z0JEdnktdUhNV2pxc0FGSTVpbnF6bkNkNjJwZDQwUEN4SEtCZU9sZ0NJeXZzQlV6ZFRyVHN4dXZmSWU0RHJmeTBkUDdHY1JKdUVlXzVDWXY3TE9KaVpDZ2VJNWt5VVhlcHo2dkJxRlFMSkxUczlGT0w4T1FNNVdDaGhOM0F2WEpuT21rQWFsRnJkLVk1bGxYQ1Q2ZUk3MFNTZmY5TkRxdXZCb2JtUVJGdmEwU3Vn0gGaAkFVX3lxTE1jZjNuWjVPV3ROYjJGTGE4ZkRjMTdVVzZDWk9KSDUyXzlPWVpxRHItNVhrdDNUdlAwa0VCdV92MENCa0NnOS1OQmNmZzB2eWgwWUtxd3ZoamNLclMtU2RQelY0TXVEUjhOajM4YlhyWm1MVko3SEg0ZnZOcnZxYXBUZ1p5UkFNa0lrejFOQmVLSTN0SFA0SUFwWGptMmUyQ1VRdUVIRGZDbUtzLWRTTDRua0VMY1JnRjg1LW9SelNoYXFjSWNMMGdWTUN5SkVTSkp2VG5kSUZNNUZ3M1UtdXExWjZJak1jRzVqOTVGNm9WRzZRMXYtTWdxS2FoeVFhSlVQaXM0TTY2bXNwU2Z1a18tNzk4V1N6WWp6UQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:41:31-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "65228e443f",
+   "titulo": "Candidatos y dirigentes políticos animan a votar por la democracia y el futuro de España",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2FGQ1dMZzA4NXlFTjJXNnltOUtnZHk1TExVaGdhRV9NUExUTmNhUGNPU3dwMFEtVjE2d2ZfY1puaEZvR3VacHFDS08xTUhqelRFVFZuSXB2VTRYTjVKVmcwRlZJczJoc1RtdE9BdHZ4TkRxYkFNaEk0YTFFOHBfOW1NeUpwTW1xb1lYa0VGUEtHcmZiWUhCc1NpRUpiNnJsSktmTjZ2SWZrY3ctaWd0U2lnSEVodw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:39:58-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "11427042ef",
+   "titulo": "Aumenta en 6,4 puntos la participación en Canarias (13 horas), con un 35,3% del voto",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/canarias/aumenta-puntos-participacion-canarias-voto-20261129144508-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:38:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "04f81483fe",
+   "titulo": "Hora 14 Valencia (29/11/2026)",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oX0NVenRLLUJhdWVZX0JUUW5PbkluYjJKMmhYd2cxX0ZVNFhKTzV0b3dIMnk2ZU5aTnVCZHIzNmxrV2tBZlhTUTBHdXpXRkxLcVNZ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:35:33-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "5990e2e9b4",
+   "titulo": "La participación el 29N en la Comunidad Valenciana roza el 51%, la mayor de España",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/participacion-29n-comunidad-valenciana-sube-468-comparada-20261129150514-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:34:30-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "0990648991",
+   "titulo": "15 colegios electorales amplían su horario de votación por diferentes incidencias",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://www.europapress.es/nacional/noticia-15-colegios-electorales-amplian-horario-votacion-diferentes-incidencias-20261129153407.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:34:07-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ae01e2e381",
+   "titulo": "El candidato de Vox (extrema derecha) a presidente del Gobierno español, Santiago Abascal, pidió a los ciudadanos que acudan de forma masiva a votar en las elecciones generales de este domingo para que “no haya que arrepentirse mañana”. Abascal, q",
+   "medio": "Instagram",
+   "dominio": "instagram.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OGdMWkRfLTBaeEZfR1VkV19jZEUwV1lwME1uVDdRMDJLWENOMmhUdDNIV0UtVFNpdFVmaHd2amYxTThzbm9ieGl0MHNwQy1OMFY3TWx3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:30:44-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "7e32d5716c",
+   "titulo": "El DNI digital, la novedad de estas elecciones",
+   "medio": "Canal Sur",
+   "dominio": "canalsur.es",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHMzcFA0d3R3S01lb2s5dEVTWUNqMVlCYnJxR1ZHZTgwOGItTm92eU1yWnRWcnJsNDBDc2diMWhwU1h6T3lqbnBiR293T2NpRjF3bmNBdGs4RWhONXB4SG9qSjk4S2hsR0NJRkFzQzZfdC03SVpXXzZWNHhCcFVvLW51VnRFWHFBa1c3ZEs0OHhNdW8?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:30:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "1a1469ceff",
+   "titulo": "Resultado de las elecciones generales 2026 en España",
+   "medio": "Diario de Sevilla",
+   "dominio": "diariodesevilla.es",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjdfRnoxa3JDWkFhOUxqSGZBeVQ4bmZ0S0tTVXUzTW01RlhkT1ZPdk5hOHQtbkYxWEpQOWZ6TjIwLTUzaVpHWUFhTmJVSkVFQm9DWXh3SEtlejNsRS11RmdCdlQ1ZGM0ckwycnNtTW9fejB3c3Fkc2lObmVoc29MbVdjRUpjZnRvbXEzZlZFVF9BQWFvclM5a1BPSEhVekEtb1NSS2VyWi1rTkgwNVE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:27:54-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "c23c795811",
+   "titulo": "Aragón, una España en miniatura: \"Quien gana aquí suele ganar las elecciones\"",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVlPTjh1UGJXWXpId0d3ajZicmJTWFRVMVozdTVPenUyeE5fa0lXZ1RJel9jbUZ1Y1F5RzM3TWVYclh1TTF2T0NOdGpqMHFIdWFwUlZwZVhmWE9OYmYxZHltVFpDN3k3NzdVNVp0U3N3N290TEkxUFpYa2RFWnlUM2pvQm9IT3h4V1l0bjlteHRPOTVfR0FTLXZHR2t0cXBkSXJRUkRfOUJHRnZrX0dYTng2QkVYQkxqNG12R0lDeFhHVzBrQXfSAdoBQVVfeXFMTWJ4V1JOc0xXbmhwTExlMDlCMnlubGc1T2tkTkpIbHNEUVU4SkpUb2NhNDUzZUJhMTZVUFlIWkh0UEYtdHBoWXdpVTdxQ1R4ZmgzdkpwLWs5RGYyVDhIaDRnbmFsQ1RkeVk5MWN4X3BYYTYtZndpVEtLRHNhMVQwZE01M2RWczBIU19uRnF3c2Fiano4OXd0ZjlvOENtTTU5dXFaM25DellUbDg5RzJnZS1BUGRIcC1vcG1haTlPaHBNeXNVTUFIeV9UdVJLem5ZSVpqMW5FUnJtWFE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:27:41-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "a1f7387a70",
+   "titulo": "Record turnout in pivotal Spanish election",
+   "medio": "Politico Europe",
+   "dominio": "politico.eu",
+   "url": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "url_original": null,
+   "fecha": "2026-11-29T11:27:07-03:00",
+   "fuente_tipo": "europa",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "a95167e90a",
+   "titulo": "A quién beneficia una elevada participación en las elecciones generales: este ha sido el resultado cuando España ha superado el 70%",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSldYakk3MjhxS3NPQUt1elZPNUJISkE1Ukw0ek9YQklVQTE5c1VtU0NzZ1dseXI2WDhqNjlnODBNMzFvOE1RVGV5TUJOcVZ3RlZORVR6OGpNeW5TSThpek1Sdi12d3djT2hjWW1oQlg0OFhET3FKX2VQbmpQUmxKZUlKN1RENlVxRTZOSC1lckRHd0tuRzhONmcyd1RuZFR3RC12a3NqTFhLd3ZwMVc1MTVScC1yR1hGWVVERWV5T3RDaldoaXo2cWszWm9Jem0ycktPa0szOHAtOF9Jb3lxR0VWNEdYNk9oTEV1RmdhWFREY0xfUEFVVi1TY29rU3lXc0HSAZwCQVVfeXFMTzFPWThuT0YxYUFYdEc4NmZWWmk5M0owYWIxWnJpWkQzQlA1Vy1zZklDWm5ZS1ZaeUtMV2V6TkRzS2c0cm5tYW1TOUVteDNlMzhSMU5iTWRBVVg2V2JHRVltc2tIQl90Xy1hc1dUelZreXRjU0ZxNnhXWDZUT3hFVEpqb2Q1b2oxR1YwT3lIQkJWN1V3Vy1KZFdzLUFiWEthb2dJQ3JVemtlb1o0bXhTVFhBUVo1NkR3bDlmemRZYmEyeDBPV0I1MmE1SDR2LTZzWU90bEx4dGpUZV9kOURmUjlub2R6ZFRoQ2x3UVpHOEpSY0N2c01wQlI3MzU3WEdaTFJrUC1mbWdxa083Nm1Bb3UwQTVGMkJjVjhWU00?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:27:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "187d1f6294",
+   "titulo": "Los candidatos canarios apelan a la participación en una jornada decisiva para el archipiélago",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/canarias/candidatos-canarios-apelan-participacion-jornada-decisiva-archipielago-20261129152655-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:26:55-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "26a76b0632",
+   "titulo": "Autonomía y confidencialidad: el voto en braille que garantiza a los invidentes ejercer su derecho",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/autonomia-confidencialidad-voto-braille-garantiza-invidentes-ejercer-20261129151309-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:26:47-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "c763a802a9",
+   "titulo": "Los votantes alicantinos acuden a las urnas en las elecciones generales del 29 de noviembre",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McFZEbFh2cW0xc05WdWlGMTJiNG8xcVJoMG84NXZlQVBZXzQxSzkyR0FNdHZSQjJwNVFYXzVWOFU0MHc4VzdQQW1fd29FQUFPNGJ0YQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:26:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "70af0782eb",
+   "titulo": "Elecciones generales 1993: resultados, escaños, participación y quién ganó",
+   "medio": "OkDiario",
+   "dominio": "okdiario.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQlFfRUFDRFNJT2RZTWZMSjZUWDdQTVl2SXdsUnJ1Z05tellhcUpZZ19JNnMxbjEtQ01lbXA4VjBZbnYyMXNHQXlJcXd3dlNjN0tJU1VxTmdWVFJZRXlNTVlLTDlodzZVVnhkV1d1NkVGUGFsYTB3YlZ0YjJoTnF0NmhVMjVtQVJtRHRiektTemQzbUp3VWNRbHZBWVY2b1o2cG9ZdURlcDBsQdIBrwFBVV95cUxPdVZrejIwbWo1eXdVekVOQmZiTEtHRVJlNXNuNUNPV3h4am8zLUYyeVFZbmxwdFM2RmJLRG83M3Zxa2FWRGVJdkFYQmpsR0RrVlJHNVRoU1JlU2FDY3M0UFpKTEFxRlhGX0xneWJJbEFBVEtWOHNpRnFUMHB2VU5MNktpeHZRVl9ET1hjNlI1NmMxc0xWWV85UEhyeWVYWUhvY1ZYMFQ0cXJhWU16Qm5V?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:25:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "6fe053cee5",
+   "titulo": "España — España vota bajo la mirada de Argentina: Sánchez busca seguir y la derecha apuesta a una mayoría con Vox",
+   "medio": "Prensa Mercosur",
+   "dominio": "prensamercosur.org",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWmxMem9yc2xkMDhfU0RQOWdvS1FMRU1yZGh0TzdyNWl2bXV2clNrYXpudUdMUjV5MHczUW5KSGM1UEFfSHM5X2xDdzMzMTZHSl9HSEQxMDhSellNRUxSRjRlSHBVTHVINUk5dEVlZjlPelQ5dkJVUFRObkkwU09tN2JDYjdZRl9fYThlUmZXUEREc21zZ2hRd0tublJKdnp5QmlHckxVVk9ucU83MHhfTENicVhheXRHdVd0REJ6UXBBNzZ6TmNfeDZ4UWxhV2RodjVlbDJqUkJXNE5IazZVb05UNA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:24:18-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "pactos investidura elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "4d5ef6dc99",
+   "titulo": "La Junta Electoral ordena retirar una publicación de CCOO Aragón por considerarla \"propaganda electoral indirecta\"",
+   "medio": "El Diario de Huesca",
+   "dominio": "eldiariodehuesca.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMjAyLVhfcGhXUEJZVk84Ulc0Z3VRQ3psbFo1My1keFFPZlgxUlo2WDI3di1zNzdrSGNUTWxXaWY5Tk9OS3JrLWt5YVNuOXNiVHpWQTZqV0d5bW5iMW11VUtfLW9kVjA0b093QkFZYkJZOXpEdjVGUzRvUGUwc3hWTVVmQjZjQ0FpVjNKOHNZa3dlalVUZ000SDdMT0V0TGh3NlhMR25Dc3ZGWV9UR1VKQjAwSWZINWVYTFpfMzU0ODZBX0s0R3lRRUpMMEZUbWNVaTlYUDRXT2JSTURBeTh3dmFURVJuelVxQ2pKSFNIZFpZaGM?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:23:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f7b890ea17",
+   "titulo": "Cataluña registra, a las 14.00, su mayor participación en unas elecciones generales",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORFhEY3ctMnpENHVzY0VlU2Nrdy1PT3dNc2U5S2Q3cnY1NnpvWUF1bTl1TGEydEF3YjB2OVBBaGxKaVc3ZlMtOFlrdzkyRTExY0pFSDdKZnN6Ty1hZVVTNTlHS2pBZnpBUnZGYWoxOHJILWJtbndobzB0SlJBY0h1dHZMT1d3VjBkRWppYWI0SFZpT1N0dGZGcTRYbUw4ZnpBRmpBbmo1ZlNfTjU3S3dPejVTMUo5czluM3dRcXNzUG9rRnYyOWRvNDZrS3o?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:21:10-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "c83954732c",
+   "titulo": "La desinformación del 29N: la falsa retención de los resultados, el bulo de Indra y otras teorías",
+   "medio": "RTVE",
+   "dominio": "rtve.es",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWo1RExPRmRHLWhxbjQwcnBfNkNncjNDU3RyZkpqcmVhWnhXUEhKZndxaks5LXJVblhRYUh5THhfUWVKbHIyTGwxczhmdTdfMVpvZTdHU3BYTHZ6MmoxQzVDUWxGblpPSHZYRWxhSnEyN0pwUEpsQ2NqaVNMOWNUMTh6Y05mLU85NUxEYWZDX1I3aUg0S2xQTS1wZkJRRzloYTJYLWV0MDdoMlFlOTVkenM0b3pYQjgw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:19:03-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "d3e874dc6a",
+   "titulo": "Las anécdotas del 29N: del olvido del DNI de Mónica García al presidente de la mesa que ha llamado \"Anotop At\" a Feijóo",
+   "medio": "LaSexta",
+   "dominio": "lasexta.com",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVENodVhzOWh3MlNheW92d0Eyd2RTTmp0cndqclpZVDBINHJFVDM4c1IxTmdqRmh6QTRocnE3Wk5TOG11d3Y5M2kydXZxVlZrNndEdW80V19rWU5weWJHUXo2c1BMZVEta0g0cWJsS0NoTElzMWJyMkt0NzZUMXF2V1FKMHZSaHZQX2JrUnBQSjRPYXdzOFcwQkVFWkNTc2o2TmUwdGRNM3E1R1VPSnJNb2lralVUaGZhZmQyVTVuanpSSFlucEN0ZndlWV9FZmxXZXNocFdVZ2NjdDAwU09JakRNdTVGd1NiZm93M3l6djE0SXFwM2fSAfYBQVVfeXFMTml2cHR1OTBKVDhBeGRzQVFKQ3BLcVhoWVQxcU92ZWI3clVrMnlHMU9FLWJNOXBxZXo0MFJpd0paeHBHbzNybEtTdlQwUk92TmNFbDBMdnBKTlIxbTBxN0RXNllrUm85NUU1X0RZSE15ZzdBZ3ZLd3dkYTdMV1VnUjZMREh5T0w3dGFxQ09SekhfWTQwWENMem43d2hnM0syYkp4WHVYT2ZqWUhzOGJ0dFd1cmg2SEhjeTdYVENhTmQtN1JMajViVVhhSHFaalBHYXN3ejVneDA0UzJoNE5FUjhJRG96QXNianl1Tks2MHZGbTluVWdn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:18:54-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "43e6e111a6",
+   "titulo": "Gustavo Petro se refirió al respaldo de Abelardo de la Espriella a Santiago Abascal en las elecciones generales de España",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTHMxQ0pRUGZBUnRLbnFieDNFUjBWd09NVHNYTmUwZ1Y5a2tpYUxNcnZTdm9CUGZ4Z0JKNXZPdUFDYk1jYm1fc3B2clM3czBIclNFNHEzLTJVT1BiUi1vSjNQVGtvTzE5T2Fia3lHTGd5UW5DY0hrU1ZhXzVBbXJnWjNjRUdldDRuVkVxN2ZaVTU0Z1dxS2FkVGNXZ3NBS3Vsd0R3RXMtcUd0QWNWQk5FdGNhS2tQTktHNnBWMFFnMlBQRW94U3lWT2xzYjR0N2xrNzYwNnJuTExid1lqU2U3YVNCN1V5QmtMRFJVd1RaVE1rNlB5UlpCczN30gGUAkFVX3lxTFBsczlQQ080cTBnNFhRX3lXcXlaQjQ4bXg5TjVvZHFsM0gzc2VBMk8wb1ZmTTZyZzkxSjNreXMyNXF1ZUJkWEN0TVVPeUtRQmZvNVVhMjBWcWVCdFZsT3dobkZrNVRQR2VRRDhFUkIzM3N1dmhFRFd6aGd4b3JiVlJjY2J2VmktckRkdG5jUFNYRGlza29yRzA1WEQ2ZGVNMzRjWlRwalY4ejkySk5nUDQ0V3M1MVUtVWo2QWJXTmU5YVphdWZtSm1jSTZ3NkNzeWdkOWZGejB1Ry1JcmVKV0xOT1UtQko2aTBkenRRNE56cFVuSzhSdm5KcFJzNjlwT3hWd2ZyRW9HR0RhMzNSa2tLUWNJTA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:15:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "7ce2bc412a",
+   "titulo": "Aumenta la participación a las elecciones generales en Gandia, Oliva y Tavernes",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNnFLSnBwRDBHOHVmU0JWcjd3UWxHZXpIUlZxSHp1aHp5MnRXYS1vbEhFbHdGNEs2YTdsa3JPRERIX3VuMG85RFlEalpwdFhKWVlZSnZEMVRoZjJ5NnIyY0doNk1GbFhfZk00bW9xemZCMkQ5RXpxWmRkYlRuTVFhVGluNXYyRFFFSG9mcVgzODFDSGw3Vjc1M2R2azllLXhYUFh0WHNzczhnOXVrYjlEMkVaM3pveTVlNjR1My1qVVdyeHZQMUo0bzdHaVJTNWpha3RwTzhZbnB0aEhMdnRz0gHzAUFVX3lxTFBGOVhVWXdZbG9tRzJ5NGZjREVVUzdzNGV6YnJtVUVoN2NraElYcVRqZEJnQnZaQ1BId0JHaHdBTUZqcGd4MDhUMjZ0cVA0U3lwbXFnRkotSWloem9ta3FCQ0hyck9Ya3V6SnNtRTNjNmZ5TVJNUWNFZVB2V1RDZElyZHNncWEwZWRBMTd4aDdaYnByLVdyU1oyVkRvTTF0MDRPNDFjbjdiYmtLaUJZWWtENFJ2VjVveWlXcG5YdFFzZW5KcC1MMnBvbmZYQ1VzNlIwamplaXR1TU9meUkzNmlLZlhZNVo4VkkwQURrd21TVTdENA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:13:42-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "1d41190eaa",
+   "titulo": "Actualización en vivo de los Resultados de las Elecciones Generales 2026: Encuestas, Participación, Escrutinio y Clausura de Colegios Electorales del 29N",
+   "medio": "Nuevaradio",
+   "dominio": "nuevaradio.org",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQkNielZnbWVKeV9CYllqRlpZQm1JdnhxRkRzTHBEb25ueHJwTTdYcHBDRHE3Y0hUTmNpUmlmZzN6X25hSUVzOEJnM0tNMlgzVGxLUjdTQ3JNcDQtdllCX3M5dXExemdlV0RacHdBZkVWRjRsNEExNXctUlFhRkJUaTJrNUVha25ET1FHcEc3aEQ3WG1uMmFzUVJ3Sm9mR21OT0RWVmpMcEM4YnV5cTlvQ0g2bG10OE96SFBrV3U1bnpXM3hYTVgzaHA3UHEzY0dPS1dRSHFjRFQtek9HNS1uQlZsUWE4SU94NGJONElCRnVNYUVJZ2JjekJOVGMxT0VJVS1vZ09CQ3lSeVJzeHlFTXZVT1lGMkdt?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:13:27-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "encuesta elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f6f0a1a97e",
+   "titulo": "Cómo vota España en elecciones generales: el mapa calle a calle desde 1982",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/votado-espana-elecciones-generales-calle-calle-20261125022611-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-29T11:12:46-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-26T12:27:41-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "1be61e7bbb",
+   "titulo": "¿Cuánto cuestan las elecciones del 29N? Más de 270 millones",
+   "medio": "El Constitucional",
+   "dominio": "elconstitucional.es",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOUFRUmlyOVRMZTRDeFVMTkNTbHcwYXk1YWxCb2F2eVdCeDA5eUdndFBnNzhzbzc0U1VNTFZkZkgwX2xESXdkNTNSTWtOcUpyd1N3MzhNVUNFd0V4MWZGTlhNT2gtUlRpVlhNQ3VtX0JxTENTUmp6VnJPZHNQT1RLUFZkOGI2ZU1ocW9tTWRfVWlrZTZDZUFaeW1yMXJjZ1N0RW9vTkViUTJ5a29fNldERHh2YzZqaEFmLXJMRzJfQUZzYXF4WjFOZWdUa3lhV2I1LXJtcTBLSUtZRzZqR29WRjRPdWZZNUxCLW5ZVVFR?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:12:40-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "c4886bf3fd",
+   "titulo": "Gente votando en Ribeira en las elecciones generales del 29N",
+   "medio": "La Voz de Galicia",
+   "dominio": "lavozdegalicia.es",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORTBZa19TLXRjNmZDRWdTemdIV2F2U3dLTElNNGp6WE9HNTVLTnNUNkwyWnpfUWUxbXVDOWhKVUtKZjlsYWxyWHBWNkJfRmt0OWlEUFZyWHZUMUF1QUFUWGRyaFZVQnZ5V0RpTEVXX1kzdTB1WXlqWnM4SkE0YlBpVUxTT1pqaTMtOVBCUVdueFExaXdjMkJrak10LUozdGJ4Z1ItOGNreHE0ZzlERjYzQkF1Qm9OQXJCQ3M0dUJoV29DcDFzU1psRmJ6ak5DZmc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:12:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "004d79bd03",
+   "titulo": "Hora 14 Galicia especial elecciones 29N (29/11/2026)",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanF1UV96a1lHbTAwT2ljTjRzcVBkWTFZYkQyLWxLRktZek96NEZKTmM4clhxSE1iWnM3Nm4yQXFlaXZXYVlvNHQ3SlhibVl6YlRZX1R3T0htb0s3WFpWVGp0YjJZazd0Nks2YUZnLTdia1ItQWc0OHpKb0VGT1lreVhfMko?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:07:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "26de15c541",
+   "titulo": "29N: La participación en la Sierra Sur sevillana baja hasta las 14:00 horas",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTFhdWxzblBhZl9lQ2hwaDVZNzIzWjRiRWZlVDYtU19LM1FoRUpmOEpGM1NJOW9kelc0Nm04Mk5MQy0yVmVWOVlsTlZLR3RPZUE0Y2ZaeDlTWXFXSTlHV3Ywd0ZoT0lpZU9SN1M5MDk3endkOUtSajlCVlo3VmthWXAxalJ6azhCV1cxWWtNNWdySnFCa0JscXVYN2thT1dFZzltZWhTd2xCQmxCQUVzUEVwLW1tYUdpQThqUHBlS21Sc09LWjhkUnhwSnBib3ZaWEpTYtIB6AFBVV95cUxOTW5ucEU0UDlMa05GclpDMHdhdEpfNWpNZ0RSU29ENE1oNTFvUFh6MlBiVTB5eUh2M05WcDRHdHBNY1VCTERFNEVzSzRaZUxrZ2p3WGlCMXUwOHBQR1dLRmNldnA1UC1aeUxCWGZKakdGYUNQWVFtU2IzejRBSzRGRE1mY2RjVkNtczljSjkyak5sOHluX0FvZklPaDZOM09rcGFib295N1JwMzdmOTdPM3BMRVF4RnU5UFgxLVV1OVA3ZHNTN015UllHd0s2TjdJQzJtcUZzaUlkaTFVSy1RaEMxN3Y4Mk51?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:06:03-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "bcd7ffff62",
+   "titulo": "La participación a las 14 horas alcanza récord histórico: 45,75%, cinco puntos más que en 2023",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGRnTHpTS0k2ZlRqQlRobFpMUk54ZVQxcVBnTHl0Mjdya3B0NzBBVmp6dVBYUUxRXzZINEIzV2VnajBKc3BibDAwX0YtdTNjS2lBT0ZFSkRqVUdaLU1GX2t5UWFza0ZMSmNtRmN3aXdFUldCWEhCNzgtLVdFa1k4VXQ1QUJrRGFNdWJEaWRrdGNWakFrZGxJek9oVFdjT3Y3Sm1zWW0yYmF1bFkwMVpscVhEd2FzODdoMmJPOTZOejJ1c0NSeVE0MHB0bGpqUjA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:05:28-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ef43b85fc1",
+   "titulo": "La participación en las elecciones generales del 29N se dispara al 45,75% a las 14 horas, 5,27 puntos más que en 2023",
+   "medio": "el boletin",
+   "dominio": "elboletin.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUdFVlEzNDQwbWJDOGNHR0tFSE1mZUFGVHBHT1h5c0h4VElzXzR6bGxRdmhsclpBNlFNemlfektZUkRlOEcyaVlSV0dVQTF6NHdpbjlRTUtQUHl2a3BvMkVBU3BMMVVfdlZLZWNFdGJCMHRwRHZiX1QyeWRseF8way1pdTg5cUctaG1lUGdiTEpCMFVBYlc2M2dFS0NCRHVxS3MtRVd3NGlPRE1jR2d5Y2oxTXo0U3EtWWRRNEp6VFVveEJKUmdqbXV4Z0dfRmxKLWZOd2p5b9IB3AFBVV95cUxOZVlsUk1CSERza2hDSDRLbUZ2dXVwRGFWdnQ1ZWp3M0FpdVRWaW1qSFRySWtDbzB0RU9YU2s5cGVRRVhhVGlaRTZRejdXcGVoNUZkbFNpSmlueEdkWnZFZWFEc1QwbEFnSlVFREZYMGE1TEp1alVuUWNHRUVrSEwyNEhtVjhPV0cyekFDaThmTlRIZmdrWDAwcmQ2aS1VejBqcEx3TlRSRXJ5WEo5dFB2YkNmMGs5QmlMdDRtNG5yTjF5UEN1Zl96Z1F3RWhuaWVDWXJaWmEtVEdRbGkw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:04:04-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e67c41541a",
+   "titulo": "El PP denuncia ante la Junta Electoral una «supuesta» orden policial para retirar votos de cinco mesas de T...",
+   "medio": "OkDiario",
+   "dominio": "okdiario.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTmtINEJfajNTdFFTejBFTDBGTmR5MmpXNHoxTldFYzZPRVpQSEotX01qN1NTSlloNzdKcTJNOHBKMXVISmhsR1lLVl9hSExRXzhTblA3UVYzX0lYQ3ZuU3B1elJIWEJRaU84cGp1eExHMllDQzVFV3FGeExjM3BZQzNWSFI2SXY4MkVIeUY5NEtHTGFDWVpGeWRPTWZiY1FSS01FM0V6UllPMW1QQU1jX29pTTA1VGZUbkRFeGtn0gHDAUFVX3lxTE43aGVJTlFHYVdMcUhVaTBGSzQzSVB1b3BTdFN6UEFpV3pmYU02WUpOWWIzWUhlVnVBQ2J0SVlsS29rWndiYlBmbXBaZE9GdC11RW15TnRUczNuLXVscVBrWjdSeWNnVXp1OTU2Q1dUdG1sZUVqeUN1bXQzZDRyQTZwZDNZOUh0em9BZXozSEZ0bGh4ZlYzek5KTExYZ0pRZU9MVWswaExVSXdtejlpTlpmNUxtOFk1NlNTLVdGdkFacXRFMA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:02:29-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "b614fdf44b",
+   "titulo": "Elecciones generales 2026: A qué hora cierran los colegios electorales",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmRHWFpOUHZhYVByeU5wT3FHRU43Y0RkdTNYTkN1T2d2cDNuOWtCQlpqUWE1SnVpeDZuV3JnbXhtM3FXWkVwdWtqeHd1QUs4WnZDNDZYUC0ybnlKVTAxczZqZGZkSGdNc1VqTkRBeTJIQ3hJTjNqREk4ZjBWdDlXb19xZzdhc3pLU3lreHZaUGhpOGNocUhRT0c4M2RNVVdBUXlvM29XX3lGZ2V6N1ZhZnBGSFB2SjVjdTdCWldDeHhrSEhubGpWOUZNMXVpcWxtSzAyOW93LWbSAdgBQVVfeXFMTVl2RjcyandibUFMbE9pb0g5aDFvTDJNNno1WGU0djh2MVN6VEktcDNRWlUwdWthUHVDN0JlSWxZa3hRYXpRLTV4ZWw3bnhuQ2hyejdqeEVkQ2p4Wm1VN2hhaEwwaS1acHlPMkdMQzFiSWhPbVQtRkxucTk4VGlxXzhTTHlIWFI3VTJCZWJhVlRYcEpCSWtNYXdhc3M4LUhqSVNjVnNJZzNsTkV6eU9HVFk2TVQyd2cyTjNYSHFrTGlTOWdZZmhfNjNWM0VNeEFNYU5iaF9lekhC?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T11:00:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España",
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f33b00bbf5",
+   "titulo": "La participación sube en Canarias en seis puntos y medio en una jornada sin incidencias",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUDFGRFZIZlN1Y25nUkxMY082b0VSOFhOS0p3M1FGcThiRlhiSnUza1BRQWpyWTdaNmNaclhSZDJwYmphN3hmbi1mX3ExdHVYR3hTZjNvNE1KbUlWTWJSZlRYNGh1dHJQNjN5U2FjVXczLW55TTRLOUdBX01FS0VpYVdZaEVQbXlvVDJhZ2E2Y3NUb1EyOS14VEtyaG1YbTBBUm13ZGhGTDVMbkdCLVl6Rk42V1lkOWhQTU1RSzNHMnh1TGNxdUo2LXUwRUNXZnI5N3pHOW9PaEVpRzJSMHfSAfIBQVVfeXFMT1ZacnA4c3JKZWxMU0FtV0lmTDhRTTJNejRjLXd1cDllekFDTU53VHU1bC1uZjlBYXIwQzQxelVnYjlUNHhRNHpvZHN0SDZ1MGhZWUhvYzdoaGFackg1UUZlV3AwOGhCUTZDRUtSQndzZWpuMmFYXzd0Rkp3UFJIdHlGeTZoc0FTZE1kYlhqQkoxTVZ3SnJTR01NTkpRSVdha2hXeU9kOGVXaFFKZU9jbDliaVB5VnpHTXhFTmc4cVJBUzdQWXNiNjhUSHowNkV1NlhSSUM4SERhZFZkX0NTM0tsdE1CYmVuMVJRVHMzMVoyamc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:59:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "edb704a37e",
+   "titulo": "Hora 14 Madrid Sierra 29/11/2026 – Especial elecciones generales 29-N: la Sierra de Guadarrama vota",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jMHB3QUNDR0JIcG42ODZCbjJyMWpTYkxvcXZqU0xNb0twc3V3T19lSDI0ZGZBWkRkTDN3cXlHWHlSX1Iwc2dXV3BaNTNCZnVaOTRNNA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:58:55-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "0b89e93c50",
+   "titulo": "La participación en las elecciones generales supera el 45% a las dos de la tarde",
+   "medio": "Tribuna de Ávila.",
+   "dominio": "tribunaavila.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2EyOXRkSG9lM2MwUFpxVVMyS2VRRXJadWlWclVfNVFFc0ViME82VUVINTE2WW1wTURNdDhkUnNpQmphQ0E5MWNJVERHdENKZ3dvSEFGRHBuNmg3Vl83SUo3MW9HaDVJblFmbTZ2QWNObWNmVHFhUjFaUU8wSlhtcDE2N1gtQVhCU3hjZWUxdV9NeVczZ2loS2R4bEFOOVJnTUduY0ljSVJLT3MwcnU5SEpYVEF1QVkzaWx6UEo5R0hJZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:50:56-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales",
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "9c15d8e1fe",
+   "titulo": "Elecciones Generales 29N en Almería: consulta los resultados en Mojácar",
+   "medio": "Diario de Almería",
+   "dominio": "diariodealmeria.es",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXNJemZqeGNSUktfdGNxTmxOeENKcnk1QkRhMVNrLXdEaGFtc2MxTmRBNmJlNWV4MkpsV3FpMGZiZjFtWGp0Rmg5a2RuYnpRcUJFdjNDZkxpWWlpaHRGM1p6Nk41SU9MTmI0SlozSDhhN3IzOXB4NkpNSjBsNmtySk9ZVDUwSjJrM2tLS3lnWGxoSjFZVTlyd0ZwX0dKUdIBowFBVV95cUxPc09kbTV6ekMyRThmbW9wZHNMeGt1eVkteFBhclV2aUZIOUNxQjl5djdQOHZGR2RxTFdmaXdza1JNZ3k3Znp6SnF1dW5MV1RhT2hudW5aTDY1a1JYWFBpR1VPLVN3LUNwTUljUnQ5SllSRzJadkE4SDJJRjVJa0kwUGxrMjlUVjJtOGxSQzVVeVVUdU5uX2JLbUJ4QzdyV2trNDM0?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:50:07-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "3bc9e63ccd",
+   "titulo": "¿Quién va ganando las elecciones en España? Así miden las encuestas entre Sánchez (PSOE) y Feijóo (PP) hoy, domingo 29 de noviembre",
+   "medio": "La Nación",
+   "dominio": "lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2I4dFBXandmbUFYY181QjEwT0QxZ1d2M0ViUmdYbkZyQlFTc0RwYzNqUXZZRnEwbnJlRWlTWFRGVERBaXkwM0RZbXpzNTB6MWtINzhuWGFvcTdPTlB0d0hQM1JVNUZRV04wWkV1TE1WeXJtWWowWHFwNTlLLXlZd0dxVUR0WmI5STkxMERVLWUzQm9RTzdUQm8wcW5kYV9idERpM0s4QlByeFZ3VGstWUtYSmNrcUpNbEtES2djdWI4bUo4ZkJHZjRXMVZraExqbHRlWU9hRWRuTkJBZV82bU1ERU4?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:48:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "encuesta elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "7b7e24c526",
+   "titulo": "La participación en Canarias aumenta 7,07 puntos y roza el 36%",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjQ3ekFzVTE3bG41WnJjYjA4Xy1Xd0ZGSlBGS0Jock1uYzR6SW9JTFRYTklhelY0SjhicS10TldFbzBwTzRVNlEzbE5ZWHVjaVNDbjJJblBxR2JRSUs3TTlyRVg2NWg2RnJYYXpzR19xMlVqSDd3Wm5hODgxX1VQNkNsYVh1MDNRUnFtSVBYU0g4Mmd1b3pQTm5RMDhwNjhDdzhKNGw5TnpYeHlBV2o3R1VJdThkenJ3Z1HSAc4BQVVfeXFMUHZURTRWV2NVUWZNTGZka2tpbjRPUmlxYkg3ZlNQSXphMjRYRkJwUW90V0p0MWZNZE5EOTBkN2pMbnp3RXJfRmN2ME9OajZpS0E3dGk1SWJhRHlkblBua2ktQ0VPS0c3WTFFaXVPTzNLb3ludmpmX1JLVjg1YTU1Q1czYTJKYzdHRGZ1MWZhOXF2TkVGVGJOMnZvdl9DU19uYTQxbkREY3g1TmhEaWgtLW5MWGRpMVhNZU1aYjZPSEUySDZITGpNbmwxMXRvNUE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:47:45-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "01c7041154",
+   "titulo": "A Vivir Galicia especial elecciones 29N (29/11/2026)",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZmpzYjk5cERCSTBCV0RCeUxnSTFzRTdFUEtGa2JBNUJ0YkJEVjBVRC1lZTBuMndrbTlrMHJmUkFaV3FaaTJmai1GSV9QYTBzdXgwdUpxNFdTZmVOdXlvbGhXdXJUNjZiZmVON0dpWVVxYVEwajZURHdSam5Tc1poNW5nWWk?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:47:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "c1a395d6d0",
+   "titulo": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN20teURUODRZbmpRQkt6VHVoejhuU2ctZ3RvMlp2SC0tMG5mdjBmU05Rc0dxcFFFcGprbEk2ZE9YdmI2MllaQl9xQUVBaVJhRi1UTUczSE1rTV9jZ1YtNGxxYnJ3S2hmT1E0RWpFbmVtdGcwN1RDUVBUTFBoY3N6MFI4ZHhZazFUZ1VJX3M2ckV2RExQbGJ5WGtfMDBnMENOTjdXTWdodmxIU1Z4aEc3WDFJcXRDX2xka0FHM3lXMVljNlFQSkJlYUJyYUkxVEtQMF9HSDR6T25yalZ1M3hSUnVRRdIB9wFBVV95cUxPUXhoS1RRd3dwMzBVa0VONEt6TXNMS2NvTDdNQWlnSVRtMVJPNUpoVDE3OFlFdmpjb2pRekJ4Z29UVERmNm95LWNOWDdQVnozdWdFT3hhb3NIV3N3dV8zNU1rUDdRNXhsRXZLVnZTYjQxVmJBVGtJekdWX3ZWTkM5bEtrM0lMck9EMVRDTGtzeFNMVEoxNVRfS0hNVHRnVG1oXzBEelktUlVOa1pScXFaQ01QY2JIY0ROa0lPV1dYcU9aUlNmYml3SHp3SF9mWEV1X3BWZzBoOUZ2b1ljaGtKZGI5eWV3QXNtSk4wOURBM2ZmZjFFbGhB?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:46:42-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "5e383119bb",
+   "titulo": "A vivir Euskadi 'Especial Elecciones' (29/11/2026)",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEFkRkdvdlZYZVYwdGY2RHc4d1ZLZkxBNUJaSjRnalpNZTg5X21kdm9HbG9DbWdkcUdOWmI2TDMyejdLdFdLR1Y1R1VOWmFaQmowMmIzT0duRG94ZnpWTFR5eEpZU1hMSzc5aUI4MHBXbl8tam13TGs2eGFOeXV2cWpuOA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:46:24-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "00482fdd9b",
+   "titulo": "La participación se sitúa en el 51,4% a las dos de la tarde en Castellón, un 5% más que en las últimas elecciones",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQd2YxRFNRdUk4N3RRbWlkWWdvem5zSWhBM01yMVFMN0oydXRNdE5TMlhpY21tVVpkLVNvQzdEZVl0YnROVXMtV1phaDBERjEya3poalRmLWZEMkdHUFhUV1RHd3VSRjRoSmVXakZrNTd3M2JqcEJSb01kcDg5NnVIVU5ubXdUUjFCZTVRU2g1YkVPTnlUdTdTRlNPS1pBTVJNNWpmQkxSekdtSmJEeFlHR3R1NWFaZTlEcE5WOVVMQkxoU2hsNjVrNXlBVGR3dU9QVW9jckQycUxfTjNTRUR3Q09laFNhOUhDZmQwUXlleG1jT1pxXzd5THZSbGpTRHB2YTd5bkw2UmphUWV10gGgAkFVX3lxTE1IRjhXM3JSbkV1dV9jbE1PUTBTZjlZT1dfQkZTZXUxSnl6U3AzX0duOU5tQWN5alZ3TFJPQU9YbVhBanhYczBveVMzUEdHX05HMG1OSUtJSHhBTk5zRF9wTkRqV1pSc2NqNGp0bU5CaWtRSGFuLXBFN3h4SlhtQUV5bl9oaXhaT3cxbDJTWTRkUGZXQ0lxTFRMaW1YRGZCU1NLMjlMX09LaERONmx4RFY2bmFtN3dqamNpNW0xS3JNS0laTjBKZjVXbVNkVngxaGZnSHFsVjVFb1FoZWxBRHdPSjNjeW5GQnJRV3l1ZWptVV9leWxPeUdSZllKZEl4RWhEQlhCYmJJaXlJUFA2Tzgyd3pqT1RzdUFCQWljZDc5eA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:44:59-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "03b63deac7",
+   "titulo": "La participación en Málaga sube un 2,75 por ciento durante la mañana",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGpRZVVxcmVPeVU3amhpQTEzNWNBekZZbHNZREhuYi1sU0ZFRTB3eFhRWkJya0tNUDBTOEJJZnRhT2w0Q0RSU0NpT19qYjh2Y0NfTVdNbDFQSHB0aU9Jd2p3YWI3NW16c21EaEFTQmMtV3FrdkJrZXM5bDh0UDFkMVcxS29NWGZfVjdtcTFvOUtlT3hUNU1tSVlvQjlXUDNEUlhCLXFFbWZ5UUVYWVYtVlBkbTE0OVA1MEZkZ3dXSQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:44:54-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ad4176227e",
+   "titulo": "El DNI digital ya funciona con normalidad para votar tras resolverse las incidencias",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HZ3hzVlhCRU5JN0YyblVrV1RtVHFHbmpMTFAtVDRLempUanIzQVJTdUE5Y016b2hsUTkyeWpWWGFaNlhGbVBya1Zaa25hTlR4Qmd0REI2Q1dmM3FOMkZ2TFpEN2w3aUE1TWZwS2JpQUk1VXdN?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:44:25-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "f37d6fcd1f",
+   "titulo": "La participación en Canarias a las 13.00h es del 35,37%, 6,47 puntos más que en 2023",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHF3M0RXMldIOTNQVmlTOEViRnljcTBNRTRYeHRqNEo5Vlk1WUpFTHZMZk1meEtwS3FaWTQwUV9hSHJuUXhYWm84eWFDRzNsQ0l6THZyU2dJRy0zXzlDUU1DRGFabzNtdUdrUjhrVTgwcG1PRHF5TktBUVBnVzBKNUpyb3Q0Rk5ySkhybU53MHliMFp2U215Z3VGcFJ1d2ROOU9PbUc4bGQtR2lnazMwM29tSWYxUEtn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:43:18-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "b17c32cbcc",
+   "titulo": "La participación en las elecciones generales este 29-N",
+   "medio": "Atlántico",
+   "dominio": "atlantico.net",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1plZk1MNW1QLXFMdHlTTV9uVEFMNWVQbjhRazFtUmVnWktxUGM2WGYwNFZpNjkzQ0lSYkI1XzZGbDhDY3dzN2Y2VDJVMXVnb0ZKNkwwMHk3bHJpczA3eUlxZFlSZDJiTjY4c1Y5cUlKcmpIeThqeDlETkZYN3dRd2hOS24zX1JvZTZ2ZVJibDBXYk42ZHJMbWVSeTE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:39:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "bcfbb7a1b3",
+   "titulo": "Elecciones generales 29N: participación del 45,7% a las 14:00",
+   "medio": "Radio Popular de Bilbao",
+   "dominio": "radiopopular.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnViY1M2dE9ZZFpkeWJROVVQUnllUTZYRUZTNXlmbGFBMUV6VnZ0WlhMYkdROVQtV0RCUDRFQ2ZfXzRpVlNlUExfT0VGdGxWUHQyeFdFd3ZFS09XNWx0b2dta3lOX3pSR1N2NV9hc2F5MkJ2Sy05WDJnS2J5a0lGSGlvNFVWcy1oREhyYWZsN2NlY09VVC1yOXpKM0tMbEFjQXZaOEZR?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:38:48-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f9518b6a2e",
+   "titulo": "El PSOE acusa a la concejala del PP en el Ayuntamiento de Ponferrada, Ivelisse Martínez de presunto delito electoral",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnlReFd0aUYwdDRTc1FxZXNzb2tCZmQxcnFJMDVzUkZPeHpHQ2pfZktrUmpOaWE1OGdWelB6VVF0aHBKMTJQWHJIa0lKdHgwWWQ5QkRuNGphd3NMY3dwRU03UXZMNkNuaExzV2U4U1FtdGowTUpSZEJ5SVUxa25tYXN0a1dJbnVXRUI2X01WeHNKS1FjRXJIZEx3bEVGR1hrV3pxX185aGJNVnMzZXduaW9waWtxVjd5U2thTlV0a1RGU0dsWWVwc2NSX0FxYWllRzc5enlHYlN4dFZiakV3eHZIRkdMRG0xR0NMWklDTkNiZ0F4bFhhMkQwZ2NRS0ZCUXpQMjBZTdIBmwJBVV95cUxPUnMySGk2ejdJbENmQVU3b0hmeGEtZ21zZGN3TWE5akVMaUxFTmE2a2FEMHpXaGtXUDdqZ004T2lSTzZOS1lPTHRHcEZoeHhPeVJFNng2dVJnZWdpcjJnNm9FWlc2ekpGdk5IRFptTmFLODBjTjVORllqZ1pRTk1DS0M2UWZQamJfVUhXVExBandzbDVOTXBINzFjS2dIOHA0aHB1Ynoyb3JqYXhoUWhYUmptRTJ5NURoLUY5WlBjLVpRVksycERsMVh0d0xZU2ExNFowVl9td2J6cEF5bFhBa3JyeHlYTGlSX05CVFBxdWdpV0ZXTVo4ZnBIckVxU1RleEwyUWxSYXhQSlZJVE1VaFBwcE02Tzc4eVFZ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:38:10-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "8f50174029",
+   "titulo": "Las noticias de la Comunitat Valenciana a las 08:50",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJSnNKZlc5WWE1czB2bzdfS19mRkUxXzFRaDJmRmczYktoZ2pzZVk5a1IwQklMTXIyZUpweUVXNk9xbmNIU29rYVpaVVMtWnpHRGV4Nnoxcw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:37:59-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "c44250d66d",
+   "titulo": "¿Qué pasa con el voto por correo el día de las elecciones? Cuándo llega a la mesa y cuándo se cuenta el 29N",
+   "medio": "El Constitucional",
+   "dominio": "elconstitucional.es",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNVFGemhxdzh5bGYxdFNYSUFUZDRzZmtPNFliZHkwMHBHUHNSbURXTVlzWVJ3WFpERS12bGsxOF9UU1g2TnpnTzVTYmlCV0l0eWFEV0pSbGktOXRQbDVGT3VZMmR3SVJLOG4wU2dXLS1BZUVTVUtWSjZrakxuMVQwYzc2X0V1dGtVVXFsS3JnYWdGUF92Ymp2UmVzUldRTl9GZEUwekhOSGtlZjhsVExyZU13LXc2VlQtRFQyZFVPWWVpU3JZeWI1NWVvMndSMlFfZF8yOGZmeWpiUDE1RUF3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:37:10-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "dba70c51e9",
+   "titulo": "¿Favorece la alta participación a la izquierda? Lo que dicen los datos de las 14:00 y lo que todavía no se puede concluir",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTMxcGZ5MXhTNmNYVENLM3M3S0hYWkU4SVBIX0ZOVDlINVI2T3E3RGZ0VS1IcEZmTFN1d1BrQXZZcnRIZ0EtQU8tNmxmaU1qN25uUDh2aUJRcldOV3RZWktkaGJjSzZ6LVNiaEJrb056aVhxcVRVQUswcmtzc3hPTkQxYjFiajlZS0tfeWVDUWNqVktweG1HZE1XdnJhNE1tM0RzSmduTHR1SW9xRmVrY1VQR1piRWhwc0pCMGRvMjF1STlkTW43c2ktWmFndUJCLXMycUpXY2tpalRRdTJWb1k3cmRHamtpWWtvWVd0MDhkaUFUbVoyZzgxQWdNcGR6bUHSAZYCQVVfeXFMT2tXQ1FZWllVbFFoNF9SWlk3X0xRQ1U0b3BmTlNsaUdvUmduRExWT3U4YTVXS256Q3piYWh0RG5Va1RxOEVfVWJZaWZUaGdKTXF2NnB0RkJkTFNGa0JvRVpIaFhYTTk3VUxIVTNySmhfN1ZUdFhBcllMb0YyQmo3ZkFJZ0ZraDRXWHBNeTViTEljVEpEaE1lOXJ4ZjljOUYwYnIxS3VKQ0NPSm5tYjA2c2x5R2dSX0ZNVE1ULWUyZnFOUHotRlNuNjY4WXVVLWUxMUJUdFR1OFVteThKSDZONDVoU21rcVdiRnJmQWh1N0tmb3ZJODJfbUFMOS1TZHFXQWpxQnJIM081OGZIOWZyZVhiWEMtM3c?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:36:53-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "decfe02032",
+   "titulo": "Las noticias de las 13:00 en la Comunitat Valenciana: 29N, elecciones generales",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxZ3F4UkFlRlNoVG9obzNfT19WNnJCXzhVbHE5RFhVYTF5Um5sQTl6aXJ6NlBQbFJuODI4NzVwVl9YOWUxTjBGQ21XLUtuR2pRQmlicw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:36:41-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "82f85a7231",
+   "titulo": "Radiografía de una afluencia histórica a las urnas a las 14.00 horas",
+   "medio": "El Correo",
+   "dominio": "elcorreo.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlZIb0hMOXdGcGNqY01JeWFWSnZRRnQ5VzBEdlhMeWVKVDZYMXYwbDRXUVNtQjNKV0FYdEEzd3cwSVFBWUdIRWFiak4tU2hOY2g1UTRXUTJBc29DVVJBSXhKS01EVTJjekdsenoxUW5uenUtdDJRakZYRWJ2Y3hzdktnUm5hZnI1V3p4TzA5X09JRzVXem4xOENZNUdodEh4cVg2QmNTZlFKRXpadGs0RHRWNE51U21DVkFV0gHAAUFVX3lxTE5Edkdnd3RSVEQ1N2lJS0FFUDgwV0ZVNzdfMGZwcXNRSHRwZmNXVGRWZzJVenJQUDNLOVdnT1RLNVBhRW1kWXdMM1J3M0k1bVFtLXpDZmFKemJidURSQ21uOTd0WVFUNTFQcFJYN3ZpeW92Vk9xOXk0b1dEQnBic1EyMURPNVVqZkd3RVBITklBenFoMFVzZTl2SEMzeF9kTWNyNDlzUGwxNk92TVdaSG9qZWV6YV8zQ0JvOVFlSzhrZA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:34:15-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "99ad3b9b95",
+   "titulo": "En directo: Sube la participación en Salamanca en el avance de las 14:00 horas",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUkxFQXl3MjVxNkZvVDdiWFE5T1hrcHZfazN6OHRqd1dhcGZtNmtPYVhsdzBBRDFiQlhBVU5tVHZGTUFPdDVESThzMDNWVFF3eFpVWGl0NXZwWUVpU0FtaVcwSkEwc3g4V2dmMXZ4VUdGTWlsRXZ6SC11N0ZCaXB3M0FldTdSNEMzWlB2azVhWklLMGx5cTlobUZSV1BfUGN0Z1o1ZzFiTlliVnBKQ3VQZXhPd281cFJjSVlCNjlURnpBSFNiYl9PUnoyYUMtcTVrMWdBeUxEVdIB6wFBVV95cUxQaXdURXU5S1hKVDRLX0lYdDVGTGhEYXJVLURGaVZlYnAwazQtZDE1TU5rR2VSdU8zQ3V5dU90NWNhdnExendkYW1mQ3Z1R0ctODA3UF9NRXB2WVpDMVJ2Z3I1eld4N1NqOTFBYkpqQnpVRHNMMnk2akZkMVpEdWQ2Nmc0ZVVIWHk0YnZyUVhZeGw2b3RKTTVvZVloNzNQMERzWjRxZzFiWmZvc0F2MWgyT3lpWVJTTnlNOEcyc3lGTWhLeEo2dl9FY01rdWlHd1EzQlpkTDRfc1BRNDYtREdaVzM2c054MGtlSUt3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:33:25-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "b3c61d66b9",
+   "titulo": "¿Hasta qué hora se puede votar en las elecciones generales del 29-N en España? La hora límite",
+   "medio": "OkDiario",
+   "dominio": "okdiario.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEo1OExEak1iRFNEa0p6bnVHMzFRVUFxLXVUbmtDaXdFb1piTVQ2N0I2M3dlYTlrSE9NaHJUZjlDYmxUMG9VamZ0UHJ5NjJVMWxGcThQbUpYS0hDRERqTnhfX3poOVhxVDIxUmdGMkhUWkZnbTlRRjVmWWRQcy1XVnBRTG9ETEQ0ZlNXZEhiUTU3NEJPcXdOV2JTVDNZcGF6d1djRGMtWGpKa1FYZWxyUFRB0gG3AUFVX3lxTE0xNUFESDZqbmJ6VmtpR1VXMExRNGZULUNlNG5sZG15OUxxZ204U0p1TWlQejF1S2hpT3JRTjE1LU9fOU95REZhUVpPaVJFSVZQU0lENnRzRmI0NGJtSlVZNkVySzVrYWpvN0x3eFRMWHNVWkZ3OHd1RFhGMGVOX0J4SnV6dTVQZkJoMXkzNFBBVjdCT2RoUHNYS0w1cFNQV2JtbndVblZfSU1JWDRnTjRtZGp3NzZxTQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:30:53-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "723979d3b1",
+   "titulo": "Elecciones generales 2026: ¿Cuánto cobran los miembros de las mesas electorales?",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWEtNOWp6VXhNRkVDMjRfYUFkeGFCSTI4Zl9HcVhyYTBLb3pjb3N6WG1WbjBiSjVUZHlqNy1rcFZ2Q1BVd0VlUXUway1aSkRSMWxkU194eDdISUptaDk1VlExOG83VnY3TWZrd3BSVFBXOW1IdkwzU0NFLXBpTFFlZlI3aVprNmJqUVZRRlJQVnI5VnlnTjBlQ29IX1JLbGdRUUh3ZldVVFoxc3ltTlRXbGNfbFhpVEFRempjZlBnYTJoZXlHNE92c1pTZGpzRE1QZG1SanA3OHptNnVU0gHcAUFVX3lxTE56RGdVOWQyVzFRZEJLakdMcUEzWjgycXdwV1dnZUZ1UkFKYm5HbGgzNi1RWUVyQ0JGUGFCMDN2d0NFeFRrempxZXp2cVRkT2Vuc1hpMnI2c1dkOE5xd0ZueXZUTl9hVG9pRGJPQ28wUFg2TFpoMC11RENUYWNQZTJrNnQ0RUoxT2dCd0lwekNwdDAxakdZZEdqNldWeDNwQVVaNHhqMWgzTzk3SDBxeVFocTduUlZpNHhxVUxxOWdQekFiX1Q3d1JzSy1HaXJZbGl2ck1RMUR3NWVmT0k?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:30:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "4a635e2c4d",
+   "titulo": "La participación baja a las 14:00 en 17 de los 21 municipios de la comarca de Antequera",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdjBTQmY0WkFUb2ttUHVDU2h1Sm1iUDlYcmZJNEc2WVJudEp1MVRkT0xPLWd5QjVKM1BqTWdXRTB1ZE9zc2tqZ2NJYWRFMjJNTzR3UEpQc0Ntek81a1A1UWtzaXlBaHRLNnp0UDczcHNUZklNeXRPVzNQLVAxQWlzY0pmc2diU0tjcHRoQ2xtcHlSRy0wTHpUa1RGSFFtVXU2WTFxTmhtT2YwZDBsZVNwdXotLVZGZ21YYW9mNWxsbEVCUGtNZndrMEJhalpnM0I0eU5oem5ySVdobzV40gHwAUFVX3lxTFBYOHFmSnl5Q2FaS1NTOWlZUlk5bmhvMzV2dEF5VEZwVjhPSTZobnh2aTJDMVZPbHJzRzVpUWF4ODBHSnVfMm9BWS1Oa1RZdHVYWUR2LUFWdk1XOXBuTk10UEs1VFJMYjZZbE5tRFRsRVlMRXBLdUExSk8xeFRQNjBlUEhURUFwNlFkbXZGZV8telRSM2F1M0ljQURQMUEtWVJwdnVQVUdpZ3BtcmpuQS1qV0RTNG5Ec2duWEt0MUo4N2xMSGQ3UnplYXcyR000bEZ1S3pnblpqX1ZHZUNLVVJyQWxuVlBLT1E3SklFZ2J4ag?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:29:57-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "6c7f2bb320",
+   "titulo": "La participación alcanza en la Comunidad el 47,19% a las 14.00 horas, 6,37 puntos más que en 2023",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeUZrWFJlLWp6aUZleXVuOWU2RUhPRUlCODVMNWoxMmp4RjJTZFZES2FQMzRDaHFfMDl6NDVJU2pya09oVzNBdUFrQlFSOWZacm93V0dpLWljTU9HQWo4UDJLclY1c1lVY1pkYW1idldMOERoVHp3TnZkSWZOOTdudkRWRWZfNmQxZkEyaS1KS3NRVFlqeDlsQlEwZVdjTkJ3Q3hIVG5XUzN2RzZuZmY3M1kxLTVncjZMRXBXRFpKZ3hZNTlYZUZfNg?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:28:55-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "281d5b5dbf",
+   "titulo": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
+   "medio": "Le Monde",
+   "dominio": "lemonde.fr",
+   "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+   "url_original": null,
+   "fecha": "2026-11-29T10:28:20-03:00",
+   "fuente_tipo": "europa",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "7f4b6e9399",
+   "titulo": "La participación en las elecciones se dispara en Bizkaia: 10,70% más que el 23J",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObE9CWXNwSk9XblJkNlVsTDNOQXJUb1VxRzdWMmxEZllRUEVQWGRhQWo4R1hpWV9wM1AyTWFFY2Nvd0NUcmFfNTRNX0Z6ZEtyZGJCNmdQcWVGVnhEbEx4M3ViampHUTAyV1ZiWmxNTmxjNHhmRW5FNlUzMWpJcFlxQVdDUUUxQnBuNEkzOEw2em1MOVlBMVUwQ3ZWQWliY2hCLW9vb0hraHVRNDd2OTZTVTZfQzJLZXlwVWFiUVhLMVpSSVhtb3Z1eE5QclJ4aDRJcXlQa3oyUlQ0c2VGbDVB0gHfAUFVX3lxTE5sT0JZc3BKT1duUmQ2VWxMM05BclRvVXFHN1YybERmWVFQRVBYZGFBajhHWGlZX3AzUDJNYUVjY293Q1RyYV81NE1fRnpkS3JkYkI2Z1BxZUZWeERsTHgzdWJqakdRMDJXVmJabE1ObGM0eGZFbkU2VTMxaklwWXFBV0NRRTFCcG40STM4TDZ6bUw5WUExVTBDdlZBaWJjaEItb29vSGtodVE0N3Y5NlNVNl9DMktleXBVYWJRWEsxWlJJWG1vdnV4TlByUnhoNElxeVBrejJSVDRzZUZsNUE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:27:23-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "a041b18e06",
+   "titulo": "Elecciones generales en Extremadura: denuncias por la falta de papeletas en Plasencia y Badajoz",
+   "medio": "El Periódico Extremadura",
+   "dominio": "elperiodicoextremadura.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmN2Y2JJQlBuTFpCUW4wakxsMWFsOUlQeXViUUdJWlNyRzZ4eGg1VkMyQ3lxbjMzTVVzTUExVHc3cmRXX215Zk5nTTN5UTZ4ZWM4bUlCNWx5dktwRW9zd0ZLZ1RYZk0ycnUtU2JzeklCUEpFdlhKYnZMZ1h2R0FJb3NrQnpSU2JIRXFIajR4UXJlMlRIZC1waV8zcEY0TXVSczB1UDlZRjg5Y2RtZjFPVUQ5WllrVkRseFQ2RTh5VWprSUHSAcgBQVVfeXFMTklXa2tFUGViTGFqWHRHN0tCMWZIOHBtSms2bktPTHdubjF3UTQ3cXFsaUFjSHF3WEFoOGJ6a0c0cTA4QWItNnF6ZkZpNVZDYjIzeE5BdXpQZ3ZxcW80QjdvOWZOS0F3Wi1nS0VoRFFtclNvMTF4RU5EaWttZmtLN0loRTdRWWhvdFFqd3FJcGJGaUlGbTVocjJ5aFZPaXg2WlNSY3F1bXc2ZkYzdTZoRzlyQUgwdUQ4TFpXbmwyT25tbDU4SUNua2U?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:26:57-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "5fe9e99bfa",
+   "titulo": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOW82aFNNWkxWdWx4M0RMQVZvN1ZmNlZuVFd6Mkozd2pTRzQ4LVFHZGFRTy1va0FhbENzOG81VW5fQ1JpSzBqSVJ5QmJqaFFZY3J2V0xUQUZicy1mWFRERzBmcHBvdEFmRHV5c29LbGFiZmYtY0hVLVNqdFBPdS04cEdxX0U1dXl1d3d0eDI4U1BLRFBaeFZsVEEzWUtRcGozQTdIM0wyWUttRWlUaXlJMUs2Y3psMTVFWUdnZ1huSdIB0wFBVV95cUxObnNWT2RRdXlZcHJRRkdqZlI4U0FwWGRzWVBBaTZXaGZIalpMMlZVY3pZLWZDTlRmTTU1NmpmVXlpYTV5VWhvdXR3bUFTTlZONUppMFZlc0J1QVhxZ3hEczIwSnc0SEV4ZkJndWxZWEhib0tpdTA0eVZTRkpnWFFvYWxqNmNLTGtFN0pGcU9sODUtZ3V5VldpUWJpWDhIRUp3M1JIQmhxMUFHRHR0QmpDRHFhY21ndzVLTlhPdzB0YVZoXzE1OGVVRE1DMmd1cEkzd3BB?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:25:26-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España",
+    "resultados elecciones generales",
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "80aa9c8171",
+   "titulo": "La participación en la Región de Murcia sube más de tres puntos y alcanza el 47,68% a las 14.00 horas",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWUs0Ykg5RlZOQVN5UWNkX0ZxTTZGN3RyNU42Q1RfS1V4dEZLc19OVE9hZWlsc2ctQUlnVVRPXzdHbGM4dHFyS3RKdnViQm8xYlpmQzJxcVhjb05FbWk1TmpHdERaN3Nmb1pURGhXaG40c0VyOWRPVXZjcG91Ny11M3BQNXYxTG1VN1FZLXNTTkdVaFd5NU9GUHhZc09OZXExQ0MyV1JGejFHMHdpdDZVYXZDaURUbzg1R3VodTQ2UXhXcTBtWDU5YkRqZ3J2Qnp3MGY0SEJjeUlZSGFBYWVOdGtFYkVrNXPSAfsBQVVfeXFMT3VXeU1ZQUsxNzFBeVFGbGlocHBxTTJPbVhHNVRVTVNkZHJ2aDc3VFVVY3hJVmdtZWljWHItd1l3OUkxck5nWm5fMVdVYzE4MkE5QlQ3c2VESkhwdzdKb2pQN0pYaWRkZDdCQjNHbnJ0VzVFRVAyWG1iajlKTXJpOXhZNEIwWUtZTzAyeDlvNUpNMDFyeU9Ob1pOYjdLT0hCLXlhSlUtc1pHdEcyVzR0TWp3WkY3RldmU0hNbmhCeEY3SGxRVU5hdlJSZ0ItUW1PMzhMS0lBTjlFNGotWHZidlVVRFgxVWdhM09MbmdBcEZaU0pIQ1MxLWNRUzQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:24:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "0a08601133",
+   "titulo": "La participación en las elecciones del 29N alcanza el 45,7 % a las 14.00, cinco puntos más que en 2023",
+   "medio": "El Diario de Huesca",
+   "dominio": "eldiariodehuesca.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHFsOUdkSGQ0c2ZWVUZta3ZpU0YzWmwtM0VJalhKM2RpNE5mbDNZUE5HZXhjdVd4cHNpU0dtQXgtUmJCNnc2ejhIbnZRMDhTTGtlLWZKdWota3NuMVp6d3UtR3R4SUFrcGlpY1FnWWFvVDVUNmdvTU5KM092clZFLURmNUFJVXNmQWxnUV9JT1lOZ05JZS11ZnNnTElJdmY2TVBLNE1udUZpSWVUcmpOdnVYMEFIMURRazhuNl9PeDlUeVgydFR1ZkFn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:24:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "a67258493d",
+   "titulo": "Elecciones 29N: la participación en Euskadi alcanza el 47,30%",
+   "medio": "Radio Popular de Bilbao",
+   "dominio": "radiopopular.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTIxMDd2ck8wVVpTM2dTNW5sY3otRXN0YS1DdC01VzFBTVVWVUF6SUc0QnZiSnVBY0dyWEtoNXpvV0g4RmFlOEFHUUJya0xxelA2U20wVkFFbUI0Mnplai1FM2QyTkRic2J4emR5RDgzX2FkbTVoc3lXZGZ1dkxxRVlXSUcxeG83RkEzengta3F0aTR3dzZBVTV5VmxLQnNQQ2VBb25OLVBLYlNSckUzcGlkSjBKQlU?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:22:46-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
   {
    "id": "ada08a7074",
    "titulo": "Avance de participación de las elecciones generales de España 29N",
@@ -160,9 +1194,26 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
-    "elecciones generales España"
+    "elecciones generales España",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "a380bd17db",
+   "titulo": "Elecciones Generales 29N en Almería: consulta los resultados en Roquetas de Mar",
+   "medio": "Diario de Almería",
+   "dominio": "diariodealmeria.es",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjJweG5hMkFneTNPQVdRNzBZaC1qcE56UFFzTzhoWGo0S3NHN2kzWHJZYlFHbDNBNkgwWDdMbnRMYWpDQk04X2lIWGVtUk4wS0N3OVB5c0k1NEY2dnAzTVRPcWdpaG80bG1ORU03MkJucVVfRHpPZG5qVkVEZHpFbUtKTGtnbGtDMTdtQnVyTTlSc0hfb0dpN0xwT1dWaXfSAaQBQVVfeXFMTjFpMDFmZ1BmRjlsbmRrMHc4SExiQUFtY2VxTjlPbkJtaFpYSkJEb0FXTU1tNDE0dDNla2c4UVlib0RVZGw5V2xwdXo2LURORzVfTXJDVFRDOEJJX1JyNGstZFY5Z3FybTJrUXpCVGNTY1llbFFzSGQxWGVkZFpRWFZ1bUFsVFBCU0U2LWdDSXYzZlVzd0ZRWDI1bkRvQVJRSDVLbzk?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:21:21-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -176,10 +1227,27 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "elecciones generales España"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "919b4f53db",
+   "titulo": "La participación en Euskadi sube 10 puntos, hasta el 47,30%, a las 14.00 horas",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkdLTVZiUE1Pd0hEYU1BRXRZRGtoZEFvckN1c0gtb1BSOHF0ZE1wVWViR2NQT05XaGswdU1tQXlxSHRmTmxWQ2gzdHVUbnBPdUxNRW5GSFhzUGxWdHd1X3NGMDFkaWs4SVh4R1RFMXBwUDdKZVVTbTNCR2VTc29xbndWMk9RczZrZTNSS3JxODFab3AxWlN0TzVvdUFZSkJhbS1yTlQzazdkWHJISjNGY3BFc2llTmN2dEVHZUk4MFJXR3BoeGFz0gHbAUFVX3lxTE1IZEpTMGJIZWY5NkZQWGdJWEpaTWIyeHAtRmUxX0cyUy1CVmlSMXAyRG9vWS1aZldtcTVZeVB0a25TakNjcGNOR0hKZkFST3k1YVd0cWtiLVhxUUVSUERnRUU3WDZUR1dBRm40TmZEeFBfQ3M2V2w1OThoeXVmdXF3RGdKd2hFaEc5LUVxajV6alpPZlhVSDVoWkkycGJOUDBlMlJCSkNVb3JzeURRWWZzTlBSajdZQllTVlBBZE0xWVkxQy1UdkdrcFBkTkI0S1U1b3pKdmpweEpJdw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:18:41-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "77a9a6cbba",
@@ -195,6 +1263,22 @@
     "site:cadenaser.com"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "b5f4f64348",
+   "titulo": "Votan los candidatos por Guadalajara en un soleado domingo",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQczhyNzdIWEhMVmtfUV9TWWo4YVJmZ0I2N0hyM0pmUTNhZkFraXd6SzJGZVk2OXBwVHdLay01cHNnWWMzaU1zamtCSXNaanY4NXVmSUpDRjZHcjlHeUIzSVNvTnY2MXlEdjVScDhYaXFoMzltYW1ySHpJR0d1d0t4TkVVV1hnTlI1NjdUX0VRbkZESWMtWGRsRGgtb3lRc1NfVWlyUWJpdEJBRDRMb3dLMmRHdVF0Vm9rZDhfQ2xEdWlKZTjSAdcBQVVfeXFMUDJCVFZaN1ZsYUR1R2xOU0ptTXRac3R4SFNMMjBnSWdYaGRYOFQtbmFQc01EbWtJQzYwN2NaLUxZZWVuRnZIbnFGVmJoZl9ZRnJtQmVFVVlxMFNYNTVzM0w2bTJMU1QxcUdnT2Rod2w2YkphRkh1UUFJYUhyTGZCZ185QXdaSlBWc1U0OWxyQ0VqdWtac1pQaVNSalk4bThRUmhxT2FsTnB5dkpCQWNWRWFnMG9qT0NlOUFJY18yWmxMX0hsMFVsQXk2WENfeXhTbWNiR05RZk0?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:18:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -224,7 +1308,9 @@
    "fecha": "2026-11-29T10:17:15-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
   },
@@ -239,9 +1325,42 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
+    "elecciones generales España",
     "site:efe.com"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "24ec675ec8",
+   "titulo": "Aumenta la participación en las Pitiusas este 29N, en comparación con los comicios de 2023",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONlFYcWkycnVSUjJxR0g3YzMydVB0cWxGWjJfNjlwNW12NUNfLTFrX3pES2huQUlTV0hROFFVY1N3TGFsTk5GQnNFb2RNZzQ3Zlk3UG5uRWJpUXpYeWZFdGZSODVWV3hCd0NKa1dYZkhGR2w0Y1EtZ1VLUmhUQW5iRGF4d2M3MGlzOUxZNkpVR2FHZW92WDhhN19nUUM3ZFBPbnNKNDdIQk5fRWhMLTNoUXhtdHlfWVI5eTF2UW1jcGtlRk13YXBkZjFFUUZrTzlyQm5EaGlucnVKTDM10gHwAUFVX3lxTE5wQW1WTnZmeEpKa3pTSFF5aW0xMzUwN2djVXlSTWN0dmRGek9WVW5lSGpRclVDR1ZqSTg5NzYxMzhiOUNfenNvRlFQYXpYZElNb3VYYTBqTnd1ZXNhSG83Q1VlMWNQZDhKY2lXYmlkRE55WGsyOTFNd19yek1qVmtqU1FVdk9DWVBsd1FGd0FzVlF2TlZwSi1zRExIaHhoOXVUT196QkVzbXJ6SnZDM0NmXzJhUWpYcEo5MmhRRlJ5NXhvVm1SVnFiVWlQeUlGdDlwaUM2cmE4eEJ2UnhwMldhMG1QYU1ZaUdRSS03NDVHaw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:16:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ebdc1b4cac",
+   "titulo": "Casi cinco puntos más de participación en Xàtiva que en 2023",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYV83bEJtZHV4TElWWnd1eFVjOU8wVEZZQTlxLW45N3hNQ3FwdXoyVC1IbmRLbUJBM3ltTlMyamRpWE5aVVZMUnRzOU5wNDBEb3FkRXVfMG43N19hNXJjc1B5TWZRX2JVckgtVTlRMkk4QXdVS0dwbWhZSWZiVTBZOWRpZGFFc0NDaGpVN1lrdzJydlVMZEhDcktmd0JDSUZxa2pCT1FLOUszMXJhSmM0WUJ0M09Od0J3b2lJSkk0RXRTOVpfQ2lV0gHbAUFVX3lxTFBCeTdqdHo5UDYxbGUtSUNjaUFtUE8xZmZ1bXpFbkMtZnkzcVdsOFR2LWtCOS1NWkNZQmxpVHpId29sSkp2WjJiYVdnLVRKbW02aThTMUxycnhKMDh1MExZLWxhdjlubnBfbERxUUd2a0syYU9SaWU2TUJZeVVOR3pJUTV1SFlIcDNCd0drcnptaUtzTldqb3hXN0JyMDdhQkk1VHAxRGFGWXNudF9uMWMzc0cwZDNsOTB4ZEwwVEw3czZITWhoTVJLUVhVdlRaRzQwUFRPdUVDR3V2WQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:16:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -261,6 +1380,37 @@
    "origen": "espana_europa"
   },
   {
+   "id": "25f8cac743",
+   "titulo": "La web del INE para consultar el estado del voto por correo sí funciona, pese a los mensajes que circulan en redes sociales",
+   "medio": "Newtral",
+   "dominio": "newtral.es",
+   "url": "https://www.newtral.es/fallo-voto-correo-ine/20261129/",
+   "url_original": null,
+   "fecha": "2026-11-29T10:15:39-03:00",
+   "fuente_tipo": "chequeo",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "bc674f5f38",
+   "titulo": "Las incidencias de las elecciones: denuncia del PP contra una supuesta orden policial para retirar votos, una mujer herida al caerle una cabina y una camiseta sobre Gaza",
+   "medio": "El Mundo",
+   "dominio": "elmundo.es",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaHo5R3A2WjVBZlVBcTQzdk9YQWVCdnNaeU50ME1NSXdENFpiSUEyLTVCcmRpTGxNeFJFa2w1UXBqcFhsVW5iQ29CajVvMENMdlpLRmZ2cFg2RVQ3ekxnQ1lWM1AtNklNNEFHOWJTajJucDUxNXZXYkFQQTF3dW9WUlhCd3RXdW81bG1aM1EwNnp0RzQtMFVlWDZUSdIBmwFBVV95cUxQY1Jmc3QwaHRpUmgzVEJJd2ZsVlFXc1cwVDFjaEdJWnk2ZFdacEd0TEhkVWxVc3puT1pfUEpWRVpWTGhjZ3pVVVYyOEw0Q3hhWXhCR3JFeHJDUkZFcGVRb210T0ozTm5TTHNUNXY1TDF0NXkyWGFleW5OTlk1ZlV4MDJ4NENLX3pTdTk0bHZhOXl4X2VyaG1rUUlacw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:15:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "673e43cfe9",
    "titulo": "Aumenta la participación en Andalucía en las elecciones generales del 29N a las 14:00 horas: primeros datos y avances",
    "medio": "ABC",
@@ -272,6 +1422,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "e028cd06a8",
+   "titulo": "La participación en Andalucía sube dos puntos a las 14 horas y alcanza el 44,1%",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYUFiYzlDSG1XTlFRei1WS0N1emJjRmNuVjJBN3djaVZUSGdkT1lReURwd3dsUVVkUGhKOWx2RWs1akRxZkZacXZ4aUdwZ0s1Sjc5UzhjZnVoeFpmdy0yZ19JZi10SGJET1JUb2t4QTN4OEJlRE01UEptOXlsSk9fZU90WDBtaWVZbXM1cXkzWDJTZFVDU0RHVUh4Wk9aS043OExxcW5IQWkzOGVnZVI0TUs0cTR1WUViTmNtSTVWYnFvbXM?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:14:18-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -323,6 +1489,36 @@
    "origen": "espana_europa"
   },
   {
+   "id": "31106c264b",
+   "titulo": "La participación en las elecciones generales a las 14 horas sube al 45,74%, 5,26 puntos más que en el 2023",
+   "medio": "La Vanguardia",
+   "dominio": "lavanguardia.com",
+   "url": "https://www.lavanguardia.com/politica/20261129/11696278/participacion-elecciones-generales-14-horas-sube-45-03-4-55-puntos-mas-2023.html",
+   "url_original": null,
+   "fecha": "2026-11-29T10:11:52-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "cc9c11824a",
+   "titulo": "La participación en las elecciones generales a las 14 horas sube al 45,03%, casi 5 puntos más que en el 2023",
+   "medio": "La Vanguardia",
+   "dominio": "lavanguardia.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUdjNVBIQ2ZySU5KTkpMRTREX0lCWkZ1NUJ5S0RaMUl2T0diZzlwaGRhZHNMaTQ1RlZjU0c3emVROXFIdU5Pbk4zNUNPcjl3cDlQZmFxeFBTYm9RdVhLbTRFaTBuV2lOTlQtbUFjU0VmZ1Y5eVFaRV9UaXgyUlpJV0VBWXZiUTZVcFplRDRuTGhza3c4eTA0azBNQU9JZVdVQ1FKQ2J1WUM5bWszUDF6MGZiVjQwandjRVlobFd4S09XUnJyVXBZa0RDcFRCcUw1Z1HSAdcBQVVfeXFMTk52OGh2MUVUMTdHV2lCSWtpakNCd19DSGdmcWF2a1ZmYlBMMkIwbWJDMVA3T0J4V2xJRzZMTS1oMnczUHZtRnh2RVZIaXdXUE9pQ3NIeEg2QkVYM0sxM3doMi0wLVpld1U1RWJKMUpmWGd4Y04xMmcwVmNIWmlfOWh1S0Y4LTFJWDBNRzZ0VG02bUgzQXRwR01IVlNES1ZhMnZyeThIS3dpZFZHQjhLbVF2NjJXMnloY3llTU5YZEp6R1NoMzNFNmFSWmVrVWxCRlc2ZFZsc00?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:11:52-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "6ae133b80b",
    "titulo": "Rocío Díaz asegura sentirse \"feliz\" y \"deseando conocer\" el resultado de las elecciones generales",
    "medio": "Europa Press",
@@ -366,9 +1562,28 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
+    "elecciones generales España",
+    "resultados elecciones generales",
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "27bdffc6f6",
+   "titulo": "Verificadores de las elecciones generales del 29N: quiénes son, qué bulos circulan y cómo comprobar si algo...",
+   "medio": "OkDiario",
+   "dominio": "okdiario.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMC15Nzk3Y3pfWU1UZkpOMFo1Z19yckZzbTJrckxfamZsX3V4RHJYMWpIeXFwb0dOeC1GclFvNUdOWndzbUpYZGxHN0p6a3VEc2UzTzR5bFhHNWl0NktYLTJ5SnRiLWR2RzFIcElaOXJUSEp3N2VRRU5hU0tyRlBzRHRjQjZFOGlpRUZOZUlyMF94T2tVTV81WEZadmZ6LTAxT0NIWmFuamFVRXZLbzVGc2hEeHBySzZOTlk5VHBiSzZEMlh6bUF6TVVINE84SzlnQzBDR19n0gHbAUFVX3lxTE9KX2E0ZEE1ekNFQlE4MGpEczdKamtwa29qSF9DMVJCNkY0Yi14S2Q3OEE3OHJaMWlrVGNBeDc4emRkZXdXSWR6ZmZEUEhvRklEYnpGYVo3NzJ4a3RoME9KZVllcDR6X0xOYkl2Q05wX3k0LWZkeVhNRU4wa2tfNkRUVzVxbDJlZTE3RWtpVk1ZTjZrMmVJcWlPQjYxeTBtYlNMd0w1QkJicy1nOTV2YTM3TDMtZ3VfZ29HT2NsaXJ1NzlRdTVpamFzU1RMOHpQYWNFZlp6NnZ4RkVNRQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:09:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -399,6 +1614,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "elecciones generales 29N",
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
@@ -417,10 +1633,59 @@
    "busquedas": [
     "elecciones generales 29N",
     "elecciones generales España",
+    "encuesta elecciones generales",
     "resultados elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "2a6e9d4577",
+   "titulo": "Los primeros datos en la jornada electoral del 29N registran un 45% participación",
+   "medio": "El Salto",
+   "dominio": "elsaltodiario.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzhHd19hTlBjazNuV0s5eHl3MUhFc3N4ckxoX2RiNmFKT3l4Y0NBSl9ZVTNBelgxcHJjSThsc09WVS14Mk9TSngyRDhDN3FLLUkwQkdIbkRNSFBQSS1PVjVnbG9CaVZQMnFsVlpIb29mUzA0YkNod0pqSU1aNU9tOTgzSkJqaGExN1NDZTd0a1lqdjYxT01kTW9OeUlvbTFhM0x1ejdqbnRJTVBhY2g1bA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:08:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "efe44d3436",
+   "titulo": "La participación a las 14.00 en las elecciones generales del 29N supera el 45,5%, casi cinco puntos más que en 2023",
+   "medio": "La Razón",
+   "dominio": "larazon.es",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQmpLWGcxLXkxUlZvcUxEa1o0R3pnVDYxRWNBVUs5N2pCZlhBSmxrSnZQX2xmYklTS0hwYXRSZHVpS1JwQ2xTT3dZSlpoX01RdEgzSDdLdVdDcUJoVDc0a3VYZVhBWkxmWXNTeDdJQnNVSGVqVmVFNEZPX2ZhU01UQUhRcGd4SVdFMVljZE9ScjJabHVzVVhpUk9oc2VIZnNpM0NlQnZNVlBRSDdUcEhIR3huQXllUkkxUWtJbDF1cVM2dmx0cnpZcUxMQVp0NjRwd2ZGeTAybW9yeGNmckJJRkU0RkxHM1ZG0gH8AUFVX3lxTE4weEV0MUlIWEp5RTBxT3JPU3lCUVA4Q1pRcUlXUVJJRlR6UE9TTUMtU242SkM1cGNsZzJQYmhvREZEeGdKZGV4ZVZ6ZnJYcEtMUVRSM2hOcWQxNm5QVFh5c05HRDUwMDJ0bEVTWEhOdU5CRGxWWGFFbC05bVFzVkJEVFhqb3N2emwteWxfMV9qWnZCRE5wVXoyTkxDWEotOTlEdnFoWFl2Rl9IRXhHM3J2T1hMTWt5bkRyTEVVaXVQc1ludXY1NDNwRk1NdFpseEFIejF2TU1iUmNYWGhYRFowTTY5S0NfZnEyRzdhVkx2ZW8yX2J5ZGhHRGl5Rw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:07:51-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e9a635289a",
+   "titulo": "Datos oficiales de participación en las elecciones generales de hoy, domingo 29 de noviembre 2026",
+   "medio": "El Economista",
+   "dominio": "eleconomista.es",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbFhxVVRPMWwtQTlPRU4zbGlZYUxsckpqbnoxbVpnNTVqRy1ucjlpRkJhNmtZRFVteWF3NC00QUxRa1BaTDBKNkVHUVp4RWpvOXJheHV1R3VUVjVtYU1ySlBNY256V1VGdWZ4SHhHcjJtdkJOOVV2eXpaUmhUa2prY3E0bEp4a1JTbHBONGpxZnlYWFltaF9EajZZOTJpV3Yza3Fnb3BkTTZGMTNrelFHRHI3OWFqQzNnSzVVZTN5bHRSb1BqV0w2STF4UkVnbTl1MTRKTWI0R3VvM21vU3llTTJfZ1NHYTRxeGJPaXdVS0dRU3BaWC1Z?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:07:51-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
   },
   {
    "id": "975a4688b9",
@@ -452,6 +1717,22 @@
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "a733df4e30",
+   "titulo": "El dato de participación a las 14:00 horas es del 45,75 % y los principales candidatos ya han votado",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS0tRmtjazNQQXJrRkZPcjFKcktGNGRfQ243UUxnMXo0SkxEaVB0cHVVdXpSMkVoMXBSeWNYUHhDRWJWTE1ob1lyUU9QRXJyZTRPUzRqOHZFVXluOV9iNzJpQW44SnpKMjNzOTZCakNWMnNCRGpzTjlYdnQyYWdZdUJXMEpXWU5RcWpQNTF4MGJFZDNEeHRzdGxKTmpyRnFRS1pqUF84UGhDX3RKZVFPbVg3cUNtYXBFSG5HZnFGT1bSAcABQVVfeXFMTWVIMUs1Q0c2Nnh1WEpUWk9uMTFWeWswLWNYWWVhYUhGdG5DVER4UXJ4RnI4enJkTXZhS0ptYnJpYWVPbFlFWEZ5ZzVHcWc1MElOaGZzMHZxWi0zcGpTOWZVLU1yUnlkeTRIVzNpc01uNi1CR3FZUFl2VTNBc1diQUMyR0J0M0xvQ1JMQ2JsNGdxZU44NTNrMWNBMVF2UF9SQVAzR1YxUWxOTHJBTW9QZE9DNnpKRjExd2NyYmFDSU93?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:06:27-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -499,7 +1780,8 @@
    "busquedas": [
     "elecciones generales 29N",
     "elecciones generales España",
-    "resultados elecciones generales"
+    "resultados elecciones generales",
+    "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
@@ -529,7 +1811,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "elecciones generales España"
+    "elecciones generales España",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
@@ -546,7 +1829,9 @@
    "lista_seria": true,
    "busquedas": [
     "elecciones generales 29N",
-    "elecciones generales España"
+    "elecciones generales España",
+    "encuesta elecciones generales",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
@@ -562,10 +1847,27 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "elecciones generales España",
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "73b00060c4",
+   "titulo": "El PP de Elche destaca la normalidad de la jornada electoral y el civismo de la sociedad ilicitana",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSzE4bEJsQ1AwY1NXUER6RG1XMm5Ua2Q3V0FybzBRdnJTMDJKRUlScG45VnZNTW5KaTlZcXVma1VVRDEtbHpMS2hhbDl2WE5DSmxKZVdQUlRxSU5RcktkRDYzRlRQUUU0al9iNWpoSmFabWFTTGFNb0pYVWcwLTMxeGFXRGhxSmM4WV9HWjdIWHdIQjE0Q21xNE9pYnpPY2t6dnhpZ2tpWUxjazB4Smt6SDVIUUpZdlNJUlFmTTd1NjlfbzFsUUlwdjF0N0s5bWxSd2NvMzZiV1IzbHR0VmxjMW5LZmpLWldHTGxHTmowVWpNdUJtQ2JSatIBjAJBVV95cUxOUExHLW1NSXRhekxFSVE0ZlNKeEE4d2tyMFdlTEN3aWJydmRmbzZZal9vM1lLUW5Cdlp0cm9pRExoZ2VMYmR0R0ZYMjZueWlrU3Z0Q0N1c3IwbmJoOEN6R2RJV004WWE1Qk1WR0dPMGU5bjB2ZTM4NXZtcUNCaUx4TzN4eU9aa2JZV2ZONjVuRm1ZYXVNSV9kZnRiblUxamhhb3djTmYzdE82VUowR3JMUnk3bHRrTUR5R1BXdS0zZC1vbEgxZG90Z2E1WkRmYTRFc3pKejMzMmJkTWlRbFM1U2dLVkh0c3BncnVNLUFBZ2t1Ry1zelZaS01NNEFKbjZ2TjJWVkt2azZaMnEy?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:05:21-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "614d7f0ed8",
@@ -584,6 +1886,22 @@
    "origen": "otros"
   },
   {
+   "id": "2c8f608e77",
+   "titulo": "29N- Participación del 45,74%, siete puntos más que las elecciones de 2023",
+   "medio": "GaliciaPress",
+   "dominio": "galiciapress.es",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQUw1Z0NGQkNabVNFcm9fR080M3JvNG5jN21Uc3FnSElidnRLQTdHVVBmRklFeDA1SWo5XzZYQ2hEZFN0NDU1ZWo1VUNJWHI3QktTNkxEbW5ZZGUyUV9tMWF0NExGYnFuSFpJVmI3NGl2YndRRDVVU2hBVVloVDNRa3YtVFNjcjYwWmliTERzZmlkN2o4YWVCRWFnQTlNVWpHMnBnZ09oZ3F3TWdyQm9KUGdLOVhzZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:05:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "f7e363a419",
    "titulo": "Participación sin precedentes en unas elecciones generales: un 45% a las 14 horas, cinco puntos más que en 2023",
    "medio": "El Periódico",
@@ -595,10 +1913,46 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
+    "elecciones generales España",
+    "resultados elecciones generales",
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "39a5ed5ab4",
+   "titulo": "La candidata del PP en la provincia de Huelva y alcaldesa de la capital, Pilar Miranda, ejerciendo su derecho a voto durante las elecciones generales del 29N.",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TaWxLTjByLW9mZXRTVlF1Y1ZNSVlnU003SXlMQy1hODRqS1BFazNwdGxKNlAtV2tWWXNXdk9oazFGMUdIQktQSGdaUnlZR0xUei1NWTBJWmNWVVhYU1E?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:04:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "70c83ff313",
+   "titulo": "Del pueblo más rápido en cerrar las urnas a Feijóo votando en el instituto de Sánchez: las anécdotas de la jornada electoral",
+   "medio": "RTVE",
+   "dominio": "rtve.es",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTENaLTVQQlpPM2lwQzRSbmg0aXo5NzRLNUY1Wk9zY2tvazNvRlJGdXJ5bS1CdmtDZUlaMWJvbnhfRUR0LVcwS3R2Ynh4ZU1xSHFvNmlicUluSEtvRUFGYzdla0dacWNGVHFqR3NlVThNUExpODdoNlFlVF9LY1Z5Q0VOMWNxS2lJQ24xRkVJaW0zMTFqRjhHajgzNnMxLTZKX1RhWk9NeHE3RGxVN3BrYlBiSWQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:04:04-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales",
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "3a7be5a4c1",
@@ -630,6 +1984,22 @@
     "pactos investidura elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "c5bbac4757",
+   "titulo": "La participación de las elecciones generales en España sube 5 puntos a las 14 horas frente a 2023: el 46% de los electores ya ha votado",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaEZ3eV9HV19DbVI2c2ViQTJvdDNockxtMVRDaC1LRWlqS1lWUWdQRVBrSE4xRE56eXAxQ3E0Y2dDMnFsX2M4RC0zNngwS3dQeEFIZHZVN3VLRGk1TjByQUxDSS1hTnZERWdFNHBMVnF3RDBBUllhSWZLSTJURlA3a0FiVjAtNVJwclJlN05JVFAzbkJWQ0lYV2dlZnhzTlk2amgxNUN3SWJ0YWhvTk5vZjlwOGpCb2c0MUw4TUpyWW5EOEJvdDJsUGEwRExwNFB1TGZvdWJxb3FLS3JDV0VWbU93YmhPNFpxTl9RTm1VOGxBTjFOMERnZE9rMXFYY0tOS01saWIwRlRsUWpyTG1Sb2pKeWoyWGM3aVY0dDhXZC1DOG9z0gG_AkFVX3lxTE9JaDJPbWpqV1BKd3h3TmpvbldaU0VqWHZ2Q1lTYTZWQjc5TDhrUnRDMXV5ZVRIaGhKZk1Bc216R2xzN0ttUFlzUEI2R1Y3b2p2QnBPZmY3MWRTbFhfcVk1MHg1ZWZ4ZTVWNG9QdWY5OFVBNXp0bHZXYmtGVldSN0tLWUJoeVVMekZaazRETVExcEc4bmswQnZmRkpRcGpYczA1VV96OXhPOTByRmpqekJSeWl0dU1yRDNCTWVGeTViOXBaM2xsZlBjcEcxZUlOQ0xsU1RfQ2RTaDNTUzlqQUE5bHVnNTFsUjdVdEhvN3FfdkFURWMwdC1RSG5hT1hZbnNneDM3T3ZPY21LOV9qUF9MWVhhMDVxU3NWRzRQWGoyeUdaN2xhc1JhY0pHRWFjdUxxWVF6YzRrbmdxandxSWc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:03:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -665,6 +2035,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "1f7032c1e7",
+   "titulo": "De mesas que necesitan la ayuda de la Guardia Civil a un pueblo que pierde su récord: las anécdotas del 29N",
+   "medio": "Ultima Hora",
+   "dominio": "ultimahora.es",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMnE5T2tCOXE1STRxbEVwWFRHNlR1RDRMb2t6T004ZGpLU0pYR1VqcE9DNjBZekxuaGUwNnFLVTlXaEh2aVZ4dDBfMzlUaG4xSkJfMy00Q1R0amJNT3h2ejhqbEVPVkhyQ1hpdmlKN2xDRmlFblZfdlZtNTNSZzhrSGFSWk1IRndLYlJEb1VUWDlkY3JTV1FCUnlOcDgtM3VvRGJ1d05EdlNuMTNFaHJkR1laY1NnYmYzaGNON2lKOWh4UlZ1UnBsVGpRVzdHWjY2MVRFeVlXaVMwMVlLQ2JwNHNn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:01:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "9a57c2eedb",
    "titulo": "Los datos de participación de las elecciones generales del 29N",
    "medio": "Onda Cero",
@@ -681,6 +2067,23 @@
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "96ae1634d1",
+   "titulo": "¿Cuántos diputados y senadores hay y cómo se eligen el 29N?",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaGtwWmVXekhFZGNzcmlOMFcyX05aXzl1NWwyWGM2V3RUaFJtSk4teEZNRW44N05tNEJOSWsyUGNUc28zd1ZIT2ZBYWN2N2pQTWVHbHE1MkJWVTNFdmdNUjVhSXhUbnRiajd4bWhPX1lFa1hyYkwtTDZIdTBER0FOZG1zSFpiTDl3VTFOQjJtSGZocGUwUXgzTi1Gb2ExQjNMQlROa2t0R0I5UXNJbXNyZnN4elBEemJvN242R2o4cEhRU1HSAcMBQVVfeXFMUG1EY1g2WGl3SDVoUElBTThyU0RGc3JUVVM2NUxtQXRzUmQ2dXRUTGtlQkJqUjBaOW10dU0xdkg2ZU5UeWRpRmpPVjh2UUpYSHBmYlNQUzVkUlZpMVh4UWZLVUJkdUdxQVBtZVljU094ZlhJd29pSWlld2pjdVFjRF9Vdlh5eDFDMEZYX01wMm04TkhYeHNRLW1rbHFHRXRZZXZUSElDeDQ1elhka25nc3owZUVEQTRDMUxkTG9tVmJQbVV3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T10:00:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -710,7 +2113,9 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "elecciones generales España",
+    "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
@@ -727,6 +2132,7 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
+    "elecciones generales España",
     "resultados elecciones generales",
     "voto por correo elecciones generales"
    ],
@@ -868,9 +2274,74 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "elecciones generales España"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "17808016b1",
+   "titulo": "29N.- Pablo Gómez anima a participar en las elecciones y a \"llenar las urnas de derechos\"",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11eVhfVENfZTJqMHp0anVfRFJRUWtBR3pwVDVtYzdUMVowSVU3WFNtT0RCMDZwdm9WcE52Mzl2eEN3ODhub3lBMnlUc1V6QjQxN0Vfd1NtTlRpbXZSUWc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:53:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "7bd5c6555c",
+   "titulo": "Colas para votar durante las elecciones generales del 29N en un colegio electoral de Sevilla.",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tSldpRjNPWHQ1ektzRXZCWTR6U2xLbGg4NmVuT1RoQk03M0dYTkk3TXphRDJmVElmLWRseGNzTGZiUkxZSVozTVMzTTJSWmlBVnpabHlxVGRQM3RBaWc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:53:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "666d0e8cc6",
+   "titulo": "Almería.-29N.- Lekal (Frente Amplio) desea que haya \"una buena participación\" y que \"todo transcurra con normalidad\"",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zVHk4UGJkaW1POEFaYzl0OHRNTTNrbmUwZ29YcFU3V1phRjZWUUpCTi1lNkRWWDFyOUhpUVp2dUowdXJtODI0aWc0Q1lYN0hqZVhSMXB0alhmTllZYVE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:53:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "5cbe3d9795",
+   "titulo": "29N.- Ponte y Luengo (FA) votan convencidos de la \"remontada Colau\"",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbWw0QmZUUWZSRHhINWNOT05jQWEzMlJMM3g5S1lwXzdzbktzN0RkNFlobElDVmhQcmw5UFpDSUJ3T3JwdGxwWVlSZTV6QUVSRDNNVHJKRVMwUzZCdkE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:53:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -954,6 +2425,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "b5956eeba1",
+   "titulo": "Ángel Víctor Torres vota para las elecciones generales del 29N",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OcXV5UlNiRnByVHJoWkJvQXo4UWpXajlBd2l6eWtYOENUemF2OTZ2MUhhbjlIa1Rab2lxN1kxZnQ5Mk1aZkUyVGJOaU54aFhBS1dBY1RYb0Zxa28zWkIyY0pXTQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:46:14-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "c6e2506d15",
    "titulo": "Elecciones Generales 29N: Valsequillo se vuelca con las votaciones",
    "medio": "Canarias7",
@@ -967,6 +2454,22 @@
     "elecciones generales 29N"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f932dd0237",
+   "titulo": "Quiénes son los candidatos del 29N: busca los nombres de tu papeleta por provincia",
+   "medio": "Demócrata",
+   "dominio": "democrata.es",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUFQYlBkX3dMbVdnbzRyRHJrVkszSDdNcDZPYkJxU0M3cDhXQmpELXQ0cFowVjdnZEVHSkFsYzAwWWNGREJMYUk5YUhuVXNPQjhGcXFJLVJoQWlxSHgtakZ4Y3ZVYXFYZnZ6YjVSSmtSOFZYVzJ0MDFBZjFwNk5qOGNRX3NlZk1xNXd4NmNvdURoMFVsMVA5LTRIUnRwZmJybUZRWTJuN1hfU2xFU0plZ0RaZVFpcFZxTm5OQdIBwgFBVV95cUxOOXJWMGhoeURyVF9CeFM2c0p5WG1SN2UwcWNkalJ1WlFyRGJKekdTMjI2UTM4Ul9jTHpYRUh5YUlFbDVRSkl3UUFRVHpmLVVEanp6M09pZ0pXN2p4VmxzZ2cyajNZOXMtZ3pvMHNhOGthSDl2c3l6Vkhhb1kxb052VnJsSzJMQTFyWFhwQlV2ajFPdXNwT1pFQXVfbGdvNFA4VHZza3BGaTZaRnVkOW1UT3RWNmk5NnRSWmJnN3RZU2NfUQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:45:33-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -986,6 +2489,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "a19a757ebf",
+   "titulo": "Incidencias y anécdotas de las elecciones del 29N: once colegios cerrarán más tarde, la Guardia Civil 'caza' a dos miembros de una mesa, problemas con el DNI electrónico...",
+   "medio": "20 Minutos",
+   "dominio": "20minutos.es",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWlB4dzg5WG5idml5Z2dDNG55eTBPV1JWTnhBQlQtaEZIZ191M2ZMTTlHWk9yckhEVmhXX3NqQXBKenJhcFlNZnZrMFBQTW1KMkRLQmZ1RUNFck5wZ2RZVlVtSld0S25XNG1CSUFKV05NcXA3SzhDdDcyMll6TFhxTlpQUUwzNFJNMjdST3FqM3Q1LVNua0VJTjFTWFlua1NYVktoQURUWUduR2U1YkJLTWZpTWlXdmR1Vlc0blJ0V3A0anNHNGxKaThrUUNSRFB2SGhXaVhRYnVPR0VfRE0xZWN4NXlpVlROTFRHMkZuQnF6SkRQXzU3OWdER1NRSVBRN1JWdmhnVVNOampiNmdOSFZXWnhzQlg3cVphLVZn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:44:41-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "a4eac29443",
    "titulo": "¿Se puede votar por internet el 29N? Qué permiten MiDNI y la solicitud online?",
    "medio": "Demócrata",
@@ -996,6 +2515,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "elecciones generales 29N",
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
@@ -1032,6 +2552,22 @@
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "3561c7c038",
+   "titulo": "¿Qué es Frente Amplio? Partidos que lo forman, candidata y diferencias con Sumar",
+   "medio": "El Constitucional",
+   "dominio": "elconstitucional.es",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZk5kQ3lBVFM5c0QxeUxsSHZGWlQ1RWhmZ3VMT3BsdTFsQ2hRUXJuTHNZWjhvMjhkY2FBMlZXaHctZEt3UlVUdnE0ZnNMRk5hMEVEZkNiRy1ZVEVCcXJBWElpVTF5N1FfRHRtYkxmZDBiNl84ZFJ3dTBWa21pbC1QZzNnQzRvNGFxRTFTNE1SbGpJcERpNXpib0FfN2dVWDUtd1FUakl2eU9ObU1hZk43VENmUU45ZkR6ejhiVUhISG16bHgzTXVOM2dZOVQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:41:21-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Sumar Podemos elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
   },
   {
    "id": "702d650b10",
@@ -1190,6 +2726,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España",
     "encuesta elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
@@ -1212,11 +2750,11 @@
    "origen": "otros"
   },
   {
-   "id": "92e133ef9a",
+   "id": "c60e893906",
    "titulo": "El PP denuncia ante la Junta Electoral una supuesta orden policial para retirar votos en cinco mesas de Toledo",
    "medio": "Europa Press",
    "dominio": "europapress.es",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdzFCbTFoVWs2ZXFoMW5rSGVLaDREb09qVnJSWm12MGVfQ0w5N0RMc2dkaWdvTjlmV29VVkd4YUlPYWJUNUJzczlQMjY1azZhV3FNNm1qd1N2Q2FXQ19GS3I3b2tBaEljLXZhUlVMNXJCekxRR19iZGF0LURTYlp4QXgwcUhpWWl0WWx1WTZIOWZ3TlA2djIxc09TdmZZU1FvenRWU2xWLVMyN2tGOGJaQ3kzcjktS2RiTHg4d3ZaZ1hwaHdPamM0NEJ5NUVoY01QeFU2MGsxbDd3bXdKYTVvUWVB?oc=5",
+   "url": "https://www.europapress.es/nacional/noticia-pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-20261129133202.html",
    "url_original": null,
    "fecha": "2026-11-29T09:32:02-03:00",
    "fuente_tipo": "medio",
@@ -1271,7 +2809,9 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales España"
+    "elecciones generales 29N",
+    "elecciones generales España",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
@@ -1347,6 +2887,22 @@
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "37f6f735f7",
+   "titulo": "Los andaluces ejercen su derecho al voto pidiendo \"madurez y cambio\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOGZ5NVRoZHp2XzNlS2hYTy1taEE3NHBsY0p4N3FhRzNha3lIak1kWWVUM2tNbjIyb3Y1OFQtX3NpQTY5N3ZiSXV3dzltR0NiOGJBTG5PbzlMNHlORk5ndWUwSzhaVDZqM2VLZ0ljdGJDNkl5RkhRQ1liQ0NmcVh4TnlfdkJZODJoRTFJakNNbEdsV3JDLXhsT1FpMXdGY3pYb2xIZVlweExIcW50NTByX2xNd2Y?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:24:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "caf0c46908",
@@ -1427,6 +2983,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "42716ccae7",
+   "titulo": "Vaquero (PNV) pide a la ciudadanía que vaya a votar \"porque tenemos mucho en juego\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmxTemR2MFNqbEcyUHdzVkNucjBFUHU2dGV0UlZsTi1BRnFZWGgzelBwMDZHenNlWW90ajNqa01qS3FVcVQyaFNEN0RXVWRXeUNRNDdWWXZoNFpPUi1yVUNrRnlpR21OUmJwTzIyQzNqU3o1cF9qUFRraW5pX3ZYQTg3U0lCbi1GZ2tlRl9MRDFQZ0dPOHNrekNNU3JOSHU0NzREaTNJRExkeWZVbUFVOFJtSnA3TkV0OFBaU0RhM2FJNVU?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:19:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "b1449d06ce",
    "titulo": "La \"intuición\" de Escolar para este 29N: \"El PP puede tener un mejor resultado de lo esperado porque se coma votos de Vox\"",
    "medio": "LaSexta",
@@ -1441,6 +3013,39 @@
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "4cbf3f391b",
+   "titulo": "¿A qué hora se saben los resultados de las elecciones del 29N?",
+   "medio": "Mundo Deportivo",
+   "dominio": "mundodeportivo.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZm1aX0xIczFpVWFYS2VFMGVrTFlzWVExRFpSVWh2bGhseWZhVncwVkUzMjQ0WmtWNTlwaG54OFA5UG9DRFdKZURHWFRsUTU0MVdjc1lzLXpQZjVCa1VmM0FJRVRPOUpkMnBFa29BMm5lM2RoUy1GUU9NbTBRcGpGRGN0blBhb3ZKSV9CUDFwX3VHM0xDNXlKSnZuRksxbVJJSVBF0gGwAUFVX3lxTFBJUGJISU5nVWYzaHMwc2VwbXBadmdiV1pWRThIWElsVzJwMnVKWU5teTd6MXR6MDBSWWZYdXZFb3Jmb0lHRVBobEFETzRfS1JXcmVTQXh0eUk0cUt1SFV0U3ZIZmJnckZpdG1GWE5wRDZlMnZVOGpvUllRWXhDMjY2T3pyMlg0bkxNWTZuSFJ3WEZNU0d3UXdyWTVnSVpaTEtOVTYwSzlvb1hmSkd0aEF2?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:18:46-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "2503f92740",
+   "titulo": "Jornada electoral para las elecciones generales de 2026 (Andalucía)",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yOFJkdkYzQldGRXVTMG9oOVFUeDNzZ01hcVRha0VfWDdaOEdSV0VESWw1UThhZDFOVlJmX2NWeGx6MUo4dlA0cm9wWHJKbTFMTXBBQVlRR2NwRGVyQWYwcnNOZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:18:38-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "b795b2582c",
@@ -1489,6 +3094,22 @@
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "e0c161e944",
+   "titulo": "Resultados de las elecciones generales de 2023: así quedó el Congreso y con qué comparar el 29N",
+   "medio": "El Constitucional",
+   "dominio": "elconstitucional.es",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYlhHQ1ZfTTZpcENFY3NnYnZYY1hDMHVaaXRwc1NlelNBNlh0UkpLLWI0UlFFV3ZxTGpRZEhwYkhhSmtQOW1JcHl6SFRDdXpIeE1FdTBnODRLay1Zand1SnpVMmhCcFVpa2pCQXRKREhLeUZQVEwwN2lKcndmeUJETEE5Sm42dnZ0VTJfTFl6akR1WUNnLUZ4VzAwVzBYcUoxeHhoaWV0MXdVcEJYNjhMaVE5MVJVWkpfVktGOENrWFo3bFlac1luLWMtTTU?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:14:28-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
   },
   {
    "id": "fc66108855",
@@ -1685,6 +3306,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "75fbc91a11",
+   "titulo": "Así han votado los principales líderes extremeños en las elecciones generales",
+   "medio": "El Periódico Extremadura",
+   "dominio": "elperiodicoextremadura.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0NLSVd0Q3NCb0xmbk84dVZQRHJiN3poaVRiTUtKRlBhNFpVdXNfd3Vkc25ydXF2Z1M2OFg5bGtLWkQ1RmhzMDNSbjAwQy1FYUhHYU1ZNjFBQkFLOWpvMkQ3WDhESGxPMlgzN3NYWXRIZU9QZkZQdVY3NTVQZjA2YTBTV09jQ2U0YWh5MGd6WWlGb1F3VkZ4UlplYjlCYU11QVNhbG5FLWxxZWJUZjR0WmRvV0hULXFsUmfSAb8BQVVfeXFMTkxSNlhLSDdMaVhvZFlNMUtNQkEyaWVjZUsxY210bFhxV09Md285U2RvRkVUTFN4dDMwdk8tRXkxQUgzMXBTRnNDcjdCelNTUlFoSFV5QXdhNmp1ZjUtaWh6eklCZW5BdUxzRkN0UVU3ZjVpQl9wRF9hMnZKTEhDUlNnN2UyU0lZUmEwd205dTFJWlJtN0VnaDBjVTRfdVFLY3Zic0lMamoxZ3BFMWlyT2dlNkJGTzNDcGFnT1IxVm8?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:06:09-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "73fb027c48",
    "titulo": "Cuántos escaños son mayoría absoluta en España en las elecciones generales del 29N",
    "medio": "Heraldo de Aragón",
@@ -1825,6 +3462,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "77dfaa96bf",
+   "titulo": "Gavira (Vox) anima a votar para abrir una \"nueva etapa\" en España que cierre una \"desgraciada\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeXpRWHJJUlRuaHB4U284a1JTU1R1NThCRVRYZkF0TXN2aUxncUNRaEozMF9OTk1WUjBmcENxejJuT21faFpQVG81cUJPR1dNU2pCTmVWRWNoVndIa0VPT09HRkpUaFNjelRGZ2tXTHFweWp1YmFOLWpacDR2a3JkbEo3dm5Md0J2Y2Nqa016bGVRNFk4ZzlZWE1NMWx1WTkyU3F1RXotckNyQno5TG9Wc1AzbmF5NUhQZTBEUVFtYkhaclpz?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:01:08-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "4ca3992b0e",
    "titulo": "Los resultados de las últimas elecciones generales: así quedó tu provincia en 2023",
    "medio": "Onda Cero",
@@ -1869,7 +3522,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales España"
+    "elecciones generales España",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "otros"
@@ -1906,6 +3560,23 @@
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "c14b0011d8",
+   "titulo": "A qué hora se sabe quién ha ganado las elecciones: cuándo empieza el escrutinio",
+   "medio": "20 Minutos",
+   "dominio": "20minutos.es",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUdVaG93OTMwTGJLTDFuelI5OW9hYng2THc4UlhfNVRRWXFRQ21DTEVoZm00Vks5OEs1TkZiY2gwUHg0NEJqY0RYUkMzdlFCMHl0azhtYVVIQkxYMzk1NTg3dGVBNTNmZVMzMDFCVTU1SHdTbG5CVWVpanRUMmN2WTB3TFJ3TkcwSnVBWU0yNjhwcEJ6eTh6ZkJNVGl6VFVTbTAwV0Vka3NhVTJFZFBEQUZGYWtnU2JVZkZNajNJMNIBxAFBVV95cUxPdkZJWnlodjR6SlRxN0YwLVpVa3BseHBWV0FkeG1EOWVrMWR3bW5DOWxTZmVTV0RrSUFPb0laaXlUQ09vYzhnSkd0bHI4ZEJfdU1jQmJxNVhzM2FYTE1PUHdfUVh5RXZwU0pwdmJHdkJLYnAtQmwyc0RFUldKdXVadkI5M0dpVDlNVnZXQS13X3NwV2NLcEd3X3F4b19OVGV1cDNMRTA2RHR5UDNmY0I2ZVVtS3BGRHBUNUtCTkxUTGhiSmN6?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T09:00:01-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
   },
   {
    "id": "9179275de1",
@@ -2149,6 +3820,38 @@
    "origen": "otros"
   },
   {
+   "id": "46123adb2e",
+   "titulo": "Ignacio Jurado (politólogo) despeja las dudas sobre la alta participación y a quién favorece: \"En estas elecciones, está menos claro\"",
+   "medio": "LaSexta",
+   "dominio": "lasexta.com",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOU2U3Z2l1NzB2dWRwTEduTjNTcFMtRnlTbGJsZl81dl9VZ1ZVOGJLRjcwc1VQMU9QZUU1VzJyaTVqV0J0TlpSQ3UyVXNrUFZubHRSRmFIb0RJaDR3RTgzOXp2UVRVbEtvd1c2U1o2Mi1IQ2RmQTNKVHRxUmY1RGFaX3Q3eFVNVlNzVGVVWmdpSERJWHd3SjRzN2g3STZrbXVKUHpPTjJaSW5JY2JQM190Vy1BVFN6eTVnRkFFbTd3RUZPZ2plYXdKWURBTFpNSzd5cFhLdVB0cWxmdjBvTHJpa19ZeWdJQjNFbW5xWTZpbm9PTmE5YjMwMHFnSFpVSEcyQXMyQmJreUtubmhUZlFPT3haQ0J4bWtEWEHSAZoCQVVfeXFMTndNRGZFel9kWjlIaWgwNGRjWlhWeWs1WFBtYTlZbkhTZVYyMnh5VVBRcW9nUk1udXRhOWNCUVJ2TGNYYjNaTFZYQV9hYXRuWUJDMS12Rm5FYzI3RDlNMnFuZ0hzdVBvNkM1TXJfTnRCc1lsaWRrRlB6ZktDYzVlUFVsYWQwRmI1S2ZvREhsXzlacTFyYlhKaThoUEhkZ1ZEUnNvWHNOd0dtLXVXS3JOSjBPaGxrSWNGcF9FSjdneW1WNVJ1dVhlZUI4SXRmSlMxR010c3pSVk9WZkYwTE80YlY1TERqMW0zTGZmSWlicWRlbEdCUVpmb1lzU1lTdVN2dmtkOWgtT1NOOVhXRHZzYVdZR2dLWWk3T01R?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:48:26-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e86b8b3180",
+   "titulo": "Miriam Nogueras vota para las elecciones generales del 29N",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IVmMzaEZaNktubk9fRWdUVEZhZXJFaVZkQ1JjQ0kzV1YyUmhRa2pnb0VmSVJKOE5iZE5tWDJvUFpXenZFdHVvbVpmQzlzdHZ5OW5qM2tkMVl6cWhTdzlyR0l3cw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:48:23-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "ce15cbc045",
    "titulo": "ELECCIONES 29N: Abascal (Vox) vota en Madrid y pide una participación masiva en las elecciones generales",
    "medio": "Aragón Digital",
@@ -2259,6 +3962,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "4ab5c381ac",
+   "titulo": "Sanz confía en una \"movilización muy importante porque la gente sabe que hay mucho en juego\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXdhOTdDOFROUG1NUHdvXzBrc3YzN25vUzlxY1VZLXE3UmNjb19seWdkd2d6b1FlS0FIb3czcXBUWHcwWThzUHRqeWZCcFhHdUtMVnFlckYwbHJ6bFZJT3VVSUo2YVE0Y0htazFMQTNRaWpzLW50WjgtY05xQnpUQV9YMTFmdmZnRkJfZXF2eXdrTi1FRjJmY2NBODVnTXIxaEZRbTdreFc0LUxmazZDZXpheVhDZWNOYjBKVGUxWVA2Tno3dUVSU3MtS3pmUQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:43:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "db121e7dd3",
    "titulo": "Barceló (Menorca al Senat) invita a los ciudadanos a votar para que \"se vea la opinión del máximo de personas\"",
    "medio": "Europa Press",
@@ -2303,6 +4022,22 @@
     "elecciones generales España"
    ],
    "visto": "2026-11-29T09:08:37-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "e6510b9a3a",
+   "titulo": "El candidato de Vox, Santiago Abascal, vota en Madrid",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT18zRXE2Mlc5V1BHeV92a3ZQeHk1ZlVmRU5USzZCMkNWOFJ3VzFOUFRKTTBpYmJ6M2o0WHFCVFJZdWJGZVY2N2R3WDdEMXZFZFNKZTdZMk5tbzdMSzIwSUpZcUR3ZVBVRVhiNVNZak9mY0twLUNsZlVBN1JxLXRTNm9Ob0RFWTlmRXBsdHFQNll6b1FXRjhnbHRDUXJkSEtiaUVxS19sdU_SAa4BQVVfeXFMUFBYcVNQUUZrRHZKdlJURTQ2VmZoanVmbFdzN1h6WXZxbFB5Y0lpLThhaWNfM1lXSWpTVlNTdnMzcmROY0dsLWh6OTZCbGJ3N1Vxalc0YkR5NnRFVjE1Nmt2VVl1ajNIMG45ZVM0eVZkSWQzSFllYlBSTlFYbGdiNl9HUW0zWXRTUjJsT2RES0xpLWNUWEY4YmdUVno3YWItWmEydzdvSWFaWndzekhn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:39:44-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -2480,6 +4215,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "cd4090692b",
+   "titulo": "El líder de Vox en Extremadura, Óscar Fernández Calle, vota en las elecciones del 29N en Cáceres",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HYWJYWWgtejlaY216WTk0MW96QnN3WFdDcWxyTGY4akROMDFGNjZtZFo5M2dtQ1JES0N3NXZ2NG02TmRUOXdKemx6S21uR3FOQ0lLd0VPSkctaUt1Z2c?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:31:15-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "4315e98127",
    "titulo": "Qué pasa si alguien ha votado con mi nombre en las elecciones generales del 29N",
    "medio": "Onda Cero",
@@ -2515,6 +4266,22 @@
    "origen": "otros"
   },
   {
+   "id": "9a8f92ff74",
+   "titulo": "Abascal apela a la participación masiva “para no tener que arrepentirse mañana”",
+   "medio": "ORAIN",
+   "dominio": "orain.eus",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVHIzakRiQmZqcDRKMFZLTUoyTVQ4OG1QM3BTVDRNMTY0c08wYmh4Vk05WEpFN3IzOGxubmQxSnZGZXdtRjAtS3pOQ21LRWl6Z2FDYzFobkdWRE5sYTdEMVR1UnBEY1N1LVFQWWZQam0yalJYMDc5bTg5NUdCVlYwOWVtYld3ZFJQT1E1M3hVX3d4UFZqQ1F6bzRYNDBnOG5FMnZVMGlpLU5ZODUySFh0bXZmX29JdWRaamY4NkJHWHduRDZNdUpmZ1pkSnNaaHpwY0s1MUQ3MA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:29:01-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "3706d3f163",
    "titulo": "Las noticias de las 12:00: 29N, Elecciones Generales",
    "medio": "Cadena SER",
@@ -2541,7 +4308,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "Vox Abascal elecciones generales"
+    "Vox Abascal elecciones generales",
+    "site:europapress.es"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
@@ -2575,6 +4343,24 @@
    ],
    "visto": "2026-11-29T10:27:25-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "c4ca47c886",
+   "titulo": "Elecciones generales 29-N: resultados en directo",
+   "medio": "Datadista",
+   "dominio": "datadista.com",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QQktBNUxBNXh5MmF4VDltY09WUkJBWmhQZ3d5dWtFMGxqR1UweWpiX1dXNnRpdE5pWGU0WTVhQTFMbHZ4VlRwQXE3X1JETGplY2RmZnpyNXRlTzU5TmdGTzFuZnFJUUl0aTNWejY1YUtFUFRiZFE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:25:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
   },
   {
    "id": "f47f7809a1",
@@ -2720,6 +4506,38 @@
     "site:cadenaser.com"
    ],
    "visto": "2026-11-29T09:08:37-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "496664f8ab",
+   "titulo": "Abascal anima a los españoles a votar de forma \"masiva\" para que \"no haya que arrepentirse\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGhCeG5TcWd1MlpYSjF1QXRoUWM2dnNGdEhSZThxOXUyX1ZwYVdPYVVTbldTMnk4bVJ6Ul9VSDBRTlVQNDhxRGhvUENYQ2dva2hlT1AwUkhLYURLRWFNRmxSUmEzd3RWTnEzOENNUzZoT0lxU085Zzh5b0xKcnlOUkRLd3czVUNlR1lSalo5SDdhNi1yWm8xT1IzM2h4eTJaR3hSN2YtczQ5Q1JvUF9MOHBxOU9rNWRCMjdhYnBkTjM?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:20:41-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "a14bf0b122",
+   "titulo": "Antonio Sanz (PP) ejerce su derecho al voto en las elecciones generales del 29N",
+   "medio": "Europa Press",
+   "dominio": "fotos.europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05NUZBY3RfZGhJaXlvMGMtSFJLeVM2S3RmMVNnaFhHSDhJcW1qdHRmWlRXSi15UTVJYkZva1l5M0pDTTkwbTg0OWQ3ckRkSng5WEQxOHBkbE9ZbFNRV19EcjJsdw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:19:42-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -2945,6 +4763,22 @@
    ],
    "visto": "2026-11-29T08:11:52-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "7874d970f4",
+   "titulo": "Abascal pide una participación \"masiva\" para que los electores \"no tengan que arrepentirse mañana\"",
+   "medio": "El Triangle",
+   "dominio": "eltriangle.eu",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObU1qSTN5aVpRMUlWUFNHYU9qUEpPQjJpb25KeURpMWIyYjNYdWRCNlY0bjdwdXdrdFR5bjRGc0lhMUJad0djOUthaVJOTWZiTDl4Z0dXUkpaSklGYVh2bkxGU09FM3dUT1pLUzlCdGxHNk5KY0p4bnNmUUpZeEpRQV9vUmRIRExwWXBHTzJYZ1VsYkNDVUd6SFJXVWZWcGk2NTUwdFhEUk4xWHpMRENyUU1DQ2lxZnp6NGlVREY5MVhHaU1XdFNXV0t1RHN3RUk0?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:10:16-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
   },
   {
    "id": "61a51043c2",
@@ -3230,6 +5064,7 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
+    "encuesta elecciones generales",
     "resultados elecciones generales"
    ],
    "visto": "2026-11-29T09:08:37-03:00",
@@ -3280,7 +5115,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-29T09:08:37-03:00",
    "origen": "otros"
@@ -4763,6 +6599,358 @@
    "origen": "otros"
   },
   {
+   "id": "b3e4713cd7",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Cotes, València/Valencia",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGdUQ3hUWGJLbW1jekVUVzlaRE9WblM5VmpuZ2VseWJWaC1jQ1gzSEtwWGctYTN2aG9LRVFXaTV5VGxMOExzamhGaDdKVldleU1TRWFRRHJvMmtBX3JQMTlVODVUdzViLVgta1dVcExwVWRhYVc1WHlfUmc4clg2M1lRQVB2VjZwMFdTc1ctVXU3aFJESU9z0gGXAUFVX3lxTFByVk9CZE5BTUVwVnIyYXJQTTllRjJ1VW11dXhlUi1NaXdocmNxUERGZVJ4N2ltaW5wTjRGbmNObHJiTENOamNlbjJWN3VvUlg3YWlYTGxJTmN2V2dDQTV2WjhtLXhueFJwd3o2ZGlBZXlicnFOVXl4VFVoanhiUE9GenI4TTRmdzFKWU1ZNHZrT2UzbmJfUVU?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e490d2bc06",
+   "titulo": "Resultados de las Elecciones Generales 2026 en la Comunidad Autónoma de Ciudad Autónoma de Melilla",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHpsRmR0Q0NlMTlmQl8yTUJEZk83bENjanVOS19SckJoMGRMUEtQNzRsaVBPRXROWi1sMWpQQ1Z2WDhvS05QZC1XSnpta1FTLUtaVUJyX2RYSzZUd3FORjZRUWpXaUVmejZMdC1fakd2OHBQRldkZFNQZ2F1VVpnLTJWbDNVWlZ2cWg2cW1jTl9neThaTFNKSlppb3RKM19tOXBLQlFlZ0djMlRtQ0VtONIBsAFBVV95cUxPTEJQbUFMYno1cUY1SDUxQ000S01YQlBweFczUFBWRkswVmoya3BvazdFUkR0RUNqREFWSmhaSFFrNS1mWVByUkNqZGt5WXRweV9vTVhvMlJadjVrcWFuR0FLQVRTSS1zVlRzNW9aZjFGMC13LXRUSnBFT0JMNEJwTUhSWFd5ZVNXYW9SczdBd01xNG55eVJHUmVGMXJFemliajVndXdCS0RQMEhEVU0zZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "1f1c7caddb",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Cintruénigo, Navarra",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnRkbmVPci1iMG83eUh2cnZLbU00MVlNRWwtM3hhMW5nOEQ4UEg0MzdYSEladGh2NmlRNEVKSExIMmRRb3dpMXkwU2l3S0FGS3hnbEg2MEh0VE4xN3RoRlI3Q0U3TlNsUVdrRXB2dlA1UkJCSXk3NmMtcFAxY0N6ZHR3QlhRYTF0M0lfU0piN0JFNmlmNnZqcnhQVVlsMjDSAZ8BQVVfeXFMTmZWaDZaUUo1clc0V0oxd3RaWHdfcWFKVTdqaXlnZkYzWFVsdHpqLXBHSmJNSXVNaU5vazdvekNocGJ1OVk0WEZWQ0NMZmItLVR6X0x0aUM4SEhseHFHZUVUeHZpWXZkVkhXbkh0bGVXV2ltSzRQck45NFFZUUNaTGQ1OGQ0elFFQUx1eXk5ZHRBSFZiZzNsbUVtMjlYSmJN?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "ebe6e0b0ff",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Castañeda, Cantabria",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGZsOWxELTlycFJ4NEU4VE52NnRWVDRwWjJZcW1LZWhUVUdRS2h1R0dUQ0xIcnE4SzdxLXpTaDBSanpsSUhFckFld19qT0N1VnlNQk5zckZNbVBFVlRncEVESlp0YmJ6bmxIeHJPNHR5SXV6c1FNejZ6TG5Jc3ZiRGZCWHd4QXd3THRoenBNbjczSzdkZVlCNTloZjDSAZwBQVVfeXFMT3BNb0dZcmVQZ2hRYzVjZlJWaktmRE9IMG5XVXNKZjNKVW5kUWFXSzRFQi14RS1yT010d1luNF83c1RVbzEyemhNOHg3WktKb1dLbUM3VzgtQXQ5ci1tY21SZmx2bFFmVmRadXNtMVJ2ZWFHUHBHbnc0MFFyYkFKZVB4NXVaRm9HT3g0RTlYbzR2bTRkQUplVHctS0V4?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "7defa55847",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Beniarrés, Alacant/Alicante",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQW5fUGlxSzE0X3N4aWVSZ1hUb1JINm9nbzh3NzU2V2E3OFNEY1NITkl5bFhsS2FfbnZ4bW43bXNud1lweGFBeWptajM4NGdKZlFKc2VrYm1ua2xYdGJxWE9yUHVYMzQ3RjBuRS1UV1dobVJTNW5xQnZsLXdTNXlMOEpQMDVCMjFjQlBlcklVS1BFNFp3blVUa3Uzd1_SAZwBQVVfeXFMUHRQLV9OVEdPVS1FaFJxalRvc25WcUVVSVVtaFdnZWpOcm1ueE1FMU85U3R0anB3REpoNFAzdlJpNjVXZ3VGNG14M0tralpNLW14WE93TUp2LW1DY1daOUFoWFNKUHRJZ3ZrZE9POVNHaGtzV0hJT1o0WW5UMG9uQ0JVY3prMWhwc1E0ZW9iREpTOUJxZ0dxR0lhTEct?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "2982cc8c41",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Carcaixent, València/Valencia",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTFVXSlI5NlJiZ19ZYkl5MjRub3pTTF82bnhVSXZuX1hoNkZudEIzdUE1blc3MGJxYWEzUmU3eTZUVWJzZXlPTXNOdHp4Ri0xXzZ1WmNaNVNUQ0xxOUh0ZHdZZGppbjVCeWJ3bmJSaTZDYzBfMFM4T3FGWUZhT21FN2Izc3g5Q0duSkprNmJHU2xKZmxiaWFoTk1LVkFrd9IBngFBVV95cUxNLVBvMEJfUHg5UmZIeWFmT1FWRHNOZlZBYnVoX0YwaW0tZXQwR3R1Ui0yN2E2QVdhQTUxMGViUUVzaDFGeVlLalQ1dDdVYmM1cXBwLWQzTUd3MG1mX2FsQnd6M2NBSkFZQlVqWGpzOWNGUGFIeVpFdGtfMFZxbmQ5XzNZa21mM1JQTXRDRlRDN0U1TUpMQlJiYXZQY2xwdw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "db4056d2e8",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Carataunas, Granada",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXFZU09mQXljOEx4RXdDM25xM0pJMlZZVkdnbkZFYWZFSF9JNnd5WkVjZ3pfZzFBM3VhR2pZR3lneHEtSmNvWnRCT1J3T0lnYUhvMUNLdXhnUnVfMXBPUWJvNE5jQkNZWUJfcUJzYWQ3MkRKSXgzMDQySGtnbVpIakd0N29SWGtmVkJ4eWVmenowQ0Myb1FPYXM3ZnhYUdIBngFBVV95cUxNZW5SdE9PYVBrN205aktjU1pLalZibTc0bHFLeE1MSHN3SGx6RUY1NTNuOURHeG5IMmJMYVRLUV9neU5iUTZnZ3NnTzNuQ0xZU1lGVnhaWHJiQ3BFVXh3N3hJejNoMFBia3lOaVNFa2FEOHAtbUFiTDZYUV83M3RINzdKdVpyWnNTRnZibEV1dURmQzRuQS1GWURzQVBDQQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "0b6da7ea22",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Ciadoncha, Burgos",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamhmWlVuZGJLbFJuWE9feEYxTVBubS1IbEFFYUVEdGhjRlhXMVduRTdVM1hPaTFDM00xT2t4TmMzR3l0ZktNWERxd19kQjVQMHRxVERpRllqR0hKYXBOMC1laUJESEVVdDM0STJtZHp0WUNtZDM5enJmWTQxdnpqbjdOVmpvWnVrY3JDLVZNT0NpZWs0alMxUmZScmnSAZwBQVVfeXFMTzZsSUhPQmRZNzA5SEo3UEJDM1hyTTF3Vlp2b2g5bjRlUG9zNXlXUXFDZnNJRHVvWGV3ZFc4MlRnUjJoa2RaYTVtek9XQ19uRnFzZjlkdHBBbzNqNnVSXy1JVzgxb2dEcEd5T0hmT1Vua3A3Z2VLTFhaZ1U3VWVqeHVESUw1U194b3pVM3YwZWpybFdac0pqMF9QSkpR?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "af0e174fc9",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Burguillos de Toledo, Toledo",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzhpMjFZYmY4TkNGUDN1aldibW13RTVVWC1HU1dzbnhHbldCZDlYZG5fbms4UWQxUFBPWVVRWWhmS3JscGN1ZUd2RXY1VExUdmRSYkJQR2NMOW5JelJzbUlIWklPUDBVcHhOYk5SNF96YUx2b0RVQkFKSk94cHJkVFVmU1BmWV9GaGVJeFNKNlZzWGVHNGpKckprZ2tZNlVmaWg0TWt2TmZXYUXSAasBQVVfeXFMTkNWQm10LXhkLXAwVmNLX1hBdUlmM1NzaDV0YzFFNDhscnRmVnQ5VG9ONE5scGdFcVVUVWY2N2pYR0QwLVF5WjVVajFlOGN0RnZMbTE4VVdjTlV5cldON1UzZ0F0MTBvN0hHbEV4d2tVTGt5cldXS2ZCT2lJQlROQWZBZ3ZZakFrUDc0cDRhTUExYXZpdllTNGxob01zcE5XYm5YVl9lbUFtQmEw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "7f8e7fad0e",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Castejón (Cuenca), Cuenca",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVkU5akJvOFZiZVdrd19kV2dpaUx1T0QzSm5Wc1ZTRDB5MW1yRkdjR1ByaTdUajJ1LVYtb2hYYVRGaTlVNEN1TVN1eUF5anJhQXFzcnBvT0lIMVU2QnFYdWo2QkdmRDk4MjRpakpWVFZUeF81MFV2UXhYRTBHbVRsN2JLbERCNEUxM1J1OGlqM1p4M2Q0M2FTVm8tVdIBmwFBVV95cUxQa0luMlptQmxELXVsNlc0VlV5MzlqZDZKMWFLR3lsTFBZSmRaWVhGVGNvaDltdG44dG1qTDhUdDZTTFYzb3BDZl9zSm5qRXhkU1ZWZDEwRjhWNXZwWnY2aFBuZzlTSjA3Tm1OY0RYcHBuYlBBbWJJREctY2l4eGhjOUIzYlY5MU9CaUR3bkcyS1F4VWh6bHNLV1hpRQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "63b2742784",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Alanís, Sevilla",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1FTaGtVMVhJV0lFN2w4ZWxmNXBBOS05U2RRZjk0b29UQmxwTjA4WUhKVjJIYVZYZ19xT25XQzQ4U3p0V0N1Tm05REE0NmdvenBpTi1FemFxS1Z4LXBGNV9LQ1pLcExWczgwUFhNRkM4MGR4d25WU0ZucjFrX1NmamxxTnVCd0lWdjlrWDNLdXluZERfNjJYVtIBmAFBVV95cUxPMF9CVVp5LXZoS2p2WUl1eE9WbzFERGJRZllsek9DeFhlM1NONm45elhIblIzZnhRejhsZVVoMWNGbmJZMGh5dDJNMy1BbnFLVDBPSmlwVDRYN1M1aFNnclJxd3ZSODExOGcycnMtMEIzN0ZMdXRSYV96TDd6RE5oNzgwMW1PUG9GbUdJdW80cDRkcWRkWGducQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "838386ead1",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Arganza, León",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWC1jYkxVRGN4RXdoV0lYQUMyWEM4QlAxandqZi1qZzVGdWIwa3pGdlB3blM5cjJETXhfZzBySmFXYlBmM3VGcHJRaGlLWmJJUnNPeUwzM1ZkaVNsdVBsTFBUcnQzWUtWZG9GS1I4TlZIR254eEdmWUhaXzR2aDF1TUIwYTBfQndoelBpRkhNTWQwcTJsYTFHcGl30gGaAUFVX3lxTE5OT2NYVjhYRmc5cWFXZ1lpSkVSOV9NWjQyZjdTME93OFYtTEZSeGpheVJtTFF0LTl6MlFqLVQzM1d3V0t3WmVhcWdVWHRoODRrdXJYX0VuYWFEVzZ5VXQxQmZ2OExMbEZiaWI1dkZ1aU95OGE1OF91dDJkNTNGMFU5VWRCeEVIV1pqSy1jRFY2R2psOS0yZ3V0MUE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "1c8fca32ee",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Bollullos de la Mitación, Sevilla",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUlBc1dIOVhEeFppTjd3V3J4N1htU01NUEk5RkpraGwzUkw4cGpDRjVDTUdNSkNCQ0h3REpSNUxWZldUdk9xaldDOGZoUVIzMjA5N1lEOTllNXI0Z2tEOUxwbkMzbC0zQ0NsR3VLc0Q4QXhXVkZtNUREY3FSMExMcXhSTTYwc29mUXJVdFJBcEVpV2lkeFMyN2MtVXJQUUdJRzBHengwWm1EdG1MOTVkUNIBsAFBVV95cUxNT1RUQXhEeVV6S1RNYzFzeERyRWJuOGlodk5haFhmU3ZVS0tXUU1lclVFYVV1OW5MZFNDeDI1bFFUZzFjZHdidS1WUVRlUnJhOE42NnA3RUExX3Y0dXd6M0I2bFdLQWtmVlpreldHa3NETUIwOEVDUVlCN1hxeWVOcDlSeEJNS0Q1dHRGYzRFWEJ3YmlOZW1UdGphZlFYZkRrOWQ3U2xYMWR3bEZJbmZNYg?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "85fe878ddd",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Barca, Soria",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcS15eTNJQklGXzcwM2ZvNGZGRUJEamtnd1ZLSWRPQkVpTVVvcS1wVFRwMnRTSldlWjZndGFCbU15d2ZENEd1TUVjNWRtaWNwdWhvcWhIX0lGNjNQeXhCUWJrNzNRZnRvMDQzQ1A0WFdPRzJJYXBXNE5ZNU1tLW1aOWt3Z1pTRFduSDZLU0dKaUd1NUJVSDFZ0gGXAUFVX3lxTE1GVlM4YVE3eTI3T0RJdXJ6cGN4d2dEUWVHZWdKWWM2blZWVGhPbGQwOWF3X0JqMktSRHVnSW42OTA4dVJTdVNqbGMzYXZHdXF5aFlKeDJ6bkV6ZFNGSHNPcDVlZXM0NUx3dHF2MTVwMTZBcEJaVFJia2J6ekp4N19iNGFVSnFlMlN5bTVQV0dUM2F1enltb3M?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f906070a98",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Alcorcón, Madrid",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVW5KSmxsVm9xbHJKa3dVeVR5cmNkdTlPaEU2WXdDUktIaU1GV1RoMjZSY3J6MmlJWjJyYlJlN2RhMWNuRlZiRjU0TXNudDVyZmZ0NUZSYWtVTVlYRUo4SEppLU5XZG92WFpKODVqWnhiNWphVERGUXg0U2pMTkhUM1NqdVFRSXJEVDd0S3ZXZDF0UHVyMHlVWkVaSdIBmwFBVV95cUxQOG1ERjVLeHNIWWs4c0hXUDZ4TlNxZDhFWURPMzJuOUJkd0hvNVBmVjRXWEp1QVd5QWM0UUt5WjVMQkhPMFQwdGNHS3ZlVEk4Rnl2V0pleURacHdvczNlcFI5Q0ZwM1piSlRydklHYkZKTnJpM0lJMzM1VkR3OVF1b0M5bTk5REk2WlVPR0ZWYVZYMkhvWmFHMnZXNA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "ee0be07b5d",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Bonrepòs i Mirambell, València/Valencia",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3hITm0ycXV2bE1FZ05qTmdIRllTc3ZacE9GZEhaR013VWNCTXdkYU82X2g2N25qVVcxcWdlMWhqcWZ2Y2U3cHNlZkpYbXhhN1VyQ2lDT1N6aEJZSzJCWXg3N2pETEUxaVdOVkJoWE94bmpGVUszMElnaTFCZ0pOcUJSZlVhYzdnUUpTaWtJVVZQbDFsZGV1SXlaZHZnNnotN29FSXROVDF3NUXSAasBQVVfeXFMTlRobENJSmJnRTVLU2RCVWdtOGh3QWxiU0hoenltT0RYZ2VQR1dzYWhrSFd3VmVZWC01MEdibXRUQUM1V3lPdi1GTVE2YXFTS0hlOU0tek5vZ19HdmV2Y2xkTUwtWlphOUM4YTRTamV2QkdsZXpQUWV2U0NUbjRQWExvOWxoYkliRFF2ZzVaVGI3NlJNUkdEUlhaMjRCeDRaQ3lVbWZmaTlWd3JV?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "10afdd5493",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Albornos, Ávila",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTXZCQzJ0d2VwSEVQU0tUb1dGdlZpYm5BOHg0R0RDSF83aHZGcEVDMmg5TGUxQ1d3VVJWSHhWaEZxQ3RoMjhvX3FqVmNSNG1PUE5MRmtJYUlvQlp6N3NnbEc5eHk3Ni1Hd1YwbFV1SE9idFFRWnZ5bUxhYzJqc0I2STREUXlIZF9JYm9TOFVPVEJ5aXEtVUU3VDYzONIBmwFBVV95cUxNMkViRTN4akNDUTdUTWQtUXI0ZHd6MmJHZDhsUTBzbGpBUlBKV3pOOGpNc0RkX3Y0dW1fdGpYZG1ZMkVYVTFTa2d4QXJNTjFxQ2hSbjJKRjM4b3drbVItWlRER2lhUnFubG1vMXNpN0tHNEtvSmtMejFjQUNXVnlFR2xKWmc1MVhrdWFsaDdTeVl2RkE2dEx2OVRsNA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "98e0d1eba4",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Bustillo del Oro, Zamora",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUW5PSjIxeU9FNy0yeldtSWFFcEJUdUZ1S1ItQXNwNXdPX3U3Sl9JMlNIY1JwUDhzTjFQbzc4MkZieHdtQWFMdHE1MzlCdGdlWVotQkJLRnM5eXJjeHM1S0dSUnZzZDFpbnlFTmJBd3dsSV83UXdFcGg3cHdMOEs4cWcwaGtJajVoNG5ZY2NpTUowWVJZSTU1YXRkZHp4eHlPb0lieVdR0gGmAUFVX3lxTFBSSlUtVVlRQ29VX0pqcU1odVRjZFlMbFdLeHBzRkhVcmw2Rl80U1V5Y3M3bVhHWDljaG1zdjA1Qk1faGdRMEl4ZUZOamgtM3JLRXZPWW90a2dwOXdXcExVazhlbWhTTmthQTRSN0NmS2h1eWJDb2ZYRkdNTkg2YUt4X0MwSVRoRnRXaE5nNHQ4QTNhWFdieVlNc1dWOFgwTF9MQUR1SXc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "8b3e6b15a3",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Bagüés, Zaragoza",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDE0dndPZ1hJTmZHOGhraFFtcENIeTQxU21HaWtNb2I5Zkstc2F2YmtnSWhtQkFJekt6dkE4eHJqclVIaG1uU1FSdk5haEJJUkhzRWFBWi1oWVB3VXo1aEMtdHFsX1Rtay1GQkRBUVVDaVJTcDE0Zm5OWXAzZnFwS2RnckVZYmhlTnlvXzVWb1JGSEI0bVhyedIBmAFBVV95cUxPV3JHTEZ4NTJZeG1LeDVxQ2dDb2JJZDM0V3Y2dnE1UVh1S3RQcHFQaHNTTEMwLWV1RS01TVBpdkI1Rllyc0NJR1VTUzhVV3oyUU8yUUpQWHV5bnl0UTJSajZiUjA0YnhLX0ZCcTJjZ0QxVmZkWjl6UWg0Ml9qMHI3WWtkYUJnRngxekpWOThMak1DQjBNMzJ6Vg?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "d4b4daf96c",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Belchite, Zaragoza",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVJ1N1RvVnN4dkVGM2ZSTHI4anpkZmo2ajFWRDBCeFlGb3poS1ctTnZYVWF5ZEcyMnh6ZlVzR1lkUG5WLVpNMzc0UDhTajFxYWFWWEVvemlKQ0dSLUNwV1AxX0N1dTl2eFh2WU1QWEw0ZXZaaEc2Yi00NjRrUkpxbW8ybnZMekNhS2F6R29QREdlZ0ZPMUVXZmE3WdIBmwFBVV95cUxPR0xKZXotV3ZkLS1kSVZXWUdOUXZyRUlQSFFhVFB0eVVsUERWRFJVR0thMTZvaFZ5TkhLRjlzMURac2hoZC1lTFozcERHVExqUFdpNFpmakt0bmppQjMwY2o0ay1uRUlicnhJUHlqLXRrbUNSV21IQklEckUwbk1MVG5NRmh4ZE4xVjB3dFRXVkRSUm0yWG56NjVfSQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "9e2d6986cf",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Calatorao, Zaragoza",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMWdwNU5EdzhUQThVbnMwVnFSMjNRUXFGNGdGYl85ZUMwYTM2N3pkQzVGQWpSSzBzSS1jd2NTUFFxUF9iVExYZWhWb1YwMEIwd3hPTVlweU02czFSTFF6aWtta0FsMTU2emRxYmNpdHkwRVFvbnlCRlR2ZVRwMjZ2RUdCdHF6ZWVSbl9MQngzWmJQa24weFJ6TS0zcHjSAZwBQVVfeXFMTWlIMDFvcE1uSEZvTnk4aUVwb1R5emFhRmJWa2ItU1owc0NiMnk4VWhyZ1BxSjhoaEE1NC1BRmlXckQ1dVo2Wkxrbk5JempwZzNfaTBUM0MwZVc5c2gxWXhYTXBwOFY4Nlo3ZWNEaUh2TDQ4R0Y5cUlhU0NrY2FPZ3RaTVVQbGlXOVdnQXpQVVJQQmE2OTJVMU1ROUhs?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f58c9e5274",
+   "titulo": "Resultados de las Elecciones Generales 2026 en Alba de Tormes, Salamanca",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0c0bU9iMHBrR2RnSEhkYzdTNmxXLThWcm8tRC1hbTNPMGtuUmN1MjJwQU5paXctVlV4bzd5b0dzYkJwWHd4NnE5OVhHTkFzdWRFeHhya0RvT2xrN0FSMHVmQkVVdTBZSmxscC1UaUZJTlp2enlUVUtFMWpYLWZ0eTBndldacTVZVy00VGhHZmduTTliOWdTdHBhbXRDbm41UUVZ0gGjAUFVX3lxTE5yZHdIcVZfLUNVdzRINXFGb09DZXdLUWY0WGJzV3lWVTVTY19TZk5JbGYtZnBqekpXV2h5VlNaU2lINklncXRhMy1wUEN4ZnNSU2F2eFBQUk5sd3d3dHRwVjBvR2VnVTkwcUs4ZjBoSkxKaVhXdzVEWXpGQ200LWtIdjV5WHZMNl9EUkd6ZWpBcVZUYmlQX1UzMDh2Q3U2SEtBbk0?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T08:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "c0e7e39dcb",
    "titulo": "Elecciones generales de 2026: cuándo y a qué hora se conocerán los resultados de las elecciones del 29N",
    "medio": "Europa Press",
@@ -5068,6 +7256,22 @@
    "origen": "otros"
   },
   {
+   "id": "514848629b",
+   "titulo": "Abascal llama a una participación masiva tras votar en Madrid y anima a los abstencionistas a acudir a las urnas",
+   "medio": "Demócrata",
+   "dominio": "democrata.es",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZTNpcWJyemxyMGdGQjk1QTB4QkFJajNjQWpVUjRRZTliTUYtLTZneDFPQWF0TS1LYzByY0tpblZMbnY1cUxMazJ6dTJ1RHlvaXZwTS14NktULTFyODRVdVRUMUFFdk9yOFdvOWJHTUhHYVVuYTdWSk9LY0pLb2JvanhBWUcxUXRMWFQ5Q1dDWEZNak1FYm02LXB2TEN4QjFQbW9GdEZtOTNoTDBjMzhwa0NqbFE4OGRPVlVXNjR5ZHpwbFJ0djB4X095dnltVmxT0gHWAUFVX3lxTE9kV0hYVjFQaFdKdkItcC1aUGpFdGRUMUgyQ2FrX1NMOUZlUW93RlNOYTNMWV9wTExHanltaGlMVHllaGYyTVdQR09NUHBubDliNTF5dERFQUxxNktxOEpnckVNTXZyX1E4cFB1Q252RFU5enFTWl84OE5iTDZTTV9TR1RTTUU4Z2J3NzQ1QkpmQTRHYVVya2lQbDI4UlBqdzRMQlMzS1VHNTlFWkVRTzdRMlVEQVE5TlRYbVBORW5VR0VhQlU3ck83SkZxOE5pNmxaNV8za1E?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T07:47:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "4c10aa5fb1",
    "titulo": "29N | PP: votaciones, reacciones, todos los resultados",
    "medio": "Radio Televisión Canaria",
@@ -5337,6 +7541,22 @@
     "site:europapress.es"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "a55bd0fb2f",
+   "titulo": "Llorca llama a participar para \"decidir el futuro de España\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdEpITmliVWdXcmgyM0tfZmRHMmFOV25fZXQyYmw5TEZXek52YVF2TmQzVVZVcW5BRFpDQmgtSEZrak96NFNzZ1lwR2FIeDlRZTBaRXd1STh4V2FFMWozWllWeTBlaHhwaXlSQkFxMEdLbTJjUHh0cjNYVmItWFFqSEdINWIwRmZtVWtPYk9tZnB3bm9QRnZCSWNWSnRFVFdEWFFTZTF5Q2g?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T07:39:49-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -5638,7 +7858,9 @@
    "fecha": "2026-11-29T07:28:17-03:00",
    "fuente_tipo": "chequeo",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "encuesta elecciones generales"
+   ],
    "visto": "2026-11-29T08:11:52-03:00",
    "origen": "espana_europa"
   },
@@ -5883,6 +8105,22 @@
     "site:europapress.es"
    ],
    "visto": "2026-11-29T08:11:52-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "e2109957aa",
+   "titulo": "Un fallecido entre las 219 personas rescatadas este domingo en dos cayucos en El Hierro",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6Um15RHFwdnpLSEhNbGtNbzY3T1FLQmxVMHVyQ0w5eUtWQXNuWmswWExORVZQdWFib0MwYXpqc1ZzNWJaaWRrMHV2RkNYRHUtOGV6UzI5Tm45VzYtMEpKV2Yzd0RfeTRyRE40UXJ4NWNwWS0xZm40?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T07:16:50-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -6403,6 +8641,7 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
+    "site:cadenaser.com",
     "site:europapress.es"
    ],
    "visto": "2026-11-29T07:14:06-03:00",
@@ -6422,6 +8661,22 @@
     "elecciones generales 29N"
    ],
    "visto": "2026-11-29T08:11:52-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "f922ffbc02",
+   "titulo": "Galería | Vigo sale a votar en las elecciones generales 29-N",
+   "medio": "Atlántico",
+   "dominio": "atlantico.net",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDRPeDNrUV8tZHBmRGQydkxjUXZQcjdQWnliN1VacjdoMzk1S3BZd3U5cDUwcDZNR3o2OVJPZlpzbXNfQnlxWE1maVNvaXhDVDByNnhza2Jpci1WOUlSSnJoRXpHQXE3dVRrbjhRV1FRM1Znang4YWRiXzd0azJHTF9xdXhtX2NMTDdYUjMxNDlBVWktMGZfaEI3aE5OdmstZ0VybHlNcw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T06:51:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -6671,6 +8926,22 @@
    "origen": "otros"
   },
   {
+   "id": "d78d808539",
+   "titulo": "Elecciones en España: la participación a mitad de jornada es la más alta registrada",
+   "medio": "DW.com",
+   "dominio": "dw.com",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOFNOcjhUTTRsUGdrUjcyX1dYbGRoNW5lTi16QkpFamhiNUhNWW1LZFgtcHVraS1YWVFoTFVuV0dOS3BEcmZnYUp0MGJIMUxfNWlsY0c3X1lpZjFiMGZrTFhTVFkxeElLOUtMNjY3VWFmazAzLW9yaEQzUU0tYS1xZmRzR3R1Q1I1RG1aT0t1MW9QVFJWSndKODVkenVnODhvRUxfTmVtVTZKU3BtdjFkRjNrbjRZS1l4LUR4WjhSVkc1eWdid1JUQU53alV0UQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T06:41:38-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales España"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "ec4f32ff77",
    "titulo": "El municipio riojano de Villarroya no logra mantener su récord de cerrar las urnas en segundos",
    "medio": "Telecinco",
@@ -6902,6 +9173,22 @@
    "origen": "otros"
   },
   {
+   "id": "4f8776949b",
+   "titulo": "La Policía pide a un apoderado de Frente Amplio que se tape una sudadera en defensa de la educación pública en un colegio electoral de Alcalá",
+   "medio": "Dream Alcalá",
+   "dominio": "dream-alcala.com",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaGFwMEYtMmlDTk13QUdoc1FRVDE5dlNwQndWVjFGcy0wWXdkR2ZGeF83b2pkQUJnakZ2TzJDanZQMHlhc2FSVENrbi1fNmgzTWctR1NZQzN6MHNSNktSWHRXRDVZX1VrU1dvWTNxbk0yNlB6U21vU015eWNGTWFuU2dzRzB6b1FSN3I5YkVPZHdZZ25aVmlTQU1kMWQ3RTAtdkJIU0Mwa2V6eU1tZENYS3dKbWpsSmFlb3BBZ1RDVmROQl9oTWxpS21WNHBmc1pVcFpGYkhybmxYVzhYaFQwSzBKX0RDNGp0UzVaRzJJX19BZHJLUzlEZ19aeVdlQXhs?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T06:30:09-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "2650b051bc",
    "titulo": "Más de 10.000 votos por correo llegarán hoy a las mesas electorales de la provincia de Ciudad Real",
    "medio": "Cuadernos Manchegos",
@@ -6915,6 +9202,22 @@
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T07:14:06-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "76becbb089",
+   "titulo": "Los principales candidatos votan en las elecciones generales del 29-N",
+   "medio": "Atlántico",
+   "dominio": "atlantico.net",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWJRRG1pRDgtZVJOLUVINm9JMl9hRnJzZ18zMWc5emJVTTF4RUxpN0x3bGMxUHUwQ29pWEYycjdnV2YweFVPalVEdk1JUHA2T0R5NzlLMGFiYmVuYWh0RkpxcDlxRDVMb3E2YmNZWW42RFR1djZNRnhJSmlCSXBIWWJBMU9CaWg4U0RTRzcyNzVoMmN2UzJlRThQOGpDX25vajZzTmxHSldIZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T06:26:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -6960,7 +9263,9 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
+    "Vox Abascal elecciones generales",
     "elecciones generales 29N",
+    "elecciones generales España",
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T07:14:06-03:00",
@@ -7333,7 +9638,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "elecciones generales España"
+    "elecciones generales España",
+    "site:europapress.es"
    ],
    "visto": "2026-11-29T06:12:55-03:00",
    "origen": "espana_europa"
@@ -7717,6 +10023,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "33b011c236",
+   "titulo": "Un voto por correo evita que Villarroya cierre las urnas en segundos",
+   "medio": "El Día de la Rioja",
+   "dominio": "eldiadelarioja.es",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMVdKYU9kbENQWncwSVpxb2tVMzhQdGY1QVFEVlQ4MERfQWZ1WDZEZHhiYnp4U1BRZkVOVEpNYkhhcVJGNHFIUEplNjBIUlBldlpScTM5QzJJRUwtUTJQc1lWVHZoTEpNTmlWeFJ4RExmSzgzdUJCcHB2N3N0bTgyd3hWanlSVzVSSk41THJpY0hUWDdrS3B6ZkJITmNlSUtfTDVnZU5MYldnZUdDRVdZTmFVMTFUOUZBZHNwUE9fTXE2T1hURXVqa2JHTEZtRnBxZ1E?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T05:57:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "bd6b89feb7",
    "titulo": "Casi 6 millones de catalanes están llamados a las urnas, más que en las últimas generales",
    "medio": "La Razón",
@@ -8016,7 +10338,8 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales España",
-    "resultados elecciones generales"
+    "resultados elecciones generales",
+    "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T06:12:55-03:00",
    "origen": "otros"
@@ -8659,7 +10982,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "resultados elecciones generales"
+    "resultados elecciones generales",
+    "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T06:12:55-03:00",
    "origen": "otros"
@@ -8711,7 +11035,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T06:12:55-03:00",
    "origen": "otros"
@@ -9287,6 +11612,22 @@
     "elecciones generales 29N"
    ],
    "visto": "2026-11-29T06:12:55-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "982c6954ad",
+   "titulo": "Más de 183.000 ciudadanos atienden las 61.033 mesas electorales",
+   "medio": "MadridPress",
+   "dominio": "madridpress.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTkc2dnZlcDNKcE5hbzZHQjRueGQzWkFXbU1fckVhcm5qaTZsbGNJYi1fZ2gtU2drNjRrWG9RVmxGamMyQ3JOcTZoSmRUNlBjOHVOQmdpUzh4eU1kOFpTbHFNSWs1ZklNd0VhN2pscHBsMGRlVzBSTDRSYUczc2ZRS3hkbmY5SGZyTzJ1QXFxTFVwOHVfZVM4eGFFdnQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T04:58:02-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "otros"
   },
   {
@@ -11613,6 +13954,7 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
+    "Junta Electoral Central",
     "Vox Abascal elecciones generales",
     "elecciones generales 29N",
     "elecciones generales España",
@@ -14898,6 +17240,22 @@
    "origen": "otros"
   },
   {
+   "id": "dcf84b84d2",
+   "titulo": "Cuba prevé nuevos impuestos en 2027, incluido el IVA y uno en dólares a las importaciones",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmVHRjUFEtSlVWcVd2S1V1bWQ5a3ZFQXJOMnFqVjUtWnZSUXJ3MXBXQVZDMEpPSkpJbmpvczF1XzJxOXFJS3IxNzU3NHppUmNlWDFCUkRRaVgtSXlYRTYtNXZVdnp2UTZFanNXNXV5bGdLdkxpSFJ1M3g3Y1BaY3M?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-28T20:45:30-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "626cd74f07",
    "titulo": "Málaga - Athletic Club",
    "medio": "Europa Press",
@@ -15157,6 +17515,7 @@
     "Sumar Podemos elecciones generales",
     "elecciones generales 29N",
     "elecciones generales España",
+    "pactos investidura elecciones generales",
     "resultados elecciones generales"
    ],
    "visto": "2026-11-28T21:02:21-03:00",
@@ -20341,6 +22700,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "campaña electoral Sánchez Feijóo",
     "elecciones generales España"
    ],
    "visto": "2026-11-28T17:12:44-03:00",
@@ -28261,6 +30621,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "195eaa2e88",
+   "titulo": "De la Espriella apoya a Vox y dice sobre Abascal: “España se merece un presidente como tú”",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWt5SFh0a3Nzei02bTZoa1dVRWlkYXFRalZhdW9ZWEgwUWNOX3RIdEY4Ym9lSE40cEpnbzE1bTFmeVU5WmtySnZNSGF0QUl5d2hQejRzTzRESm1INk9QRHpqMGdJbEtrR0d6RGw5aTRZYlBMb0RIWFdVaUdsRlNFeVVyb0hUbWk1RV9DOGV2YVYycGRxNWN6S2JxbVBkUW1xSk1CVmcwN3kxeVQtMHRNeDlxV1RHMThMWVdqNnByaURrejlkSl9lWm4tNzBtcGVxWmJvMGtB0gHqAUFVX3lxTE9yQXdvUm01SEl3TWdnTFdubjJoVTZTTEI3RFBSOHVtMnhCMDRpc0RHeVl1WEJBSnZFM3RFY05KR2pRVE9qeHd0TDdUTzQyN2sxd0FuZVQtb0lPczVRQW1PenM5dzZKYWI0NnhIUWVvNjNIR2JyYTZ5aVpQWlF3eFpiZzlkY2NwOHhwRzVOLTRxekN3N0hMdF96MEFTcXMtbWQ4blNWcmFmSnlpOUZfem8zNUpxR0ltWkRuR2pYUWxLU05SX0R4S1dGc3dEOGxDcFd6YnJ5V2U2bHBoQmRDMHh0NjgtbTNic0l4dw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-27T21:55:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "bcfce61932",
    "titulo": "Correos admite 26.206 votos con destino a la provincia de Cádiz para las elecciones del 29-N",
    "medio": "Cadiznoticias",
@@ -29163,6 +31539,22 @@
    ],
    "visto": "2026-11-28T04:39:33-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "cfab3f6612",
+   "titulo": "El hombre que no quiso separarse de sus compañeros de cayuco tampoco resistió la travesía",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXE3LWQzT2xXa2Zydzd1ZlpOTjg5RFltZ2E3YlJzZkR4blRESVlYMUYxNWlrNUM3c0lLQ0t4NUdnWGQ2WExPYWVBZl83X2NQb0ZqeGlWVUFuQXdVSjhhWHRDajBhYWJ0NG0tM1IzZ1kzUUlURWlUMkRPWEd2TzRFRjl6T3ZpUFFkaHJzYklzWXZna0E?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-27T18:56:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "831a349b2b",
@@ -35862,6 +38254,7 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
+    "elecciones generales España",
     "resultados elecciones generales"
    ],
    "visto": "2026-11-27T20:14:40-03:00",
@@ -48533,6 +50926,22 @@
     "Sumar Podemos elecciones generales"
    ],
    "visto": "2026-11-29T10:27:25-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ca64bd98c7",
+   "titulo": "Resultados Elecciones Generales al Congreso en Bizkaia | Vizcaya",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZeFptUHlHRTZBSFMxTFY1UkJMQkg4LWZmUGdsQmZ1OWItTVJIWEpoV0h6RExLbWd3d196UzZLVXZmLVpBVzcyMjZLYVowNlQ5elZCYm9FcWI3LXFaVEZOS2RLM0k2SWEybHVMSnV0OA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-27T05:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Sumar Podemos elecciones generales"
+   ],
+   "visto": "2026-11-29T12:05:49-03:00",
    "origen": "espana_europa"
   },
   {
@@ -79812,23 +82221,6 @@
    "lista_seria": true,
    "busquedas": [
     "site:cadenaser.com"
-   ],
-   "visto": "2026-11-26T12:27:41-03:00",
-   "origen": "espana_europa"
-  },
-  {
-   "id": "ee95fc1a24",
-   "titulo": "Cómo vota España en elecciones generales: el mapa calle a calle desde 1982",
-   "medio": "ABC",
-   "dominio": "abc.es",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVFuMVZiRVYxTVRjQk9xY1ljR1Z0Z09GWGFDR1JNNUFwbTU5X29hNGljeDBvUXd0X25abWd1bUZYRkNtZVMza2syUExaSmNBSS14c0Y1dnBlN3lwQXJYMGtrUEdQNkhRYkwwb2ctX3ZFM081Z0ZtTGI1aTFNRTJXOWw5U2JVRHp4cmlvQVhqczFfOUVDMjBBUkdNOA?oc=5",
-   "url_original": null,
-   "fecha": "2026-11-25T08:50:19-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "elecciones generales España",
-    "resultados elecciones generales"
    ],
    "visto": "2026-11-26T12:27:41-03:00",
    "origen": "espana_europa"

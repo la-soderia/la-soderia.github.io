@@ -24,7 +24,7 @@ BASE = Path(__file__).resolve().parent.parent
 CARPETA = BASE / "data/espana"
 AR = dt.timezone(dt.timedelta(hours=-3))
 INICIO = dt.datetime(2026, 11, 20, tzinfo=AR)
-FIN = dt.datetime(2026, 12, 1, tzinfo=AR)  # hasta el lunes 30/11 inclusive
+FIN = dt.datetime(2026, 11, 30, 17, 0, tzinfo=AR)  # cerrada por pedido de J el 30/11
 GNEWS_ES = "https://news.google.com/rss/search?q={q}&hl=es&gl=ES&ceid=ES:es"
 MAX_POR_FEED = 150
 

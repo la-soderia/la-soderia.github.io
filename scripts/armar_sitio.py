@@ -398,7 +398,7 @@ body::before{content:"";display:block;height:10px;background:linear-gradient(90d
 """
 
 # Excepción: elecciones generales de España del 29N. El botón se ve hasta el lunes 30/11 inclusive.
-ESPANA_FIN = dt.datetime(2026, 12, 1, tzinfo=AR)
+ESPANA_FIN = dt.datetime(2026, 11, 30, 17, 0, tzinfo=AR)  # cerrada por pedido de J el 30/11
 
 
 CSS_CASOS = """

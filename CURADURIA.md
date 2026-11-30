@@ -21,16 +21,8 @@ Los informes y papers de Ecofeminita son **super importantes** para Soda. El pre
 - Se lee el informe completo para sacar los datos duros y se pone como `primaria`. Se cita como "según el informe de Ecofeminita" con el nombre del informe.
 - Las notas de opinión o de cultura de su sitio (reseñas de series, por ejemplo) no tienen esta prioridad y se evalúan como cualquier otra nota.
 
-## Excepción: elecciones generales de España (del 26 al 30 de noviembre de 2026, inclusive)
-Por pedido de la dirección, mientras dure esta excepción cada edición de las 11 y las 15 h arma **además** una edición aparte de las elecciones generales de España del domingo 29 de noviembre, con las repercusiones hasta el lunes 30. Desde el martes 1 de diciembre esta sección no se arma más.
-1. Correr `TZ=America/Argentina/Buenos_Aires python3 scripts/espana.py` y leer `data/espana/candidatos.json`, que trae las notas de los portales de España y Europa (`data/espana/fuentes.json`), de Google Noticias España y de los medios argentinos que cubren las elecciones.
-2. **Semáforo propio.** 🟢 con 2 o más portales de España o Europa de redacciones distintas que no se citan entre sí, o con una fuente oficial española (Ministerio del Interior, Junta Electoral Central, Boletín Oficial del Estado, Centro de Investigaciones Sociológicas). 🟡 con un solo portal de España o Europa. Lo que solo cuentan medios argentinos u otros queda 🟠 y no se publica. Las notas de Agencia EFE o Europa Press que levantan otros portales cuentan como una sola fuente. X, cuando se pueda leer, es solo una alerta.
-3. **Encuestas.** Se citan con el nombre de la encuestadora, el medio que la encargó y la fecha de campo. Desde el 24 de noviembre la ley electoral española prohíbe publicar encuestas en España; una encuesta "nueva" que circule estos días va a `alertas`.
-4. **Resultados.** El domingo 29 a la noche y el lunes 30, los números de bancas y votos salen solo del Ministerio del Interior (escrutinio provisional), con la hora y el porcentaje escrutado. El escrutinio definitivo lo hacen las Juntas Electorales Provinciales del 4 al 7 de diciembre.
-5. Las mismas reglas de precisión y estilo de siempre. Nombre completo y cargo la primera vez ("Alberto Núñez Feijóo, presidente del Partido Popular (PP)"), siglas de los partidos desarrolladas y nunca "según [medio]".
-6. Entre 4 y 8 temas, con el mismo formato JSON de la edición argentina (claves, temas con `seccion`, fuentes, primaria, alertas, para_chequear). Una o dos `idea_carrusel` con el ángulo para los pibes y pibas de la Argentina, por ejemplo la vivienda, la juventud y el voto, o qué cambia para la Argentina.
-7. Guardar en `data/espana/edicion.json` con el mismo `id`, `generado` y `tipo` de la edición argentina, y una copia en `data/espana/ediciones/<id>.json`. Después correr `armar_sitio.py`, que arma `espana.html` y el botón rojo "ELECCIONES ESPAÑA".
-8. **Sumar `data/espana` y `espana.html` al `git add`** junto con los archivos de siempre.
+## Elecciones de España (cerrado)
+La cobertura especial de las elecciones generales de España terminó el 30/11/2026 por pedido de la redacción. No se corre `scripts/espana.py` ni se arma `data/espana/edicion.json`. La página `espana.html` queda congelada como archivo, sin botón.
 
 ## Semáforo de chequeo (obligatorio en cada tema)
 - 🟢 **Confirmado**:

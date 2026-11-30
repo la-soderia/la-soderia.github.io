@@ -101,6 +101,27 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
 .btn.esp::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
 .btn.esp:hover{filter:brightness(1.12);border-color:#E3141B}
 .btn.esp.on{outline:2px solid #fff;outline-offset:2px}
+.btn.casos{background:#2B1055;border-color:#8F5CE6;color:#fff;font-weight:800;letter-spacing:.06em}
+.btn.casos:hover{filter:brightness(1.2);border-color:#B48CF2}
+.btn.casos.on{outline:2px solid #B48CF2;outline-offset:2px}
+.novedad{display:block;background:#2B1055;border:1px solid #8F5CE6;border-radius:8px;padding:10px 14px;color:#fff;text-decoration:none;font-weight:600;font-size:.9rem}
+.novedad b{color:#D9C4FF}
+
+.caso{scroll-margin-top:12px}
+.caso h2{margin:0;font-size:1.25rem;line-height:1.25}
+.caso .sub{font-size:.8rem;color:var(--muted)}
+.caso .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.caso .bloque{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.caso .bloque ul{margin:4px 0 0;padding-left:18px;font-size:.88rem;display:flex;flex-direction:column;gap:3px}
+.proxfecha{background:var(--violetabg);border:1px solid var(--violeta);border-radius:8px;padding:10px 14px;font-weight:600}
+.proxfecha .lbl{color:var(--violeta)}
+.linea{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.linea li{position:relative}
+.linea li::before{content:"";position:absolute;left:-20px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--violeta)}
+.linea .cuando{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.linea p{margin:2px 0}
+.cerrados>summary{font-weight:700;font-size:.95rem}
+
 @keyframes latido{0%{box-shadow:0 0 0 0 rgba(227,20,27,.6)}70%{box-shadow:0 0 0 10px rgba(227,20,27,0)}100%{box-shadow:0 0 0 0 rgba(227,20,27,0)}}
 @media (prefers-reduced-motion:reduce){.btn.esp{animation:none}}
 .dia{font-size:1.05rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--brand);padding-bottom:6px}
@@ -111,7 +132,7 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
 <header class="band"><div class="band-in">
   <div class="topline"><a class="wm" href="../index.html" aria-label="Soda, ir a hoy"><span class="wordmark">soda<span>.</span></span><h1>Edición del sábado 28 de noviembre</h1></a><span class="eyebrow">Motor de relevamiento • La Sodería</span></div>
   <p class="lead">2 edición(es) curada(s).</p>
-  <nav class="nav"><a class="btn" href="../index.html">Hoy</a><a class="btn" href="../ayer.html">Noticias de ayer</a><a class="btn" href="../index.html#periodistas">Periodistas</a><a class="btn on" href="../archivo.html">Archivo</a><a class="btn esp" href="../espana.html">ELECCIONES ESPAÑA</a></nav>
+  <nav class="nav"><a class="btn" href="../index.html">Hoy</a><a class="btn" href="../ayer.html">Noticias de ayer</a><a class="btn" href="../index.html#periodistas">Periodistas</a><a class="btn on" href="../archivo.html">Archivo</a><a class="btn esp" href="../espana.html">ELECCIONES ESPAÑA</a><a class="btn casos" href="../casos.html">CASOS EN DESARROLLO</a></nav>
 </div></header>
 <main>
 <section class="ley"><div class="leyenda"><span class="pill ok">🟢 2+ fuentes serias o primaria</span><span class="pill mid">🟡 una sola fuente</span><span class="pill warn">🟠 solo X: no se publica</span><span class="pill bad">🔴 falso</span></div></section>
@@ -368,5 +389,5 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
 </article></div></section>
 <section class="panel s-amarillo"><div class="phead"><h2 class="chip amarillo">Para chequear</h2><span class="pside">Una sola fuente</span></div><div class="temas"><article class="tema chk"><div class="meta"><span class="pill mid">🟡 Parcial</span></div><h3>Auditoría General de la Nación y Banco Central discuten dónde está el oro argentino</h3><p>Según la Auditoría General de la Nación (AGN), el Banco Central de la República Argentina (BCRA) envió 1.000 barras de oro al Banco de Inglaterra y fundió 115 lingotes. La discusión entre ambos organismos sigue abierta y todavía no se conoce cuál es la versión completa del BCRA ni el texto del informe.</p><div class="alert"><span class="lbl">Qué falta</span><p>Falta el informe de la AGN como fuente primaria; las cifras (1.000 barras y 115 lingotes) se atribuyen al informe y no se pudieron contrastar con su texto. Falta la respuesta oficial del BCRA y en qué fecha se hicieron los envíos y las fundiciones; los títulos no lo traen. Nueva información: la Justicia ordenó medidas para determinar cómo se manejaron las reservas de oro del Banco Central y para identificar a los responsables. Falta el nombre del juez o la jueza y del juzgado; los títulos no lo traen. Nueva información: la Justicia ordenó medidas para determinar cómo se manejaron las reservas de oro del Banco Central y para identificar a los responsables. Falta el nombre del juez o la jueza y del juzgado; los títulos no lo traen.</p></div><details><summary>Fuentes (2)</summary><ul class="fu"><li><a href="https://www.infobae.com/economia/2026/11/26/segun-la-agn-el-bcra-envio-1000-barras-de-oro-al-banco-de-inglaterra-y-fundio-115-lingotes/" target="_blank" rel="noopener"><b>Infobae</b> · Sigue la polémica por el oro: según la AGN, el BCRA envió 1.000 barras al Banco de Inglaterra y fundió 115 lingotes</a></li><li><a href="https://www.ambito.com/politica/lo-que-no-se-sabe-la-guerra-el-banco-central-y-la-agn-el-oro-argentino-n6350054" target="_blank" rel="noopener"><b>Ámbito</b> · Lo que no se sabe de la guerra entre el Banco Central y la AGN por el oro argentino</a></li></ul></details></article></div></section>
 
-<footer><span><b>Actualizado:</b> lunes 30 de noviembre de 2026, 15:11 h</span><span>17139 notas leídas de 797 medios.</span><span>Los links de Google Noticias redirigen a la nota original.</span></footer>
+<footer><span><b>Actualizado:</b> lunes 30 de noviembre de 2026, 16:11 h</span><span>17139 notas leídas de 797 medios.</span><span>Los links de Google Noticias redirigen a la nota original.</span></footer>
 </main></body></html>

@@ -4,7 +4,7 @@
 Usa data/edicion.json (o data/edicion-prueba.json si no existe) y data/candidatos.json.
 Uso: python3 scripts/armar_sitio.py
 """
-import json, re, html, datetime as dt
+import json, os, re, html, datetime as dt
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -401,6 +401,161 @@ body::before{content:"";display:block;height:10px;background:linear-gradient(90d
 ESPANA_FIN = dt.datetime(2026, 12, 1, tzinfo=AR)
 
 
+CSS_CASOS = """
+.caso{scroll-margin-top:12px}
+.caso h2{margin:0;font-size:1.25rem;line-height:1.25}
+.caso .sub{font-size:.8rem;color:var(--muted)}
+.caso .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.caso .bloque{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.caso .bloque ul{margin:4px 0 0;padding-left:18px;font-size:.88rem;display:flex;flex-direction:column;gap:3px}
+.proxfecha{background:var(--violetabg);border:1px solid var(--violeta);border-radius:8px;padding:10px 14px;font-weight:600}
+.proxfecha .lbl{color:var(--violeta)}
+.linea{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.linea li{position:relative}
+.linea li::before{content:"";position:absolute;left:-20px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--violeta)}
+.linea .cuando{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.linea p{margin:2px 0}
+.cerrados>summary{font-weight:700;font-size:.95rem}
+"""
+
+def hace(iso_txt, ahora):
+    try:
+        d = dt.datetime.fromisoformat(iso_txt)
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=AR)
+        mins = int((ahora - d).total_seconds() // 60)
+    except Exception:
+        return "s/d"
+    if mins < 1:
+        return "hace instantes"
+    if mins < 60:
+        return f"hace {mins} min"
+    if mins < 60 * 24:
+        h = mins // 60
+        return f"hace {h} h"
+    dias = mins // (60 * 24)
+    return "hace 1 día" if dias == 1 else f"hace {dias} días"
+
+
+def leer_casos():
+    """Lee casos.json (o el de SODA_CASOS_DIR, para pruebas). Devuelve (casos, sugeridos, carpeta)."""
+    carpeta = Path(os.environ.get("SODA_CASOS_DIR") or BASE / "data/casos")
+    try:
+        d = json.loads((carpeta / "casos.json").read_text())
+    except Exception:
+        d = {}
+    casos = [c for c in d.get("casos") or [] if c.get("id") and c.get("titulo")]
+    return casos, d.get("sugeridos") or [], carpeta
+
+
+def fecha_corta(f, hora_=None):
+    try:
+        d = dt.date.fromisoformat(f)
+        return f"{d.day} de {MESES[d.month - 1]} de {d.year}" + (f", {hora_} h" if hora_ else "")
+    except Exception:
+        return f or "s/d"
+
+
+def ficha_caso(c, carpeta, ahora):
+    cid = c["id"]
+    cerrado = c.get("estado") == "cerrado"
+    out = f'<section class="panel s-violeta caso" id="{e(cid)}"><div class="phead"><h2>{e(c["titulo"])}</h2>'
+    out += f'<span class="pill {"warn" if cerrado else "ok"}">{"Cerrado" if cerrado else "En desarrollo"}</span></div>'
+    out += f'<span class="sub">Actualizado {e(hace(c.get("actualizado"), ahora))} · seguido desde el {e(fecha_corta(c.get("creado")))}</span>'
+    if c.get("resumen"):
+        out += f'<p>{e(c["resumen"])}</p>'
+    pf = c.get("proxima_fecha")
+    if pf and pf.get("fecha"):
+        out += f'<div class="proxfecha"><span class="lbl">Próxima fecha</span>{e(fecha_corta(pf["fecha"]))} · {e(pf.get("que"))}</div>'
+    bloques = ""
+    if c.get("protagonistas"):
+        lis = "".join(f'<li><b>{e(p.get("nombre"))}</b>{" · " + e(p["rol"]) if p.get("rol") else ""}</li>' for p in c["protagonistas"])
+        bloques += f'<div class="bloque"><span class="lbl">Protagonistas</span><ul>{lis}</ul></div>'
+    ca = c.get("causa") or {}
+    if any(ca.get(k) for k in ("fiscalia", "juzgado", "imputados", "situacion")):
+        lis = ""
+        for k, lab in (("fiscalia", "Fiscalía"), ("juzgado", "Juzgado")):
+            if ca.get(k):
+                lis += f'<li><b>{lab}</b> · {e(ca[k])}</li>'
+        if ca.get("imputados"):
+            lis += f'<li><b>Imputados</b> · {e("; ".join(ca["imputados"]))}</li>'
+        if ca.get("situacion"):
+            lis += f'<li><b>Situación</b> · {e(ca["situacion"])}</li>'
+        bloques += f'<div class="bloque"><span class="lbl">La causa</span><ul>{lis}</ul></div>'
+    if c.get("preguntas_abiertas"):
+        lis = "".join(f"<li>{e(q)}</li>" for q in c["preguntas_abiertas"])
+        bloques += f'<div class="bloque"><span class="lbl">Preguntas abiertas</span><ul>{lis}</ul></div>'
+    if bloques:
+        out += f'<div class="cols">{bloques}</div>'
+    citadas = set()
+    crono = c.get("cronologia") or []
+    if crono:
+        items = ""
+        for h in crono:
+            sem = SEM.get(h.get("semaforo"))
+            pill = f'<span class="pill {sem[0]}">{e(h["semaforo"])} {sem[1]}</span> ' if sem else ""
+            for f in h.get("fuentes") or []:
+                if f.get("url"):
+                    citadas.add(f["url"])
+            fu = f'<ul class="fu">{fuentes(h.get("fuentes"))}</ul>' if h.get("fuentes") else ""
+            items += f'<li><span class="cuando">{e(fecha_corta(h.get("fecha"), h.get("hora")))}</span><p>{pill}{e(h.get("texto"))}</p>{fu}</li>'
+        out += f'<div><span class="lbl">Línea de tiempo</span><ol class="linea">{items}</ol></div>'
+    out += idea(c.get("idea_carrusel"))
+    try:
+        notas = json.loads((carpeta / "notas" / f"{cid}.json").read_text()).get("notas", [])
+    except Exception:
+        notas = []
+    notas = [n for n in notas if n.get("url") not in citadas][:30]
+    if notas:
+        lis = ""
+        for n in notas:
+            _, d = hora(n.get("fecha"))
+            cuando = f"{d.day}/{d.month} {d:%H:%M}" if d else ""
+            lis += f'<li>{link(n.get("url"), "<b>" + e(n.get("medio")) + "</b> · " + e(n.get("titulo")))} <span class="sub">{cuando}{" · serio" if n.get("seria") else ""}</span></li>'
+        out += f'<details><summary>Notas recientes del rastrillo ({len(notas)})</summary><ul class="fu">{lis}</ul></details>'
+    return out + "</section>\n"
+
+
+def cuerpo_casos(casos, sugeridos, carpeta, ahora):
+    out = ""
+    if sugeridos:
+        items = ""
+        for s in sugeridos:
+            items += f'<article class="g"><h3>{e(s.get("titulo"))}</h3><p>{e(s.get("por_que"))}</p>'
+            if s.get("fuentes"):
+                items += f'<details><summary>Fuentes ({len(s["fuentes"])})</summary><ul class="fu">{fuentes(s["fuentes"])}</ul></details>'
+            items += "</article>"
+        out += f'<section class="panel s-amarillo"><div class="phead"><h2 class="chip amarillo">Sugeridos por el motor</h2><span class="pside">Esperan el OK de la redacción</span></div>{items}</section>\n'
+    activos = [c for c in casos if c.get("estado") != "cerrado"]
+    cerrados = [c for c in casos if c.get("estado") == "cerrado"]
+    activos.sort(key=lambda c: c.get("actualizado") or "", reverse=True)
+    for c in activos:
+        out += ficha_caso(c, carpeta, ahora)
+    if not activos:
+        out += '<section><p class="lead">No hay casos activos por ahora.</p></section>\n'
+    if cerrados:
+        out += f'<details class="cerrados"><summary>Casos cerrados ({len(cerrados)})</summary>' + "".join(ficha_caso(c, carpeta, ahora) for c in cerrados) + "</details>\n"
+    return out
+
+
+def aviso_casos(casos, ahora):
+    """Franja de portada si algún caso activo se actualizó en las últimas 24 h."""
+    frescos = []
+    for c in casos:
+        if c.get("estado") == "cerrado":
+            continue
+        try:
+            d = dt.datetime.fromisoformat(c.get("actualizado"))
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=AR)
+        except Exception:
+            continue
+        if dt.timedelta(0) <= ahora - d <= dt.timedelta(hours=24):
+            frescos.append((d, c))
+    frescos.sort(key=lambda x: x[0], reverse=True)
+    return "".join(f'<section><a class="novedad" href="casos.html#{e(c["id"])}">Novedades en casos en desarrollo: <b>{e(c["titulo"])}</b> ({e(hace(c["actualizado"], ahora))})</a></section>\n' for _, c in frescos)
+
+
 def pagina(titulo_h1, lead, cuerpo, nav, ahora_txt, notas, medios, prefijo="", leyenda=LEYENDA, css_extra=""):
     titulo = "La Sodería · Motor Soda"
     desc = "Lo que pasó, chequeado: temas del día con semáforo de fuentes y última hora automática."
@@ -422,6 +577,12 @@ def pagina(titulo_h1, lead, cuerpo, nav, ahora_txt, notas, medios, prefijo="", l
 .btn.esp::before{{content:"";width:8px;height:8px;border-radius:50%;background:#fff}}
 .btn.esp:hover{{filter:brightness(1.12);border-color:#E3141B}}
 .btn.esp.on{{outline:2px solid #fff;outline-offset:2px}}
+.btn.casos{{background:#2B1055;border-color:#8F5CE6;color:#fff;font-weight:800;letter-spacing:.06em}}
+.btn.casos:hover{{filter:brightness(1.2);border-color:#B48CF2}}
+.btn.casos.on{{outline:2px solid #B48CF2;outline-offset:2px}}
+.novedad{{display:block;background:#2B1055;border:1px solid #8F5CE6;border-radius:8px;padding:10px 14px;color:#fff;text-decoration:none;font-weight:600;font-size:.9rem}}
+.novedad b{{color:#D9C4FF}}
+{CSS_CASOS}
 @keyframes latido{{0%{{box-shadow:0 0 0 0 rgba(227,20,27,.6)}}70%{{box-shadow:0 0 0 10px rgba(227,20,27,0)}}100%{{box-shadow:0 0 0 0 rgba(227,20,27,0)}}}}
 @media (prefers-reduced-motion:reduce){{.btn.esp{{animation:none}}}}
 .dia{{font-size:1.05rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--brand);padding-bottom:6px}}
@@ -496,6 +657,8 @@ def main():
     hoy = ahora.date().isoformat()
     ayer = (ahora.date() - dt.timedelta(days=1)).isoformat()
     por_fecha = ediciones_por_fecha()
+    casos, sugeridos, carpeta_casos = leer_casos()
+    hay_casos = any(c.get("estado") != "cerrado" for c in casos) or bool(sugeridos)
 
     def nav(activo, prefijo=""):
         b = f'<a class="btn{" on" if activo == "hoy" else ""}" href="{prefijo}index.html">Hoy</a>'
@@ -504,6 +667,8 @@ def main():
         b += f'<a class="btn{" on" if activo == "archivo" else ""}" href="{prefijo}archivo.html">Archivo</a>'
         if ahora < ESPANA_FIN or activo == "espana":
             b += f'<a class="btn esp{" on" if activo == "espana" else ""}" href="{prefijo}espana.html">ELECCIONES ESPAÑA</a>'
+        if hay_casos:
+            b += f'<a class="btn casos{" on" if activo == "casos" else ""}" href="{prefijo}casos.html">CASOS EN DESARROLLO</a>'
         return b
 
     # Hoy: solo ediciones de hoy + última hora automática.
@@ -524,6 +689,7 @@ def main():
         lead = "Todavía no hay ediciones curadas. Abajo tenés la agenda y la última hora automáticas."
         cuerpo = panel_agenda(cand) + panel_periodistas([], auto_periodistas(set(), notas))
     cuerpo += seccion_ultima(cand)
+    cuerpo = aviso_casos(casos, ahora) + cuerpo
     (BASE / "index.html").write_text(pagina("", lead, cuerpo, nav("hoy"), ahora_txt, len(notas), medios))
 
     # Ayer y anteayer (para el lunes: sábado y domingo relevados).
@@ -564,6 +730,13 @@ document.querySelectorAll('.dias .btn').forEach(function(b){{
     # Excepción España: página propia mientras dure la cobertura (después queda congelada).
     if ahora < ESPANA_FIN:
         (BASE / "espana.html").write_text(pagina("Elecciones España", lead_espana(), cuerpo_espana(), nav("espana"), ahora_txt, len(notas), medios, leyenda=LEYENDA_ES, css_extra=CSS_ESPANA))
+
+    # Casos en desarrollo: página solo si hay algún caso activo o sugerido; si no, se borra la vieja.
+    if hay_casos:
+        lead = "Hechos de actualidad que seguimos a medida que pasa el tiempo: qué se sabe, qué falta y cuál es la próxima fecha."
+        (BASE / "casos.html").write_text(pagina("Casos en desarrollo", lead, cuerpo_casos(casos, sugeridos, carpeta_casos, ahora), nav("casos"), ahora_txt, len(notas), medios))
+    elif (BASE / "casos.html").exists():
+        (BASE / "casos.html").unlink()
 
     print(f"ok | hoy {len(eds_hoy)} | ayer {len(eds_ayer)} | días en archivo {len(por_fecha)}")
 

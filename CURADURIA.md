@@ -77,6 +77,20 @@ Salen del carrusel "España giró a la derecha", publicado el 30/11 (referencia 
 - **"Por qué importa" y claves.** Valen las mismas reglas. No se afirma algo de memoria, por ejemplo cuál es la comunidad extranjera más grande; se usa el dato oficial (Censo, INDEC) o se saca.
 - **Audiovisual.** Se proponen fotos que muestren el hecho, con medio y fecha. Si el tema es un trámite, la foto tiene que mostrar el trámite (el cartel del organismo, el documento, los papeles en la mano). Se proponen también chiches (íconos, stickers con borde blanco, sellos y flechas a mano), porque sin ellos el diseño queda sobrio.
 
+## Casos en desarrollo (desde el 30/11/2026)
+Son hechos que la redacción quiere seguir a medida que pasa el tiempo. Están en `data/casos/casos.json` y se ven en `casos.html` (botón "CASOS EN DESARROLLO"). El rastrillo de cada hora corre `scripts/casos.py`, que junta en `data/casos/notas/<id>.json` las notas de cada caso activo.
+En cada edición de las 11 y 15 h, para cada caso con `estado` "activo":
+1. Leer `data/casos/notas/<id>.json` y quedarse con las notas posteriores al `actualizado` del caso. Abrir las notas completas (con curl) cuando el título no alcance.
+2. Si hay una novedad real (detención, imputación, audiencia, fallo, declaración, dato nuevo), sumar un ítem al principio de `cronologia` con `fecha`, `texto`, `semaforo` y `fuentes`, con el mismo criterio de semáforo que la edición. Una nota que repite lo ya dicho no es novedad.
+3. Actualizar lo que haya cambiado en `resumen`, `protagonistas`, `causa`, `preguntas_abiertas` y `proxima_fecha`, y poner `actualizado` con la hora de la edición. Si no hubo novedades, no se toca el caso, para que el aviso de la portada solo aparezca cuando de verdad pasó algo.
+4. Si la novedad es un giro fuerte, sumar o renovar `idea_carrusel` en el caso, con las reglas de "Ideas de carrusel".
+5. Si aparece un nombre o una palabra que el rastrillo no está buscando (un imputado nuevo, otra estación, otra fiscalía), sumarla a `busquedas` y a `palabras`. Si se cuelan notas de otro tema, sumar el término a `excluir`.
+6. **Nunca se cierra un caso.** Solo la redacción cambia `estado` a "cerrado".
+7. Precisión y estilo, iguales que en la edición (nombre completo y cargo, fiscalía y juzgado con nombre, sin "según [medio]", sin dos puntos).
+
+**Sugerir casos nuevos.** Si un tema de la edición lleva tres días o más en los medios, tiene giros previsibles (causa judicial, conflicto, investigación) y le pega a la audiencia de Soda, sumarlo a `sugeridos` de `data/casos/casos.json` con `titulo`, `por_que`, `fuentes` y `propuesto`. Entra como caso solo con el OK de la redacción. No repetir un sugerido que ya está.
+**Sumar `data/casos` y `casos.html` al `git add`** junto con los archivos de siempre.
+
 ## Secciones y periodistas
 - **Secciones.** Cada tema lleva `seccion` con uno de estos valores exactos, que el sitio usa para agruparlos: "Política", "Economía", "Juventud y educación" o "Sociedad y cultura". La agenda general (lo que más cubren los medios) la arma el sitio solo a partir de `data/candidatos.json`.
 - **Periodistas.** La lista editable está en `data/periodistas.json`, y el rastrillo marca en `data/crudo.json` las notas de cada uno (campo `periodistas`). En cada edición, `periodistas` es una lista con un objeto por periodista que haya publicado o haya sido noticia en las últimas 48 h, con

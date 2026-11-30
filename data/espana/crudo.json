@@ -1,153 +1,795 @@
 {
- "generado": "2026-11-30T15:08:08-03:00",
- "total": 8361,
- "errores": [
-  {
-   "fuente": "rss El País",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss El Mundo",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss ABC",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss La Vanguardia",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss elDiario.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss El Confidencial",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss infoLibre",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss RTVE",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Europa Press",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Newtral",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Maldita.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss BBC Mundo",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Le Monde",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "rss Politico Europe",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site efe.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site europapress.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site cadenaser.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site reuters.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site afp.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site theguardian.com",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site interior.gob.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site juntaelectoralcentral.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site boe.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site cis.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "site lamoncloa.gob.es",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews elecciones generales 29N",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews elecciones generales España",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews campaña electoral Sánchez Feijóo",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews Vox Abascal elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews Sumar Podemos elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews encuesta elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews Junta Electoral Central",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews voto por correo elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews resultados elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews debate electoral elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  },
-  {
-   "fuente": "gnews pactos investidura elecciones generales",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
-  }
- ],
+ "generado": "2026-11-30T16:30:35-03:00",
+ "total": 8438,
+ "errores": [],
  "notas": [
+  {
+   "id": "4638b9ec54",
+   "titulo": "La Junta Electoral expedienta al número 4 de la lista del PSOE al Congreso por Valencia tras las denuncias ...",
+   "medio": "OkDiario",
+   "dominio": "okdiario.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTWZYLThMS1lnbnk2WGtkU055QVdncHBkeEFLQ2ctbjdqdElvc0ticTk5cnliQjhWYXVTR243NUlOemhFbUM5NHhlcUtRTDVsdjFGdzFZNDRyMTBWVE9tVTUwNEhERnlwVUtGUS1Vb0c1NFFPbUJmTllsWTROdzVDOXdRNkRCX3J0b1pPSVZvUXlNVktieUgtWG1rRWIweHhzUVY4RHVTYUlDMV8wb0pkZFJkUTRfclFXS09rTm85SnBKMEI2TV9QaDVJRHRMemlYTlHSAdcBQVVfeXFMTmZ3ZzF1cXl4WHRrVUxTam9wbTRhRkJ3bFdOODcwd2RFU1MxRk1feXEzSFctTVlCSFRnTUJScGxnOWFNWjVuNmdaU0JpcE45cUJjY2tTZllXQTFaekRBUGd5cHhrZGs4TlhTSlhzbWliVG9DSUtJQ0RCRjdHQU9YX0Q0SmVFdjdjYjVIbTNuc1VDSUtmNXdCeGFuZEQ0OHJtRnBYaXBEaHk3UE42ajdSZkNFZklwZ1FMc0UyRWRvcE1KSHNBOF9FdXp5TWFuVTdJSFYtbEIyMlE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:16:42-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "103de3e581",
+   "titulo": "VerificaRTVE: la desinformación en las elecciones del 29N",
+   "medio": "RTVE",
+   "dominio": "rtve.es",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzQ5MmVhXzBzWEpCZUNqMDBQSmh6X0staDVPLWIxSUxmRXBlTkdXYVIxUnI4NXpLQUF1YjJCa0JnYjlTR3ZiSEVDcGdUUzNjY0NLQTdPSEVoSE1IMlphNTVIOGN3TkJaUEZfaXZFVjZDWUFwVHJPWnRUT010ZWlIQk5oTDRMWEtzb2NOU0tnMnRLeXdQWGstWk5zYl9OeUZV?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:15:37-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "7aee71440d",
+   "titulo": "Podemos: de asaltar los cielos con cinco millones de votos a arañar los 92.000 una década después",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1dvdFdfRG9PSFliUzRCZF9PRHZlNDU0dFk5VjlGOVFpRmJ0OFBFZmpNVkxidkxocnNGTm9uejNwSGI3MlVFUWRlbjBoWktaR1NIQU8tTWpCN3VTTlpnQXNMekdaWVd4bEJkTHdOXzBYaTlDQTNUeDBIQm1XajVJRHhUSVc3czI2T3BraF9maVUxOThnblZBUTFodGg3VHpDTTZqelotdXJBTjVMNU1fNHU2UDJfdXA2clExUTNtbnN5dlRCMGFWZnE3R0k3S21Ic0Q1TzM4WHEwQTF4aF92Wjk1RlBXR3ZuLWVEelpwc9IBgwJBVV95cUxOWjM0Z3FPTUljUFhjekVSYjRrcHJ3Xy1oTG1VbTJvSjdmaG1hVDYySEFydWVFWHJSSHFDSVZsRDgwQmZ1Q0JKdHJXYml4Q2c1dUpMWlVoamNvbUpZQkFzZEZJa3VrZ19QMnNaOG1oXzF1NjBUN082RUpmMnpzS3dmNjBDX2FjV1h0dXRuZE92a3ExRlg4bElwRjhYdVNvOVFwWklqeVlWR2FRbjUxNm85TFMxVWxwb3J0U1Qzbmdyenl4SUZKNDJLeHhpMGMxQ0ZyZ0VOSTJVTTRTWDFVSEl0WWs4ZHA2TWE3V3hsMnlLS2syS3RSR1hzVlc0RDJ4ancxUEx3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:15:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "d265ddce82",
+   "titulo": "Radiografía del 29N en Canarias: la encuesta que acertó los resultados en el Archipiélago",
+   "medio": "La Provincia",
+   "dominio": "laprovincia.es",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWI2aUdmak9PLXZrelZ6Z2l0U3ctQVZIbGp1WlVkTzhQdG91LVNaYWE3SWdnX291V1lscVlWbXhLUWVPMVBrVHVHbFNSbC0ySkVYemhJNUdWM0dOM1JLMUNhNVc1cF80azFXZXdBRWtjdnlTcTRGM1gwMmVWeEFXdDlycDVWRS1GWnhsZ0t3TGV2NDVfTTUzUV9TTzJubFXSAaQBQVVfeXFMTldKRGs2UW9mcmdDRldzT29HUW56NjRFNDN2akNfVjNKQ2pKMEdDb2NkT0tBWnNvZWxyZjBKeWp3b0h6TUlSaGprd09QblFxTDRvbGFuTHZNdVZlMjRpNUJIeUJxRnBhdU9ldWJmODRrZGo5Q0F4a0djZnlhalV6QnBZMXRHZU9MaFd6QUM1UUV5MDRJMFZZdElHeXc1OHZEdW1OaGk?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:14:26-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "encuesta elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "834fad4176",
+   "titulo": "Las claves que explican la victoria de Feijóo",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/claves-explican-victoria-feijoo-20261130194046-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T16:11:18-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "66081f8e1f",
+   "titulo": "Así se votó en la provincia de Las Palmas: consulta calle a calle qué votó cada barrio",
+   "medio": "Canarias7",
+   "dominio": "canarias7.es",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSkdUTWF5dEJTY0dwalg2cG1waDNtakhQa3JDVkFSVnQ3aGFqWjlZaW5zdGVmcTRCOVVfTWRxNU5ROFhubHg2QVp0SGpfUTNNZFJ5VUcwUU9fNGRGbFdJWVZUUTdZZXVRY0pWSXMyWmd1blNvUjNvRTNvaDRTZDlHZWZNZi1IQmU0ZlZGU21ud2xsSEh2RWdQbHVyaGJ4bW4yOXFtc091RzVaaGpGWWd4eQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:08:08-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e53ba914f1",
+   "titulo": "El PP conquista feudos históricos del PSOE y EH Bildu del PNV: los municipios que han cambiado de color por primera vez desde 1996 tras el 29N",
+   "medio": "Onda Cero",
+   "dominio": "ondacero.es",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbEY2YXZnbDFYMkJpTS1mN0lxUzltQWgxT0FxSUN1UE1RbUZrZXZnLTJxV1dKRkUySXZHeWpZZ2h2QmtRNzk0d0lxaUo2aDZBZTlzNV9JSV83b3RLOTg2M3RoWGp1T1VVNTVNVmx2ZXNyTDZKdHBoZHFMTVRlaHBTcDFoMlJNWGJkX2RldlNNc00taElhVk95YWducGN3UHdBVk1ITUZBODk0dlB5ZlFRNUdoZzdxcGQtYU9PczJlZlpJMTZxUXVLSE9VSkg5RUN5TU9WN1pZXzdoUW9fc2lpelI5elIxWnhCXzNZc0kzbUZPYVBuRHRQbDhTUTdJbW9WajAxaWhPN2Y4anFV0gGMAkFVX3lxTFBwMWlXNEFVWlVodC14aFBXdnpRNDJDRzQwYzVIdDNnTkQtTDZnLTRSTE1UOEc1ZEhsY3pHLWEzZnN5Y3R5QkI2bzBTanpiMjB1bzB2ZjN5bnRYOTYxWmNCWTgtTmJ5RjJtNUlBbktPUWJaSUFBQ2ZRVVliZ0VNQnlMT1M4Nk9IS3NSb1NXNWEtY0RWMmxPY1EzUzkwWjdPdjFpenpaXzJXM3Ytd3l0MzNrRVRYaEZoMHMtLVc2bWh4bk5FcEZBakhZZ1lTZ1p5MV9lS1dmT3VpYWRYeVNYOXJvbF9qNFpyeHhXc3ZPaGxWOUdUc1NiMm8yMmJNc1JDb2tEcmxPOUNGUXlGejM?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:08:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "2c94ca48a6",
+   "titulo": "La Junta Central Electoral investigará al número dos de Diana Morant por difundir encuestas pese a la prohibición",
+   "medio": "El Debate",
+   "dominio": "eldebate.com",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUnNESjhuS0h3SllKc2dZMDRhQ1hPRGRtcjEtOUVjTVN3bjZKOFNRWnh6eFMydGd1bmhqSHR2X2Mzb0dkOEEzWEhEVWtJSE93NUpkS2FtelhnRHB0OTZ2c3JoZm9yZi1paUxpY0I3dnI1U1VsSFBrTVRTMDNrczFKenJ3UDJ1R2pHMTRLVkE3WTdGaHRnZTIzZDZLaV9aczJJQU5JYV9oZVRXMDI1cTFibndPVjEwNWdnaFFoZWZMaDVjQ2QtWklyMHRIN1pWTmhsMDNNTEUwa1lDWERFQ0hQV1FYYXVRV21WOC1lQVFLeHFwdXBmYlcwMjYtcWZkZ9IBgwJBVV95cUxOYWNMbjItTG5KMlRDdUFtUmQweTdQOVZYaGRRUUpxejJCUlVtdFNZeWVzNk8tWUNKcEpmNGU1UldVX1hqd2JSeTc5NkxlNnNnWDBZaG43RWUySk1Pc2ZKaFRVTDZmUndoZkRZajlPd2pJMnFDcGt3TnNhZnFvS2dsc1UwSG9CbXRYSXdKZWxMNVd0cWJITk1ZbDVBVU5haEwxMjl2QTlWTjBTUDEtR0ZuaHRhLVBpWGd2ZjRuUWdlYnRENVFCbmM5d05hdjYxakdUeUJQYzJuYUNtUnVzeVpaZ045bU5TR2RETWZCWTBBdVJpZWVDLUY5U2lkdTJzQzdVTEJn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:07:21-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Junta Electoral Central"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "c710a18ec0",
+   "titulo": "Vox crece en las elecciones generales, pero continúa con un único diputado",
+   "medio": "El Mundo",
+   "dominio": "castellonaldia.elmundo.es",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRDJIQ0RjMXlOSFhiM2VCd3ptZFNkV3VqX0JZRm9LUEkyTEM4THdhdnBfS1EzLW1xYjRHLTlRRGt5R1ZFaldaZ3liY1UyWDBNYkpmNkw5UXREckxvUG1Ub09temdNMVdLbGVoUVBuOE5mVDJTN1pVb3J1QlBJLUd3T25qOUVaWS1FWlJCeXhaSWpmTFNVZHJqYktEQ3l4VTlDZnBIcW9DSnZBb0x2eEx5YzAwblhGUmxMSlhoOHFjT1FwZ2NtbDdMLTVXRzk?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:04:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "cb6520aceb",
+   "titulo": "\"Esto no es una huelga política, continuaremos con la misma pelea en Madrid\": la huelga educativa tras las elecciones",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa25oYmZucWRHQnFKUTRYZll3bGNqdS13LVRYbVB0VE5vV0k2dWtiWHhfcVRxSDBoV0ktdUhoZ0ZBWUJ0VG5SQ001VWlWNmxWcXlRR2ZGaHR2QTFNTF9sTXpqU1duZzhwMDRyenA3NmloVFE0ejRVdUNrb2FyeEhOVnR5MTNTbG1wYS1XcENKRGNvSzN6SnRlSlFfQ1U0MUpJR3hjaFdhLXJkMXJXWVRWODJTTHVoTlRmZU1fX0JlTm5Gd1E1U0RieU9CVmZCT3lZd1NqLUVKX2F5UVlsZjVWWTJPQVdqX3VFUFV3TlUxNmNlTDlvLTRfUFZKOXPSAZACQVVfeXFMTm1kYkpFb1ZwVjdGc09ZaWJ1YVBSc2JFTE5kV2NBY3lNR0hGZllwMU9QNkhpc05uLVhhM29wU2RON1dHQUZhVl94eWhuU0xveE1JTGRPSWpYS1hGdGFWYWVQdlo2TDFUNGlhbG5IQVItMXVpWGtFMjRFOHNMV0hRMkR6T0hGNVR4d0ZpMUIzSThqcFo1LU5XNHREdklRUk1mQzh6LUdzVWY5VjZwM213ME5uWnVCYlFSd2c4WVFZZ2oxdTV2bzdEcVY4eGVuZzM2N05Ea2hXNkJydlZ0U29QdVpOb3RLMTRlTS1IcDhxNW05bGMwTThkdFJWQjV6M0stR1pERFdVeWxua0ZrMWM5bFc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T16:03:15-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "5ec7a9f01b",
+   "titulo": "Villa de Vallecas, la 'aldea gala' del PP en un barrio obrero de Madrid",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/madrid/derecha-abre-paso-villa-vallecas-pese-resistencia-20261130192316-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T16:02:54-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "7566008c6e",
+   "titulo": "Resaca electoral, resultados y primeras decisiones políticas",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2VTTldHd3VPRzVlTldyTmNaVHk1Ny0zejRJcDZadEtRV2NsVTRuQnNkNHpjaFd6Z1lmXzhjUk5tbUtnTkVRV2NFRERSWFp4aDA1dDlvTURvRFE2SzdpeG40WnZFaGtuMWJ3XzFVWUlwRUk3NzBCN1lrMDFGenVCS1loVl9rUDNuanlTclFldkxPYUJZRHpTRldqV3o1WGRINEhuQU5rRVJUS01sbWZEWV9DRHAyUm0x0gHMAUFVX3lxTE9RN2FfaUlnbGhQUDVtZWpNT3JmaVBkd1Bhekc2WUNxVGxMTTdLNWRBUl9GVmVnRzdvazF0RGo2MGRWMklxTjNra25uVERmYTRnTm4zaEVSQnduYTRHS0VlZFB3ZGZ3N3FpV2tQQmIyUWNDeEhSWThhXzQ5WHB6bUNhek5oMWxTcWJKN3ItU1FTMGlYNXp0eDlwQzJfclBwTERZaWxLaXJaQWFqS0twSFhQaWRCRkV6NlIzTmYzUkMyRXZfV1ZOUWFvSEg0cA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:55:20-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "b4fdc6c6f3",
+   "titulo": "Cuatro millones de lectores eligieron ABC para seguir la cobertura en directo del 29N",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/cuatro-millones-lectores-eligieron-abc-seguir-cobertura-20261130192624-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:53:09-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "c0ad34851e",
+   "titulo": "Reacciones a las elecciones generales del 29N: última hora de las negociaciones y los movimientos políticos",
+   "medio": "ORAIN",
+   "dominio": "orain.eus",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOVhVYXltb2hLbmcyMll4ejZ6QkkzWmhCRHFPcEo2cUk3cVVSbnRsazR3clgtbXh6Z2tOSkVuRzU5WnF5bExaYlliMGpfVlQ3aU5RcFZCeXFBMUl6UnBDVEROckdmdnhleHZqZVE3cXFNR1NkdlpFRmxUR2xpak1zRDVJbVhJVEZVb0FQZGdwVGpNTFhJNlZuUmhyRXNXS1ZBcHNUNjRqbW92UGxNZGt1ZXlVTVQtNjJuRDhkUFJqd2FPTnZSbG9RbmUyU1AweTF1WGdtZ3NIRzdEMjEwa3VKLW5vSlVsa0huRDdabmF3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:52:45-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "9188a83743",
+   "titulo": "Resultados elecciones generales 2026 Somontano",
+   "medio": "Ronda Somontano",
+   "dominio": "rondasomontano.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2TnRtMl83VFk3N3hwemtSOUpQa0ZOOUFvVEFneVVnNnd1WlRYelBFNnR3dHJOVUpPYndmNUUwMzdjcXppMkdTRnZJR2Jkdl8wR2xSQWNWYUE1VzVpZVdGdU5KTXd4UEstX05ibm9DdFdYazBCMi1HZ1JhYXpwQmM?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:51:59-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "9f3ac495cd",
+   "titulo": "Los tres escenarios de Vox tras el 29N: gobernar, condicionar a Feijóo o entrar sin Abascal",
+   "medio": "infoLibre",
+   "dominio": "infolibre.es",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0J5UVJBRmN0VGlLcjZWdFRNX0EyV0laVnQwYm56VEVQNy1lb19CcEk5a2FZdk1vUDZGM0NUUWh0d05GaEJjOTZvM2gxUVBJdkI3T3pZakpyelVOUTEwRmluM2xOVGhpc0lQU1pqSTBzSFJDbW9kekJOdmFTNy02NjRmTjVNRGFVeHlRdTMyRC1xbnpxb0hCd1duZ1lzay1oVEpWb2k1eHJwNDRRRWxEelUyQVdkdw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:51:25-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "9c8e6ac9d0",
+   "titulo": "Abascal evita aclarar si Vox entrará en un Gobierno con el PP y asegura que hará valer sus votos",
+   "medio": "Onda Capital",
+   "dominio": "ondacapital.es",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTDJuLWlsOU1hczdoRFJHcjhaMDdNZ1c3WEhFb05kR3RFeDU1QTRoOWJlRjI1WTViUWFpbzFKOERwR20xUm5Wa28zZ1gwNWZENVhYUkpsVEIyV2c4X0xGTERiU3FnVUZmSGtPVmtkWHp2S24wUUdWY1NXVWJCeDZUNGdCeVlMVERvREVGZEhZY1NmdW5pWUU5RW5uaks4N1hKRnpUQnNpenVrUzdZbjUwVENjY0haeUtXMXU4T3hhbjBMbUo5ZXc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:49:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "def9156116",
+   "titulo": "Juanma Moreno, sobre la dimisión de Sánchez: «Es una decisión que yo respeto»",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/andalucia/malaga/juanma-moreno-sobre-dimision-sanchez-decision-respeto-20261130194407-nts.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:46:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "312fe9329b",
+   "titulo": "El PNV pide la abstención del PSOE y Otegi niega «legitimidad» al Gobierno de PP-Vox",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/pais-vasco/pnv-carga-presion-psoe-sanchez-vox-gobierno-20261130111838-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:44:27-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ca6f98a680",
+   "titulo": "La otra cara de las elecciones: Se Acabó la Fiesta con muchos votos, pero sin escaño, y Democracia21 decepciona",
+   "medio": "Expansión",
+   "dominio": "expansion.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS3U4QmZmYVp4ejE1djdfRGQwMXhZZDI1U0IzdFNvaUI5ZVlvQjF1Z2swVjlFVjZZZkNDU0djRmdpeWQxVkRsUDhubTBTeEM5WURVQjlpZS1taEJvbjNsVEVRaEUxLVpCWXRxRDBLc19GeW5hVjZiM05WOHVXaHBHSnU5blJuWm5qZ3BuUTUzRlRtS1pPSGphek1IMHFjcXAyNDh6VmhPU1NuOHpNd3JBQi03Umk0cEl4Q0Qya3VVZm1mTWgyb3ZfNTNqbWdVNGZxdnlqdm1n0gHWAUFVX3lxTE5meTdubkhPM2N6ek1VVVB5VDBFeDZ3U3JkbGNVQlpUNk9nYlRJNFExRUVzdDBtLWZUVUhfWER1dDRCWTAzc1pKYnJLdkh3WUI1RzJ3OTcwZWpaVTNEQm1WbUFqbV9Ra2toSTFQaGxfYkQyUWswZjFJLWRiRi1sM2ZxRkhGTVBMV3ZDR2k4bExFR3dKQmtOUzhMc2ZFTHY2ZU82QjN6Z1RuTElzTEhXMEgybTVfNWxQNkJOX2swTDI5YUFxdVN6SWhTUHQ1N0FJblVpSkxSU2c?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:42:47-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e84ba7122f",
+   "titulo": "Feijóo reúne este martes a la plana mayor del PP para empezar a diseñar la hoja de ruta de la \"reconstrucción\"",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcUxqX2VRVlhPdi0xclIxbnltOG5BVTdVcVg1LXRBU1p3TDA3eDdWd2pJeDgyYkxoT0lIVDFlMkpFZ0QzV0wxU1FtcEQ5Wm9jMFpzQkdjMXFFLXNFUTgxVU16S0F4S3FreGJjUjRITDJlaVNEZmM2RlBoVEVIcHBlUzdPX3NQbDJKYXlkdGpOT0lPUWh0YVp6SHEydHBzSjg5M3BMTzhOWkVGaVRhblY4dE1QS2tlWlUzVGZNdFRvbFFPa0JKeUQ2RkUtR3dJbUdrT2YxaHV3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:33:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "5170f0ac3c",
+   "titulo": "De los candidatos 'vencidos' por sus números dos a los profetas en su tierra",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/castilla-leon/candidatos-vencidos-numeros-dos-profetas-tierra-20261130193123-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:31:24-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "4476822c4c",
+   "titulo": "Elections en Espagne : « Pedro Sanchez a fini par sous-estimer l’impact moral et politique d’une certaine manière d’exercer le pouvoir »",
+   "medio": "Le Monde",
+   "dominio": "lemonde.fr",
+   "url": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-pedro-sanchez-a-fini-par-sous-estimer-l-impact-moral-et-politique-d-une-certaine-maniere-d-exercer-le-pouvoir_6816677_3232.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:30:12-03:00",
+   "fuente_tipo": "europa",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "b63e123cc2",
+   "titulo": "Agricultores reclaman tras el 29N un «cambio profundo del Ministerio de 'Intransigencia' Ecológica»",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/agricultores-reclaman-tras-29n-cambio-profundo-ministerio-20261130192641-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:29:38-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "2f96f2c495",
+   "titulo": "El secretario general del PSOE de Jaén: «No esperábamos este mal resultado. Ha sido decepcionante»",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/andalucia/jaen/secretario-general-psoe-jaen-esperabamos-mal-resultado-20261130192732-nts.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:27:32-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "e9935bf269",
+   "titulo": "Fechas clave tras las elecciones: constitución de las Cámaras, las consultas del Rey y la investidura",
+   "medio": "Canarias7",
+   "dominio": "canarias7.es",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmI1TlhxU25aUVU1aWRnZExKcmQ0YUNLQmN1eVQ5cHlTRDQyZFFURThjTVpCWXYzT2RSMjh1SGQ2VHp3ZlZyaDBMdXg3Q3RMWVRSeEd1cVM1RnVMNWJRUHZYaVF3dHNrcVNHTldWNkxzN3h6ZjlpTzJNRFk4TVFTM2V1MXFmMDNjSXVXNTI1YU5JblBrNnRNRGlHbkw5N052Y25IUlNpcVpyY21RbDJ0bWQwNlBVamNBVGNwZ0dXWFpXcUVYTmZF0gHMAUFVX3lxTE5ic0tDb0p3S0xWcWlfM2tQTEIyY0pnRWlvWVZrMkZRbG1GMkJjTEJJN2tBTkRMWHBBNkhUQmtoODRpdlNCY1hqVExES1hWTVNPSXZMOGZMcGFiajkxY19jMlRNSFJCcUowMWZuT0twWkFTS1NxWWtXNjM2ejBFYjVDbkxGSDl1Rl9lQWNIX05ta19DVGM5ZzR0cUVzcGJlcFU4cHRvMkRwNmUwTGNzVEp1eExvbTRSeTlZV3preWhHYlB5S21uY2FkSEoxbw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:23:03-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "a84fef2529",
+   "titulo": "El PP destaca el apoyo de los talaveranos y confía en Feijóo para «el cambio que necesita Talavera y España»",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/talavera/pp-destaca-apoyo-talaveranos-confia-feijoo-cambio-20261130192035-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:20:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "fe197ca690",
+   "titulo": "Netanyahu felicita a Feijóo y Abascal tras ganar las elecciones y confía en abrir \"una nueva era\" con Israel",
+   "medio": "Telecinco",
+   "dominio": "telecinco.es",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQXBoUzhrNkZaSGRrdnhQcVpON194Tk14cWxKMV8yWWVtSUtfMmxMUGlWMWFyZ1hlREhFZW9QdXI3UDI4UVJVWWlYSGFVaF82RmF0bG1zaERQdXg4STBRUzJxUnY5LVB0VHRfZng2Z3Mwel9ubjhYT2ZTZEppc2ZMWjVQVEpqZ1BpNFFQNjNpaDBmcWZMc0kyR25tdHNWdDItaHhrNXFmbm5hUzZucnZqMjZYTndOQlJEb1NvN0hrcUMwUWRRRmI4TTg3aWcwYlVQcTFMN3JiYlp5bXBHOGN3SkwwU3lzcmFqelllVjBR?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:17:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "fabdd442e2",
+   "titulo": "29N en Galicia: todos contentos (o casi)",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://www.abc.es/espana/galicia/jose-luis-jimenez-29n-galicia-contentos-20261130111145-nt.html",
+   "url_original": null,
+   "fecha": "2026-11-30T15:13:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "0a2537d48c",
+   "titulo": "Luis Barcala, alcalde de Alicante y presidente local del PP, presume de los buenos resultados en las elecciones generales y de los votos de ventaja que ha sacado al PSOE",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FZU5iQnV4bjBMdGF1aExhTmhxdGVlV2pDODU1NGNsdTFkQ2VaTzkyY1RPV3phcC1UZUZEY3FBRHlQOVg2dlhISzU5TWRRV2NiUkdvWA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:07:38-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "fce3a6cd11",
+   "titulo": "La derrota de Sánchez ahonda la crisis existencial de la socialdemocracia europea",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE0tdHpHdTZkQ0MwTEtTQXplX2VvS2VDVGFZSW40aTEyRHhRdGo1M0c1bUpyc0NtZnl6RHNIQ0prN0tfVkwzQkZmaVZIdkY2SGVnTFBxdm1YUHROUHBnNmhiOFZYbDcydUpuUGNMWDY4bXZ5cHdPdEEwcHNCNG9PbGtGUHExbTBrdkJhS1c2ZU4xQWw2eWlNUUZPQm1yOElxRVQ4dTR3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:03:48-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "65d8864dfa",
+   "titulo": "Fenacore pide un Pacto de Estado del Agua y hasta 3.000 millones anuales en obras tras las elecciones",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcnpzMHVPc0lRZE9IX2pQU1BiaTN2SE1XODNGOWs2bjNBQ01aa2xid09tTG56c3podjVNU2FUVUQwMWlOUDNlRkdCMURhOHFiV0VIbHNSTXl5cFk4OFFYajJ6TW1fa3FvSWdqOHlDTTFZcTRRZ2lOdFlLZUtOVllZRUlHdmliVTB3OC13SVBUTUVWVHNTN29aMXBoS1pzSXRfQlRCUUxrbGhBRXhKZm5GZUVkUHJGRS1hWE9uZWJ0Z0YtNFpzOW9kZFk5eUIwdGc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:02:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ff57c8259b",
+   "titulo": "El día después en los cuarteles generales de PP, PSOE y BNG en Vigo",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1NNbk5iX0dhanIwQVQ1S0IzbXI3V3BjMk1hVG5MdHV2aHhRcDNVeXc0Z2EweW5wMGJjRldBaTdNN0dsZ0JST2tCTTZHQnljcnRKcWViNGt2eWY0VmVrd3padDVTUmJ0U2Z0U3hJMlMwTXpHb0M1RFRaLUk2cUk2X2pWUUxrR1ZnYWhaZ2xaVlFGblBteThPd2Jfd204X0M1eFZBaHp1SE5teTFWeGlldUtvQ3lJYVNrZnJn0gHPAUFVX3lxTE5fUVI0aHZ5TnJYeXE4eXFiN0xiRF8yeHVfazV1blRYYTh5eXUyVXh4NHhqMmhBbzZWNjBJdVgxQVRGQkdVdmFwRWVIMElZd2preE5INFhlalpOZG1HNmh4eWZHb0MwLUstNFhPZHdLaXh0MzRqUElfSG92UXpSQU5XbnJ6Wl94VmZ1UmhOZlBrSk1SUHJhcXBiYUtYel95YWZZMnpTT0hKV2p1YlRRWDR1em0xZ21LOGo4UEs3Zkx2SDZMUFROQlBoUmRiTERtYw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T15:02:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "fe9fe9f0bf",
+   "titulo": "Cargos del PSOE miran a Patxi López para presidir la comisión gestora tras la salida de Sánchez",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDhYc2dXQWE3NDB4S2F6NzFKOTZLal9PUlVKQ2pRNjhCYzliZlFrQndKSEdwVTlMV2NLR21WY1JvRFBabmdyRF80UmMtVi1FVFlLUEtZdzhRSFNCZWVHN0NocmRtSU5Qby00ajFMRDZ1Qzc4Y2tPNUpLbHRTSnZxWVFrbFR1SXFQNXlaZWQ5eENZNkx5ODhKSTRnS3dYOGtQTUluRk5vWjdOb3lRdnFsd0hNdUJHdlEyWTJTX2FRNEZrVm9YTXRycVB3N1lkZEk?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:58:54-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "90032d9cbb",
+   "titulo": "El Consejo de Estado y una asignación para oficina: las opciones que tiene Sánchez tras dimitir",
+   "medio": "Newtral",
+   "dominio": "newtral.es",
+   "url": "https://www.newtral.es/indemnizacion-sanchez-psoe-presidente-gobierno/20261130/",
+   "url_original": null,
+   "fecha": "2026-11-30T14:55:33-03:00",
+   "fuente_tipo": "chequeo",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "004368bf24",
+   "titulo": "Aznar y Rajoy asistirán a la Junta Directiva Nacional del PP este martes para arropar a Feijóo tras su victoria electoral",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPemZOYktzTXFQeEc3VnpfUEF3YWc4aHlNWHVyVDI4ZENWc0RMa2xpMnFCOXIweEZpVTJpMEVfaGlQdTJGVjJ2OXhCWUJXM1o1U1VvMVJVbC1CNFhxNGhESEE0dFBwbkhyMmN3ei1rQzd5MDQ0X29yM203Sm10anhMTGQ4MkoxSGdMVmVyWUlPTEhlck5oa1RZX0Z4SWd0UnlEMWJVdzlpYXl6NUtqTUV2dVl2bk5hU1NNdlp2eWd6dHl3VXk1cDdodjExXzlzTVVXeHJpWXJ0NWNhYzZUUjBXVVh2Q3N3ZFFJWXV5WEdmRGFkQi1YR0w0OUp4UzhiaFZzdGRTdU1n0gGaAkFVX3lxTE1vbXBDbTJsVTVRQTMtVGxfOXFsd0NGdGtGZkVHQjB5QkRGRkxFOThNSDJyX1JkbzI3NjFYcVFzZjY5d214NDEyMEs4cnk4TWstM2RkOHhxR0NJZENuS2hkVGtOZlo0bjZHQXEtU2MxdnFqS3duRGthTkQ1b00ybldick43TW5ucDA4clE1eWNjeEdKdHJzd3c1alkzclBqZHJWTFUwVmp4V1BWNnF0WmpidHVRU1R5ZjJQWEQ1OFZsUlQ1RmNEODcxWlBTSkVkc2N2UFVQa0xTZ1FQTGhaTVB1WXlHMktQbWNpRUhCSm95ZXNVLXZGdXlTOVJIMElBWVUxMUNsdXNCelR2dWZsM1pVaWpJcGIxaXJIZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:51:10-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "1b37908c5e",
+   "titulo": "Gonzalo Bernardos, economista: \"Como el PSOE ha abandonado la socialdemocracia, una parte de los socialdemócratas han votado al PP\"",
+   "medio": "El Confidencial",
+   "dominio": "elconfidencial.com",
+   "url": "https://www.elconfidencial.com/espana/2026-11-30/gonzalo-bernardos-economista-psoe-socialdemocracia-pp-1qrt_4475769/",
+   "url_original": null,
+   "fecha": "2026-11-30T14:45:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "8642c54584",
+   "titulo": "29N: Adelante Andalucía: “Defenderemos en el Congreso la mejora de la red de transportes que vertebre nuestros pueblos”",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbmtxbENaWVFULXdlOVU5YUxPQ3ZGUzVBVVpuZ0NYT1ZsVDRmcndhUFpWZWZjZXJfX0RfZGktUmY3SHVtMjJKQl93MEttTlhnTWZyMUg4cjFqbFlqSGEtNTJ3blVYSUNpdXdmUWd0LWl1TV9VNWhzWm9MeHRDZWx0bDF4cXoyMGJweGM1bWQ0dDd0MGJFY2dvTXMyVnEwUnktdHVJYm9RaVc2N1FMaHhHOWN0akM1X2JjOFpudEJ6QVNHYjhmRFpabzJHV3Q0T0Npb2dRdGstbmRZaXBVNXZyUklkcGVIbXRVNGVkSXZOTFdackh3cU80MGNHYUNxWjYwS1g2RW1nSEk5LUdl0gGgAkFVX3lxTFBGYWR6WmZuYnI5OGZEVkx5Y2lwS09TM05ELXRmV2tOeHFDbUJoeV90UWpwcjZ2bWJEajFvUFJIakdIUEJnNVRmSks3N2NfVFZjTzdpUy04ZVdReHRZM2YtdWc1Mk9tc0lFb0I2bThqM2JyQktpbVJ5WE5qTjFQUlc2OURLcHZXUUo4c2NPLVZnM2RfTlNaUjFGRmNwTjlYVHN1UUpQbXVKUXE3ME5Tbi1iMjhPX0J5RUlGZERyUHU0MDVUc3lRb1NSaDFRc3NIRXNNNnBON19TcU90SXhJQUlXSkhYclFXQWJtanloRjlWUzFrU29xcHRNWUktdWtVSl8xSmNIc0gxSjZMMi12WmJyeHh2aGxDdkxCelpGdEtIYQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:43:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "fdff9cd764",
+   "titulo": "Pedro Pascal carga contra Vox tras las elecciones: \"Adiós 2026. Hola 1939\"",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNam5sdlFhSTVMN0NMcmpLNFg3cmxwZGdoQ01MQ2h6YmVEaHkxOE13azRWdzVPa1NRbVktVFRrWlFfbF85S3BFaHAwZzlkSTk5OV93VFdpMjJCOVJSQjd3YWRWQW9rRU9YXzhRdllYam0zb3E0WXJGVFVGazdsRWZYTGxMUHk2MWRwNENSSnpwZG1ab281Y3ZWektCbWw4QkNZWGQ1WUxOZlBhR1Aya3RaMmU5VFUxRmc5UFp3b19UVnAwd9IB1gFBVV95cUxOaV9WUWtiY2NVazRpLUlvRXRLelNxbm9IN2tBTzhDNWdPdkRhbjVsRXRhOWpzWmlYQjlTX1dMYzBFa2EzWERVVWtJWTV4RU55TTNLOFFUMVRJOUV3dUx2NGN0M3cwalZpY2p2NGJiUjhsWjE1SHh3RDE1X2dZREtLZ3gwSU1oc2tYcWIyNVpNclo4VzY5MUF4bWNvN2d0VTZ4S2h3ZTJGMW1xNmlmVjZINmJtaUpncVFyZkRQa2Y1dTR6NEtQTHpfYmRuenkwQTZwRklqOWNB?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:42:50-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ccf4a84526",
+   "titulo": "La Junta Directiva de la Academia de Televisión convoca elecciones para el próximo 13 de enero",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbzV1TEZxN2NudGlFOFJfQmVRSnlpVWpTMWo4bk9kUE1sSVNSM3ZDS3RVYmpDZmZMRGJQbkl3dWtyWjBNRFFtZkZmaFdYOVBVYmpJd18zYXVtY01rRTN3ZFUxYml4bTlVNE1kZ2VKb0JhTlRGbjhDRDhYRHdzWklQZFZwZmZoS25YWlNWTXlVVVlnSFRsX1pxTV9ZVjg4YjBpcTg4R29lT1ZJNDBpTmRSdGpCYlVUVElSdVJ0eGRwTjdDcDVWQTVqT1pJaGd3TFJo?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:42:08-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "d39b924f0f",
+   "titulo": "El calendario electoral tras el 29N: fecha de las próximas elecciones municipales y autonómicas en España",
+   "medio": "El Debate",
+   "dominio": "eldebate.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRmdaZUllMHEzNWdIaVhSOFFJUXpyQ2xvel8zUTI2Vm5jaU9ENDZEcE1Memc1MFdDZ1M3Z1pTeHNTZ09ES043UEJGUDN5X1lvRi1SLVBtWkFBbW1HdWcwLXFqNlFjRmhWTUt5eGpsSHlKYm53V3hIUEZiUXBDeVdsZmNfLWNRZzZMdjc2TkNBRzNwNVlyeGFUWjN2aDlSUEdhRTY3VWd4MTUzUlRIMEc2UXktX25YRlRWVXN1VlQ5UUJKZnpTTnpaaWZIV05vOVM1d1pGamFR0gHbAUFVX3lxTFBKN0F6V0w0Y2wzSE1BbG04TDlXMmNOcjZpMWpoLXJ2LWdZNnl6bHVVVEFyOGNHMjRaQ2tOU1hjdnFJeTBidjVLVmphQzcySTF6SjR6ejFoX3dXand5QTJkLW4zUkNyUGw1N2lSS0Qwa3JsNEtBZ3pQbEQ3alZWa0FNQk0tYnN4ck9iako1R1dHVWRMTGF4dlAzSmI4M2xQWkYwV0dtS2kzNjNsbnNuTkpfSHc4aWFUdWJYNDJ4OUhpRTZwWWE1QkhGaEIxUHBtWXFVdjhtckJubFY0Yw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:41:56-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "debate electoral elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "02e6dafaeb",
+   "titulo": "Juan Soto Ivars necesita tan solo dos palabras para opinar sobre el resultado de Podemos e Irene Montero en las elecciones generales 29N",
+   "medio": "ABC",
+   "dominio": "abc.es",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUW5TV3JXaFpxZ3RRZHdabHI4NldKS2RPWGYwVUhvb21VeWRjdEw3VGxkRDRaR2FNcm5sZUo0TE81bE15TVUzdGViNUMzcm9KbnFodndtSHVGNDAzaklvbzJIVWc0QVB6TlRJMTkwUUNydF9vZ2Z1REw5MkpOYXRONUxCdkJSLWxZQ252QWN2SFdmVktzR0HSAZsBQVVfeXFMTlBKdFRNMUI0RnBEa2dpQzA4Nlg3dmxaZjNMRzBLWW12dFRFNEU4cnVhT0k0WG9Bd0Fzdy1aT2wxbHVUNERPZmVvaGFia1h4OXFCVlVHaGlidE43TjhQWE9YS0VBTFhJRUFkWU0xUnVfMWV5V2t1VGFucENWX01YUVpYb2JKdkQtMEN2SGxlYU04dkt0Y0Z5elJqU2M?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:40:30-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "f79918bb73",
+   "titulo": "Todas las transiciones del PSOE: gestoras y batallas contra el aparato",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPem9ab3U5RDJTNG8xS0hBRVVBaVVZWG93ZEFyTXZjdXRYS3Rncng2MW9oR0ZDeWpPT2pwakVTMlo0S19lQlU5LW5STmJCdXU4cjVwWXdHelNPUUI1QWZKTjF1bEJielYwaUVoT2h5Y2J4UVJ6Q1IwMHVLbFh0TVk1bUlObk1vQ3h5VmwyUkctYlFDVlVBVXk2NmVpX01jWXJYQVFmOXBieS16R2FyMUZNRGROMGExTDRSUDJUWkQ4bVN6Vk1tSlVrOUJ4WTfSAeABQVVfeXFMT0FBTG5iWFlwSUdaX0R4Ri02MGdiODRwMU9VSkdhSkJxVXhiZzhYTjFpQ1dsZm5BM05XQzFtd2h6UkZmcjd4cmtIOHl5X3J2NE5BRVpDd1NINHNkc3BDak0xX0QzZHptblBpLVV6YUpvUERWNExEdGZKY1FEekZIOUpnU2pFNVZaX2xLNlJWQzlSSHhUdjRMOVo5RXZKamViU3UzVVdjempudTcwbDVhMnMyb2k5MDlyUVlRLUk0Ync1MGVvSFZnWkdLbFd6bkw4MUVabXUzM3NlTHdGQkxvQUI?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:37:09-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "d1d9ffed24",
+   "titulo": "En Espagne, Pedro Sanchez, l’éternel combattant, se retire de la vie politique",
+   "medio": "Le Monde",
+   "dominio": "lemonde.fr",
+   "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
+   "url_original": null,
+   "fecha": "2026-11-30T14:36:58-03:00",
+   "fuente_tipo": "europa",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "84220436ba",
+   "titulo": "La Junta Electoral avala la actuación de la secretaría municipal de Carboneras (Almería) en las elecciones",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZHR4VDBnUExwSDZTNUJ5U3lVQThtMU5vbFBjbW5vRjl1T3VzRVhJZy1XY010NHJfc1hIa2RnaERoYXFpWGpTNm44WXR1eS1UN25HOTdUMjdDN0RrV2VfMXhEVVA3SVppTHk5MjRQazk4WXd1R3JFdFBaRENvYUVuYkZYVllDZG1NTUVGdDBGUFYwWEdiVDdDQzliRFF4V0p0WGYtcWtpYXJXMTNzcFh4c19Takl6UEdSQm14ZnJFYXJFLWlwZUFuNGoxNFdBdFl5Ymc4MlVpMUVOVE5DbGNPNkQ4TFd6T2tNX0ZETFphYzhDcWc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:36:55-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "95d5f9dc86",
+   "titulo": "Rosario Andújar: “es una nueva etapa donde espero aportar esa experiencia vasta que hemos adquirido los municipalistas”",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTmlESktjSjVnVW84RVJQMlFCdE03M1JFZFNlSWFKSmRRWkUweUs2R1FKUkFOLW5SQWJneTF3amJDMGVBY1MtWTJfdmVfeXVGVjNwT1NSZHFXVHppeXBoX3dZZHlBeXpxV0F2TjJrOUplaTZ2V1lobW5LbUFheHE2elJBVHVwX0xOTDhXRFphV1NiZ0FveG93MEJITnpNWTB6bmJiNFMxcGE4eDhDWV93WjVhdEh2bVh2dnJCdlZTNzBPUGt3NjJ3Tl9kLXJlaUpLRmR3X25Ob3p6Y2Y5bE5CZXRXUE1RS3RtVmdhbWNCRUJ5RDJwejZzbG1iel9Mdmc5RzNxQUd4SmtMOU9BNGfSAaICQVVfeXFMTnc1N0NST0FTSkl5Z2dPSG14VGtxemFGbTdpVUlqRUZRQ0JmRGI5ZHJvYmVZcDM4NDdXNm5IQzVPV1JpbVdDN3lfR1VyN2lxeFdzMWk0UENKRmppVVliR1VYM1otRGhOU3M2NDEyeU5pbjgtYjNlZUc3YUFGZ2F6eXEtaWhkVWx3UXkwVDBRU2x4Ui03N3BFbThfUjVralZ3czhtR0ZTcDJrTzdBZVYtYm1JaTlUd04teUxiZmNwU3BaZkpMOHRIX3lKR1BGdXpRd1VDRzNXcFlvZ0h1cG4wV0JxN19vcGduTldaNnBSbEpZUmdHSGxoaTlOMzlIT1lZV3ZNbkRkNHZUNmJha2ZwTVlrZGdlZUdPQjFoUW1SQmgyMkE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:36:14-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "5758084fca",
+   "titulo": "Los datos del PSOE de Sánchez: de ganar dos elecciones en un año a reunir a la izquierda pero perder",
+   "medio": "El País",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVXVKczV6dFRJb3dxWUZ2dHMzZE56anFLeEJTZFpJRlVxNVFnWlU4Zk9wWThtYXRuOTlmOTN3VmFuX213a0piWWF1MnM0bm5wTHAzU2djT014eFplQXYtWUxyVjBxcmktdHJDcGtJN2FqNWJwQ2FFcjlES2E3eUY4c1ZoRGViWmNBdEYybFlHWGRWWVQ0R1ZrRzQ2OWRzbDhFVnVwNDZLT1BLX2ptNTI2VlZvZjJpZkJjSFE3Z0dxa1cxZnBWLW5JU1hnSG4zMklLSmFSUzgxRFNjbFk1WU15WWVIUVRkZklsaV8xbVhGUmJlbVNT?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:36:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales España",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "bf8c274ab1",
+   "titulo": "Dónde saca Vox sus mejores resultados: su apoyo crece en los barrios más pobres y con más gente joven",
+   "medio": "elDiario.es",
+   "dominio": "eldiario.es",
+   "url": "https://www.eldiario.es/politica/saca-vox-mejores-resultados-apoyo-crece-barrios-pobres-gente-joven_1_13705081.html",
+   "url_original": null,
+   "fecha": "2026-11-30T14:34:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "12aec3f9b2",
+   "titulo": "Vox crece con el voto prestado de Aliança y entra en la disputa por el electorado del “cinturón rojo”",
+   "medio": "La Vanguardia",
+   "dominio": "lavanguardia.com",
+   "url": "https://www.lavanguardia.com/politica/20261130/11697363/vox-crece-voto-prestado-alianca-entra-disputa-electorado-cinturon-rojo.html",
+   "url_original": null,
+   "fecha": "2026-11-30T14:20:25-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "f2ca77cffa",
+   "titulo": "El PSC descarta \"absolutamente\" que Illa se postule a liderar el PSOE y presidir la gestora",
+   "medio": "El Confidencial",
+   "dominio": "elconfidencial.com",
+   "url": "https://www.elconfidencial.com/espana/2026-11-30/illa-descarta-suceder-sanchez-psoe-1tna-1tps_4475972/",
+   "url_original": null,
+   "fecha": "2026-11-30T14:20:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "f41bc3362c",
+   "titulo": "AVE Empresarios valora los resultados de las elecciones generales 29-N",
+   "medio": "Valencia News",
+   "dominio": "valencianews.es",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWJkaWE5dS01LTc3clI3YV9yUmJ2Uk9kZjNKNG5DMXJCaGNDVW1VR3dhNHFxQTA5SUtxZ2taREZTbXBCc0d6dlozQzhYUHNGS1JzOW5nYnB4XzVRY2o2alNOUVktNHRLS21JQ0tlb2dLZWw5dUFEODhUUHhVTndkQmFWTXRSeUVCdFM0UWNURUh5R1hnclQ1LTRkWUNzbE0tSTdxVjFoMA?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:19:55-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
   {
    "id": "5bdf5b2415",
    "titulo": "María Márquez, tajante con el resultado electoral: «Estamos jodidos. Vox ha sido el gran vencedor»",
@@ -163,6 +805,23 @@
    "origen": "espana_europa"
   },
   {
+   "id": "1bd0ecfeec",
+   "titulo": "Si el resultado de las elecciones generales hubiera sido en unas municipales, ¿quién gobernaría la ciudad de Toledo?",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWE9zMTM4bXo3dmYwQXBrbEdlS0ZHbG5mT1JEcURrQ05DSWRWZGlEWWllLXBmQTdVUG0wRWMyRkhTLXFpYjBEdnRlN19XenJBREUxLXp3MnZxalpkS0VjVGhLMW9lQ0lEY001Nkx5cTdHclVVcGdxeGtPUkJUMWtlUkxXeWl2M29zWl91OXRWUXlhaDkxOTZDVnRIZmdSZGltd2F1RDVPbllmUEN2dEM5NVp2TEhmOHVBb2h1aDVHeGVQLUJsd3hQUnpfWlQxb2NnVV9teGt3ejFMMW1uSmFiVXZMRjllUlZCWEJlY2VrQkxiN1dKTVpWYWVzcW9RaWlhM3kwaWJ30gGaAkFVX3lxTE0xa0Q4V2hjX0EzeGI3OXRhUk9oWUxzeGdvcklSNURqWUhYMG5NNm9RS0tmWHlDTFl0ZVVrMy1QdFV2aTJQSE4ybkZVRlZrMVNFbU1rWnJ2M2ZFMWNtUTVuNGZnNjR5bExiY0N4VzlWS0RrWjBmOEJoR3pES3J5c05lY0xQUW5xUS1MSGtLSnBoOVlqWVNTd3BzcTZTYloyRDktQ1VJbzVSbG9yd0o3R3l3cml3dDJ1QldBaTgyZVRiMHNtblBuUmJsSDNxVzFQOC1neDdybTN6ajg1YlZWZ2hJaVBObjRlWll5WmxVOVBuaS1vTXZ3TF9fa0dGeW9SZFpCOS1vVExrRWV3RFZvaHAtMldHdkhlRG85QQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:19:19-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "resultados elecciones generales",
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "2007663f7d",
    "titulo": "El PP se consolida en las ciudades y Soria también da la espalda al PSOE de Martínez",
    "medio": "ABC",
@@ -174,6 +833,38 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-11-30T14:26:54-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "a8afd8eec6",
+   "titulo": "El PP gana las elecciones y suma mayoría absoluta con Vox: reacciones del mercado",
+   "medio": "Finect",
+   "dominio": "finect.com",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV2w5VUFvVDNIOTRvMGltVU9ZSlVfNlE3RTRwajl0VG5KQm9JQmlyb2NvQzRRVTk2akFoNlhFNTlRMU42QlBUMjdqWGpJaG9YZmFudDhfOUM4M1Buc3lxTTJBV09GT2NuUTQ4U3V5MzNGWXF2OW03WWViaEgybm9xZzcxUzZPNDhETjFaUEl2d1d2cW9zMWYyNUxYaE9GN19jeDJOdThCbDd3MWJYU1JMTnJfSWh4d3VLTVY1Z1pKYTBZRkNLQzdnVnFrQ3dfYnEy?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:16:23-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "4d24bbfb53",
+   "titulo": "Netanyahu felicita a Abascal por los \"impresionantes logros\" de Vox en las elecciones",
+   "medio": "elDiario.es",
+   "dominio": "eldiario.es",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVpFYUdVTXBNdVRuWlVRdktzSlliTVFSSWJBS2E3X01xMnBxbHlWUnJ6cEJuMTROZk90eU1jaGtzTGZpdGpEOU5sS25RUHhiTTNiN3hudWl5eWNJcEZ5aUtMMktTR0xnei1ZdlhuZzd5LUhXN1FQV2doUzF5aHVQRktGcG9fWFVmdGUtbGpaTmR0NFdZcnB1dGx0RERTLUpDdW5kLdIBqgFBVV95cUxOVW9SbWZRYWJvR0FQNlRUeDZ0dVl5TWZGalhQYW1qQ3BnVDM5ZVQzdUJvS1hvUmRuS0k3Z1Jvd2tHUjJpamwzQlFRWG5Sb2ZNU2FoQkNqdkNwMWlWTk5EanJjbXhjWndvaVZPRUlvX0RQbEdHM01lb1ZncEt0ajVJc1NvOG9LamowY09hSEJqOHNEYTAwM1dIUWIwdUVhVHU4bVl1OWFYSnJZZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:16:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
    "origen": "espana_europa"
   },
   {
@@ -193,6 +884,22 @@
    "origen": "otros"
   },
   {
+   "id": "7d0aa92901",
+   "titulo": "Artistas como Javier Bardem, Judeline o Ester Expósito reaccionan al resultado de las elecciones: \"Todo lo que siento es una profunda decepción\"",
+   "medio": "Cadena SER",
+   "dominio": "cadenaser.com",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQamNlT3FoMlhuOGxyZzJ1anhmQjJFT3pCLTROWW9lTWZnazh5bXktQ3lJbnF6cy1OcFdhalJSdTNRSDlHbUdLTG1zVE5xRGlFT3BSLWxqOTl1d2J6MnctRjNxUnpZWExfZHBPU29mQ2k4cGFSZWlOU1E1QzJYcS1BcGJjNlFkTHhBUTkwLXB6Y2JNaDd4bzNiZl9zT25DNjQ1aVo3dVZ5RFRQbktxaWx0QkhQLUQ2UEhtSDZrbWtaZjVnQUdDRTdnanpyZUE4RUlldmRVdEtyMkQxZ0xoVTBQcmNUR3cycVRCME9Oc0M1ZllueEwzYkZEaEhnTjllNU5GWXlNQWNCSGJCQkdYNFVCa1BjSGxLVk1fSXY0X0dGTdIBswJBVV95cUxNVm9MNkJHR1M4Z25Cd0c5eGNoQ3l2RGpkTVlJOGlBTUsxeW93QkZLd0V1d1B3bXNpaFhpMVdpaURGTFZFVzJiNHZyWmFQQ0hoTUItQTM2Rm9MUWZNZy1XT1FHQmxWVVluX196b0tFLV9NMjlmQjdHUFhFVjdNMHdZM2tlME5HRl9MMzB3VU5GWmJscU9mb0tWZUtQMFpLT0pVTWZjb0hSWmVoQzZjbDFpVHRraTdHbTRhNTdEY3ZWN29EN250dENkQU05d2JiTnR5N3lMc2ljTk9PSms1VkEteGtoTE9SVkJoVGFtVW1Xb3NVUmFQbGRMQk1WYktxanNPdEdhRHYxbGFNbWxqVnEtdGZFZzhVNmRJVXJsaEhQYmxHbHNwdkdjZHc4RG1CN24tLWFB?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:14:10-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadenaser.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "32fa93b9bd",
    "titulo": "\"Estaba hasta las narices\": el cansancio de Sánchez por los ataques a su familia fue clave en su decisión de dimitir",
    "medio": "LaSexta",
@@ -209,6 +916,22 @@
    "origen": "otros"
   },
   {
+   "id": "e29f717e26",
+   "titulo": "El mapa de cómo ha votado Aragón en las elecciones generales 2026, calle a calle",
+   "medio": "elDiario.es",
+   "dominio": "eldiario.es",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHlHWHZYUUlmZGFZRV82dW1ZLU5ZWUZuSjdhNUlfVk1iSVE2RVhSTmNlRG9LUnpRVlR1empkTzRha3BLN1ZPM2x0ekRwVzNpM2dWNnVzMGhYQ1EtMlpsRk9NY09FdEpJX1pKLXRkdHpFdTV4cHVZcmN0ZzVWOXdoWUhLcUN1UkNudTNjTjBTZkR3dFhmb08yczlXalhHQzNXUFd3OEpR0gGrAUFVX3lxTE1VQ25zYXMwbGNHSlR5TEJxQVdackx6REFKYXFjelV2Z1YybGhoUXFPWGZDeWtwRnJXUWZHT1hRTnZsQmJjMDU1ZU1peTRCOEhOSWFZTWhvb3NOQ2hzcWdyS0czMUxSd1lFZFdQWnE3VGlDLVYzRGx2N3dUeGZhSDQzOGNSa1l1Z1daaGFhODVyTzFJM3doS1ZtR0hqNmRtOTNBaTh0SkdnNzRpYw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:12:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "c057cc0d8a",
    "titulo": "Las ejecutivas del PNV y del PSE-EE analizan los resultados de las elecciones generales",
    "medio": "Agencia EFE",
@@ -222,6 +945,39 @@
     "site:efe.com"
    ],
    "visto": "2026-11-30T14:26:54-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "ec20c3ff40",
+   "titulo": "\"Impactados con el resultado y ojos llorosos\": los ánimos en Ferraz el 29N que ya vaticinaban la marcha de Sánchez",
+   "medio": "LaSexta",
+   "dominio": "lasexta.com",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNHlpR09MYW9mSzZrelU3b3RpZ0taVWgyRmVqMzR5eW5UNzBwMHJsdEJqeW5UeE5qaDFCTERLSUxJNEdIMDMwRXJRdlBiVGlDMzRhMy1IZHNNMUwyd1lWU01SaWFpbHNLV2JaN3BnYzhqcnJtcjA5ekF4VVF0OUZvMTNRNng4X2NwNnZ1MERnSlVnU0t4TUdUTi1odGxvdTdXV3pYMS1OYjc0M1poRWpMVVVJMlA0UTZkNWtRUHExSTBRTk1OMWtHcGNNNXNRWHdkNmJvdzEtWjJfNDVxM0dEenVVZ2lmU2NnSjJGNTU4MzZ3aFZWTlpJYlp30gH6AUFVX3lxTE9WMVV3MHFhUEt6cEFwTHJPVHREcUVlNTZDRk1QVG55TWdCendDTU91c3dTOU9lU2lYOEhxdXBSSlBYeTRndkwxMnFkRWxET2ZnM3NTUUdoM1FhdVFEaHNTYlpXc1V3VV8zSzl1NjdnSThhREtUZjBfZXlKbm0zY1BNdEFUazIydFZTa3VGZHpEd25vLVp6dnN1d3BCdTI1WjRlMTE4OXF3VEo0RzNHeHh5cjltbWNpM3hNS2NyUEd0Ykd0LXF3cVFST3RORUR1WC1KX2FCWUpyWGgxX1RSS043eHpSOFRub2k2YlAzVVlvTFhZN3k5NXgxeHc?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:09:15-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones generales 29N",
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "2e515fbfe3",
+   "titulo": "El mapa de cómo ha votado Madrid en las elecciones generales 2026, calle a calle",
+   "medio": "elDiario.es",
+   "dominio": "eldiario.es",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVhkd1JTX1RvWEdUd21qaEFZOEc3NUFONU9kUHYxQnY0MFdNVWl4MFZqTUFOVTdROENxeHhwWE1PUVpSSFYxRDJiLUFRQzEzT3JNaGlDS2tPQjJHN2JOS3hzWHQ0R0Zldnc0QXY1U25EbVMwSVVEdUZSWU8xaUczRTRsaTFMMTJNNFRqUElIQlU1X2VDM2JMZGw4aE1COFVaU2dUNUF30gGrAUFVX3lxTE51d1piRFUyOW5Bc2Y4YjFhTWVRTXhiWXBKRnRoUzhBQ3JFSGdVX2RjUWl3dEc5NC1CLTNxTGlEdFZ1bUdCOU5QQjJGek1odk90Q1pjYXdTZjZzeDRnZnpMZ0ZDXzI1S1RGdmtYXzhBUUs0RUdBcnZDcHducU1NUV91czVjRUs2NGZxaUdNRjh5aDBYRW1nQWJfbGpVNnRZcEhOWnljQ0kwaS0tdw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:09:14-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
    "origen": "espana_europa"
   },
   {
@@ -255,6 +1011,38 @@
    "origen": "otros"
   },
   {
+   "id": "607466ba0e",
+   "titulo": "El PNV propone que el PSOE se abstenga en la investidura de Feijóo para evitar que Vox llegue al Gobierno",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWjBFX2t0M0lqVXZ6UDcyRDFRYkRITFlCczkyeXNzdjVnajNMT01nNG9ZZGdBaXFfdllSTTJWVHJqa01VN0dHSkNkQklXem1WYm01VVJsN1pfdlNveGl0emVuWlozRWFuWkdfSVFya1p5a1ZBbmpJeVcxUHlHQ1prSlVOTlJVVnI2YXFJVmtEZjJYM29aLVVoVWhQck1rWFRRZ3c0QnlZQ3hUUTZ2V3hYTWpwRk5JTXg4R0VwcEYtQjlObWdqRTFmNUxZYVRWa1Z2YkNzNjhxM3c3MTVvZlFFaVFQZVJHNVZVMDFGVWlR0gHuAUFVX3lxTFBlS29BUHVWZ2tKZ29GRVZtNUlCN1B0NU53ZGx2VG5iME4tazJCbXhPVEZSelE2TmtzeVhxR2Y4bXptWnZjbTJ3LWpnQzl2QlFHTklFU2hseFQtcWNraWlNeUstMmp3R0pJMGV1R2pYZDlQTnRUMmg4ZDJmN19sMHJDeldDNl9LTDhEakVqSXFNLUhzVWgzZDZfcGZBMjgtcEtaMlAzSjZ0Z2d5T0RwZHdaOE11R3dpRHUwa3dudnZCSDAwcmdSSE5yUjFYcGh1UG5fNktxUGtBbkZmei1RZU1ZNWNiN0VCYTFkUTVNQlE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:04:29-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "fd21a2f1f9",
+   "titulo": "Los resultados más ajustados del 29-N: un solo voto ha decidido el ganador de las elecciones generales en estos municipios",
+   "medio": "20 Minutos",
+   "dominio": "20minutos.es",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQWNIaEdPN2Q0bmtKT2FvSFBsenNvNThKV3VHejJZakh4UmxjMnFSZ0dTT1oxSkZVN2RmWmdvSmtWM3pMZEd5RFNnR2JtWmxtVUE5WDRkbnA0RWJMTGEta2J0dmxUcUZpc3pSM1p1Zi1RRFpyNTQ3R0w5bWxaZnFGMXVYQXdFQ2x6OTcxY29RdnJSWFI3eU1TWm9UREpRelRCd1hYUW41Q0NIcTFCTE9XQ3NHTWt6S0oxUXp1WTdLVTk1SC1rcWNMYVNkanF1dzdV0gHWAUFVX3lxTE56eGtZb0hwT0hmRWNKNHpBWF90dHRGZVUtSWpqSTd3VTFDbFVCY0hmNjdTOHdPWUJ1NW1IUzdiT1I3SnV0RUt1ZC0xSW5zSkFmY2dQeTZVQXVlbnVSdjh4ZV95aE90VE1TandOUWhvb1o1SzRyMFVaelRrcVNwc2xybWlCTjZ4bjgzRVRsb3RsYm9HeUR2dTZrSmJ2YUdUcmo1ZUNoSjFKcDJWVXJMd2Ffc0lQV3dlVnZEc1pOb1pTcTdiMFl2eDIzZ2tSTnpyc2RwZVZVd1E?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T14:03:53-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "75b2bcd415",
    "titulo": "Consulta los datos completos de todas las encuestas del GESOP sobre las elecciones generales 2026",
    "medio": "El Periódico",
@@ -266,7 +1054,8 @@
    "lista_seria": false,
    "busquedas": [
     "elecciones generales 29N",
-    "encuesta elecciones generales"
+    "encuesta elecciones generales",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "otros"
@@ -392,6 +1181,22 @@
    "busquedas": [],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "8b75c83aa4",
+   "titulo": "Luis Figo se acuerda de Rufián tras las elecciones generales: \"¿Mala noche predicador? Tómate un...\"",
+   "medio": "Antena 3 Noticias",
+   "dominio": "antena3.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZHpGTG0xb05jZllJQTNyWG9WTkRObW4yV29Zd3drai14eHZXOUZhdEZ4Uzl4NzhzUEdWXzY3R3J2Wjg0d2VLeElRQnhsZnozZ2RQVW5fMl94LTdSbzFiUEszMm5SbWIwU01qU01nYU1oaER1WTRLemZRcFFYZzQ3S2t4dlZ1MHV0QjA5ZW5LTzUxcGozanNPRmhLa2lHMjVoOU8xYllvcXRXdWRKamQtSGNwU1FxdXZCNUI4b2Zmb1hlWTRQX2x3RGZHcUtfZmNxRmp2YUJVSVRiODlPeC1JNDNXU1ZMLTVqbGhFWklQNUY5aGPSAfMBQVVfeXFMTWVfSGdzbkRTQjZ2VGlaY2paUXp5b2JYd1FubmZGRGVJMFBuYnBTZ2JJR0YwbnEwTGFVYVFWTTE4OWxWeTNNWUdNMHFmUHdyZW1QUnNtdFFnbTh0bGZvWnl1c3ZDQ2YtRVVWdlctUVU3RmR6eU9OdWlqcURYakFEeGdPeTFkdExYQUpHLWhLMXc1cndRbUk3cDJyTGRfc1VxbFpxdzhHLWdOSldVRFlhTTVPMEttNnZ1NEZKaEh2dThNb3FnSEFGeWpIdGhSbXZXSG1xOGI1bEtnbjZLM0xvdnZQQ1RobGgtTlRzbXVfdGJYbEQ0?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T13:50:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
   },
   {
    "id": "1f72f7883a",
@@ -528,7 +1333,9 @@
    "fecha": "2026-11-30T13:35:04-03:00",
    "fuente_tipo": "europa",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "elecciones generales España"
+   ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "espana_europa"
   },
@@ -547,6 +1354,22 @@
    ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "dc8611e7f6",
+   "titulo": "Los municipios donde Vox se dispara mientras el PP pierde votos: hasta 18 puntos más para Abascal",
+   "medio": "Onda Cero",
+   "dominio": "ondacero.es",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUxYY2RyMXpSVmRvdWtBTXNfX3oyT01jMENvbnVBSFZ3MXV1c3hFaDVmYUlPdURtM3V3b2xpNE5PSzhyNHBvWW9DLUVCUFJJbFZFOGZCT0sydm9JQkxLLVNGZFVneXFOQnYtVHlyMExha19BZ2c0em8teHBtdjJCdDV1WVZWZV9uWm9xVldPMW1kNDQ4eTd4TG1qa2dtZ3hEN1JET3hibDFkNjdseE0yU1doeUUxYVdvUUtmaDB3aWtoWkFYUDllVDVMQ0ViQWlKeDhrcFBFaFhqcFFVYWF2T1FMQ2hVMzdiQjFJ0gHrAUFVX3lxTE1Lb1VaQU5rMGFYdkp6WkhVb24xeVg5M2o3U2pYd0ppMFJTYlQtOHRTbnFDVFhHRWh4T3lIUGh1cjhJa19ZRmhZWkZlemhMdVZubzBrOElFNmxiQ1FYUXdsakNPdmtWdTNnY0pIeTQ4VU5jbEVvMUxxQm94R2hFUnRHTTFoalFqOUNZYWR5d0dQUE1ISEt2THFqd3JnLU11VEJkUW5KdU5qWDdjODFqMzU4Y3k4RURCcEQyRFN5R3JhaUFrQzNfNC1pQUFnVkJDWHowMi1Ja01KUy13bTdBeV9SN2hwR29ueVkxN1U?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T13:31:49-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
   },
   {
    "id": "d254a118cd",
@@ -605,7 +1428,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "espana_europa"
@@ -678,7 +1502,9 @@
    "fecha": "2026-11-30T13:00:59-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "resultados elecciones generales"
+   ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "espana_europa"
   },
@@ -697,6 +1523,22 @@
    ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "99190bb929",
+   "titulo": "Abascal evita aclarar si Vox gobernará con el PP y asegura que hará valer sus votos",
+   "medio": "Noticias de Almería",
+   "dominio": "noticiasdealmeria.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSnlKRDhlZjEzNzNhQlFfN1dkcUpnU2RZR2Z0aE5sN25La0o2dWk4SXJtZEtiZEVOamdJRGtrN2ZlVExUNTdWYnY2VTFOM3RaQ2ZHelMzWGRINWNVZWk4R09KRXUzdmhnUGM1b1lGYXBBMmpDVHNkVlpXNm5jTEdMZjU1Mm04X0x4WVVpbkpGbU1feFZJTG9qcGhwdmUxTTBMdUFPajNPLVpnOFVZTlBicWU1NlVjTVV1c0pIcVJRZVdDVU1vYVVwbnVmSXpoTzZkeGN6bnZSRVh0aW5tdElpWG83eU14dnM?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T12:56:15-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
   },
   {
    "id": "1b19899d52",
@@ -771,7 +1613,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-30T14:26:54-03:00",
    "origen": "otros"
@@ -1167,6 +2010,22 @@
    "origen": "otros"
   },
   {
+   "id": "918278adb9",
+   "titulo": "Feijóo y Abascal, las dos formas de celebrar su victoria electoral",
+   "medio": "Telecinco",
+   "dominio": "telecinco.es",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0tSMEppX0RIZ0E3NmExbjZPam9qWlRpZTZ1RG5jN1pTMTFQcE9LdmhtTlNLczFjcE5iYjlsR1RyaXYzU1dDeGlfUVhYQ3YyNzBnSzNnVEo2R0NocHhhOXNJMndHTUc5Q1NIUkN5cFhEWGNzTlFPYjBMc01wb2poUHhlMHptS2NoWmk1aHBNZ3huQ19jTVdZMGJEQ3A0cS1IaTJaTThrQ3Bja0loWWNRTkdnYTRyN2VtalRHRE93?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T11:59:43-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "ea526978af",
    "titulo": "El PP gana en Ferrol y en la mayoría de los municipios de la comarca, pero pierde votos",
    "medio": "Cadena SER",
@@ -1372,6 +2231,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "1e785fab89",
+   "titulo": "Las caras del nuevo Congreso tras el 29N: veinteañeros de la 'GenZ', deportistas olímpicos y alcaldes que dan el salto",
+   "medio": "RTVE",
+   "dominio": "rtve.es",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUttX29lYU5SWUFtRVU2c0p2Z1M3eW10RElKQjgyMFRQaEtQRE5mTmMyWXpjcFJjcEFiUGJIZzB4Q0xWSlhqTGJZVWFycTJ6Q1BZQmVRS0o0ZWlJUG1yZ0xQWkFaS2Z4ZW9oSThYRlMzME9JVWpfdmN0Wk1ONkxncnNJMFpCRFNJc3o0Q3JtVzktZzl6SGFWUEs2em00YkJna3RrRXFCUGFqdUtyaWk4UVRwdTJwQW9a?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T11:26:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones generales 29N"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "bbd7dd1d50",
    "titulo": "El mapa de las cuatro comunidades que todavía se le resisten a Vox",
    "medio": "infoLibre",
@@ -1530,6 +2405,22 @@
    ],
    "visto": "2026-11-30T12:30:06-03:00",
    "origen": "otros"
+  },
+  {
+   "id": "ad4cb33664",
+   "titulo": "Iglesias concluye que \"Podemos desaparece como fuerza política electoral\" tras los comicios",
+   "medio": "Europa Press",
+   "dominio": "europapress.es",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUk1NndwUDd4R1lwUWhUQWJBTkY3UXZEUVpwOERoRWlsa3ViZWRfWHRHUkdNaVRjTmVxMUlhN0pIWjZfZGRwclBhTTlMVEViLW5vdkczN1JEanc3ZDJDNE84Vkp6ZEhOeDFSdGVsbWF1bHNNM241WnprMncwNGFlZnBtdVU3THVLWThSbTROeWxEOFNjUVotZWdiTm9yZmVVNDNrUUs5Tkc5RlJoRjdxWFJFR3NPbDc4N0ZybXpNTU4xYzZsYnZ1Q0ZJVTREVEFs?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T11:05:57-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:europapress.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
   },
   {
    "id": "6167f68e89",
@@ -1824,6 +2715,7 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
+    "elecciones generales 29N",
     "resultados elecciones generales"
    ],
    "visto": "2026-11-30T12:30:06-03:00",
@@ -2522,7 +3414,9 @@
    "fecha": "2026-11-30T10:06:39-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "campaña electoral Sánchez Feijóo"
+   ],
    "visto": "2026-11-30T10:48:08-03:00",
    "origen": "espana_europa"
   },
@@ -2753,7 +3647,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "elecciones generales 29N"
+    "elecciones generales 29N",
+    "resultados elecciones generales"
    ],
    "visto": "2026-11-30T12:30:06-03:00",
    "origen": "otros"
@@ -3206,6 +4101,22 @@
    "origen": "otros"
   },
   {
+   "id": "7c0de707da",
+   "titulo": "Elecciones en España: las claves de la victoria de la derecha en los comicios (y qué puede cambiar si Vox entra en el gobierno)",
+   "medio": "BBC Mundo",
+   "dominio": "bbc.com",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5QWhvMmppRmZDd251d3p6eVFFUl9nOENWMUVrM2oyVE5PemtoQjYzRTZWRWxlYS1pcVZLSjUyM21RQnVabXpOMXN4VnhGSjd4cDBBMzBrZ0xDRnVP0gFiQVVfeXFMUDQwRjZLcExVcW5LNVpWSjRReUxYQkNoREJyNnpHZ3VXaTJyT3JjR1ZNbFRXbzVLOUt0TmdiNXNZbjY2aXNTTWxjUG9zSXlPY2VubWw4YWhBSWxmMWNEUUVnN1E?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T09:39:38-03:00",
+   "fuente_tipo": "europa",
+   "lista_seria": true,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "1ee5ae56c6",
    "titulo": "Abascal cree que la dimisión de Sánchez \"llega ocho años tarde\" y advierte de que no \"significa impunidad\"",
    "medio": "Europa Press",
@@ -3265,6 +4176,22 @@
     "Vox Abascal elecciones generales"
    ],
    "visto": "2026-11-30T12:30:06-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "e6b14fc5f8",
+   "titulo": "Abascal evita aclarar si Vox entrará en un Gobierno con Feijóo: «Vamos a hacer valer los votos»",
+   "medio": "101TV",
+   "dominio": "101tv.es",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSG5NbnBXVjF2VXVYWUg4cG9iYjBUaEg1LVhXUmlldHhJZEVVR2dOcFFjVUhQWnRvR3VrQjZwTW16UkFlTHMyajBwVGtZRHlTY1dvUjBZdTV1emcycHh5OWZsS0VSOWtFd0VnY0c3X2pMbEMtclM5R0FtTEJRRDVWYkVSOHZqYVZiZmJjWFZzbzJZQWRFSmdQSXdhdGpQNW9XY3ViTW96YVV5cng4Z2hBSTk3TmlpMXVCanluOWJn?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T09:37:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
    "origen": "otros"
   },
   {
@@ -3584,6 +4511,22 @@
     "site:cadenaser.com"
    ],
    "visto": "2026-11-30T12:30:06-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "1f1515b3d8",
+   "titulo": "HOJA Nº FULL Núm. ELECCIONES A CORTES GENERALES 2026 / ELECCIONS A CORTS GENERALS 2026",
+   "medio": "Ministerio del Interior",
+   "dominio": "infoelectoral-org.interior.gob.es",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMThFVnFBcXR0ZVFJRFh3am5sUUJ1WkRPYm5Pc3U1T3gxbGUyVnczb0xGRXZGVndIQTlVd2tuMWN6YlRfNHFVQS1ZaFRLQ3Y1SUx3akhja1YteEhxOVBoWlYtcWdfRC1SUkNqZFRXOTRRWHRzRHhzOVdpOGJOMnRrVUs3WFE0LW0tbzd6NlhvaFpEYTZONWY3Uk9QcjFqUlpfSkJiUXJpdnR6d3U4Y0VBempUMjRzTHdFSm5yWm9vQ1VMa1hZNW1UVEVEdHlsYk9VSU5pNFlya25aZ0FKZGJuU19OMklwMmVPNHpDOWZpS3lvOTZfQXlQeWtxWXVyWXV1akE?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T09:21:42-03:00",
+   "fuente_tipo": "oficial",
+   "lista_seria": true,
+   "busquedas": [
+    "site:interior.gob.es"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
    "origen": "espana_europa"
   },
   {
@@ -4039,6 +4982,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "campaña electoral Sánchez Feijóo",
     "pactos investidura elecciones generales"
    ],
    "visto": "2026-11-30T10:48:08-03:00",
@@ -5836,6 +6780,22 @@
    ],
    "visto": "2026-11-30T08:29:16-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "d37fe40375",
+   "titulo": "El PSOE pierde Dos Hermanas: el bastión socialista gira su voto a la derecha y gana el PP",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXhBLU50WmZQZFY3OXoyRGJnU3RLeGlWdVZHRGtXYi1UUE1IMUFkcHV2RVRCeEo3YVVxb3lyOFc3QjBpY0dUclBaUFNvQUZaRUlvTXQ4WU5MNlZLdUdvcVFMLXpCbzNQNXJuaW5XUW5SY0xneDJvTHgxbTZaV1QwTGpDYVREWk41QzBIWHJvUEpWNlVZT1ppV1R2NGROUk9NbGxkTkdPNTdhRUxqcmdzeExnc1ZUMjlMOVAwaG0wZmRNd1dESEZkS3d2RdIB5gFBVV95cUxPYUxkeTNfWkhxY1VPNzhVNTJBaHp5c0h6MWZrQjJtWWRudzhnaE9YVkhkTmhmTTExRHpnNjIxUGpCandJcm05dEI3cjBsdlJCaGlSeFlNUkJDVk1nTG1xWjN5X3hfcUhpRTdjZWFaUUZhYTJ1T0VRNWxoUzM2d09la2UyN2VUNFB0OWxMSzhNN0o4RnAwb2RkR01maC1nVDhOX2tPVThqQVdWRmNXbXJjRkh6UkhfNGh0RWY0a0Y3SU9ZRXpBTC1YOG5yZTFtUGlDZThnMGpyX3kzTmYwX2FsUE41bUY4dw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-30T07:27:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "voto por correo elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
   },
   {
    "id": "d900181854",
@@ -7914,6 +8874,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "elecciones generales 29N",
     "elecciones generales España"
    ],
    "visto": "2026-11-30T14:26:54-03:00",
@@ -8657,6 +9618,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "Vox Abascal elecciones generales",
     "elecciones generales España"
    ],
    "visto": "2026-11-30T08:29:16-03:00",
@@ -12110,6 +13072,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "debate electoral elecciones generales",
     "elecciones generales España",
     "encuesta elecciones generales"
    ],
@@ -12336,6 +13299,22 @@
     "site:cadenaser.com"
    ],
    "visto": "2026-11-29T22:48:31-03:00",
+   "origen": "espana_europa"
+  },
+  {
+   "id": "8ee6e456fb",
+   "titulo": "Cristina Valido celebra que Coalición Canaria duplica su fuerza en el Congreso",
+   "medio": "Agencia EFE",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXZvdXg5djExVmEzLW13SFZGQVYyYndQSUxPQUs5UjRRMU5KaGs2ZkFUbWg5d0xZNHktRXZnbjItRXd3SWZmTkhhdmpZRnhKYnZqOFptV21ya0lLWkxZczBFNThnWG1EREwyUEM1Qy1xQ05SSWVuREJWYkg5dVJyRDlJU1FBNUFEM21YNlItTTdreWdwbkNMb0NtTkczY2xNanNiUTBpU0lCR293SEdUQVNnMmZhZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T21:14:37-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:efe.com"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
    "origen": "espana_europa"
   },
   {
@@ -12924,6 +13903,22 @@
     "voto por correo elecciones generales"
    ],
    "visto": "2026-11-29T22:48:31-03:00",
+   "origen": "otros"
+  },
+  {
+   "id": "01c52750f7",
+   "titulo": "Reconoce Sánchez derrota electoral y felicita a Feijoó",
+   "medio": "Reforma",
+   "dominio": "reforma.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemJiNjZjXzZwZTROMFFQWXB2RGlwc0NOQzJ0S1NCSy1jZ0tUb0ZzN09iRXBaNTdESENWcEdhaUEwTFlpQXVmbjRoTXltMktPenpvM3lBNWdJYkVyMUdGX19XSUwwVXc5Z0laU3lGZ0s3NTI3RWx1TE91RE5lc1ZYZXBob1dGRVNxMFcyV0JVX05WZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T20:52:45-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "campaña electoral Sánchez Feijóo"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
    "origen": "otros"
   },
   {
@@ -15560,6 +16555,22 @@
    "origen": "espana_europa"
   },
   {
+   "id": "dfc6b12d89",
+   "titulo": "Vox crece hasta los 52 escaños y será clave para gobernar junto al PP",
+   "medio": "elDiario.es",
+   "dominio": "eldiario.es",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT3NpaTgyeldhNWhOWXdEeVJveUw1QU5leHl4d2s5QXdSWFlib19xOUZNMW1FcFVBcWJMQkh5RDZmY21aX01acDZMTWowMXpuR0RvMDNJbkdNcWlHSEdvUUhDUDJYOG1wNGF5NDlhempHaWVDOFM5ZGZIcVZyVzhmak0yNmpwVm50dzBYbzIteFZtcmxLWFo1WTdlY0_SAaIBQVVfeXFMT0FSTDBqSHdiR1ZtcjFkcnZlWUVrMG1BLV9PYXpiaDltTC1EZjJGY2lXTDVQSFQtMmpmMW1jbWJQOEhIQnJILUFjRXRYQ3hRckRuTGZMM0xIaFhYdVAta0RNenRFeDcteHV0RW4xeENFM1E2aTRSTHQtd1pLMEZSN1U0Y2h6SVNaYkJWRy04dWNCNFBkSVZnaVloWU9TTjBZMkR3?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T19:57:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Vox Abascal elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "espana_europa"
+  },
+  {
    "id": "49138fafcb",
    "titulo": "Resultados de las elecciones generales 2026 en Cadrete y ganador",
    "medio": "ABC",
@@ -17356,6 +18367,22 @@
    "origen": "otros"
   },
   {
+   "id": "08cd30b508",
+   "titulo": "Elecciones en España: El PP se impuso y Feijóo podrá gobernar con el apoyo de Vox",
+   "medio": "Cadena 3 Argentina",
+   "dominio": "cadena3.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaWJTbWlDZGR6WmJUUnhsY1d6ak9GZGpwbDFhbl9FQWdFZlo2QWNzRkJ5R3AyZjRjb3d4V0ZZMzFibzh6M0FtdVB3dThHT3ZOQkd5b3hOaXZUMnpWTFFkN1Vyc3UxU2xBbDNHcHNwaGRqRzFvcTR2Z29mbjR5ZEZ2YlRtYzdXNWJxZ0pvTTBtZDY2dnRRNVNrLWhzbWlweW5FNzNSRFZMVXpBU2xKRm9LOGdvcGEtZXEwTHhSLTd1TnpZeFIycnRCTmZ4MHBRaXA2b0V0a0pPcUdyNGpSR2xSZWlkZw?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T19:32:25-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "campaña electoral Sánchez Feijóo"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "b1dd2e39d4",
    "titulo": "Abascal celebra la \"misión cumplida\" tras el resultado electoral que da una mayoría absoluta a PP y Vox: \"Van a tener que asumir las consecuencias\"",
    "medio": "Cadena SER",
@@ -19131,6 +20158,22 @@
    ],
    "visto": "2026-11-30T00:26:58-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "83dae72618",
+   "titulo": "Esta es la sorprendente decisión que ha tomado Pedro Sánchez tras perder las elecciones",
+   "medio": "e-noticies.cat",
+   "dominio": "e-noticies.cat",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3dOSTNOZTdFdXh6TDRTOGk1aDVkcnBRR3UwSTU2SzZYVHBoYWx4ZkZQM0V1UldlemhGRHR5cDVyR29OQXpGVnpoZjUwNnpwR0tIMTR5Vl9BOVFPdXpkYzNSTTR1VnFJdUgyU0luYUFFQkVUaUxWakpSdjBlbTFxNTNMbkxacC0ybFotc2JaR3FKT281cEtXajV2cDUxZTcxM1pGR2ZtQWpFMnRvS2lv?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T19:02:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "campaña electoral Sánchez Feijóo"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
   },
   {
    "id": "0e600d3b32",
@@ -52541,6 +53584,7 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
+    "Junta Electoral Central",
     "elecciones generales 29N",
     "voto por correo elecciones generales"
    ],
@@ -58344,6 +59388,22 @@
    "origen": "otros"
   },
   {
+   "id": "542a355602",
+   "titulo": "España vota con Feijóo adelante y Sánchez al acecho",
+   "medio": "La Gaceta",
+   "dominio": "lagaceta.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWE2akdCMmlTMURnOTdjWEtkUmJjT0Q2alJZRFJJVkxUbE4tY3lqUmVYd2p0ZGM5SnNFV05XX1hKZE9lcXdwem5DTmM4TmV0R1p3RmxGMTFXbnM1cHFYTDdYUFZ3dWxPMnhlOW9udFotc0RiXy1tRFZKZUs0cjdYWUJPdDlpQ2xBZjNlSDBNdWwzQ1AxTnQwUjBXb2VOQdIBowFBVV95cUxNcW45WmNjRlhjaXNCUVo1R0tkU01SRHBKdGF2a1NyWjN2UEVEUkpTTjhwRHdKdktSbm5XZlVnTDVncVlXZmhlUzJza0RHYk1MMXBqZXFlWFF6OXF2Vy1aZVpyR3YwbjhrdWI5c2VWMzZkcExFUk1nTW1ySzBiMlpEVlpBTlZVM19tVEp3YWItbW5SRlBfVFZ1N0RXa0xwX0pKZ2pv?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-29T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "campaña electoral Sánchez Feijóo"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
+  },
+  {
    "id": "e55557a63c",
    "titulo": "Tiempo en España hoy, domingo 29 de noviembre, día de elecciones generales: la Aemet avisa de la llegada de lluvias a estas zonas por la entrada de un frente",
    "medio": "ABC",
@@ -59407,7 +60467,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "Sumar Podemos elecciones generales"
+    "Sumar Podemos elecciones generales",
+    "encuesta elecciones generales"
    ],
    "visto": "2026-11-28T20:04:05-03:00",
    "origen": "espana_europa"
@@ -66244,6 +67305,22 @@
    ],
    "visto": "2026-11-28T09:06:45-03:00",
    "origen": "espana_europa"
+  },
+  {
+   "id": "a6966a3bc3",
+   "titulo": "César Calderón, consultor político: \"En un debate como el de hoy, lo más peligroso es el fuego amigo. Si yo fuera Feijóo, no me fiaría demasiado de Abascal\"",
+   "medio": "Mundo Deportivo",
+   "dominio": "mundodeportivo.com",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSHZxMWlsZ2ViZVVjUWRmOFBHTXZSWl9vRzQzY0szeG1HdVlDSjZBSlVnVHhoOFQ0Z3ROZUJRVm1iNlY3dkp2c240SXFLc3pYdTExQ201YVRkak94aGxraEplQ1hHWklZeG8xQjVqT2o2WlpyWG00V3dsNGs2Rzd0dU1tY0lzaWpRRTVjRVZpV3c0TjlfSFpkMW9oZEktZVdMU2dybFZQSzRRMXhtS3NTR3l1TGhJQjFZZGI4bnBuWF91MmszcE1TX0k2cjVnbGVjS244c3Y0enRBT0Rqdkw5YTVJREFhVDE2Z1ZrTFpDa0pRM1VPa0JURm50UmVFYVBSQmNTYjE5NWUwYm1IRkx6VzJYMmFWWmV5ZF9XeWxENXp1UdIBrwJBVV95cUxOd1FPWDhTNW82UV9NR3FvR3dLLXZ5emVETnpRZmVEWWNLYzFEaC1NU3lnRnRFenpzYXRMbDFTZ2p4M2gxMU5Xby1zTmVHRDljZmE4bUZfNkNFcUpEa1NKRmVydmh4YXZIdGNveFFqTE00WlpjeXl6anpiMzlHYk93M3k4NUU0dzJRcXVnTXNGanFNU3B1UzJYSXplVmQ5MGN1Sk5ESzJ1cEUyb0duZGJrZVA3ZjY2NDZrZjlEZ19wbDJGUk9ZYnEwVnR4QlFuT1ZnajllQW95ZVFJVnFvSGp1SUNYbUotVXN6ekV3QnZxSlpXQzZQUFZWQy02clpxRXNHcV9yMU82bFU1UXlwU2stWC10U0ZPWWljU0t4dGdFRTZnZndNU2ZUeERlaFI4b2s?oc=5",
+   "url_original": null,
+   "fecha": "2026-11-28T08:32:18-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "debate electoral elecciones generales"
+   ],
+   "visto": "2026-11-30T16:30:35-03:00",
+   "origen": "otros"
   },
   {
    "id": "9750bfc932",

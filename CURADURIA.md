@@ -91,6 +91,9 @@ En cada edición de las 11 y 15 h, para cada caso con `estado` "activo":
 **Sugerir casos nuevos.** Si un tema de la edición lleva tres días o más en los medios, tiene giros previsibles (causa judicial, conflicto, investigación) y le pega a la audiencia de Soda, sumarlo a `sugeridos` de `data/casos/casos.json` con `titulo`, `por_que`, `fuentes` y `propuesto`. Entra como caso solo con el OK de la redacción. No repetir un sugerido que ya está.
 **Sumar `data/casos` y `casos.html` al `git add`** junto con los archivos de siempre.
 
+## Medios del mismo dueño
+En `data/fuentes.json`, los medios con el mismo campo `grupo` cuentan como **una sola fuente** para el semáforo. Hoy La Capital y Rosario3 son del mismo grupo (Gustavo Scaglione), así que un dato que publican solo esos dos queda en 🟡. Para el 🟢 hace falta otro medio de la lista de un dueño distinto o una fuente primaria.
+
 ## Secciones y periodistas
 - **Secciones.** Cada tema lleva `seccion` con uno de estos valores exactos, que el sitio usa para agruparlos: "Política", "Economía", "Juventud y educación" o "Sociedad y cultura". La agenda general (lo que más cubren los medios) la arma el sitio solo a partir de `data/candidatos.json`.
 - **Periodistas.** La lista editable está en `data/periodistas.json`, y el rastrillo marca en `data/crudo.json` las notas de cada uno (campo `periodistas`). En cada edición, `periodistas` es una lista con un objeto por periodista que haya publicado o haya sido noticia en las últimas 48 h, con

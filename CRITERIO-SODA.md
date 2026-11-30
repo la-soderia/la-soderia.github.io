@@ -47,6 +47,21 @@ Las placas están en `criterio/2026-11-top-corridas-libertarias/`, en la carpeta
 
 **Lo visual.** Fondos gris verdoso con textura y rosa. Fotos **en color** en las placas internas (son la evidencia) y apagadas o con velo cuando van de fondo. Tipografía condensada, con títulos en rosa, amarillo o rojo.
 
+## Referencia 4: "España giró a la derecha" (publicado el 30/11/2026)
+Las placas están en `criterio/2026-11-carrusel-espana-giro-derecha/`, en la carpeta del proyecto. Es narrativo, sobre un hecho internacional bajado a la Argentina.
+
+**Cómo funciona**
+1. **Portada.** Título corto en dos golpes ("España giró a la derecha." / "Y fuerte."), con la foto del ganador fundida con el rojo.
+2. **El hecho.** Quién ganó y quién perdió en una placa, con humor ("Del otro lado, un velorio.") y un ícono que lo acompaña (urna, lápida).
+3. **La frase del protagonista.** La cita textual gigante en rojo ("¡Misión cumplida!") y la foto del momento en color.
+4. **El ángulo argentino.** "Pero, pero, pero… ¿Y nosotros qué?", con el dato que toca al lector (la ley de nietos) y la duda abierta sin adelantarse.
+5. **Cierre.** Responsable en el círculo, sello ("EN TRÁMITE") y pregunta a la audiencia.
+
+**Lecciones de la redacción**
+- Un tema internacional entra si tiene un eje claro (el hecho) y una arista argentina chequeada. No hay que adelantarse a lo que todavía no pasó.
+- La foto de un trámite tiene que mostrar el trámite (el cartel del consulado, el pasaporte, los papeles). Una persona con una carpeta sola no se entiende.
+- Los chiches suman (íconos, stickers con borde blanco, sellos y flechas a mano). La redacción prefirió "¿Y nosotros qué?" a "¿y acá qué?" y le sumó una textura de puntos a todas las placas.
+
 ## Fotos: cuándo color y cuándo blanco y negro
 - **Color** cuando la foto es la prueba de un momento concreto (la corrida, el cruce, el video). Va en una ventana, con flecha roja hacia el texto.
 - **Blanco y negro** (o un velo del color de la placa) cuando la foto es de ambientación o retrato del responsable, como en "Crímenes graves" y "Secreto militar".

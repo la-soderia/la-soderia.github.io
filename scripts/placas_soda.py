@@ -1,187 +1,157 @@
 #!/usr/bin/env python3
-"""Placas con el estilo editorial pedido por la redacción (referencia: carrusel de A1000)
-y la marca Soda (manual de marca: paleta, Right Grotesk y logo según el fondo).
+"""Placas con estilo propio de Soda: zócalos de TV (barras apiladas con sombra dura, como el zócalo
+del manual de marca y las placas de noticieros), paleta seria del manual, Right Grotesk y datos en
+letra monoespaciada. Referencias de la redacción: A1000 (orden editorial) y Channel 5 (zócalos).
 
-Se usa cuando el arte del carrusel (data/fotos/<id>.json) trae "estilo": "editorial" y una lista
-"slides". Cada slide:
-  {"layout": portada|foto_arriba|foto_abajo|foto_completa|texto|cierre,
-   "titulo": "...", "texto": "...", "globo": "...", "foto": n (índice en "fotos"), "chiches": [...]}
-*asteriscos* = resaltado (marcador). Los puntos finales se sacan solos.
+Se usa cuando el arte del carrusel (data/fotos/<id>.json) trae "estilo": "editorial" y "slides".
+Cada slide: {"layout": portada|foto_arriba|foto_abajo|texto|cierre, "titulo", "texto", "nota", "foto": n}
+*asteriscos* = resaltado. "|" en el título de portada separa bajada y título. Sin puntos finales.
+Regla de diseño: cada bloque tiene su zona propia; nada se superpone a un texto.
 """
 import html
 import re
-from pathlib import Path
 
 import placas as P
 
 LOGOS = P.RAIZ / "plantillas" / "logos"
+W, H = P.W, P.H
 
+# Paletas del manual de marca. "serio" es la de base.
 PALETAS = {
-    # fuerte = fondo de las placas de color; marcador = resaltado; oscuro = paneles; claro = paneles claros
-    "rojo":     dict(fuerte="#D8230B", txt_fuerte="#FFFFFF", marcador="#F9B233", oscuro="#144488", claro="#FFFFFF"),
-    "amarillo": dict(fuerte="#F9B233", txt_fuerte="#144488", marcador="#144488", oscuro="#144488", claro="#FFFFFF"),
-    "azul":     dict(fuerte="#0A7DC8", txt_fuerte="#FFFFFF", marcador="#F9B233", oscuro="#144488", claro="#FFFFFF"),
-    "naranja":  dict(fuerte="#E65019", txt_fuerte="#FFFFFF", marcador="#F9B233", oscuro="#144488", claro="#FFFFFF"),
-    "celeste":  dict(fuerte="#BCE3F9", txt_fuerte="#144488", marcador="#F9B233", oscuro="#0A7DC8", claro="#FFFFFF"),
-    "rosa":     dict(fuerte="#F4B2B0", txt_fuerte="#144488", marcador="#D8230B", oscuro="#4D5B59", claro="#FFFFFF"),
+    "serio": dict(fondo="#144488", txt="#FFFFFF", claro="#FFFFFF", suave="#BCE3F9", gris="#4D5B59",
+                  acento="#D8230B", marca="#BCE3F9", marca_tx="#144488", rayas=("#05B2E8", "#BCE3F9")),
+    "gris":  dict(fondo="#4D5B59", txt="#FFFFFF", claro="#FFFFFF", suave="#BCE3F9", gris="#144488",
+                  acento="#D8230B", marca="#BCE3F9", marca_tx="#144488", rayas=("#BCE3F9", "#FFFFFF")),
+    "azul":  dict(fondo="#0A7DC8", txt="#FFFFFF", claro="#FFFFFF", suave="#BCE3F9", gris="#144488",
+                  acento="#D8230B", marca="#144488", marca_tx="#FFFFFF", rayas=("#144488", "#BCE3F9")),
 }
 
 
 def sin_punto(t):
-    t = str(t or "").strip()
-    return re.sub(r"(?<!\.)\.(\**)$", r"\1", t)  # saca el punto final (no los puntos suspensivos)
+    return re.sub(r"(?<!\.)\.(\**)$", r"\1", str(t or "").strip())
 
 
 def marcado(t):
     partes = str(t).split("*")
-    out = []
-    for i, p in enumerate(partes):
-        e = html.escape(p)
-        out.append(f'<mark>{e}</mark>' if i % 2 and e.strip() else e)
-    return "".join(out)
+    return "".join(f"<mark>{html.escape(p)}</mark>" if i % 2 and p.strip() else html.escape(p)
+                   for i, p in enumerate(partes))
 
 
 def logo(fondo):
-    clave = {"#000000": "negro", "#1d1d1d": "negro", "#ffffff": "blanco"}.get(fondo.lower(), fondo.lower().lstrip("#"))
+    clave = fondo.lower().lstrip("#")
     f = LOGOS / f"logo-sobre-{clave}.svg"
     if not f.exists():
-        f = LOGOS / "logo-sobre-negro.svg"
+        f = LOGOS / ("logo-sobre-blanco.svg" if clave == "ffffff" else "logo-sobre-negro.svg")
     return f.resolve().as_uri()
 
+
+MONO = "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600;700&display=block"
 
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden}
 body{position:relative;background:var(--fondo);font-family:'RG Medium','Archivo Narrow',sans-serif;color:var(--tx)}
 .foto{position:absolute;background-size:cover;background-repeat:no-repeat}
-.bn{filter:grayscale(1) contrast(1.1)}
+.bn{filter:grayscale(1) contrast(1.08)}
 .panel{position:absolute;left:0;right:0}
 .caja{position:absolute;display:flex;flex-direction:column}
 .t{width:100%}
-.tit .t{font-family:'RG CompactBlack','Archivo Black',sans-serif;line-height:.98;letter-spacing:-.5px}
-.txt .t{line-height:1.22}
-.txt .t b,.txt mark{font-family:'RG CompactBlack','Archivo Black',sans-serif}
-mark{background:var(--marca);color:var(--marca-tx);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.tit mark{padding:0 .08em}
-.tag,.num{position:absolute;bottom:52px;font-family:'RG Medium','Archivo Narrow',sans-serif;font-size:26px;letter-spacing:1px;
-  text-transform:uppercase;background:#fff;color:#000;padding:6px 14px 3px;border:2px solid #000}
-.tag{left:60px}.num{right:60px}
-.globo{position:absolute;background:var(--gl-bg);color:var(--gl-tx);padding:26px 30px}
-.globo .t{line-height:1.18}
-.cola{position:absolute;width:0;height:0}
-.logo{position:absolute;height:92px}
+.zocalo .t{font-family:'RG CompactBlack','Archivo Black',sans-serif;line-height:1.32;text-transform:uppercase}
+.zocalo .t span.barra{background:var(--zb);color:var(--zt);padding:.03em .22em 0;box-shadow:.08em .08em 0 #0D0D0D;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.zocalo mark{background:var(--marca);color:var(--marca-tx)}
+.bajada{display:inline-block;background:var(--acento);color:#fff;font-family:'RG Medium','Archivo Narrow',sans-serif;
+  text-transform:uppercase;font-size:30px;line-height:1.2;letter-spacing:1.5px;padding:7px 16px 4px;box-shadow:5px 5px 0 #0D0D0D;margin-bottom:18px}
+.rayas{display:inline-block;margin-left:.25em}
+.rayas i{display:inline-block;width:.2em;height:.78em;transform:skewX(-22deg);margin-right:.08em;vertical-align:-.06em}
+.txt .t{line-height:1.26}
+.txt mark{background:var(--marca);color:var(--marca-tx);font-family:'RG CompactBlack','Archivo Black',sans-serif;
+  padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.nota{position:absolute;background:#fff;color:#0D0D0D;padding:26px 30px 22px;box-shadow:10px 10px 0 #0D0D0D}
+.nota .t{line-height:1.22}
+.nota mark{background:var(--marca);color:var(--marca-tx);font-family:'RG CompactBlack','Archivo Black',sans-serif;padding:0 .1em}
+.num{position:absolute;right:56px;top:52px;font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:28px;
+  background:#0D0D0D;color:#fff;padding:6px 14px}
+.logo{position:absolute}
 .capa{position:absolute;left:0;top:0;width:1080px;height:1350px}
 .icono{position:absolute}
-.sello{position:absolute;padding:6px 22px 2px;border:7px solid var(--sello);border-radius:10px;color:var(--sello);
+.sello{position:absolute;padding:6px 22px 2px;border:7px solid var(--acento);border-radius:10px;color:var(--acento);
   font-family:'RG CompactBlack','Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05}
 """
 
 
-def caja(cls, x, y, w, h, tam, contenido, alin="left", v="start", extra=""):
+def caja(cls, x, y, w, h, tam, contenido, alin="left", v="start"):
     just = {"start": "flex-start", "center": "center", "end": "flex-end"}[v]
-    return (f'<div class="caja {cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;justify-content:{just};{extra}">'
+    return (f'<div class="caja {cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;justify-content:{just}">'
             f'<div class="t" style="font-size:{tam}px;text-align:{alin}">{contenido}</div></div>')
 
 
-def foto_div(f, x, y, w, h, extra=""):
+def zocalo(texto, pal, barra=None, txt=None):
+    rayas = "".join(f'<i style="background:{c}"></i>' for c in pal["rayas"])
+    return (f'<span class="barra" style="--zb:{barra or pal["claro"]};--zt:{txt or pal["fondo"]}">{marcado(texto)}</span>'
+            f'<span class="rayas">{rayas}</span>')
+
+
+def foto_div(f, x, y, w, h):
     if not f:
         return ""
     fx, fy = f.get("foco", [0.5, 0.5])
     cls = "foto" + ("" if f.get("color", True) else " bn")
     return (f'<div class="{cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;'
-            f'background-image:url(\'{f["uri"]}\');background-position:{fx*100:.0f}% {fy*100:.0f}%;{extra}"></div>')
-
-
-def cola(x, y, ancho, alto, color, hacia="arriba"):
-    # triángulo del globo de diálogo
-    if hacia == "arriba":
-        pts = f"0 100%, 100% 100%, 15% 0"
-    else:
-        pts = f"0 0, 100% 0, 15% 100%"
-    return (f'<div class="cola" style="left:{x}px;top:{y}px;width:{ancho}px;height:{alto}px;background:{color};'
-            f'clip-path:polygon({pts})"></div>')
+            f'background-image:url(\'{f["uri"]}\');background-position:{fx*100:.0f}% {fy*100:.0f}%"></div>')
 
 
 def slide_html(s, i, n, pal, fotos, seccion):
     L = s.get("layout", "texto")
     f = fotos[s["foto"]] if isinstance(s.get("foto"), int) and s["foto"] < len(fotos) else None
-    tit, txt, glo = sin_punto(s.get("titulo", "")), sin_punto(s.get("texto", "")), sin_punto(s.get("globo", ""))
-    out, fondo = [], pal["claro"]
-    var = {"tx": "#000", "marca": pal["marcador"], "marca-tx": pal["oscuro"] if pal["marcador"] != pal["oscuro"] else "#fff",
-           "gl-bg": pal["oscuro"], "gl-tx": "#fff", "sello": "#D8230B"}
-    pie = True
+    tit, txt, nota = sin_punto(s.get("titulo", "")), sin_punto(s.get("texto", "")), sin_punto(s.get("nota", ""))
+    out, fondo, tx, num = [], pal["fondo"], pal["txt"], True
+    bajada = f'<div class="bajada">{html.escape(seccion)}</div><br>'
     if L == "portada":
-        fondo = pal["fuerte"]
-        var.update(tx=pal["txt_fuerte"])
-        out.append(foto_div(f, 0, 600, W, H - 600))
-        out.append('<div class="panel" style="top:1050px;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.55))"></div>')
-        # título: primera línea en caja oscura, el resto sobre el color (como la portada de A1000)
-        lineas = tit.split("|")
-        top = f'<span style="background:{pal["oscuro"]};color:#fff;padding:0 .12em">{marcado(lineas[0].strip())}</span>'
-        resto = ("<br>" + marcado(lineas[1].strip())) if len(lineas) > 1 else ""
-        out.append(caja("tit", 60, 60, 960, 520, 150, top + resto, v="end"))
-        out.append(f'<img class="logo" src="{logo("#000000")}" style="right:60px;bottom:52px">')
-        pie = False
+        out.append(foto_div(f, 0, 0, W, 960))
+        out.append(f'<div class="panel" style="top:960px;bottom:0;background:{pal["fondo"]}"></div>')
+        partes = [p.strip() for p in tit.split("|")]
+        kick = f'<div class="bajada">{html.escape(partes[0] if len(partes) > 1 else seccion)}</div><br>'
+        # el zócalo cruza el borde entre la foto y la franja, como en la tele
+        out.append(caja("zocalo", 56, 560, 968, 520, 112, kick + zocalo(partes[-1], pal), v="end"))
+        out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:60px;height:100px">')
+        num = False
     elif L == "foto_arriba":
-        fondo = pal["oscuro"]
-        var.update(tx="#fff", marca=pal["marcador"], **{"marca-tx": pal["oscuro"]})
-        out.append(foto_div(f, 0, 0, W, 690))
-        out.append(cola(120, 600, 150, 92, fondo, "arriba"))
-        if tit:
-            out.append(caja("tit", 60, 730, 960, 250, 84, marcado(tit), v="end"))
-        out.append(caja("txt", 60, 730 + (270 if tit else 0), 960, 470 - (270 if tit else 0), 46, marcado(txt)))
+        out.append(foto_div(f, 0, 0, W, 700))
+        out.append(caja("zocalo", 56, 470, 968, 360, 76, bajada + zocalo(tit, pal), v="end"))
+        out.append(caja("txt", 56, 870, 968, 410, 46, marcado(txt), v="center"))
     elif L == "foto_abajo":
-        fondo = pal["claro"]
-        out.append(foto_div(f, 0, 690, W, H - 690))
-        if tit:
-            out.append(caja("tit", 60, 70, 960, 250, 110, marcado(tit), v="end"))
-        out.append(caja("txt", 60, 70 + (275 if tit else 0), 960, 230, 46, marcado(txt)))
-        if glo:
-            var.update({"gl-bg": pal["fuerte"], "gl-tx": pal["txt_fuerte"]})
-            out.append(cola(760, 700, 120, 90, pal["fuerte"], "abajo"))
-            out.append(f'<div class="globo" style="left:470px;top:580px;width:560px">'
-                       f'<div class="t" style="font-size:38px">{marcado(glo)}</div></div>')
-    elif L == "foto_completa":
-        out.append(foto_div(f, 0, 0, W, H))
-        if tit:
-            var.update(tx=pal["marcador"])
-            out.append(caja("tit", 60, 80, 960, 420, 104, marcado(tit), extra="text-shadow:0 4px 18px rgba(0,0,0,.45)"))
-        if txt:
-            out.append(cola(330, 540, 140, 90, "#fff", "arriba"))
-            out.append(f'<div class="globo" style="left:300px;top:625px;width:720px;background:#fff;color:#000;--marca:{pal["marcador"]};--marca-tx:{pal["oscuro"]}">'
-                       f'<div class="t" style="font-size:40px">{marcado(txt)}</div></div>')
-        fondo = "#000"
+        fondo, tx = pal["claro"], "#0D0D0D"
+        out.append(caja("zocalo", 56, 60, 968, 330, 92, bajada + zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="end"))
+        out.append(caja("txt", 56, 410, 968, 300, 46, marcado(txt), v="center"))
+        out.append(foto_div(f, 0, 740, W, H - 740))
+        if nota:
+            out.append(f'<div class="nota" style="left:56px;bottom:64px;width:700px">'
+                       f'<div class="t" style="font-size:38px">{marcado(nota)}</div></div>')
     elif L == "texto":
-        fondo = pal["fuerte"]
-        var.update(tx=pal["txt_fuerte"], marca=pal["oscuro"], **{"marca-tx": pal["fuerte"] if pal["txt_fuerte"] != "#FFFFFF" else "#fff"})
-        out.append(caja("tit", 60, 80, 960, 420, 160, marcado(tit)))
-        out.append(caja("txt", 300, 520, 720, 340, 48, marcado(txt), alin="right", v="center"))
-        if glo:
-            out.append(cola(330, 880, 150, 110, pal["oscuro"], "arriba"))
-            out.append(f'<div class="globo" style="left:60px;top:985px;width:900px;--marca:{pal["marcador"]};--marca-tx:{pal["oscuro"]}">'
-                       f'<div class="t" style="font-size:44px">{marcado(glo)}</div></div>')
+        out.append(caja("zocalo", 56, 110, 968, 470, 140, bajada + zocalo(tit, pal), v="end"))
+        out.append(caja("txt", 56, 610, 968, 300, 50, marcado(txt), v="center"))
+        if nota:
+            out.append(f'<div class="nota" style="left:56px;top:950px;width:968px">'
+                       f'<div class="t" style="font-size:42px">{marcado(nota)}</div></div>')
     elif L == "cierre":
-        fondo = pal["claro"]
-        out.append(caja("tit", 60, 90, 960, 640, 160, marcado(tit), v="end"))
-        out.append(caja("txt", 300, 790, 720, 190, 50, marcado(txt), alin="right", v="center"))
-        out.append(f'<div class="panel" style="top:1010px;bottom:0;background:{pal["oscuro"]}"></div>')
-        out.append(cola(150, 1010, 190, 150, fondo, "abajo"))
-        out.append(f'<img class="logo" src="{logo(pal["oscuro"])}" style="right:60px;bottom:110px;height:110px">')
-        pie = False
-    if pie:
-        out.append(f'<div class="tag">{html.escape(seccion)}</div><div class="num">{i}-{n}</div>')
+        fondo, tx = pal["suave"], pal["fondo"]
+        out.append(caja("zocalo", 56, 110, 968, 560, 140, zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="end"))
+        out.append(caja("txt", 56, 710, 968, 280, 54, marcado(txt), v="start"))
+        out.append(f'<div class="panel" style="top:1060px;bottom:0;background:{pal["fondo"]}"></div>')
+        out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="left:50%;transform:translateX(-50%);bottom:78px;height:130px">')
+        num = False
+    if num:
+        out.append(f'<div class="num">{i:02d}/{n:02d}</div>')
     out.append(P.chiches_html(s.get("chiches", [])))
-    vars_css = ";".join(f"--{k}:{v}" for k, v in var.items())
+    var = f"--fondo:{fondo};--tx:{tx};--marca:{pal['marca']};--marca-tx:{pal['marca_tx']};--acento:{pal['acento']}"
     return (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{P.GOOGLE}">'
-            f'<style>{P.css_fuentes()}{CSS}</style></head><body style="--fondo:{fondo};{vars_css}">'
+            f'<link rel="stylesheet" href="{MONO}"><style>{P.css_fuentes()}{CSS}</style></head><body style="{var}">'
             + "".join(out) + P.AJUSTE + "</body></html>")
 
 
-W, H = P.W, P.H
-
-
 def armar(arte, fotos, out, n_carr, chrome):
-    pal = PALETAS.get(arte.get("paleta", "rojo"), PALETAS["rojo"])
+    pal = PALETAS.get(arte.get("paleta", "serio"), PALETAS["serio"])
     slides = arte["slides"]
     seccion = arte.get("seccion", "Soda")
     hechos = 0

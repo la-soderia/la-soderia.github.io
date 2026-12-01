@@ -117,7 +117,7 @@ def foto_div(f, x, y, w, h):
 
 
 PUENTE = 72  # px de la foto de la placa siguiente que asoman en el borde derecho (como la plantilla 01)
-AREAS = {"portada": (0, 800), "foto_arriba": (0, 700), "texto": (0, 540), "foto_abajo": (740, H - 740), "cierre": (0, 560)}
+AREAS = {"portada": (0, 800), "foto_arriba": (0, 700), "texto": (0, 540), "foto_abajo": (740, H - 740), "cierre": (0, 560), "titular": (0, 880), "cronologia": (0, 0)}
 
 
 def area_fotos(s):
@@ -185,6 +185,9 @@ def slide_html(s, i, n, pal, fotos, seccion, entra=False, sale=None):
         if nota:
             out.append(f'<div class="nota" style="left:56px;top:{950 + dy // 2 + 10}px;width:968px">'
                        f'<div class="t" style="font-size:40px">{marcado(nota)}</div></div>')
+    elif L == "titular":  # foto grande y el título solo, sin más texto
+        out.append(fotos_area(fs, 0, 0, W, 880, pal["fondo"], entra))
+        out.append(caja("zocalo", 56, 920, 900, 360, 104, bajada + zocalo(tit, pal), v="start"))
     elif L == "cronologia":
         # la historia en orden: fecha en barra + texto; a la derecha, fichas con la foto de cada uno
         out.append(caja("zocalo", 56, 60, 900, 170, 72, bajada + zocalo(tit, pal), v="end"))

@@ -359,6 +359,17 @@ def secuencia(n):
     return [1] + medio + [5]
 
 
+def capturar(chrome, h, png):
+    r = subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu",
+                        f"--screenshot={png}", "--window-size=1080,1350", "--hide-scrollbars",
+                        "--force-device-scale-factor=1", "--allow-file-access-from-files",
+                        "--virtual-time-budget=8000", h.as_uri()],
+                       capture_output=True, text=True, timeout=120)
+    if not png.exists():
+        raise RuntimeError(f"Falló {png.name}: {r.stderr[-300:]}")
+    return 1
+
+
 def buscar_chrome():
     for n in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser"):
         r = shutil.which(n)
@@ -400,6 +411,14 @@ def main(args):
         arte = fotos_ed.get(t.get("id"), [])
         if isinstance(arte, list):
             arte = {"fotos": arte}
+        if arte.get("estilo") == "editorial" and arte.get("slides"):
+            fotos = []
+            for f in arte.get("fotos", []):
+                p = RAIZ / f["archivo"]
+                fotos.append(dict(f, uri=p.resolve().as_uri()) if p.exists() else None)
+            import placas_soda
+            n_png += placas_soda.armar(arte, fotos, out, n, chrome)
+            continue
         textos = [arte.get("portada") or ic["portada"]] + placas
         seq = secuencia(len(textos))
         mesas = [cargar_mesa(m) for m in seq]

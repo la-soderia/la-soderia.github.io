@@ -100,6 +100,15 @@ def foto_div(f, x, y, w, h):
             f'background-image:url(\'{f["uri"]}\');background-position:{fx*100:.0f}% {fy*100:.0f}%"></div>')
 
 
+def fotos_area(fs, x, y, w, h, filete):
+    """Una foto o dos lado a lado (con un filete del color de fondo) en la misma zona."""
+    if len(fs) >= 2:
+        m = w // 2
+        return (foto_div(fs[0], x, y, m - 4, h) + foto_div(fs[1], x + m + 4, y, w - m - 4, h)
+                + f'<div class="panel" style="top:{y}px;height:{h}px;left:{x + m - 4}px;width:8px;right:auto;background:{filete}"></div>')
+    return foto_div(fs[0], x, y, w, h) if fs else ""
+
+
 def slide_html(s, i, n, pal, fotos, seccion):
     L = s.get("layout", "texto")
     fs = [fotos[k] for k in (s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")])
@@ -124,7 +133,7 @@ def slide_html(s, i, n, pal, fotos, seccion):
         out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:52px;height:92px">')
         num = False
     elif L == "foto_arriba":
-        out.append(foto_div(f, 0, 0, W, 700))
+        out.append(fotos_area(fs, 0, 0, W, 700, pal["fondo"]))
         out.append(caja("zocalo", 56, 470, 968, 360, 76, bajada + zocalo(tit, pal), v="end"))
         out.append(caja("txt", 56, 870, 968, 410, 46, marcado(txt), v="center"))
     elif L == "foto_abajo":
@@ -136,15 +145,16 @@ def slide_html(s, i, n, pal, fotos, seccion):
             out.append(f'<div class="nota" style="left:56px;bottom:64px;width:700px">'
                        f'<div class="t" style="font-size:38px">{marcado(nota)}</div></div>')
     elif L == "texto":
-        out.append(foto_div(f, 0, 0, W, 540))
-        out.append(caja("zocalo", 56, 330, 968, 330, 110, bajada + zocalo(tit, pal), v="end"))
-        out.append(caja("txt", 56, 690, 968, 230, 46, marcado(txt), v="center"))
+        dy = 150 if len(fs) >= 2 else 0  # con dos fotos, la zona de fotos es más alta para que entren enteras
+        out.append(fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"]))
+        out.append(caja("zocalo", 56, 330 + dy, 968, 330, 100 if dy else 110, bajada + zocalo(tit, pal), v="end"))
+        out.append(caja("txt", 56, 690 + dy, 968, 230 - dy // 2, 44 if dy else 46, marcado(txt), v="center"))
         if nota:
-            out.append(f'<div class="nota" style="left:56px;top:950px;width:968px">'
+            out.append(f'<div class="nota" style="left:56px;top:{950 + dy // 2 + 10}px;width:968px">'
                        f'<div class="t" style="font-size:40px">{marcado(nota)}</div></div>')
     elif L == "cierre":
         fondo, tx = pal["suave"], pal["fondo"]
-        out.append(foto_div(f, 0, 0, W, 560))
+        out.append(fotos_area(fs, 0, 0, W, 560, pal["suave"]))
         out.append(caja("zocalo", 56, 520, 968, 330, 110, zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="start"))
         out.append(caja("txt", 56, 870, 968, 170, 50, marcado(txt), v="start"))
         out.append(f'<div class="panel" style="top:1080px;bottom:0;background:{pal["fondo"]}"></div>')

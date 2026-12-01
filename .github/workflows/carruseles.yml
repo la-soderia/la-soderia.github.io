@@ -1,4 +1,4 @@
-name: Carruseles por mail
+name: Carruseles (aviso por mail de GitHub)
 
 on:
   push:
@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: datos
@@ -37,20 +38,28 @@ jobs:
           name: placas
           path: salida/carruseles
           if-no-files-found: warn
-      - name: Enviar mail
+      - name: Preparar aviso
+        id: aviso
         env:
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MAIL_TO: ${{ vars.MAIL_TO }}
           FORZAR: ${{ inputs.forzar }}
         run: |
-          if [ "$FORZAR" = "true" ]; then python3 scripts/enviar_carruseles.py --forzar
-          else python3 scripts/enviar_carruseles.py; fi
-      - name: Guardar registro
+          if [ "$FORZAR" = "true" ]; then out=$(python3 scripts/aviso_carruseles.py --forzar)
+          else out=$(python3 scripts/aviso_carruseles.py); fi
+          echo "$out"
+          case "$out" in LISTO*) echo "hay=1" >> "$GITHUB_OUTPUT";; esac
+      - name: Guardar placas y registro
+        if: steps.aviso.outputs.hay == '1'
         run: |
           git config user.name "carruseles-bot"
           git config user.email "carruseles-bot@users.noreply.github.com"
-          git add data/carruseles_enviados.json 2>/dev/null || true
+          git add carruseles data/carruseles_enviados.json
           git diff --cached --quiet && exit 0
-          git commit -m "Carruseles: edición enviada"
+          git commit -m "Carruseles: placas de la edición"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done
+      - name: Avisar (GitHub manda el mail)
+        if: steps.aviso.outputs.hay == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 10
+          gh issue create -R "$GITHUB_REPOSITORY" --title "$(cat salida/aviso_titulo.txt)" --body-file salida/aviso_cuerpo.md

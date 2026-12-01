@@ -62,6 +62,11 @@ La cobertura especial de las elecciones generales de España terminó el 30/11/2
 9. Antes de guardar, revisar: ¿cada tema tiene semáforo y fuentes? ¿Hay alguna cifra sin fuente? ¿Se marcaron las discrepancias?
 10. **Control de precisión (obligatorio, es la ley).** Después de guardar `data/edicion.json`, correr `python3 scripts/control_precision.py`. Si dice FRENADO, corregir cada falla que lista (decir cuál juez, fiscalía o informe; desarrollar la sigla la primera vez; sacar "según [medio]", los dos puntos y el "no es X, sino Y") y volver a correrlo. **No se publica hasta que diga OK.** Si una falla es una excepción legítima, no se fuerza: se anota en `alertas` y se avisa a la redacción, que decide si la suma a `data/control_excepciones.json`.
 
+## Ideas de carrusel, al grano (pedido de la redacción, 1/12/2026)
+- **La noticia del día va en la portada o en la placa 2, nunca después.** El contexto que la audiencia ya conoce (qué fue $LIBRA, quién es el acusado) va después y en una línea, o no va.
+- El orden es la noticia, el dato o documento que la prueba, la consecuencia para los pibes y las pibas, y el cierre con una pregunta.
+- "Pero, pero, pero… ¿Y nosotros qué?" se usa **solo cada tanto**, como mucho en uno de los 6 carruseles del día. Hay que variar con otros recursos de Soda, como la cifra gigante, la cita textual en grande, la ironía de lista ("Delitos graves…"), el "Mientras tanto…" o el "¿Y ahora?".
+
 ## Ideas de carrusel (lecciones de la redacción, 30/11/2026)
 Salen del carrusel "España giró a la derecha", publicado el 30/11 (referencia 4 de `CRITERIO-SODA.md`).
 - **Eje y arista.** El eje es el hecho (quién ganó, qué se decidió, qué pasó). La arista argentina se suma solo si está chequeada y toca a la audiencia de Soda; no se arma el carrusel para un nicho (por ejemplo "quienes tienen ciudadanía europea").

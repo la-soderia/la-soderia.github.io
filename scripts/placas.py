@@ -40,6 +40,7 @@ body{position:relative;font-family:'Barlow Condensed','Arial Narrow',sans-serif;
 .sug{position:absolute;left:80px;bottom:60px;max-width:700px;padding:12px 18px;border:2px solid rgba(255,255,255,.55);
  font-size:26px;line-height:1.2;color:rgba(255,255,255,.85);font-weight:600}
 .sug span{color:#F7B02E;font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.amarillo .num,.numneg{color:#141414}
 .num{position:absolute;top:62px;right:80px;font-family:'Archivo Black',sans-serif;font-size:34px;color:rgba(255,255,255,.7)}
 """
 
@@ -94,7 +95,8 @@ def pagina(texto, indice, total, es_portada, sugerida=None):
     if es_portada and sugerida:
         sug = f'<div class="sug"><span>Foto sugerida</span> {html.escape(str(sugerida))}</div>'
     sig = "" if ultima else '<div class="sig">&raquo;</div>'
-    num = "" if es_portada else f'<div class="num">{indice}/{total - 1}</div>'
+    cn = "num numneg" if "right:0;top:0;width:300px" in deco else "num"
+    num = "" if es_portada else f'<div class="{cn}">{indice}/{total - 1}</div>'
     return f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">

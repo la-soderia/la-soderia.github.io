@@ -10,6 +10,10 @@ on:
         description: "Archivo de la edición (vacío = data/edicion.json)"
         type: string
         default: ""
+      sin_aviso:
+        description: "Solo armar las placas (artifact), sin aviso"
+        type: boolean
+        default: false
       forzar:
         description: "Reenviar aunque la edición ya se haya mandado"
         type: boolean
@@ -54,6 +58,7 @@ jobs:
           if-no-files-found: warn
       - name: Preparar aviso
         id: aviso
+        if: ${{ inputs.sin_aviso != true }}
         env:
           FORZAR: ${{ inputs.forzar }}
           EDICION: ${{ inputs.edicion }}

@@ -38,7 +38,7 @@ def main(args):
     dia, hora = fecha_hora(ed)
     titulo = f"Carruseles de las {hora} h · {DIAS[dia.weekday()]} {dia.day}/{dia.month}"
     temas = [t for t in ed.get("temas", []) if (t.get("idea_carrusel") or {}).get("portada")][:3]
-    md = [f"Placas de la edición `{eid}`. Para bajar un PNG, tocalo y guardalo.\n"]
+    md = [f"@la-soderia, placas de la edición `{eid}`. Para bajar un PNG, tocalo y guardalo.\n"]
     total = 0
     for n, t in enumerate(temas, 1):
         ic = t["idea_carrusel"]

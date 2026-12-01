@@ -39,15 +39,17 @@ def foto(f, x, y, w, h):
     return dict(tipo="foto", archivo=Path(f["archivo"]).name, x=x, y=y, w=w, h=h, foco=f.get("foco", [0.5, 0.5]))
 
 
-def fotos_area(fs, x, y, w, h, filete):
+def fotos_area(fs, x, y, w, h, filete, entra=False):
+    # entra: la primera foto arranca S.PUENTE px antes y cruza a la mesa anterior (las mesas van pegadas)
+    e = S.PUENTE if entra else 0
     if len(fs) >= 2:
         m = w // 2
-        return [foto(fs[0], x, y, m - 4, h), foto(fs[1], x + m + 4, y, w - m - 4, h),
+        return [foto(fs[0], x - e, y, m - 4 + e, h), foto(fs[1], x + m + 4, y, w - m - 4, h),
                 dict(tipo="rect", x=x + m - 4, y=y, w=8, h=h, color=filete, nombre="filete")]
-    return [foto(fs[0], x, y, w, h)] if fs else []
+    return [foto(fs[0], x - e, y, w + e, h)] if fs else []
 
 
-def elementos(s, pal, fotos, seccion):
+def elementos(s, pal, fotos, seccion, entra=False):
     L = s.get("layout", "texto")
     ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
     fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
@@ -56,38 +58,38 @@ def elementos(s, pal, fotos, seccion):
     zoc = dict(negra=True, mayus=True, inter=1.12)
     if L == "portada":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
-        out += fotos_area(fs, 0, 0, W, 800, pal["fondo"])
+        out += fotos_area(fs, 0, 0, W, 800, pal["fondo"], entra)
         p = [x.strip() for x in tit.split("|")]
-        out.append(txt(56, 900, 968, 260, p[-1], 100, pal["fondo"], pal["acento"], barra=pal["claro"],
+        out.append(txt(56, 900, 900, 260, p[-1], 100, pal["fondo"], pal["acento"], barra=pal["claro"],
                        bajada=p[0] if len(p) > 1 else seccion, **zoc))
         out.append(dict(tipo="logo", archivo=Path(S.logo(pal["fondo"])).name, x=W - 56 - 260, y=H - 52 - 92, h=92))
     elif L == "foto_arriba":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
-        out += fotos_area(fs, 0, 0, W, 700, pal["fondo"])
-        out.append(txt(56, 560, 968, 270, tit, 76, pal["fondo"], pal["acento"], v="end", barra=pal["claro"], bajada=seccion, **zoc))
-        out.append(txt(56, 870, 968, 410, tx, 46, "#FFFFFF", pal["marca"], v="center"))
+        out += fotos_area(fs, 0, 0, W, 700, pal["fondo"], entra)
+        out.append(txt(56, 560, 900, 270, tit, 76, pal["fondo"], pal["acento"], v="end", barra=pal["claro"], bajada=seccion, **zoc))
+        out.append(txt(56, 870, 900, 410, tx, 46, "#FFFFFF", pal["marca"], v="center"))
     elif L == "texto":
         dy = 150 if len(fs) >= 2 else 0
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
-        out += fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"])
-        out.append(txt(56, 420 + dy, 968, 240, tit, 100 if dy else 110, pal["fondo"], pal["acento"], v="end",
+        out += fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"], entra)
+        out.append(txt(56, 420 + dy, 900, 240, tit, 100 if dy else 110, pal["fondo"], pal["acento"], v="end",
                        barra=pal["claro"], bajada=seccion, **zoc))
-        out.append(txt(56, 690 + dy, 968, 230 - dy // 2, tx, 44 if dy else 46, "#FFFFFF", pal["marca"], v="center"))
+        out.append(txt(56, 690 + dy, 900, 230 - dy // 2, tx, 44 if dy else 46, "#FFFFFF", pal["marca"], v="center"))
         if nota:
             out.append(txt(84, 990 + dy // 2, 912, 240, nota, 40, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
     elif L == "foto_abajo":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["claro"]))
-        out.append(txt(56, 120, 968, 270, tit, 92, "#FFFFFF", pal["marca"], v="end", barra=pal["fondo"], bajada=seccion, **zoc))
-        out.append(txt(56, 410, 968, 300, tx, 46, "#0D0D0D", pal["fondo"], v="center"))
-        out += fotos_area(fs, 0, 740, W, H - 740, pal["claro"])
+        out.append(txt(56, 120, 900, 270, tit, 92, "#FFFFFF", pal["marca"], v="end", barra=pal["fondo"], bajada=seccion, **zoc))
+        out.append(txt(56, 410, 900, 300, tx, 46, "#0D0D0D", pal["fondo"], v="center"))
+        out += fotos_area(fs, 0, 740, W, H - 740, pal["claro"], entra)
         if nota:
             out.append(txt(84, H - 64 - 150, 650, 130, nota, 38, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
     elif L == "cierre":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["suave"]))
-        out += fotos_area(fs, 0, 0, W, 560, pal["suave"])
-        out.append(txt(56, 600, 968, 300, tit, 110, "#FFFFFF", pal["marca"], barra=pal["fondo"], **zoc))
+        out += fotos_area(fs, 0, 0, W, 560, pal["suave"], entra)
+        out.append(txt(56, 600, 900, 300, tit, 110, "#FFFFFF", pal["marca"], barra=pal["fondo"], **zoc))
         if tx:
-            out.append(txt(56, 900, 968, 160, tx, 50, pal["fondo"], pal["fondo"]))
+            out.append(txt(56, 900, 900, 160, tx, 50, pal["fondo"], pal["fondo"]))
         out.append(dict(tipo="rect", x=0, y=1080, w=W, h=H - 1080, color=pal["fondo"]))
         out.append(dict(tipo="logo", archivo=Path(S.logo(pal["fondo"])).name, x=0, y=H - 70 - 120, h=120, centrado=True))
     return out
@@ -123,7 +125,8 @@ def main(a):
         ref = next(iter(sorted(ref_dir.glob(f"*-placa-{i}.png"))), None)
         if ref:
             shutil.copy(ref, salida / "referencia" / f"placa-{i}.png")
-        placas.append(dict(referencia=f"placa-{i}.png", elementos=elementos(s, pal, fotos, arte.get("seccion", "Soda"))))
+        entra = i > 1 and bool(s.get("foto") is not None)
+        placas.append(dict(referencia=f"placa-{i}.png", elementos=elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)))
     nombre_ai = f"Carrusel Soda - {ed['temas'][0]['titulo'][:60] if ed.get('temas') else eid}.ai".replace("/", "-")
     datos = dict(salida=nombre_ai, placas=placas)
     runtime = (RAIZ / "plantillas" / "illustrator" / "runtime.jsx").read_text(encoding="utf-8")

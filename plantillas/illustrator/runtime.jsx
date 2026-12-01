@@ -180,7 +180,7 @@ function referencia(layer, mesa, archivo) {
 function armar() {
   F_BLACK = fuente(["RightGrotesk-CompactBlack", "Right Grotesk Compact Black", "Arial-Black"]);
   F_MEDIUM = fuente(["RightGrotesk-Medium", "Right Grotesk Medium", "ArialMT"]);
-  var n = DATOS.placas.length, sep = 100;
+  var n = DATOS.placas.length, sep = 0; // mesas pegadas: las fotos que cruzan siguen de una placa a la otra
   var doc = app.documents.add(DocumentColorSpace.RGB, 1080, 1350);
   doc.artboards[0].artboardRect = [0, 0, 1080, -1350];
   for (var i = 1; i < n; i++) doc.artboards.add([i * (1080 + sep), 0, i * (1080 + sep) + 1080, -1350]);

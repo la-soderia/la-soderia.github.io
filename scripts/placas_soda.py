@@ -100,16 +100,31 @@ def foto_div(f, x, y, w, h):
             f'background-image:url(\'{f["uri"]}\');background-position:{fx*100:.0f}% {fy*100:.0f}%"></div>')
 
 
-def fotos_area(fs, x, y, w, h, filete):
-    """Una foto o dos lado a lado (con un filete del color de fondo) en la misma zona."""
+PUENTE = 72  # px de la foto de la placa siguiente que asoman en el borde derecho (como la plantilla 01)
+AREAS = {"portada": (0, 800), "foto_arriba": (0, 700), "texto": (0, 540), "foto_abajo": (740, H - 740), "cierre": (0, 560)}
+
+
+def area_fotos(s):
+    L = s.get("layout", "texto")
+    y, h = AREAS.get(L, (0, 0))
+    dos = isinstance(s.get("foto"), list) and len(s["foto"]) >= 2
+    if L == "texto" and dos:
+        h += 150
+    return y, h, (W // 2 - 4) if dos else W
+
+
+def fotos_area(fs, x, y, w, h, filete, entra=False):
+    """Una foto o dos lado a lado (con un filete del color de fondo) en la misma zona.
+    entra=True: la primera foto empieza PUENTE px antes del borde, porque ese pedazo se ve en la placa anterior."""
+    e = PUENTE if entra else 0
     if len(fs) >= 2:
         m = w // 2
-        return (foto_div(fs[0], x, y, m - 4, h) + foto_div(fs[1], x + m + 4, y, w - m - 4, h)
+        return (foto_div(fs[0], x - e, y, m - 4 + e, h) + foto_div(fs[1], x + m + 4, y, w - m - 4, h)
                 + f'<div class="panel" style="top:{y}px;height:{h}px;left:{x + m - 4}px;width:8px;right:auto;background:{filete}"></div>')
-    return foto_div(fs[0], x, y, w, h) if fs else ""
+    return foto_div(fs[0], x - e, y, w + e, h) if fs else ""
 
 
-def slide_html(s, i, n, pal, fotos, seccion):
+def slide_html(s, i, n, pal, fotos, seccion, entra=False, sale=None):
     L = s.get("layout", "texto")
     fs = [fotos[k] for k in (s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")])
           if isinstance(k, int) and k < len(fotos) and fotos[k]]
@@ -129,39 +144,42 @@ def slide_html(s, i, n, pal, fotos, seccion):
         out.append(f'<div class="panel" style="top:800px;bottom:0;background:{pal["fondo"]}"></div>')
         partes = [p.strip() for p in tit.split("|")]
         kick = f'<div class="bajada">{html.escape(partes[0] if len(partes) > 1 else seccion)}</div>{rayas}<br>'
-        out.append(caja("zocalo", 56, 836, 968, 340, 100, kick + zocalo(partes[-1], pal), v="start"))
+        out.append(caja("zocalo", 56, 836, 900, 340, 100, kick + zocalo(partes[-1], pal), v="start"))
         out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:52px;height:92px">')
         num = False
     elif L == "foto_arriba":
-        out.append(fotos_area(fs, 0, 0, W, 700, pal["fondo"]))
-        out.append(caja("zocalo", 56, 470, 968, 360, 76, bajada + zocalo(tit, pal), v="end"))
-        out.append(caja("txt", 56, 870, 968, 410, 46, marcado(txt), v="center"))
+        out.append(fotos_area(fs, 0, 0, W, 700, pal["fondo"], entra))
+        out.append(caja("zocalo", 56, 470, 900, 360, 76, bajada + zocalo(tit, pal), v="end"))
+        out.append(caja("txt", 56, 870, 900, 410, 46, marcado(txt), v="center"))
     elif L == "foto_abajo":
         fondo, tx = pal["claro"], "#0D0D0D"
-        out.append(caja("zocalo", 56, 60, 968, 330, 92, bajada + zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="end"))
-        out.append(caja("txt", 56, 410, 968, 300, 46, marcado(txt), v="center"))
+        out.append(caja("zocalo", 56, 60, 900, 330, 92, bajada + zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="end"))
+        out.append(caja("txt", 56, 410, 900, 300, 46, marcado(txt), v="center"))
         out.append(foto_div(f, 0, 740, W, H - 740))
         if nota:
             out.append(f'<div class="nota" style="left:56px;bottom:64px;width:700px">'
                        f'<div class="t" style="font-size:38px">{marcado(nota)}</div></div>')
     elif L == "texto":
         dy = 150 if len(fs) >= 2 else 0  # con dos fotos, la zona de fotos es más alta para que entren enteras
-        out.append(fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"]))
-        out.append(caja("zocalo", 56, 330 + dy, 968, 330, 100 if dy else 110, bajada + zocalo(tit, pal), v="end"))
-        out.append(caja("txt", 56, 690 + dy, 968, 230 - dy // 2, 44 if dy else 46, marcado(txt), v="center"))
+        out.append(fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"], entra))
+        out.append(caja("zocalo", 56, 330 + dy, 900, 330, 100 if dy else 110, bajada + zocalo(tit, pal), v="end"))
+        out.append(caja("txt", 56, 690 + dy, 900, 230 - dy // 2, 44 if dy else 46, marcado(txt), v="center"))
         if nota:
             out.append(f'<div class="nota" style="left:56px;top:{950 + dy // 2 + 10}px;width:968px">'
                        f'<div class="t" style="font-size:40px">{marcado(nota)}</div></div>')
     elif L == "cierre":
         fondo, tx = pal["suave"], pal["fondo"]
-        out.append(fotos_area(fs, 0, 0, W, 560, pal["suave"]))
-        out.append(caja("zocalo", 56, 520, 968, 330, 110, zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="start"))
-        out.append(caja("txt", 56, 870, 968, 170, 50, marcado(txt), v="start"))
+        out.append(fotos_area(fs, 0, 0, W, 560, pal["suave"], entra))
+        out.append(caja("zocalo", 56, 520, 900, 330, 110, zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="start"))
+        out.append(caja("txt", 56, 870, 900, 170, 50, marcado(txt), v="start"))
         out.append(f'<div class="panel" style="top:1080px;bottom:0;background:{pal["fondo"]}"></div>')
         out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="left:50%;transform:translateX(-50%);bottom:70px;height:120px">')
         num = False
+    if sale:  # pedazo de la foto de la placa siguiente: misma foto, mismo tamaño, corrida una placa
+        fs2, y2, h2, w2 = sale
+        out.append(foto_div(fs2, W - PUENTE, y2, w2 + PUENTE, h2))
     if num:
-        out.append(f'<div class="num">{i:02d}/{n:02d}</div>')
+        out.append(f'<div class="num" style="right:{56 + (PUENTE if sale else 0)}px">{i:02d}/{n:02d}</div>')
     out.append(P.chiches_html(s.get("chiches", [])))
     var = f"--fondo:{fondo};--tx:{tx};--marca:{pal['marca']};--marca-tx:{pal['marca_tx']};--acento:{pal['acento']}"
     return (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{P.GOOGLE}">'
@@ -174,9 +192,18 @@ def armar(arte, fotos, out, n_carr, chrome):
     slides = arte["slides"]
     seccion = arte.get("seccion", "Soda")
     hechos = 0
+    def primera(s):
+        ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
+        fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos) and fotos[k]]
+        return fs[0] if fs else None
     for i, s in enumerate(slides, 1):
+        sale = None
+        if i < len(slides) and primera(slides[i]) is not None:
+            y2, h2, w2 = area_fotos(slides[i])
+            sale = (primera(slides[i]), y2, h2, w2)
+        entra = i > 1 and primera(s) is not None
         h = out / f"c{n_carr}-placa{i}.html"
-        h.write_text(slide_html(s, i, len(slides), pal, fotos, seccion), encoding="utf-8")
+        h.write_text(slide_html(s, i, len(slides), pal, fotos, seccion, entra, sale), encoding="utf-8")
         if chrome:
             hechos += P.capturar(chrome, h, out / f"c{n_carr}-placa{i}.png")
     return hechos

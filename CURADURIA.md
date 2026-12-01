@@ -51,7 +51,7 @@ La cobertura especial de las elecciones generales de España terminó el 30/11/2
    - `fuentes`: 2 o 3 notas principales, de líneas distintas si se puede, con medio y url. El resto va en `otras`.
    - `primaria`: si existe.
    - `alertas`: discrepancias, datos a verificar o el "ojo con".
-   - `idea_carrusel`: para los 2 o 3 temas con más potencial, un objeto `{formato, enfoque, portada, placas[], copy, audiovisual[], a_chequear[]}` según `CRITERIO-SODA.md` (formato narrativo, como el carrusel del tren San Martín, o satírico de lista, como "Crímenes graves en la Argentina libertaria"). Sin gráficos; los carruseles llevan archivos audiovisuales o fotografías. **El carrusel lo redacta la redacción de Soda.**
+   - `idea_carrusel`: para los **3** temas con más potencial (siempre 3: el control frena la edición si hay menos), un objeto `{formato, enfoque, portada, placas[], copy, audiovisual[], a_chequear[]}` según `CRITERIO-SODA.md` (formato narrativo, como el carrusel del tren San Martín, o satírico de lista, como "Crímenes graves en la Argentina libertaria"). Sin gráficos; los carruseles llevan archivos audiovisuales o fotografías. **El carrusel lo redacta la redacción de Soda.** Esas 3 ideas se convierten solas en placas PNG y le llegan por mail a la redacción, así que la portada y cada placa tienen que ser cortas (portada hasta ~12 palabras, placa hasta ~35).
 5. `claves`: 4 o 5 puntos de "Lo que tenés que saber", cada uno con sus fuentes.
 6. `para_chequear`: los temas 🟡, con lo que falta para confirmarlos.
 7. `seguimiento`: los 🟠, con lo que se dice y dónde.

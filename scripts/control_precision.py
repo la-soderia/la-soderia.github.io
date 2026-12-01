@@ -15,6 +15,7 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
   2. Jamás "un/una" para algo identificable (un juez, una fiscalía, un informe...).
   3. Siglas desarrolladas la primera vez: "Instituto ... (INDEC)".
   4. Estilo: sin "no es X, sino Y", sin dos puntos, sin "en resumen" o "en definitiva".
+  5. Al menos 3 temas con idea de carrusel completa (portada y 3 placas o más).
 Las excepciones legítimas se agregan en data/control_excepciones.json.
 """
 import json
@@ -125,6 +126,16 @@ def controlar(ed, exc):
                 continue
             vistas.add(s)
             marcar(f'sigla "{s}" sin desarrollar la primera vez', m)
+    # Regla 5: tienen que ser 3 ideas de carrusel completas (se convierten solas en placas)
+    completas = 0
+    for t in ed.get("temas", []) or []:
+        ic = t.get("idea_carrusel") or {}
+        placas = [p for p in (ic.get("placas") or []) if str(p).strip()]
+        if str(ic.get("portada") or "").strip() and len(placas) >= 3:
+            completas += 1
+    if completas < 3:
+        fallas.append(("carruseles", "faltan ideas de carrusel",
+                       f"hay {completas} con portada y 3 placas o más; tienen que ser 3"))
     return fallas
 
 

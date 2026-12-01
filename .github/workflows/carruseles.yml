@@ -1,0 +1,56 @@
+name: Carruseles por mail
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/edicion.json"]
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Reenviar aunque la edición ya se haya mandado"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "45 14 * * *"   # 11:45 hora Argentina
+    - cron: "45 18 * * *"   # 15:45 hora Argentina
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  carruseles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar placas
+        run: python3 scripts/placas.py
+      - name: Subir placas
+        uses: actions/upload-artifact@v4
+        with:
+          name: placas
+          path: salida/carruseles
+          if-no-files-found: warn
+      - name: Enviar mail
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ vars.MAIL_TO }}
+          FORZAR: ${{ inputs.forzar }}
+        run: |
+          if [ "$FORZAR" = "true" ]; then python3 scripts/enviar_carruseles.py --forzar
+          else python3 scripts/enviar_carruseles.py; fi
+      - name: Guardar registro
+        run: |
+          git config user.name "carruseles-bot"
+          git config user.email "carruseles-bot@users.noreply.github.com"
+          git add data/carruseles_enviados.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Carruseles: edición enviada"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done

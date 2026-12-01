@@ -138,8 +138,8 @@ def slide_html(s, i, n, pal, fotos, seccion):
         out.append(caja("txt", 60, 70 + (275 if tit else 0), 960, 230, 46, marcado(txt)))
         if glo:
             var.update({"gl-bg": pal["fuerte"], "gl-tx": pal["txt_fuerte"]})
-            out.append(cola(760, 640, 120, 90, pal["fuerte"], "abajo"))
-            out.append(f'<div class="globo" style="left:470px;top:520px;width:560px">'
+            out.append(cola(760, 700, 120, 90, pal["fuerte"], "abajo"))
+            out.append(f'<div class="globo" style="left:470px;top:580px;width:560px">'
                        f'<div class="t" style="font-size:38px">{marcado(glo)}</div></div>')
     elif L == "foto_completa":
         out.append(foto_div(f, 0, 0, W, H))
@@ -163,7 +163,7 @@ def slide_html(s, i, n, pal, fotos, seccion):
     elif L == "cierre":
         fondo = pal["claro"]
         out.append(caja("tit", 60, 90, 960, 640, 160, marcado(tit), v="end"))
-        out.append(caja("txt", 300, 760, 720, 220, 50, marcado(txt), alin="right"))
+        out.append(caja("txt", 300, 790, 720, 190, 50, marcado(txt), alin="right", v="center"))
         out.append(f'<div class="panel" style="top:1010px;bottom:0;background:{pal["oscuro"]}"></div>')
         out.append(cola(150, 1010, 190, 150, fondo, "abajo"))
         out.append(f'<img class="logo" src="{logo(pal["oscuro"])}" style="right:60px;bottom:110px;height:110px">')

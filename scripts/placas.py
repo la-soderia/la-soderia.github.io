@@ -32,11 +32,12 @@ W, H = 1080, 1350
 
 # Cajas de texto medidas sobre la plantilla 01 (px desde arriba a la izquierda).
 CAJAS = {
-    1: dict(x=70, y=600, w=940, h=600, alin="center", v="center", tam=112, inter=0.93, clase="portada"),
-    2: dict(x=332, y=540, w=690, h=600, alin="left", v="center", tam=54.5, inter=1.255, clase="interior"),
-    3: dict(x=90, y=150, w=900, h=440, alin="center", v="end", tam=54.5, inter=1.255, clase="interior"),
-    4: dict(x=514, y=330, w=520, h=740, alin="left", v="center", tam=54.5, inter=1.255, clase="interior"),
-    5: dict(x=90, y=690, w=900, h=360, alin="center", v="start", tam=75, inter=0.92, clase="cierre"),
+    # tam = tamaño de arranque; el ajuste lo achica hasta que entra (así el texto llena la caja, como en lo publicado)
+    1: dict(x=60, y=520, w=960, h=700, alin="center", v="center", tam=210, inter=0.9, clase="portada"),
+    2: dict(x=325, y=150, w=710, h=1000, alin="left", v="center", tam=68, inter=1.2, clase="interior"),
+    3: dict(x=70, y=90, w=940, h=500, alin="center", v="center", tam=68, inter=1.2, clase="interior"),
+    4: dict(x=500, y=120, w=545, h=1000, alin="left", v="center", tam=68, inter=1.2, clase="interior"),
+    5: dict(x=60, y=680, w=960, h=380, alin="center", v="center", tam=110, inter=1.0, clase="cierre"),
 }
 
 

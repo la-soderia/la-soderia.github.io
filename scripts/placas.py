@@ -47,8 +47,7 @@ def css_fuentes():
         if f.exists():
             reglas.append(f"@font-face{{font-family:'RG {nombre}';src:url('{f.as_uri()}')}}")
     if not reglas:  # sin Right Grotesk: reemplazos gratuitos de Google Fonts
-        return ("@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;700"
-                "&family=Barlow+Condensed:wght@500;600&display=block');")
+        return ""  # sin Right Grotesk: se usan los reemplazos de Google Fonts (ver GOOGLE)
     return "\n".join(reglas)
 
 
@@ -66,12 +65,19 @@ svg.fondo{position:absolute;left:0;top:0}
 .cierre .t b{font-weight:400}
 """
 
+GOOGLE = ("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;700"
+          "&family=Barlow+Condensed:wght@500;600&display=block")
+
 AJUSTE = """
 <script>
-document.fonts.ready.then(()=>{
+window.addEventListener('load',async()=>{
+  const fams=['500 60px "RG Medium"','60px "RG CompactBlack"','60px "RG TightMedium"','60px "RG SpatialBlack"',
+    '500 60px "Archivo Narrow"','400 60px "Archivo Black"','500 60px "Barlow Condensed"'];
+  await Promise.all(fams.map(f=>document.fonts.load(f).catch(()=>null)));
+  await document.fonts.ready;
   document.querySelectorAll('.caja').forEach(c=>{
     const t=c.querySelector('.t'); let s=parseFloat(t.style.fontSize);
-    const ancho=()=>[...t.querySelectorAll('span.p')].some(p=>p.scrollWidth>c.clientWidth+1);
+    const ancho=()=>t.scrollWidth>c.clientWidth+1;
     while((t.scrollHeight>c.clientHeight||ancho())&&s>18){s-=1;t.style.fontSize=s+'px';}
   });
   document.body.setAttribute('data-listo','1');
@@ -187,6 +193,15 @@ def colocar(foto, caja):
     return x, y, w, h
 
 
+def _fila(c, k=1.25, o=-0.06):
+    return " ".join(f"{c*k*v:.4f}" for v in (0.2126, 0.7152, 0.0722)) + f" 0 {c*o:.4f}"
+
+
+# Foto en blanco y negro "multiplicada" sobre el rojo de la plantilla (como la portada de España)
+ROJIZO = ('<filter id="rojizo" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="'
+          + "  ".join([_fila(0.847), _fila(0.137), _fila(0.043), "0 0 0 1 0"]) + '"/></filter>')
+
+
 def armar_svg(k, mesa_paths, mesa_rojos, grupos, fotos_por_grupo):
     defs, cuerpo = [], []
     rojos_idx = {r["idx"]: r for r in mesa_rojos}
@@ -200,12 +215,12 @@ def armar_svg(k, mesa_paths, mesa_rojos, grupos, fotos_por_grupo):
                 cid = f"c{k}_{i}"
                 defs.append(f'<clipPath id="{cid}"><path transform="{r["tr"]}" d="{r["d"]}"/></clipPath>')
                 x, y, w, h = colocar(foto, g["caja"])
-                modo = "mix-blend-mode:multiply;" if g["primera"] == 0 else ""
+                estilo = "filter:url(#rojizo)" if g["primera"] == 0 else "filter:grayscale(1) contrast(1.15)"
                 cuerpo.append(f'<g clip-path="url(#{cid})"><image href="{foto["uri"]}" x="{x - k*W:.1f}" y="{y:.1f}" '
                               f'width="{w:.1f}" height="{h:.1f}" preserveAspectRatio="none" '
-                              f'style="filter:grayscale(1) contrast(1.15);{modo}"/></g>')
+                              f'style="{estilo}"/></g>')
     return (f'<svg class="fondo" xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
-            f'<defs>{"".join(defs)}</defs>{"".join(cuerpo)}</svg>')
+            f'<defs>{ROJIZO}{"".join(defs)}</defs>{"".join(cuerpo)}</svg>')
 
 
 def pagina(svg, mesa, texto):
@@ -214,7 +229,7 @@ def pagina(svg, mesa, texto):
     caja = (f'<div class="caja {c["clase"]}" style="left:{c["x"]}px;top:{c["y"]}px;width:{c["w"]}px;height:{c["h"]}px;'
             f'justify-content:{just}"><div class="t" style="font-size:{c["tam"]}px;line-height:{c["inter"]};'
             f'text-align:{c["alin"]}">{destacado(texto)}</div></div>')
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css_fuentes()}{CSS}</style></head>'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{GOOGLE}"><style>{css_fuentes()}{CSS}</style></head>'
             f'<body>{svg}{caja}{AJUSTE}</body></html>')
 
 

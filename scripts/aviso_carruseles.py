@@ -38,6 +38,8 @@ def main(args):
     origen = RAIZ / "salida" / "carruseles" / eid
     destino = RAIZ / "carruseles" / eid
     destino.mkdir(parents=True, exist_ok=True)
+    for viejo in list(destino.glob("*.png")) + list(destino.glob("*.zip")):
+        viejo.unlink()  # sin restos de una corrida anterior
     dia, hora = fecha_hora(ed)
     titulo = f"Carruseles de las {hora} h · {DIAS[dia.weekday()]} {dia.day}/{dia.month}"
     temas = [t for t in ed.get("temas", []) if (t.get("idea_carrusel") or {}).get("portada")][:3]

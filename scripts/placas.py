@@ -64,6 +64,11 @@ svg.fondo{position:absolute;left:0;top:0}
 .interior .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400}
 .portada .t{font-family:'RG TightMedium','Barlow Condensed',sans-serif;font-weight:500;text-transform:uppercase}
 .portada .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;color:#F9B233}
+.capa{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.icono{position:absolute;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.sello{position:absolute;padding:6px 22px 2px;border:7px solid #D8230B;border-radius:10px;color:#D8230B;
+  font-family:'RG CompactBlack','Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05;opacity:.93;
+  box-shadow:inset 0 0 0 4px rgba(249,178,51,.6);background:rgba(249,178,51,.25)}
 .cierre .t{font-family:'RG SpatialBlack','Archivo Black',sans-serif}
 .cierre .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;color:#D8230B;text-shadow:none;font-size:1.25em}
 """
@@ -229,14 +234,66 @@ def armar_svg(k, mesa_paths, mesa_rojos, grupos, fotos_por_grupo):
             f'<defs>{ROJIZO}{"".join(defs)}</defs>{"".join(cuerpo)}</svg>')
 
 
-def pagina(svg, mesa, texto):
-    c = CAJAS[mesa]
+ROJO_TXT = "#D8230B"
+ICONOS = {
+    # dibujos simples de trazo negro y relleno blanco, como los íconos del carrusel de España (viewBox 0 0 100 100)
+    "urna": '<rect x="12" y="38" width="76" height="54" rx="3"/><path d="M30 46h40"/>'
+            '<rect x="34" y="8" width="32" height="34" transform="rotate(8 50 25)"/>'
+            '<path d="M42 16l16 16M58 16l-16 16" stroke="#D8230B" stroke-width="6"/>',
+    "lapida": '<path d="M18 92V40a32 32 0 0 1 64 0v52Z"/><path d="M10 92h80"/>'
+              '<text x="50" y="58" text-anchor="middle" font-size="13" font-family="Archivo Black,sans-serif" fill="#000" stroke="none">Q.E.P.D.</text>',
+    "birrete": '<path d="M6 40L50 22l44 18-44 18Z"/><path d="M26 50v20c14 10 34 10 48 0V50"/><path d="M86 44v28"/>'
+               '<circle cx="86" cy="76" r="5" fill="#D8230B"/>',
+    "llama": '<path d="M50 8c8 18 30 28 30 52a30 30 0 0 1-60 0c0-14 8-22 14-28 0 10 4 16 10 18-2-16 2-30 6-42Z"/>'
+             '<path d="M50 62c4 6 12 10 12 18a12 12 0 0 1-24 0c0-6 6-10 12-18Z" fill="#D8230B"/>',
+    "pregunta": '<circle cx="50" cy="50" r="42"/><text x="50" y="70" text-anchor="middle" font-size="58" '
+                'font-family="Archivo Black,sans-serif" fill="#D8230B" stroke="none">?</text>',
+}
+
+
+def chiches_html(chiches):
+    out = []
+    for c in chiches:
+        tipo = c.get("tipo")
+        if tipo == "sello":
+            x, y = c.get("x", 120), c.get("y", 1080)
+            out.append(f'<div class="sello" style="left:{x}px;top:{y}px;font-size:{c.get("tam", 58)}px;'
+                       f'transform:rotate({c.get("rot", -8)}deg)">{html.escape(str(c.get("texto", "")))}</div>')
+        elif tipo == "flecha":
+            (x0, y0), (x1, y1) = c.get("desde", [700, 300]), c.get("hasta", [600, 520])
+            k = c.get("curva", 0.35)
+            mx, my = (x0+x1)/2 - (y1-y0)*k, (y0+y1)/2 + (x1-x0)*k
+            import math
+            ang = math.atan2(y1-my, x1-mx)
+            pts = [(x1 - 46*math.cos(ang + d), y1 - 46*math.sin(ang + d)) for d in (0.5, -0.5)]
+            out.append(f'<svg class="capa" viewBox="0 0 {W} {H}"><path d="M{x0} {y0}Q{mx:.0f} {my:.0f} {x1} {y1}'
+                       f'M{pts[0][0]:.0f} {pts[0][1]:.0f}L{x1} {y1}L{pts[1][0]:.0f} {pts[1][1]:.0f}" fill="none" '
+                       f'stroke="{ROJO_TXT}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+        elif tipo == "icono" and c.get("nombre") in ICONOS:
+            t = c.get("tam", 220)
+            out.append(f'<svg class="icono" viewBox="0 0 100 100" style="left:{c.get("x", 430)}px;top:{c.get("y", 80)}px;'
+                       f'width:{t}px;height:{t}px;transform:rotate({c.get("rot", 0)}deg)" fill="#fff" stroke="#000" '
+                       f'stroke-width="4" stroke-linejoin="round" stroke-linecap="round">{ICONOS[c["nombre"]]}</svg>')
+    return "".join(out)
+
+
+def caja_html(c, texto):
     just = {"center": "center", "start": "flex-start", "end": "flex-end"}[c["v"]]
-    caja = (f'<div class="caja {c["clase"]}" style="left:{c["x"]}px;top:{c["y"]}px;width:{c["w"]}px;height:{c["h"]}px;'
+    return (f'<div class="caja {c["clase"]}" style="left:{c["x"]}px;top:{c["y"]}px;width:{c["w"]}px;height:{c["h"]}px;'
             f'justify-content:{just}"><div class="t" style="font-size:{c["tam"]}px;line-height:{c["inter"]};'
             f'text-align:{c["alin"]}">{destacado(texto)}</div></div>')
+
+
+def pagina(svg, mesa, texto, chiches=()):
+    if mesa == 1 and "|" in texto:
+        # portada en dos golpes: arriba el título, abajo el remate grande (como "Y FUERTE.")
+        arriba, abajo = [p.strip() for p in texto.split("|", 1)]
+        cajas = (caja_html(dict(CAJAS[1], y=70, h=420, tam=170, v="start"), arriba)
+                 + caja_html(dict(CAJAS[1], y=820, h=340, tam=260, v="end"), abajo))
+    else:
+        cajas = caja_html(CAJAS[mesa], texto.replace("|", " "))
     return (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{GOOGLE}"><style>{css_fuentes()}{CSS}</style></head>'
-            f'<body>{svg}<div class="puntos"></div>{caja}{AJUSTE}</body></html>')
+            f'<body>{svg}<div class="puntos"></div>{cajas}{chiches_html(chiches)}{AJUSTE}</body></html>')
 
 
 def normal(s):
@@ -288,12 +345,15 @@ def main(args):
             placas = placas[1:]
         if placas and normal(placas[0]).startswith(normal(ic["portada"])):
             placas = placas[1:]
-        textos = [ic["portada"]] + placas
+        arte = fotos_ed.get(t.get("id"), [])
+        if isinstance(arte, list):
+            arte = {"fotos": arte}
+        textos = [arte.get("portada") or ic["portada"]] + placas
         seq = secuencia(len(textos))
         mesas = [cargar_mesa(m) for m in seq]
         grupos = agrupar_formas(mesas)
         fotos = []
-        for f in fotos_ed.get(t.get("id"), []):
+        for f in arte.get("fotos", []):
             p = RAIZ / f["archivo"]
             if p.exists() and tam_imagen(p):
                 fotos.append(dict(f, uri=p.resolve().as_uri(), tam=tam_imagen(p)))
@@ -304,7 +364,8 @@ def main(args):
             paths, rojos = mesas[m-1]
             svg = armar_svg(m-1, paths, rojos, grupos, fotos_por_grupo)
             h = out / f"c{n}-placa{m}.html"
-            h.write_text(pagina(svg, mesa, txt), encoding="utf-8")
+            chs = [c for c in arte.get("chiches", []) if c.get("placa") == m]
+            h.write_text(pagina(svg, mesa, txt, chs), encoding="utf-8")
             if chrome:
                 png = out / f"c{n}-placa{m}.png"
                 r = subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu",

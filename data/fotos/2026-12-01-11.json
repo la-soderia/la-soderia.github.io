@@ -1,87 +1,191 @@
 {
- "universidades-presupuesto-2027": [
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/u-marcha-15oct-a.jpg",
-   "medio": "Infobae",
-   "fecha": "15/10/2026",
-   "que_muestra": "5.ª Marcha Federal Universitaria frente al Congreso (foto de archivo, no es de esta semana)",
-   "nota_url": "https://www.infobae.com/",
-   "foco": [
-    0.5,
-    0.45
-   ]
-  },
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/u-diputados-presupuesto.jpg",
-   "medio": "La Nación (foto de Martín Cossarini)",
-   "fecha": "votación del Presupuesto 2027 en Diputados",
-   "que_muestra": "El recinto de la Cámara de Diputados con el tablero de la votación del Presupuesto 2027",
-   "nota_url": "https://www.lanacion.com.ar/politica/milei-dijo-que-podria-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-respetar-nid30112026/",
-   "foco": [
-    0.5,
-    0.35
-   ],
-   "color": true
-  },
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/u-milei-archivo.jpg",
-   "medio": "Infobae",
-   "fecha": "archivo",
-   "que_muestra": "Javier Milei hablando en un atril (foto de archivo)",
-   "nota_url": "https://www.infobae.com/politica/2026/11/30/milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-mantener-a-rajatabla-el-equilibrio-fiscal/",
-   "foco": [
-    0.3,
-    0.4
-   ]
-  },
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/u-marcha-15oct-b.jpg",
-   "medio": "Infobae",
-   "fecha": "15/10/2026",
-   "que_muestra": "5.ª Marcha Federal Universitaria frente al Congreso (foto de archivo)",
-   "nota_url": "https://www.infobae.com/",
-   "foco": [
-    0.5,
-    0.5
-   ]
-  }
- ],
- "argentina-lng": [
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/g-vaca-muerta-obra.jpg",
-   "medio": "Página/12 (foto de EFE)",
-   "fecha": "archivo",
-   "que_muestra": "Obra de infraestructura de gas en Vaca Muerta",
-   "nota_url": "https://www.pagina12.com.ar/2026/11/30/argentina-lng-como-es-el-proyecto-para-exportar-el-gas-licuado-de-vaca-muerta/",
-   "foco": [
-    0.5,
-    0.5
-   ]
-  },
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/g-firma-argentina-lng.jpg",
-   "medio": "Casa Rosada (foto oficial)",
-   "fecha": "30/11/2026",
-   "que_muestra": "Javier Milei en el atril durante la firma de Argentina LNG en el Palacio Libertad",
-   "nota_url": "https://www.casarosada.gob.ar/slider-principal/51448-discurso-del-presidente-javier-milei-en-la-firma-del-acuerdo-entre-ypf-eni-y-xrg-para-el-desarrollo-del-megaproyecto-de-inversion-argentina-lng-en-el-palacio-libertad",
-   "foco": [
-    0.35,
-    0.5
-   ],
-   "color": true
-  }
- ],
- "vih-preservativos-test": [
-  {
-   "archivo": "carruseles/fotos/2026-12-01-11/s-preservativos.jpg",
-   "medio": "elDiarioAR (foto de EFE/Villar López)",
-   "fecha": "archivo",
-   "que_muestra": "Un canasto con preservativos",
-   "nota_url": "https://www.eldiarioar.com/politica/vih-denuncian-nacion-no-distribuyo-12-millones-preservativos-350-000-test-previstos-2026_1_13706306.html",
-   "foco": [
-    0.5,
-    0.5
-   ]
-  }
- ]
+ "universidades-presupuesto-2027": {
+  "portada": "Milei no descartó vetar los fondos | *de las universidades.*",
+  "fotos": [
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/u-marcha-15oct-a.jpg",
+    "medio": "Infobae",
+    "fecha": "15/10/2026",
+    "que_muestra": "5.ª Marcha Federal Universitaria frente al Congreso (foto de archivo, no es de esta semana)",
+    "nota_url": "https://www.infobae.com/",
+    "foco": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/u-diputados-presupuesto.jpg",
+    "medio": "La Nación (foto de Martín Cossarini)",
+    "fecha": "votación del Presupuesto 2027 en Diputados",
+    "que_muestra": "El recinto de la Cámara de Diputados con el tablero de la votación del Presupuesto 2027",
+    "nota_url": "https://www.lanacion.com.ar/politica/milei-dijo-que-podria-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-respetar-nid30112026/",
+    "foco": [
+     0.5,
+     0.35
+    ],
+    "color": true
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/u-milei-archivo.jpg",
+    "medio": "Infobae",
+    "fecha": "archivo",
+    "que_muestra": "Javier Milei hablando en un atril (foto de archivo)",
+    "nota_url": "https://www.infobae.com/politica/2026/11/30/milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-mantener-a-rajatabla-el-equilibrio-fiscal/",
+    "foco": [
+     0.3,
+     0.4
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/u-marcha-15oct-b.jpg",
+    "medio": "Infobae",
+    "fecha": "15/10/2026",
+    "que_muestra": "5.ª Marcha Federal Universitaria frente al Congreso (foto de archivo)",
+    "nota_url": "https://www.infobae.com/",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "chiches": [
+   {
+    "placa": 2,
+    "tipo": "icono",
+    "nombre": "birrete",
+    "x": 580,
+    "y": 150,
+    "tam": 220,
+    "rot": -6
+   },
+   {
+    "placa": 3,
+    "tipo": "flecha",
+    "desde": [
+     880,
+     430
+    ],
+    "hasta": [
+     760,
+     690
+    ],
+    "curva": -0.35
+   },
+   {
+    "placa": 4,
+    "tipo": "sello",
+    "texto": "¿Veto?",
+    "x": 600,
+    "y": 1010,
+    "tam": 64,
+    "rot": -8
+   }
+  ]
+ },
+ "argentina-lng": {
+  "portada": "Para exportar gas | *US$50.750 millones.*",
+  "fotos": [
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/g-vaca-muerta-obra.jpg",
+    "medio": "Página/12 (foto de EFE)",
+    "fecha": "archivo",
+    "que_muestra": "Obra de infraestructura de gas en Vaca Muerta",
+    "nota_url": "https://www.pagina12.com.ar/2026/11/30/argentina-lng-como-es-el-proyecto-para-exportar-el-gas-licuado-de-vaca-muerta/",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/g-firma-argentina-lng.jpg",
+    "medio": "Casa Rosada (foto oficial)",
+    "fecha": "30/11/2026",
+    "que_muestra": "Javier Milei en el atril durante la firma de Argentina LNG en el Palacio Libertad",
+    "nota_url": "https://www.casarosada.gob.ar/slider-principal/51448-discurso-del-presidente-javier-milei-en-la-firma-del-acuerdo-entre-ypf-eni-y-xrg-para-el-desarrollo-del-megaproyecto-de-inversion-argentina-lng-en-el-palacio-libertad",
+    "foco": [
+     0.35,
+     0.5
+    ],
+    "color": true
+   }
+  ],
+  "chiches": [
+   {
+    "placa": 2,
+    "tipo": "icono",
+    "nombre": "llama",
+    "x": 580,
+    "y": 140,
+    "tam": 220,
+    "rot": 4
+   },
+   {
+    "placa": 3,
+    "tipo": "flecha",
+    "desde": [
+     900,
+     430
+    ],
+    "hasta": [
+     790,
+     690
+    ],
+    "curva": -0.35
+   },
+   {
+    "placa": 3,
+    "tipo": "sello",
+    "texto": "Firmado",
+    "x": 560,
+    "y": 930,
+    "tam": 60,
+    "rot": -9
+   },
+   {
+    "placa": 5,
+    "tipo": "icono",
+    "nombre": "pregunta",
+    "x": 580,
+    "y": 140,
+    "tam": 200,
+    "rot": 6
+   }
+  ]
+ },
+ "vih-preservativos-test": {
+  "portada": "12 millones de preservativos | *que no llegaron.*",
+  "fotos": [
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/s-preservativos.jpg",
+    "medio": "elDiarioAR (foto de EFE/Villar López)",
+    "fecha": "archivo",
+    "que_muestra": "Un canasto con preservativos",
+    "nota_url": "https://www.eldiarioar.com/politica/vih-denuncian-nacion-no-distribuyo-12-millones-preservativos-350-000-test-previstos-2026_1_13706306.html",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "chiches": [
+   {
+    "placa": 2,
+    "tipo": "sello",
+    "texto": "Denuncia",
+    "x": 560,
+    "y": 1030,
+    "tam": 64,
+    "rot": -8
+   },
+   {
+    "placa": 5,
+    "tipo": "icono",
+    "nombre": "pregunta",
+    "x": 580,
+    "y": 140,
+    "tam": 200,
+    "rot": 6
+   }
+  ]
+ }
 }

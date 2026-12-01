@@ -64,6 +64,7 @@ def main(args):
         if chq:
             md.append("**A chequear antes de publicar**\n\n" + "\n".join(f"- {limpiar(c)}" for c in chq) + "\n")
         fotos = fotos_ed.get(t.get("id"), [])
+        fotos = fotos.get("fotos", []) if isinstance(fotos, dict) else fotos
         if fotos:
             md.append("**Fotos**\n\n" + "\n".join(
                 f"- {f.get('que_muestra', '')}. {f.get('medio', '')}, {f.get('fecha', '')}. {f.get('nota_url', '')}" for f in fotos) + "\n")

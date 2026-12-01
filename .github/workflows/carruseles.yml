@@ -40,7 +40,7 @@ jobs:
         run: |
           if [ -n "$FUENTES_CLAVE" ] && [ -f plantillas/fuentes.tar.gz.enc ]; then
             mkdir -p salida/fuentes
-            openssl enc -d -aes-256-cbc -pbkdf2 -pass env:FUENTES_CLAVE -in plantillas/fuentes.tar.gz.enc | tar -xzf - -C salida/fuentes
+            openssl enc -d -aes-256-cbc -md sha256 -pass env:FUENTES_CLAVE -in plantillas/fuentes.tar.gz.enc | tar -xzf - -C salida/fuentes
           else echo "Sin fuentes Right Grotesk: se usan reemplazos"; fi
       - name: Generar placas
         env:

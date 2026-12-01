@@ -32,6 +32,8 @@ def main(args):
     if eid in enviados and not forzar:
         print("NADA")
         return 0
+    fj = RAIZ / "data" / "fotos" / f"{eid}.json"
+    fotos_ed = json.loads(fj.read_text(encoding="utf-8")) if fj.exists() else {}
     origen = RAIZ / "salida" / "carruseles" / eid
     destino = RAIZ / "carruseles" / eid
     destino.mkdir(parents=True, exist_ok=True)
@@ -59,6 +61,10 @@ def main(args):
         chq = ic.get("a_chequear") or []
         if chq:
             md.append("**A chequear antes de publicar**\n\n" + "\n".join(f"- {limpiar(c)}" for c in chq) + "\n")
+        fotos = fotos_ed.get(t.get("id"), [])
+        if fotos:
+            md.append("**Fotos**\n\n" + "\n".join(
+                f"- {f.get('que_muestra', '')}. {f.get('medio', '')}, {f.get('fecha', '')}. {f.get('nota_url', '')}" for f in fotos) + "\n")
         fu = t.get("fuentes") or []
         if fu:
             md.append("**Fuentes**\n\n" + "\n".join(f"- {f.get('medio', '')}: {f.get('url', '')}" for f in fu) + "\n")

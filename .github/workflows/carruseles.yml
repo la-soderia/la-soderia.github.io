@@ -6,6 +6,10 @@ on:
     paths: ["data/edicion.json"]
   workflow_dispatch:
     inputs:
+      edicion:
+        description: "Archivo de la edición (vacío = data/edicion.json)"
+        type: string
+        default: ""
       forzar:
         description: "Reenviar aunque la edición ya se haya mandado"
         type: boolean
@@ -30,8 +34,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Fuentes de la plantilla
+        env:
+          FUENTES_CLAVE: ${{ secrets.FUENTES_CLAVE }}
+        run: |
+          if [ -n "$FUENTES_CLAVE" ] && [ -f plantillas/fuentes.tar.gz.enc ]; then
+            mkdir -p salida/fuentes
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass env:FUENTES_CLAVE -in plantillas/fuentes.tar.gz.enc | tar -xzf - -C salida/fuentes
+          else echo "Sin fuentes Right Grotesk: se usan reemplazos"; fi
       - name: Generar placas
-        run: python3 scripts/placas.py
+        env:
+          EDICION: ${{ inputs.edicion }}
+        run: python3 scripts/placas.py ${EDICION:-data/edicion.json}
       - name: Subir placas
         uses: actions/upload-artifact@v4
         with:
@@ -42,9 +56,11 @@ jobs:
         id: aviso
         env:
           FORZAR: ${{ inputs.forzar }}
+          EDICION: ${{ inputs.edicion }}
         run: |
-          if [ "$FORZAR" = "true" ]; then out=$(python3 scripts/aviso_carruseles.py --forzar)
-          else out=$(python3 scripts/aviso_carruseles.py); fi
+          E=${EDICION:-data/edicion.json}
+          if [ "$FORZAR" = "true" ]; then out=$(python3 scripts/aviso_carruseles.py $E --forzar)
+          else out=$(python3 scripts/aviso_carruseles.py $E); fi
           echo "$out"
           case "$out" in LISTO*) echo "hay=1" >> "$GITHUB_OUTPUT";; esac
       - name: Guardar placas y registro

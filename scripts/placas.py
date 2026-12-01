@@ -1,120 +1,232 @@
 #!/usr/bin/env python3
-"""Convierte las ideas de carrusel de una edición en placas PNG de 1080x1350.
+"""Arma las placas PNG de las ideas de carrusel con la plantilla 01 de Soda.
 
 Uso:
-    python3 scripts/placas.py                         # data/edicion.json
-    python3 scripts/placas.py data/ediciones/X.json
-    python3 scripts/placas.py --solo-html             # deja solo los HTML (sin Chrome)
+    python3 scripts/placas.py [edicion.json] [--solo-html]
 
-Salida: salida/carruseles/<id-edicion>/c<N>-placa<M>.html y .png
+- Fondo: las mesas de "Soda Carrousel Plantilla 01" convertidas a SVG (plantillas/p01-mesaN.svg),
+  sin los textos de ejemplo. Placa 1 = mesa 1 (portada), última = mesa 5 (cierre), el medio
+  rota las mesas 2, 3 y 4.
+- Texto: en el lugar, la fuente y el tamaño de la plantilla (Right Grotesk, en salida/fuentes/).
+  Lo que va entre *asteriscos* sale en RightGrotesk-CompactBlack en mayúsculas.
+- Fotos: data/fotos/<id-edicion>.json → {tema_id: [{archivo, medio, fecha, que_muestra, nota_url, foco:[x,y]}]}.
+  Cada foto va a una forma roja, en orden. Las formas que cruzan de una placa a la otra comparten la foto,
+  como en la plantilla. En la portada la foto se funde con el rojo (multiplicar); en el resto va en blanco y negro.
+
+Salida: salida/carruseles/<id-edicion>/c<N>-placa<M>.png
 """
 import html
 import json
 import re
 import shutil
+import struct
 import subprocess
 import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+PLANT = RAIZ / "plantillas"
+FUENTES_DIR = RAIZ / "salida" / "fuentes"
 MAX_CARRUSELES = 3
+W, H = 1080, 1350
 
-FUENTES = ("https://fonts.googleapis.com/css2?family=Archivo+Black"
-           "&family=Barlow+Condensed:wght@600;800&display=swap")
+# Cajas de texto medidas sobre la plantilla 01 (px desde arriba a la izquierda).
+CAJAS = {
+    1: dict(x=70, y=600, w=940, h=600, alin="center", v="center", tam=112, inter=0.93, clase="portada"),
+    2: dict(x=332, y=540, w=690, h=600, alin="left", v="center", tam=54.5, inter=1.255, clase="interior"),
+    3: dict(x=90, y=150, w=900, h=440, alin="center", v="end", tam=54.5, inter=1.255, clase="interior"),
+    4: dict(x=514, y=330, w=520, h=740, alin="left", v="center", tam=54.5, inter=1.255, clase="interior"),
+    5: dict(x=90, y=690, w=900, h=360, alin="center", v="start", tam=75, inter=0.92, clase="cierre"),
+}
+
+
+def css_fuentes():
+    reglas = []
+    for nombre in ("Medium", "CompactBlack", "TightMedium", "SpatialBlack"):
+        f = FUENTES_DIR / f"RightGrotesk-{nombre}.otf"
+        if f.exists():
+            reglas.append(f"@font-face{{font-family:'RG {nombre}';src:url('{f.as_uri()}')}}")
+    if not reglas:  # sin Right Grotesk: reemplazos gratuitos de Google Fonts
+        return ("@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;700"
+                "&family=Barlow+Condensed:wght@500;600&display=block');")
+    return "\n".join(reglas)
+
 
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1350px;overflow:hidden}
-body{position:relative;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;color:#fff;background:var(--bg)}
-.rojo{--bg:#D6261C}.negro{--bg:#141414}.amarillo{--bg:#F7B02E}
-.deco{position:absolute}
-.logo{position:absolute;top:56px;left:80px;height:64px}
-.texto{position:absolute;left:80px;right:80px;overflow:hidden;line-height:1.08;display:flex;align-items:center}
-.texto>div{width:100%}
-.texto b{font-weight:800;color:#F7B02E}
-.portada .texto{font-family:'Archivo Black','Impact',sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:-.5px}
-.portada .texto b{font-weight:400}
-.amarillo .texto,.amarillo .texto b{color:#141414}
-.amarillo .texto b{color:#D6261C}
-.sig{position:absolute;right:70px;bottom:44px;font-family:'Archivo Black',sans-serif;font-size:130px;line-height:1;color:#F7B02E}
-.sug{position:absolute;left:80px;bottom:60px;max-width:700px;padding:12px 18px;border:2px solid rgba(255,255,255,.55);
- font-size:26px;line-height:1.2;color:rgba(255,255,255,.85);font-weight:600}
-.sug span{color:#F7B02E;font-weight:800;text-transform:uppercase;letter-spacing:1px}
-.amarillo .num,.num.numneg{color:#141414}
-.num{position:absolute;top:62px;right:80px;font-family:'Archivo Black',sans-serif;font-size:34px;color:rgba(255,255,255,.7)}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F9B233}
+svg.fondo{position:absolute;left:0;top:0}
+.caja{position:absolute;display:flex;flex-direction:column}
+.t{width:100%;font-kerning:normal}
+.interior .t{font-family:'RG Medium','Archivo Narrow',sans-serif;font-weight:500;color:#000}
+.interior .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;font-size:.976em}
+.portada .t{font-family:'RG TightMedium','Barlow Condensed',sans-serif;font-weight:500;color:#fff;text-transform:uppercase}
+.portada .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400}
+.cierre .t{font-family:'RG SpatialBlack','Archivo Black',sans-serif;color:#000}
+.cierre .t b{font-weight:400}
 """
 
-# (clase de fondo, decoración HTML) rotando entre placas interiores
-VARIANTES = [
-    ("rojo", '<div class="deco" style="left:0;top:0;width:100%;height:18px;background:#F7B02E"></div>'),
-    ("negro", '<div class="deco" style="left:0;top:0;width:44px;height:100%;background:#D6261C"></div>'
-              '<div class="deco" style="left:0;bottom:0;width:100%;height:150px;background:#D6261C;z-index:0"></div>'),
-    ("rojo", '<div class="deco" style="right:0;top:0;width:300px;height:210px;background:#F7B02E"></div>'),
-    ("negro", '<div class="deco" style="left:0;top:0;width:100%;height:24px;background:#D6261C"></div>'
-              '<div class="deco" style="left:80px;top:170px;width:140px;height:12px;background:#F7B02E"></div>'),
-    ("rojo", '<div class="deco" style="left:0;bottom:0;width:100%;height:210px;background:#141414"></div>'),
-]
-
-JS = """
-async function ajustar(){
-  try{await document.fonts.ready}catch(e){}
-  const caja=document.querySelector('.texto'),int=caja.firstElementChild;
-  let t=%d;
-  const max=caja.clientHeight;
-  int.style.fontSize=t+'px';
-  while(t>18&&(int.scrollHeight>max||int.scrollWidth>caja.clientWidth)){t-=2;int.style.fontSize=t+'px'}
-  document.title='listo';
-}
-window.addEventListener('load',ajustar);
+AJUSTE = """
+<script>
+document.fonts.ready.then(()=>{
+  document.querySelectorAll('.caja').forEach(c=>{
+    const t=c.querySelector('.t'); let s=parseFloat(t.style.fontSize);
+    const ancho=()=>[...t.querySelectorAll('span.p')].some(p=>p.scrollWidth>c.clientWidth+1);
+    while((t.scrollHeight>c.clientHeight||ancho())&&s>18){s-=1;t.style.fontSize=s+'px';}
+  });
+  document.body.setAttribute('data-listo','1');
+});
+</script>
 """
 
 
-def esc_destacado(txt):
-    """Escapa HTML y convierte *destacado* en <b>."""
-    partes = re.split(r"\*(.+?)\*", str(txt), flags=re.S)
+def destacado(txt):
+    partes = str(txt).split("*")
     out = []
     for i, p in enumerate(partes):
-        e = html.escape(p.strip() if False else p)
-        out.append(f"<b>{e}</b>" if i % 2 else e)
-    return "".join(out).replace("\n", "<br>")
+        palabras = [f'<span class="p">{html.escape(w)}</span>' for w in p.split(" ")]
+        frag = " ".join(palabras)
+        out.append(f"<b>{frag}</b>" if i % 2 else frag)
+    return "".join(out)
 
 
-def pagina(texto, indice, total, es_portada, sugerida=None):
-    ultima = indice == total - 1
-    if es_portada:
-        clase, deco = "rojo portada", ('<div class="deco" style="left:0;bottom:0;width:100%;height:36px;background:#F7B02E"></div>'
-                                       '<div class="deco" style="left:80px;top:150px;width:200px;height:14px;background:#F7B02E"></div>')
-        tam, top, bot = 150, 200, (330 if sugerida else 200)
-    elif ultima:
-        clase, deco = "amarillo", '<div class="deco" style="left:0;top:0;width:100%;height:260px;background:#141414"></div>'
-        tam, top, bot = 120, 330, 160
-    else:
-        clase, deco = VARIANTES[(indice - 1) % len(VARIANTES)]
-        tam, top, bot = 96, 230, 220
-    sug = ""
-    if es_portada and sugerida:
-        sug = f'<div class="sug"><span>Foto sugerida</span> {html.escape(str(sugerida))}</div>'
-    sig = "" if ultima else '<div class="sig">&raquo;</div>'
-    cn = "num numneg" if "right:0;top:0;width:300px" in deco else "num"
-    num = "" if es_portada else f'<div class="{cn}">{indice}/{total - 1}</div>'
-    return f"""<!doctype html>
-<html lang="es"><head><meta charset="utf-8">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{FUENTES}">
-<title>placa</title>
-<style>{CSS}</style></head>
-<body class="{clase}">
-{deco}
-<img class="logo" src="{LOGO}" alt="" style="z-index:2">
-{num}
-<div class="texto" style="top:{top}px;bottom:{bot}px;font-size:{tam}px;z-index:2"><div>{esc_destacado(texto)}</div></div>
-{sug}{sig}
-<script>{JS % tam}</script>
-</body></html>"""
+# --- formas rojas de la plantilla ---------------------------------------------------------
+
+def mat(a, b):
+    # compone a∘b (primero b, después a), en notación SVG matrix(a b c d e f)
+    return [a[0]*b[0]+a[2]*b[1], a[1]*b[0]+a[3]*b[1], a[0]*b[2]+a[2]*b[3], a[1]*b[2]+a[3]*b[3],
+            a[0]*b[4]+a[2]*b[5]+a[4], a[1]*b[4]+a[3]*b[5]+a[5]]
 
 
-LOGO = (RAIZ / "img" / "logo-blanco.png").as_uri()
+def bbox(path_d, transform):
+    ms = [list(map(float, m.split())) for m in re.findall(r'matrix\(([^)]*)\)', transform)]
+    M = [1, 0, 0, 1, 0, 0]
+    for m in ms:
+        M = mat(M, m)
+    pts, x, y = [], 0.0, 0.0
+    for cmd, nums in re.findall(r'([MLCHVhvZ])([^MLCHVhvZ]*)', path_d):
+        n = [float(v) for v in re.findall(r'-?[\d.]+(?:e-?\d+)?', nums)]
+        if cmd in 'MLC':
+            for i in range(0, len(n), 2):
+                x, y = n[i], n[i+1]; pts.append((x, y))
+        elif cmd == 'h':
+            x += n[0]; pts.append((x, y))
+        elif cmd == 'v':
+            y += n[0]; pts.append((x, y))
+    tp = [(M[0]*a+M[2]*b+M[4], M[1]*a+M[3]*b+M[5]) for a, b in pts]
+    xs, ys = [p[0] for p in tp], [p[1] for p in tp]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def cargar_mesa(n):
+    svg = (PLANT / f"p01-mesa{n}.svg").read_text()
+    paths = re.findall(r'<path[^>]*/>', svg)
+    rojos = []
+    for i, p in enumerate(paths):
+        if 'class="rojo"' in p:
+            d = re.search(r' d="([^"]*)"', p).group(1)
+            tr = re.search(r'transform="([^"]*)"', p).group(1)
+            rojos.append(dict(idx=i, d=d, tr=tr, bb=bbox(d, tr)))
+    return paths, rojos
+
+
+def agrupar_formas(mesas):
+    """Une las formas rojas que cruzan de una placa a la siguiente. Devuelve grupos con su caja panorámica."""
+    grupos, de = [], {}
+    for k, (paths, rojos) in enumerate(mesas):
+        for r in rojos:
+            x0, y0, x1, y1 = r["bb"]
+            g = None
+            if x0 <= 1 and k > 0:
+                for r2 in mesas[k-1][1]:
+                    a0, b0, a1, b1 = r2["bb"]
+                    if a1 >= W - 1 and min(y1, b1) - max(y0, b0) > 50:
+                        g = de[(k-1, r2["idx"])]
+            if g is None:
+                g = dict(partes=[], primera=k)
+                grupos.append(g)
+            g["partes"].append((k, r))
+            de[(k, r["idx"])] = g
+    for g in grupos:
+        xs0 = [k*W + max(r["bb"][0], 0) for k, r in g["partes"]]
+        xs1 = [k*W + min(r["bb"][2], W) for k, r in g["partes"]]
+        ys0 = [max(r["bb"][1], 0) for _, r in g["partes"]]
+        ys1 = [min(r["bb"][3], H) for _, r in g["partes"]]
+        g["caja"] = (min(xs0), min(ys0), max(xs1), max(ys1))
+    # orden: primero la portada, después de izquierda a derecha, por tamaño
+    grupos.sort(key=lambda g: (g["primera"] != 0, -(g["caja"][2]-g["caja"][0])*(g["caja"][3]-g["caja"][1]) if g["primera"] == 0 else g["caja"][0]))
+    return grupos
+
+
+def tam_imagen(p):
+    b = p.read_bytes()
+    if b[:8] == b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II', b[16:24])
+    i = 2
+    while i < len(b):
+        if b[i] != 0xFF:
+            i += 1; continue
+        m = b[i+1]
+        if m in (0xC0, 0xC1, 0xC2):
+            h, w = struct.unpack('>HH', b[i+5:i+9]); return w, h
+        i += 2 + struct.unpack('>H', b[i+2:i+4])[0]
+    return None
+
+
+def colocar(foto, caja):
+    """Devuelve x, y, w, h de la foto cubriendo la caja (coordenadas panorámicas), con punto de foco."""
+    iw, ih = foto["tam"]
+    x0, y0, x1, y1 = caja
+    cw, ch = x1 - x0, y1 - y0
+    k = max(cw/iw, ch/ih)
+    w, h = iw*k, ih*k
+    fx, fy = foto.get("foco", [0.5, 0.5])
+    x = x0 + cw/2 - fx*w
+    y = y0 + ch/2 - fy*h
+    x = min(x0, max(x1 - w, x)); y = min(y0, max(y1 - h, y))
+    return x, y, w, h
+
+
+def armar_svg(k, mesa_paths, mesa_rojos, grupos, fotos_por_grupo):
+    defs, cuerpo = [], []
+    rojos_idx = {r["idx"]: r for r in mesa_rojos}
+    for i, p in enumerate(mesa_paths):
+        cuerpo.append(p)
+        if i in rojos_idx:
+            r = rojos_idx[i]
+            g = next((g for g in grupos if any(kk == k and rr["idx"] == i for kk, rr in g["partes"])), None)
+            foto = fotos_por_grupo.get(id(g)) if g else None
+            if foto:
+                cid = f"c{k}_{i}"
+                defs.append(f'<clipPath id="{cid}"><path transform="{r["tr"]}" d="{r["d"]}"/></clipPath>')
+                x, y, w, h = colocar(foto, g["caja"])
+                modo = "mix-blend-mode:multiply;" if g["primera"] == 0 else ""
+                cuerpo.append(f'<g clip-path="url(#{cid})"><image href="{foto["uri"]}" x="{x - k*W:.1f}" y="{y:.1f}" '
+                              f'width="{w:.1f}" height="{h:.1f}" preserveAspectRatio="none" '
+                              f'style="filter:grayscale(1) contrast(1.15);{modo}"/></g>')
+    return (f'<svg class="fondo" xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
+            f'<defs>{"".join(defs)}</defs>{"".join(cuerpo)}</svg>')
+
+
+def pagina(svg, mesa, texto):
+    c = CAJAS[mesa]
+    just = {"center": "center", "start": "flex-start", "end": "flex-end"}[c["v"]]
+    caja = (f'<div class="caja {c["clase"]}" style="left:{c["x"]}px;top:{c["y"]}px;width:{c["w"]}px;height:{c["h"]}px;'
+            f'justify-content:{just}"><div class="t" style="font-size:{c["tam"]}px;line-height:{c["inter"]};'
+            f'text-align:{c["alin"]}">{destacado(texto)}</div></div>')
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css_fuentes()}{CSS}</style></head>'
+            f'<body>{svg}{caja}{AJUSTE}</body></html>')
+
+
+def normal(s):
+    return re.sub(r'[^a-z0-9áéíóúñü]', '', str(s).replace("*", "").lower())
+
+
+def secuencia(n):
+    if n <= 1:
+        return [1]
+    medio = [(2, 3, 4)[i % 3] for i in range(n - 2)]
+    return [1] + medio + [5]
 
 
 def buscar_chrome():
@@ -136,6 +248,10 @@ def main(args):
     if not temas:
         print("Sin ideas de carrusel en la edición; nada para generar.")
         return 0
+    if not FUENTES_DIR.exists():
+        print("AVISO: no están las fuentes Right Grotesk en salida/fuentes/; se usan reemplazos.")
+    fotos_json = RAIZ / "data" / "fotos" / f"{eid}.json"
+    fotos_ed = json.loads(fotos_json.read_text(encoding="utf-8")) if fotos_json.exists() else {}
     chrome = None if solo_html else buscar_chrome()
     if not solo_html and not chrome:
         print("No encontré Chrome. Usá --solo-html o instalalo.")
@@ -146,11 +262,28 @@ def main(args):
     n_png = 0
     for n, t in enumerate(temas, 1):
         ic = t["idea_carrusel"]
-        textos = [ic["portada"]] + [p for p in ic.get("placas", []) if str(p).strip()]
-        sugerida = (ic.get("audiovisual") or [None])[0]
-        for m, txt in enumerate(textos, 1):
+        placas = [p for p in ic.get("placas", []) if str(p).strip()]
+        if placas and normal(placas[0]) == normal(ic["portada"]).rstrip("."):
+            placas = placas[1:]
+        if placas and normal(placas[0]).startswith(normal(ic["portada"])):
+            placas = placas[1:]
+        textos = [ic["portada"]] + placas
+        seq = secuencia(len(textos))
+        mesas = [cargar_mesa(m) for m in seq]
+        grupos = agrupar_formas(mesas)
+        fotos = []
+        for f in fotos_ed.get(t.get("id"), []):
+            p = RAIZ / f["archivo"]
+            if p.exists() and tam_imagen(p):
+                fotos.append(dict(f, uri=p.resolve().as_uri(), tam=tam_imagen(p)))
+            else:
+                print(f"AVISO: falta o no se lee la foto {f.get('archivo')}")
+        fotos_por_grupo = {id(g): fotos[i] for i, g in enumerate(grupos) if i < len(fotos)}
+        for m, (txt, mesa) in enumerate(zip(textos, seq), 1):
+            paths, rojos = mesas[m-1]
+            svg = armar_svg(m-1, paths, rojos, grupos, fotos_por_grupo)
             h = out / f"c{n}-placa{m}.html"
-            h.write_text(pagina(txt, m - 1, len(textos), m == 1, sugerida if m == 1 else None), encoding="utf-8")
+            h.write_text(pagina(svg, mesa, txt), encoding="utf-8")
             if chrome:
                 png = out / f"c{n}-placa{m}.png"
                 r = subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu",

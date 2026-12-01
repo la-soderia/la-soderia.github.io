@@ -88,8 +88,7 @@ def caja(cls, x, y, w, h, tam, contenido, alin="left", v="start"):
 
 def zocalo(texto, pal, barra=None, txt=None):
     rayas = "".join(f'<i style="background:{c}"></i>' for c in pal["rayas"])
-    return (f'<span class="barra" style="--zb:{barra or pal["claro"]};--zt:{txt or pal["fondo"]}">{marcado(texto)}</span>'
-            f'<span class="rayas">{rayas}</span>')
+    return f'<span class="barra" style="--zb:{barra or pal["claro"]};--zt:{txt or pal["fondo"]}">{marcado(texto)}</span>'
 
 
 def foto_div(f, x, y, w, h):
@@ -106,15 +105,16 @@ def slide_html(s, i, n, pal, fotos, seccion):
     f = fotos[s["foto"]] if isinstance(s.get("foto"), int) and s["foto"] < len(fotos) else None
     tit, txt, nota = sin_punto(s.get("titulo", "")), sin_punto(s.get("texto", "")), sin_punto(s.get("nota", ""))
     out, fondo, tx, num = [], pal["fondo"], pal["txt"], True
-    bajada = f'<div class="bajada">{html.escape(seccion)}</div><br>'
+    rayas = '<span class="rayas" style="font-size:44px">' + "".join(f'<i style="background:{c}"></i>' for c in pal["rayas"]) + "</span>"
+    bajada = f'<div class="bajada">{html.escape(seccion)}</div>{rayas}<br>'
     if L == "portada":
-        out.append(foto_div(f, 0, 0, W, 960))
-        out.append(f'<div class="panel" style="top:960px;bottom:0;background:{pal["fondo"]}"></div>')
+        # la foto queda entera arriba; el zócalo va en la franja, sin tapar nada de la foto
+        out.append(foto_div(f, 0, 0, W, 800))
+        out.append(f'<div class="panel" style="top:800px;bottom:0;background:{pal["fondo"]}"></div>')
         partes = [p.strip() for p in tit.split("|")]
-        kick = f'<div class="bajada">{html.escape(partes[0] if len(partes) > 1 else seccion)}</div><br>'
-        # el zócalo cruza el borde entre la foto y la franja, como en la tele
-        out.append(caja("zocalo", 56, 560, 968, 520, 112, kick + zocalo(partes[-1], pal), v="end"))
-        out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:60px;height:100px">')
+        kick = f'<div class="bajada">{html.escape(partes[0] if len(partes) > 1 else seccion)}</div>{rayas}<br>'
+        out.append(caja("zocalo", 56, 836, 968, 340, 100, kick + zocalo(partes[-1], pal), v="start"))
+        out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:52px;height:92px">')
         num = False
     elif L == "foto_arriba":
         out.append(foto_div(f, 0, 0, W, 700))

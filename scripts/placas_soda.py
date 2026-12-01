@@ -129,17 +129,19 @@ def slide_html(s, i, n, pal, fotos, seccion):
             out.append(f'<div class="nota" style="left:56px;bottom:64px;width:700px">'
                        f'<div class="t" style="font-size:38px">{marcado(nota)}</div></div>')
     elif L == "texto":
-        out.append(caja("zocalo", 56, 110, 968, 470, 140, bajada + zocalo(tit, pal), v="end"))
-        out.append(caja("txt", 56, 610, 968, 300, 50, marcado(txt), v="center"))
+        out.append(foto_div(f, 0, 0, W, 540))
+        out.append(caja("zocalo", 56, 330, 968, 330, 110, bajada + zocalo(tit, pal), v="end"))
+        out.append(caja("txt", 56, 690, 968, 230, 46, marcado(txt), v="center"))
         if nota:
             out.append(f'<div class="nota" style="left:56px;top:950px;width:968px">'
-                       f'<div class="t" style="font-size:42px">{marcado(nota)}</div></div>')
+                       f'<div class="t" style="font-size:40px">{marcado(nota)}</div></div>')
     elif L == "cierre":
         fondo, tx = pal["suave"], pal["fondo"]
-        out.append(caja("zocalo", 56, 110, 968, 560, 140, zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="end"))
-        out.append(caja("txt", 56, 710, 968, 280, 54, marcado(txt), v="start"))
-        out.append(f'<div class="panel" style="top:1060px;bottom:0;background:{pal["fondo"]}"></div>')
-        out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="left:50%;transform:translateX(-50%);bottom:78px;height:130px">')
+        out.append(foto_div(f, 0, 0, W, 560))
+        out.append(caja("zocalo", 56, 520, 968, 330, 110, zocalo(tit, pal, barra=pal["fondo"], txt="#fff"), v="start"))
+        out.append(caja("txt", 56, 870, 968, 170, 50, marcado(txt), v="start"))
+        out.append(f'<div class="panel" style="top:1080px;bottom:0;background:{pal["fondo"]}"></div>')
+        out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="left:50%;transform:translateX(-50%);bottom:70px;height:120px">')
         num = False
     if num:
         out.append(f'<div class="num">{i:02d}/{n:02d}</div>')

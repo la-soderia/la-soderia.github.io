@@ -12,26 +12,15 @@
     "nota_url": "https://www.lanacion.com.ar/seguridad/condenaron-a-prision-perpetua-al-segundo-acusado-por-el-femicidio-de-micaela-garcia-nid30112026/",
     "foco": [
      0.5,
-     0.3
+     0.5
     ],
     "color": false
-   },
-   {
-    "archivo": "carruseles/fotos/2026-12-01-micaela/pavon-juicio.jpg",
-    "medio": "La Nación",
-    "fecha": "segundo juicio, Gualeguay",
-    "que_muestra": "Néstor Pavón declara en el segundo juicio",
-    "nota_url": "https://www.lanacion.com.ar/seguridad/condenaron-a-prision-perpetua-al-segundo-acusado-por-el-femicidio-de-micaela-garcia-nid30112026/",
-    "foco": [
-     0.35,
-     0.4
-    ]
    },
    {
     "archivo": "carruseles/fotos/2026-12-01-micaela/tribunales-gualeguay.jpg",
     "medio": "La Nación",
     "fecha": "30/11/2026",
-    "que_muestra": "Familiares de Micaela, vecinos y organizaciones frente a los tribunales de Gualeguay",
+    "que_muestra": "Familiares de Micaela, vecinos y organizaciones frente a los tribunales de Gualeguay el día de la sentencia",
     "nota_url": "https://www.lanacion.com.ar/seguridad/condenaron-a-prision-perpetua-al-segundo-acusado-por-el-femicidio-de-micaela-garcia-nid30112026/",
     "foco": [
      0.5,
@@ -39,10 +28,32 @@
     ]
    },
    {
+    "archivo": "carruseles/fotos/2026-12-01-micaela/corte-suprema-palacio.jpg",
+    "medio": "Wikimedia Commons",
+    "fecha": "archivo",
+    "que_muestra": "Palacio de Justicia de la Nación, sede de la Corte Suprema",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_de_la_Naci%C3%B3n_01.jpg",
+    "foco": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-micaela/ni-una-menos-2017.jpg",
+    "medio": "Wikimedia Commons",
+    "fecha": "3/6/2017",
+    "que_muestra": "Marcha Ni Una Menos en Buenos Aires, dos meses después del femicidio de Micaela. Cartel \"Ni una menos, ni una más\"",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Marcha_Ni_Una_Menos_en_Buenos_Aires_2017_14.jpg",
+    "foco": [
+     0.5,
+     0.42
+    ]
+   },
+   {
     "archivo": "carruseles/fotos/2026-12-01-micaela/yuyo-garcia.jpg",
     "medio": "Infobae",
-    "fecha": "30/11/2026",
-    "que_muestra": "Néstor \"Yuyo\" García, papá de Micaela, abrazado tras la sentencia",
+    "fecha": "archivo",
+    "que_muestra": "Néstor \"Yuyo\" García y Andrea Lescano, padres de Micaela",
     "nota_url": "https://www.infobae.com/sociedad/policiales/2026/11/30/no-es-un-dia-de-alegria-es-un-dia-de-reparacion-la-palabra-del-padre-de-micaela-garcia-tras-la-condena-a-nestor-pavon/",
     "foco": [
      0.45,
@@ -53,20 +64,19 @@
     "archivo": "carruseles/fotos/2026-12-01-micaela/cartel-justicia-por-micaela.jpg",
     "medio": "Infobae (foto de José Granata para Télam)",
     "fecha": "archivo",
-    "que_muestra": "Cartel \"Justicia por Micaela #NI UNA MENOS\" con su foto",
+    "que_muestra": "Cartel \"Justicia por Micaela #NI UNA MENOS\"",
     "nota_url": "https://www.infobae.com/sociedad/policiales/2026/10/29/comienza-hoy-el-segundo-juicio-contra-nestor-pavon-por-el-femicidio-de-micaela-garcia/",
     "foco": [
      0.5,
-     0.62
-    ],
-    "color": true
+     0.55
+    ]
    }
   ],
   "slides": [
    {
     "layout": "portada",
     "titulo": "Micaela García|Perpetua para Pavón, casi 10 años después",
-    "foto": 4
+    "foto": 0
    },
    {
     "layout": "foto_arriba",
@@ -78,25 +88,27 @@
     "layout": "texto",
     "titulo": "¿Por qué recién ahora?",
     "texto": "En 2017 Sebastián Wagner fue condenado a perpetua como autor. A Pavón le dieron *cinco años solo por encubrimiento agravado*",
-    "nota": "En diciembre de 2024 la Corte Suprema anuló esa condena y ordenó un juicio nuevo. *Esta vez lo juzgaron como coautor*"
+    "nota": "En diciembre de 2024 la Corte Suprema anuló esa condena y ordenó un juicio nuevo. *Esta vez lo juzgaron como coautor*",
+    "foto": 2
    },
    {
     "layout": "foto_abajo",
-    "foto": 2,
+    "foto": 3,
     "titulo": "Micaela tenía 21 años",
     "texto": "El 1 de abril de 2017 salió de un boliche en Gualeguay. Según el tribunal, *Wagner y Pavón la subieron por la fuerza a un auto*",
     "nota": "Afuera de los tribunales, vecinos y organizaciones esperaron la sentencia"
    },
    {
     "layout": "foto_arriba",
-    "foto": 3,
+    "foto": 4,
     "titulo": "“Mi Negra se comportó como una leona”",
     "texto": "Lo dijo Néstor “Yuyo” García, el papá de Micaela, después del veredicto. También dijo *“No es un día de alegría”*"
    },
    {
     "layout": "cierre",
     "titulo": "Por ella existe la *Ley Micaela*",
-    "texto": "Obliga a capacitar en género a quienes trabajan en los tres poderes del Estado nacional. *¿La conocías?*"
+    "texto": "Obliga a capacitar en género a quienes trabajan en los tres poderes del Estado nacional. *¿La conocías?*",
+    "foto": 5
    }
   ]
  }

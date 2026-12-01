@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Arma el paquete para Illustrator de un carrusel editorial (estilo zócalo de Soda).
+
+Uso: python3 scripts/exportar_illustrator.py <edicion.json> <tema_id> <carpeta_salida> [--originales DIR]
+
+Deja en <carpeta_salida>:
+  EJECUTAR ESTE SCRIPT - Carrusel Soda.jsx   (arma el .ai editable, con capas)
+  imagenes/      fotos originales en su resolución completa (las usa el script)
+  logos/         logos vectoriales del manual de marca
+  referencia/    las placas PNG que hizo el motor (capa oculta en el .ai)
+  FOTOS.txt      de dónde sale cada foto
+  LEEME.txt
+"""
+import json
+import shutil
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import placas_soda as S  # noqa: E402
+
+RAIZ = Path(__file__).resolve().parent.parent
+W, H = 1080, 1350
+
+
+def partes(t):
+    t = S.sin_punto(t)
+    return [[p, bool(i % 2)] for i, p in enumerate(str(t).split("*")) if p]
+
+
+def txt(x, y, w, h, t, tam, color, hl, v="start", negra=False, mayus=False, inter=1.22, alin="left", **extra):
+    e = dict(tipo="texto", x=x, y=y, w=w, h=h, partes=partes(t), tam=tam, color=color, color_resaltado=hl,
+             v=v, negra=negra, mayus=mayus, interlineado=inter, alin=alin)
+    e.update(extra)
+    return e
+
+
+def foto(f, x, y, w, h):
+    return dict(tipo="foto", archivo=Path(f["archivo"]).name, x=x, y=y, w=w, h=h, foco=f.get("foco", [0.5, 0.5]))
+
+
+def fotos_area(fs, x, y, w, h, filete):
+    if len(fs) >= 2:
+        m = w // 2
+        return [foto(fs[0], x, y, m - 4, h), foto(fs[1], x + m + 4, y, w - m - 4, h),
+                dict(tipo="rect", x=x + m - 4, y=y, w=8, h=h, color=filete, nombre="filete")]
+    return [foto(fs[0], x, y, w, h)] if fs else []
+
+
+def elementos(s, pal, fotos, seccion):
+    L = s.get("layout", "texto")
+    ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
+    fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
+    tit, tx, nota = s.get("titulo", ""), s.get("texto", ""), s.get("nota", "")
+    out = []
+    zoc = dict(negra=True, mayus=True, inter=1.12)
+    if L == "portada":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out += fotos_area(fs, 0, 0, W, 800, pal["fondo"])
+        p = [x.strip() for x in tit.split("|")]
+        out.append(txt(56, 900, 968, 260, p[-1], 100, pal["fondo"], pal["acento"], barra=pal["claro"],
+                       bajada=p[0] if len(p) > 1 else seccion, **zoc))
+        out.append(dict(tipo="logo", archivo=Path(S.logo(pal["fondo"])).name, x=W - 56 - 260, y=H - 52 - 92, h=92))
+    elif L == "foto_arriba":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out += fotos_area(fs, 0, 0, W, 700, pal["fondo"])
+        out.append(txt(56, 560, 968, 270, tit, 76, pal["fondo"], pal["acento"], v="end", barra=pal["claro"], bajada=seccion, **zoc))
+        out.append(txt(56, 870, 968, 410, tx, 46, "#FFFFFF", pal["marca"], v="center"))
+    elif L == "texto":
+        dy = 150 if len(fs) >= 2 else 0
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out += fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"])
+        out.append(txt(56, 420 + dy, 968, 240, tit, 100 if dy else 110, pal["fondo"], pal["acento"], v="end",
+                       barra=pal["claro"], bajada=seccion, **zoc))
+        out.append(txt(56, 690 + dy, 968, 230 - dy // 2, tx, 44 if dy else 46, "#FFFFFF", pal["marca"], v="center"))
+        if nota:
+            out.append(txt(84, 990 + dy // 2, 912, 240, nota, 40, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
+    elif L == "foto_abajo":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["claro"]))
+        out.append(txt(56, 120, 968, 270, tit, 92, "#FFFFFF", pal["marca"], v="end", barra=pal["fondo"], bajada=seccion, **zoc))
+        out.append(txt(56, 410, 968, 300, tx, 46, "#0D0D0D", pal["fondo"], v="center"))
+        out += fotos_area(fs, 0, 740, W, H - 740, pal["claro"])
+        if nota:
+            out.append(txt(84, H - 64 - 150, 650, 130, nota, 38, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
+    elif L == "cierre":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["suave"]))
+        out += fotos_area(fs, 0, 0, W, 560, pal["suave"])
+        out.append(txt(56, 600, 968, 300, tit, 110, "#FFFFFF", pal["marca"], barra=pal["fondo"], **zoc))
+        if tx:
+            out.append(txt(56, 900, 968, 160, tx, 50, pal["fondo"], pal["fondo"]))
+        out.append(dict(tipo="rect", x=0, y=1080, w=W, h=H - 1080, color=pal["fondo"]))
+        out.append(dict(tipo="logo", archivo=Path(S.logo(pal["fondo"])).name, x=0, y=H - 70 - 120, h=120, centrado=True))
+    return out
+
+
+def main(a):
+    ed_path, tema_id, salida = Path(a[0]), a[1], Path(a[2])
+    originales = Path(a[a.index("--originales") + 1]) if "--originales" in a else None
+    ed = json.loads(ed_path.read_text(encoding="utf-8"))
+    eid = ed.get("id") or ed_path.stem
+    arte = json.loads((RAIZ / "data" / "fotos" / f"{eid}.json").read_text(encoding="utf-8"))[tema_id]
+    pal = S.PALETAS.get(arte.get("paleta", "serio"), S.PALETAS["serio"])
+    fotos = arte["fotos"]
+    shutil.rmtree(salida, ignore_errors=True)
+    for d in ("imagenes", "logos", "referencia"):
+        (salida / d).mkdir(parents=True)
+    usadas = set()
+    for s in arte["slides"]:
+        ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
+        usadas |= {k for k in ids if isinstance(k, int)}
+    lineas = []
+    for k in sorted(usadas):
+        f = fotos[k]
+        nombre = Path(f["archivo"]).name
+        src = (originales / nombre) if originales and (originales / nombre).exists() else RAIZ / f["archivo"]
+        shutil.copy(src, salida / "imagenes" / nombre)
+        lineas.append(f"{nombre}\n  {f.get('que_muestra', '')}\n  {f.get('medio', '')}, {f.get('fecha', '')}\n  {f.get('nota_url', '')}\n")
+    for lg in (S.LOGOS).glob("*.svg"):
+        shutil.copy(lg, salida / "logos" / lg.name)
+    ref_dir = RAIZ / "carruseles" / eid
+    placas = []
+    for i, s in enumerate(arte["slides"], 1):
+        ref = next(iter(sorted(ref_dir.glob(f"*-placa-{i}.png"))), None)
+        if ref:
+            shutil.copy(ref, salida / "referencia" / f"placa-{i}.png")
+        placas.append(dict(referencia=f"placa-{i}.png", elementos=elementos(s, pal, fotos, arte.get("seccion", "Soda"))))
+    nombre_ai = f"Carrusel Soda - {ed['temas'][0]['titulo'][:60] if ed.get('temas') else eid}.ai".replace("/", "-")
+    datos = dict(salida=nombre_ai, placas=placas)
+    runtime = (RAIZ / "plantillas" / "illustrator" / "runtime.jsx").read_text(encoding="utf-8")
+    jsx = "﻿// Datos del carrusel (generados por el motor de Soda)\nvar DATOS = " + json.dumps(datos, ensure_ascii=False, indent=1) + ";\n\n" + runtime
+    (salida / "EJECUTAR ESTE SCRIPT - Carrusel Soda.jsx").write_text(jsx, encoding="utf-8")
+    (salida / "FOTOS.txt").write_text("Fotos usadas (originales en resolución completa)\n\n" + "\n".join(lineas), encoding="utf-8")
+    (salida / "LEEME.txt").write_text(
+        "Carrusel de Soda para Illustrator\n\n"
+        "1. Descomprimí el .zip (en Windows, clic derecho > Extraer todo).\n"
+        "2. Instalá Right Grotesk si no la tenés (CompactBlack y Medium).\n"
+        "3. En Illustrator: Archivo > Secuencias de comandos > Otra secuencia de comandos...\n"
+        "   y elegí \"EJECUTAR ESTE SCRIPT - Carrusel Soda.jsx\".\n"
+        "4. Se crea un .ai en esta misma carpeta, con una mesa por placa y capas:\n"
+        "   FONDOS, FOTOS (con máscara: doble clic para reencuadrar), TEXTOS, LOGO y\n"
+        "   REFERENCIA (las placas como las armó el motor; está oculta, prendela para comparar).\n\n"
+        "Las fotos de la carpeta imagenes/ son los originales en la mayor resolución disponible.\n"
+        "En FOTOS.txt está de dónde sale cada una.\n", encoding="utf-8")
+    print(f"Paquete listo en {salida}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

@@ -71,6 +71,25 @@ def main(args):
         fu = t.get("fuentes") or []
         if fu:
             md.append("**Fuentes**\n\n" + "\n".join(f"- {f.get('medio', '')}: {f.get('url', '')}" for f in fu) + "\n")
+    if total:
+        import zipfile
+        zname = f"Soda-carruseles-{eid}.zip"
+        with zipfile.ZipFile(destino / zname, "w", zipfile.ZIP_STORED) as z:
+            for f in sorted(destino.glob("*.png")):
+                z.write(f, f.name)
+        md.insert(1, f"\n### [⬇ Descargar todas las placas juntas (.zip)]({RAW}/{eid}/{zname}?v={int(time.time())})\n")
+        iconos = []
+        for t in temas:
+            a = fotos_ed.get(t.get("id"), {})
+            for c in (a.get("chiches", []) if isinstance(a, dict) else []):
+                if c.get("buscar"):
+                    clave = re.sub(r"[^a-z0-9]+", "-", c["buscar"].lower()).strip("-") + f"-{c.get('n', 0)}"
+                    mj = RAIZ / "carruseles" / "iconos" / f"{clave}.json"
+                    if mj.exists():
+                        d = json.loads(mj.read_text())
+                        iconos.append(f"- {c['buscar']}: {d.get('autor') or 'autor sin dato'}, The Noun Project, {d.get('url')}")
+        if iconos:
+            md.append("\n---\n**Íconos (The Noun Project, piden atribución)**\n\n" + "\n".join(dict.fromkeys(iconos)) + "\n")
     if not total:
         print("NADA")
         return 0

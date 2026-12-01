@@ -66,6 +66,7 @@ svg.fondo{position:absolute;left:0;top:0}
 .portada .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;color:#F9B233}
 .capa{position:absolute;left:0;top:0;width:1080px;height:1350px}
 .icono{position:absolute;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.icono.np{filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 5px 8px rgba(0,0,0,.3))}
 .sello{position:absolute;padding:6px 22px 2px;border:7px solid #D8230B;border-radius:10px;color:#D8230B;
   font-family:'RG CompactBlack','Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05;opacity:.93;
   box-shadow:inset 0 0 0 4px rgba(249,178,51,.6);background:rgba(249,178,51,.25)}
@@ -251,6 +252,45 @@ ICONOS = {
 }
 
 
+ICONOS_DIR = RAIZ / "carruseles" / "iconos"
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+
+
+def icono_noun(buscar, n=0):
+    """Baja (una sola vez) el ícono n.º n de la búsqueda en The Noun Project, en PNG de 512 px con fondo
+    transparente, y guarda la atribución. Devuelve (ruta, datos) o (None, None)."""
+    import urllib.parse
+    import urllib.request
+    ICONOS_DIR.mkdir(parents=True, exist_ok=True)
+    clave = re.sub(r"[^a-z0-9]+", "-", buscar.lower()).strip("-") + f"-{n}"
+    png, meta = ICONOS_DIR / f"{clave}.png", ICONOS_DIR / f"{clave}.json"
+    if png.exists() and meta.exists():
+        return png, json.loads(meta.read_text())
+    try:
+        url = "https://thenounproject.com/search/icons/?q=" + urllib.parse.quote(buscar)
+        t = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read().decode("utf8", "ignore")
+        ids = list(dict.fromkeys(re.findall(r"static\.thenounproject\.com/png/(\d+)-200\.png", t)))
+        iid = ids[n]
+        datos = {"id": iid, "buscar": buscar, "autor": "", "titulo": "",
+                 "url": f"https://thenounproject.com/icon/{iid}/"}
+        for m in re.finditer(iid, t):
+            seg = t[max(0, m.start()-700):m.start()+700]
+            a = re.search(r'"attribution":"([^"]{0,120})"', seg)
+            nom = re.search(r'"name":"([^"]{0,60})"', seg)
+            ter = re.search(r'"term":"([^"]{0,60})"', seg)
+            if a or nom:
+                datos["autor"] = nom.group(1) if nom else ""
+                datos["titulo"] = ter.group(1) if ter else ""
+                break
+        b = urllib.request.urlopen(urllib.request.Request(f"https://static.thenounproject.com/png/{iid}-512.png", headers=UA), timeout=30).read()
+        png.write_bytes(b)
+        meta.write_text(json.dumps(datos, ensure_ascii=False))
+        return png, datos
+    except Exception as e:
+        print(f"AVISO: no pude bajar el ícono '{buscar}' de The Noun Project: {e}")
+        return None, None
+
+
 def chiches_html(chiches):
     out = []
     for c in chiches:
@@ -269,6 +309,12 @@ def chiches_html(chiches):
             out.append(f'<svg class="capa" viewBox="0 0 {W} {H}"><path d="M{x0} {y0}Q{mx:.0f} {my:.0f} {x1} {y1}'
                        f'M{pts[0][0]:.0f} {pts[0][1]:.0f}L{x1} {y1}L{pts[1][0]:.0f} {pts[1][1]:.0f}" fill="none" '
                        f'stroke="{ROJO_TXT}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+        elif tipo == "icono" and c.get("buscar"):
+            png, _ = icono_noun(c["buscar"], c.get("n", 0))
+            if png:
+                t = c.get("tam", 240)
+                out.append(f'<img class="icono np" src="{png.resolve().as_uri()}" style="left:{c.get("x", 430)}px;'
+                           f'top:{c.get("y", 80)}px;width:{t}px;height:{t}px;transform:rotate({c.get("rot", 0)}deg)">')
         elif tipo == "icono" and c.get("nombre") in ICONOS:
             t = c.get("tam", 220)
             out.append(f'<svg class="icono" viewBox="0 0 100 100" style="left:{c.get("x", 430)}px;top:{c.get("y", 80)}px;'
@@ -359,7 +405,8 @@ def main(args):
                 fotos.append(dict(f, uri=p.resolve().as_uri(), tam=tam_imagen(p)))
             else:
                 print(f"AVISO: falta o no se lee la foto {f.get('archivo')}")
-        fotos_por_grupo = {id(g): fotos[i] for i, g in enumerate(grupos) if i < len(fotos)}
+        con_foto = [g for g in grupos if g["caja"][2] - g["caja"][0] >= 120]
+        fotos_por_grupo = {id(g): fotos[i] for i, g in enumerate(con_foto) if i < len(fotos)}
         for m, (txt, mesa) in enumerate(zip(textos, seq), 1):
             paths, rojos = mesas[m-1]
             svg = armar_svg(m-1, paths, rojos, grupos, fotos_por_grupo)

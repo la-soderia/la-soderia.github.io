@@ -52,11 +52,12 @@
    {
     "placa": 2,
     "tipo": "icono",
-    "nombre": "birrete",
     "x": 580,
     "y": 150,
     "tam": 220,
-    "rot": -6
+    "rot": -6,
+    "buscar": "graduation cap",
+    "n": 1
    },
    {
     "placa": 3,
@@ -107,17 +108,51 @@
      0.5
     ],
     "color": true
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/g-abrazo-milei-marin.jpg",
+    "medio": "La Nación",
+    "fecha": "30/11/2026",
+    "que_muestra": "Javier Milei abraza a Horacio Marín, presidente de YPF, en la firma de Argentina LNG",
+    "nota_url": "https://www.lanacion.com.ar/economia/el-elogio-de-milei-que-quebro-a-horacio-marin-y-la-historia-de-los-dos-primos-que-unio-vaca-muerta-nid30112026/",
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "color": true
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/g-equipo-ypf-zapatillas.jpg",
+    "medio": "Infobae (foto de Maximiliano Luna)",
+    "fecha": "30/11/2026",
+    "que_muestra": "Horacio Marín y el equipo de YPF con las zapatillas de lona azules con el logo de la empresa, en el Palacio Libertad",
+    "nota_url": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
+    "foco": [
+     0.62,
+     0.5
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/g-descalzi-marin-alaryani.jpg",
+    "medio": "Infobae (foto de Maximiliano Luna)",
+    "fecha": "30/11/2026",
+    "que_muestra": "Claudio Descalzi (CEO de Eni), Horacio Marín (YPF) y Mohamed Al Aryani (XRG)",
+    "nota_url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/",
+    "foco": [
+     0.5,
+     0.4
+    ]
    }
   ],
   "chiches": [
    {
     "placa": 2,
     "tipo": "icono",
-    "nombre": "llama",
     "x": 580,
     "y": 140,
     "tam": 220,
-    "rot": 4
+    "rot": 4,
+    "buscar": "gas flame"
    },
    {
     "placa": 3,
@@ -144,11 +179,11 @@
    {
     "placa": 5,
     "tipo": "icono",
-    "nombre": "pregunta",
     "x": 580,
     "y": 140,
     "tam": 200,
-    "rot": 6
+    "rot": 6,
+    "buscar": "question mark"
    }
   ]
  },
@@ -161,6 +196,50 @@
     "fecha": "archivo",
     "que_muestra": "Un canasto con preservativos",
     "nota_url": "https://www.eldiarioar.com/politica/vih-denuncian-nacion-no-distribuyo-12-millones-preservativos-350-000-test-previstos-2026_1_13706306.html",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/s-marcha-vih.jpg",
+    "medio": "Página/12",
+    "fecha": "archivo",
+    "que_muestra": "Marcha con remeras rojas y carteles por la respuesta al VIH",
+    "nota_url": "https://www.pagina12.com.ar/2026/12/01/el-gobierno-no-entrego-preservativos-ni-test-rapidos-de-vih-en-2026/",
+    "foco": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/s-autotest-vih.jpg",
+    "medio": "Infobae (imagen de Oraquick)",
+    "fecha": "producto",
+    "que_muestra": "Autotest de VIH (hisopado de encías)",
+    "nota_url": "https://www.infobae.com/salud/2026/12/01/vih-cuales-son-las-estrategias-de-prevencion-y-como-funciona-el-tratamiento/",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/s-campana-testeo-huesped.jpg",
+    "medio": "El Cronista",
+    "fecha": "1/12/2026",
+    "que_muestra": "Lanzamiento de la campaña de autotest de VIH de Farmacity y Fundación Huésped",
+    "nota_url": "https://www.cronista.com/protagonistas/hacete-el-autotest-de-vih-la-campana-de-farmacity-y-fundacion-huesped-duplica-su-alcance-y-llega-por-primera-vez-al-interior-del-pais/",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-11/s-lazo-rojo-preservativo.jpg",
+    "medio": "Rosario3",
+    "fecha": "archivo",
+    "que_muestra": "Manos con un preservativo y el lazo rojo de la lucha contra el VIH",
+    "nota_url": "https://www.rosario3.com/informaciongeneral/vih-y-sifilis-en-rosario--el-preservativo-ya-casi-no-se-conoce-20261201-0008.html",
     "foco": [
      0.5,
      0.5
@@ -180,11 +259,20 @@
    {
     "placa": 5,
     "tipo": "icono",
-    "nombre": "pregunta",
     "x": 580,
     "y": 140,
     "tam": 200,
-    "rot": 6
+    "rot": 6,
+    "buscar": "question mark"
+   },
+   {
+    "placa": 2,
+    "tipo": "icono",
+    "buscar": "condom",
+    "x": 600,
+    "y": 140,
+    "tam": 220,
+    "rot": -8
    }
   ]
  }

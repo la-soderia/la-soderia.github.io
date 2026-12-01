@@ -337,7 +337,13 @@ def pagina(svg, mesa, texto, chiches=()):
         cajas = (caja_html(dict(CAJAS[1], y=70, h=420, tam=170, v="start"), arriba)
                  + caja_html(dict(CAJAS[1], y=820, h=340, tam=260, v="end"), abajo))
     else:
-        cajas = caja_html(CAJAS[mesa], texto.replace("|", " "))
+        c = dict(CAJAS[mesa])
+        # si un ícono va arriba del texto, la caja empieza debajo del ícono (no se pisan)
+        tope = max([ch.get("y", 80) + ch.get("tam", 220) + 30 for ch in chiches
+                    if ch.get("tipo") == "icono" and ch.get("y", 80) < 500] or [0])
+        if tope > c["y"]:
+            c["h"] = c["h"] - (tope - c["y"]); c["y"] = tope
+        cajas = caja_html(c, texto.replace("|", " "))
     return (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{GOOGLE}"><style>{css_fuentes()}{CSS}</style></head>'
             f'<body>{svg}<div class="puntos"></div>{cajas}{chiches_html(chiches)}{AJUSTE}</body></html>')
 

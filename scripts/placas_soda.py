@@ -113,12 +113,13 @@ def slide_html(s, i, n, pal, fotos, seccion):
     if L == "portada":
         fondo = pal["fuerte"]
         var.update(tx=pal["txt_fuerte"])
-        out.append(foto_div(f, 0, 520, W, H - 520))
+        out.append(foto_div(f, 0, 600, W, H - 600))
+        out.append('<div class="panel" style="top:1050px;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.55))"></div>')
         # título: primera línea en caja oscura, el resto sobre el color (como la portada de A1000)
         lineas = tit.split("|")
         top = f'<span style="background:{pal["oscuro"]};color:#fff;padding:0 .12em">{marcado(lineas[0].strip())}</span>'
         resto = ("<br>" + marcado(lineas[1].strip())) if len(lineas) > 1 else ""
-        out.append(caja("tit", 60, 70, 960, 430, 112, top + resto, v="start"))
+        out.append(caja("tit", 60, 60, 960, 520, 150, top + resto, v="end"))
         out.append(f'<img class="logo" src="{logo("#000000")}" style="right:60px;bottom:52px">')
         pie = False
     elif L == "foto_arriba":
@@ -127,14 +128,14 @@ def slide_html(s, i, n, pal, fotos, seccion):
         out.append(foto_div(f, 0, 0, W, 690))
         out.append(cola(120, 600, 150, 92, fondo, "arriba"))
         if tit:
-            out.append(caja("tit", 60, 735, 960, 230, 70, marcado(tit)))
-        out.append(caja("txt", 60, 735 + (245 if tit else 0), 960, 470 - (245 if tit else 0), 44, marcado(txt)))
+            out.append(caja("tit", 60, 730, 960, 250, 84, marcado(tit), v="end"))
+        out.append(caja("txt", 60, 730 + (270 if tit else 0), 960, 470 - (270 if tit else 0), 46, marcado(txt)))
     elif L == "foto_abajo":
         fondo = pal["claro"]
         out.append(foto_div(f, 0, 690, W, H - 690))
         if tit:
-            out.append(caja("tit", 60, 70, 960, 260, 80, marcado(tit)))
-        out.append(caja("txt", 60, 70 + (285 if tit else 0), 960, 300, 42, marcado(txt)))
+            out.append(caja("tit", 60, 70, 960, 250, 110, marcado(tit), v="end"))
+        out.append(caja("txt", 60, 70 + (275 if tit else 0), 960, 230, 46, marcado(txt)))
         if glo:
             var.update({"gl-bg": pal["fuerte"], "gl-tx": pal["txt_fuerte"]})
             out.append(cola(760, 640, 120, 90, pal["fuerte"], "abajo"))
@@ -153,16 +154,16 @@ def slide_html(s, i, n, pal, fotos, seccion):
     elif L == "texto":
         fondo = pal["fuerte"]
         var.update(tx=pal["txt_fuerte"], marca=pal["oscuro"], **{"marca-tx": pal["fuerte"] if pal["txt_fuerte"] != "#FFFFFF" else "#fff"})
-        out.append(caja("tit", 60, 80, 960, 380, 112, marcado(tit)))
-        out.append(caja("txt", 330, 480, 690, 380, 42, marcado(txt), alin="right"))
+        out.append(caja("tit", 60, 80, 960, 420, 160, marcado(tit)))
+        out.append(caja("txt", 300, 520, 720, 340, 48, marcado(txt), alin="right", v="center"))
         if glo:
             out.append(cola(330, 880, 150, 110, pal["oscuro"], "arriba"))
             out.append(f'<div class="globo" style="left:60px;top:985px;width:900px;--marca:{pal["marcador"]};--marca-tx:{pal["oscuro"]}">'
-                       f'<div class="t" style="font-size:40px">{marcado(glo)}</div></div>')
+                       f'<div class="t" style="font-size:44px">{marcado(glo)}</div></div>')
     elif L == "cierre":
         fondo = pal["claro"]
-        out.append(caja("tit", 60, 90, 960, 640, 96, marcado(tit)))
-        out.append(caja("txt", 380, 760, 640, 200, 40, marcado(txt), alin="right"))
+        out.append(caja("tit", 60, 90, 960, 640, 160, marcado(tit), v="end"))
+        out.append(caja("txt", 300, 760, 720, 220, 50, marcado(txt), alin="right"))
         out.append(f'<div class="panel" style="top:1010px;bottom:0;background:{pal["oscuro"]}"></div>')
         out.append(cola(150, 1010, 190, 150, fondo, "abajo"))
         out.append(f'<img class="logo" src="{logo(pal["oscuro"])}" style="right:60px;bottom:110px;height:110px">')

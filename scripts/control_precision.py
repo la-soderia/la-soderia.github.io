@@ -136,6 +136,16 @@ def controlar(ed, exc):
     if completas < 3:
         fallas.append(("carruseles", "faltan ideas de carrusel",
                        f"hay {completas} con portada y 3 placas o más; tienen que ser 3"))
+    # Regla 6: la edición de las 15 propone 3 carruseles DISTINTOS de los de las 11 (la redacción quiere 6 por día)
+    eid = str(ed.get("id", ""))
+    if eid.endswith("-15"):
+        manana = cargar_json(DATA / "ediciones" / f"{eid[:-3]}-11.json", {})
+        def ids(e):
+            return [t.get("id") for t in (e.get("temas") or []) if (t.get("idea_carrusel") or {}).get("portada")][:3]
+        repetidos = set(ids(ed)) & set(ids(manana))
+        if repetidos:
+            fallas.append(("carruseles", "carrusel repetido de las 11",
+                           "a las 15 van 3 temas nuevos; se repiten " + ", ".join(sorted(repetidos))))
     return fallas
 
 

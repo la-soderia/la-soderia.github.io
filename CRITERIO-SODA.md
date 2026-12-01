@@ -63,6 +63,9 @@ Las placas están en `criterio/2026-11-carrusel-espana-giro-derecha/`, en la car
 - La foto de un trámite tiene que mostrar el trámite (el cartel del consulado, el pasaporte, los papeles). Una persona con una carpeta sola no se entiende.
 - Los chiches suman (íconos, stickers con borde blanco, sellos y flechas a mano). La redacción prefirió "¿Y nosotros qué?" a "¿y acá qué?" y le sumó una textura de puntos a todas las placas.
 
+## Placas automáticas (desde el 1/12/2026)
+`scripts/placas.py` arma las placas sobre la plantilla 01 imitando cómo salió el carrusel de España en Instagram. El texto de adentro va en blanco con sombra y lo destacado en negrita. En la portada lo destacado va en amarillo, y en el cierre la pregunta va en blanco y el remate en rojo grande. Todas las placas llevan la textura de puntos. En `data/fotos/<edición>.json`, `"color": true` deja la foto en color (fotos del momento) y el resto va en blanco y negro.
+
 ## Fotos: cuándo color y cuándo blanco y negro
 - **Color** cuando la foto es la prueba de un momento concreto (la corrida, el cruce, el video). Va en una ventana, con flecha roja hacia el texto.
 - **Blanco y negro** (o un velo del color de la placa) cuando la foto es de ambientación o retrato del responsable, como en "Crímenes graves" y "Secreto militar".

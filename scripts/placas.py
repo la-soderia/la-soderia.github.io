@@ -55,14 +55,16 @@ CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden;background:#F9B233}
 svg.fondo{position:absolute;left:0;top:0}
+.puntos{position:absolute;inset:0;pointer-events:none;opacity:.13;
+  background-image:radial-gradient(circle,#000 1.3px,transparent 1.6px);background-size:8px 8px}
 .caja{position:absolute;display:flex;flex-direction:column}
-.t{width:100%;font-kerning:normal}
-.interior .t{font-family:'RG Medium','Archivo Narrow',sans-serif;font-weight:500;color:#000}
-.interior .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;font-size:.976em}
-.portada .t{font-family:'RG TightMedium','Barlow Condensed',sans-serif;font-weight:500;color:#fff;text-transform:uppercase}
-.portada .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400}
-.cierre .t{font-family:'RG SpatialBlack','Archivo Black',sans-serif;color:#000}
-.cierre .t b{font-weight:400}
+.t{width:100%;font-kerning:normal;color:#fff;text-shadow:0 3px 12px rgba(0,0,0,.35)}
+.interior .t{font-family:'RG Medium','Archivo Narrow',sans-serif;font-weight:500}
+.interior .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400}
+.portada .t{font-family:'RG TightMedium','Barlow Condensed',sans-serif;font-weight:500;text-transform:uppercase}
+.portada .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;color:#F9B233}
+.cierre .t{font-family:'RG SpatialBlack','Archivo Black',sans-serif}
+.cierre .t b{font-family:'RG CompactBlack','Archivo Black',sans-serif;font-weight:400;color:#D8230B;text-shadow:none;font-size:1.25em}
 """
 
 GOOGLE = ("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;700"
@@ -215,7 +217,10 @@ def armar_svg(k, mesa_paths, mesa_rojos, grupos, fotos_por_grupo):
                 cid = f"c{k}_{i}"
                 defs.append(f'<clipPath id="{cid}"><path transform="{r["tr"]}" d="{r["d"]}"/></clipPath>')
                 x, y, w, h = colocar(foto, g["caja"])
-                estilo = "filter:url(#rojizo)" if g["primera"] == 0 else "filter:grayscale(1) contrast(1.15)"
+                if g["primera"] == 0:
+                    estilo = "filter:url(#rojizo)"
+                else:
+                    estilo = "" if foto.get("color") else "filter:grayscale(1) contrast(1.15)"
                 cuerpo.append(f'<g clip-path="url(#{cid})"><image href="{foto["uri"]}" x="{x - k*W:.1f}" y="{y:.1f}" '
                               f'width="{w:.1f}" height="{h:.1f}" preserveAspectRatio="none" '
                               f'style="{estilo}"/></g>')
@@ -230,7 +235,7 @@ def pagina(svg, mesa, texto):
             f'justify-content:{just}"><div class="t" style="font-size:{c["tam"]}px;line-height:{c["inter"]};'
             f'text-align:{c["alin"]}">{destacado(texto)}</div></div>')
     return (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{GOOGLE}"><style>{css_fuentes()}{CSS}</style></head>'
-            f'<body>{svg}{caja}{AJUSTE}</body></html>')
+            f'<body>{svg}<div class="puntos"></div>{caja}{AJUSTE}</body></html>')
 
 
 def normal(s):

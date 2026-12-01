@@ -36,7 +36,12 @@ def txt(x, y, w, h, t, tam, color, hl, v="start", negra=False, mayus=False, inte
 
 
 def foto(f, x, y, w, h):
-    return dict(tipo="foto", archivo=Path(f["archivo"]).name, x=x, y=y, w=w, h=h, foco=f.get("foco", [0.5, 0.5]))
+    e = dict(tipo="foto", archivo=Path(f["archivo"]).name, x=x, y=y, w=w, h=h, foco=f.get("foco", [0.5, 0.5]),
+             bn=not f.get("color", True))
+    if f.get("recorte"):
+        iw, ih = S.P.tam_imagen(RAIZ / f["archivo"])
+        e.update(recorte=f["recorte"], orig=[iw, ih])
+    return e
 
 
 def fotos_area(fs, x, y, w, h, filete, entra=False):
@@ -58,10 +63,12 @@ def elementos(s, pal, fotos, seccion, entra=False):
     zoc = dict(negra=True, mayus=True, inter=1.12)
     if L == "portada":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
-        out += fotos_area(fs, 0, 0, W, 800, pal["fondo"], entra)
+        out += fotos_area(fs, 0, 0, W, 900, pal["fondo"], entra)
         p = [x.strip() for x in tit.split("|")]
-        out.append(txt(56, 900, 900, 260, p[-1], 100, pal["fondo"], pal["acento"], barra=pal["claro"],
+        out.append(txt(56, 990, 900, 200, p[-1], 88, pal["fondo"], pal["acento"], barra=pal["claro"],
                        bajada=p[0] if len(p) > 1 else seccion, **zoc))
+        if tx:
+            out.append(txt(56, 1206, 640, 100, tx, 30, "#FFFFFF", pal["marca"], v="center"))
         out.append(dict(tipo="logo", archivo=Path(S.logo(pal["fondo"])).name, x=W - 56 - 260, y=H - 52 - 92, h=92))
     elif L == "foto_arriba":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
@@ -84,6 +91,28 @@ def elementos(s, pal, fotos, seccion, entra=False):
         out += fotos_area(fs, 0, 740, W, H - 740, pal["claro"], entra)
         if nota:
             out.append(txt(84, H - 64 - 150, 650, 130, nota, 38, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
+    elif L == "titular":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out += fotos_area(fs, 0, 0, W, 880, pal["fondo"], entra)
+        out.append(txt(56, 990, 900, 300, tit, 104, pal["fondo"], pal["acento"], barra=pal["claro"], bajada=seccion, **zoc))
+    elif L == "cronologia":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out.append(txt(56, 120, 900, 110, tit, 72, pal["fondo"], pal["acento"], v="end", barra=pal["claro"], bajada=seccion, **zoc))
+        hitos = s.get("hitos", [])
+        y0, alto = 270, (1290 - 270) // max(len(hitos), 1)
+        for hi in hitos:
+            con_ficha = hi.get("ficha") is not None and hi["ficha"] < len(fotos)
+            ancho = 640 if con_ficha else 900
+            out.append(txt(70, y0 + 8, 500, 40, hi.get("fecha", ""), 29, pal["marca_tx"], pal["marca_tx"],
+                           barra=pal["marca"], negra=True))
+            out.append(txt(56, y0 + 70, ancho, alto - 100, hi.get("texto", ""), 36, "#FFFFFF", pal["marca"], v="start"))
+            if con_ficha:
+                fy = y0 + (alto - 24 - 300) // 2
+                out.append(dict(tipo="rect", x=744 + 8, y=fy + 8, w=280, h=300, color="#0D0D0D", nombre="sombra ficha"))
+                out.append(dict(tipo="rect", x=744, y=fy, w=280, h=300, color="#FFFFFF", nombre="ficha"))
+                out.append(foto(fotos[hi["ficha"]], 744, fy, 280, 250))
+                out.append(txt(756, fy + 254, 260, 42, hi.get("nombre", ""), 30, "#0D0D0D", "#0D0D0D", negra=True, mayus=True))
+            y0 += alto
     elif L == "cierre":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["suave"]))
         out += fotos_area(fs, 0, 0, W, 560, pal["suave"], entra)
@@ -110,6 +139,7 @@ def main(a):
     for s in arte["slides"]:
         ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
         usadas |= {k for k in ids if isinstance(k, int)}
+        usadas |= {h["ficha"] for h in s.get("hitos", []) if isinstance(h.get("ficha"), int)}
     lineas = []
     for k in sorted(usadas):
         f = fotos[k]

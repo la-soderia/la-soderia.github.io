@@ -49,16 +49,25 @@ function foto(layer, mesa, e) {
   if (!f.exists) { avisos.push("Falta la imagen " + e.archivo); return; }
   var g = layer.groupItems.add();
   var pi = g.placedItems.add(); pi.file = f;
-  var k = Math.max(e.w / pi.width, e.h / pi.height);
-  var w = pi.width * k, h = pi.height * k;
-  pi.width = w; pi.height = h;
-  var p = P(mesa, e.x, e.y);
-  var izq = p[0] - e.foco[0] * (w - e.w), arr = p[1] + e.foco[1] * (h - e.h);
+  var p = P(mesa, e.x, e.y), w, h, izq, arr;
+  if (e.recorte) { // mostrar exactamente esa zona de la foto original
+    var rw = e.recorte[2] - e.recorte[0], rh = e.recorte[3] - e.recorte[1];
+    var kk = Math.max(e.w / rw, e.h / rh);
+    w = e.orig[0] * kk; h = e.orig[1] * kk;
+    pi.width = w; pi.height = h;
+    izq = p[0] - e.recorte[0] * kk + (e.w - rw * kk) / 2;
+    arr = p[1] + e.recorte[1] * kk - (e.h - rh * kk) / 2;
+  } else {
+    var k = Math.max(e.w / pi.width, e.h / pi.height);
+    w = pi.width * k; h = pi.height * k;
+    pi.width = w; pi.height = h;
+    izq = p[0] - e.foco[0] * (w - e.w); arr = p[1] + e.foco[1] * (h - e.h);
+  }
   pi.position = [izq, arr];
   pi.embed();
   var m = g.pathItems.rectangle(p[1], p[0], e.w, e.h);
   m.clipping = true; g.clipped = true;
-  g.name = "FOTO " + e.archivo + " (doble clic para reencuadrar)";
+  g.name = "FOTO " + e.archivo + (e.bn ? " (va en blanco y negro: Edición > Editar colores > Convertir a escala de grises)" : "") + " (doble clic para reencuadrar)";
 }
 
 function logo(layer, mesa, e) {

@@ -70,6 +70,13 @@ body{position:relative;background:var(--fondo);font-family:'RG Medium','Archivo 
 .nota{position:absolute;background:#fff;color:#0D0D0D;padding:26px 30px 22px;box-shadow:10px 10px 0 #0D0D0D}
 .nota .t{line-height:1.22}
 .nota mark{background:var(--marca);color:var(--marca-tx);font-family:'RG CompactBlack','Archivo Black',sans-serif;padding:0 .1em}
+.crono .t{line-height:1.2}
+.fecha{display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:.8em;background:var(--marca);
+  color:var(--marca-tx);padding:2px 10px;margin-bottom:8px;box-shadow:4px 4px 0 #0D0D0D}
+.ficha{position:absolute;width:280px;background:#fff;padding:0;box-shadow:8px 8px 0 #0D0D0D}
+.ficha .foto{position:relative;display:block}
+.ficha-nombre{font-family:'RG CompactBlack','Archivo Black',sans-serif;text-transform:uppercase;font-size:30px;
+  color:#0D0D0D;padding:8px 12px 5px;background:#fff}
 .num{position:absolute;right:56px;top:52px;font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:28px;
   background:#0D0D0D;color:#fff;padding:6px 14px}
 .logo{position:absolute}
@@ -96,6 +103,15 @@ def foto_div(f, x, y, w, h):
         return ""
     fx, fy = f.get("foco", [0.5, 0.5])
     cls = "foto" + ("" if f.get("color", True) else " bn")
+    if f.get("recorte"):  # [x0, y0, x1, y1] en px de la foto original: muestra esa zona y nada más
+        x0, y0, x1, y1 = f["recorte"]
+        iw, ih = P.tam_imagen(P.RAIZ / f["archivo"])
+        k = max(w / (x1 - x0), h / (y1 - y0))
+        ox = -x0 * k + (w - (x1 - x0) * k) / 2
+        oy = -y0 * k + (h - (y1 - y0) * k) / 2
+        return (f'<div class="{cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;'
+                f'background-image:url(\'{f["uri"]}\');background-size:{iw*k:.0f}px {ih*k:.0f}px;'
+                f'background-position:{ox:.0f}px {oy:.0f}px"></div>')
     return (f'<div class="{cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;'
             f'background-image:url(\'{f["uri"]}\');background-position:{fx*100:.0f}% {fy*100:.0f}%"></div>')
 
@@ -144,7 +160,9 @@ def slide_html(s, i, n, pal, fotos, seccion, entra=False, sale=None):
         out.append(f'<div class="panel" style="top:800px;bottom:0;background:{pal["fondo"]}"></div>')
         partes = [p.strip() for p in tit.split("|")]
         kick = f'<div class="bajada">{html.escape(partes[0] if len(partes) > 1 else seccion)}</div>{rayas}<br>'
-        out.append(caja("zocalo", 56, 836, 900, 340, 100, kick + zocalo(partes[-1], pal), v="start"))
+        out.append(caja("zocalo", 56, 830, 900, 350, 96, kick + zocalo(partes[-1], pal), v="start"))
+        if txt:
+            out.append(caja("txt", 56, 1196, 640, 110, 32, marcado(txt), v="center"))
         out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:52px;height:92px">')
         num = False
     elif L == "foto_arriba":
@@ -167,6 +185,22 @@ def slide_html(s, i, n, pal, fotos, seccion, entra=False, sale=None):
         if nota:
             out.append(f'<div class="nota" style="left:56px;top:{950 + dy // 2 + 10}px;width:968px">'
                        f'<div class="t" style="font-size:40px">{marcado(nota)}</div></div>')
+    elif L == "cronologia":
+        # la historia en orden: fecha en barra + texto; a la derecha, fichas con la foto de cada uno
+        out.append(caja("zocalo", 56, 60, 900, 170, 72, bajada + zocalo(tit, pal), v="end"))
+        hitos = s.get("hitos", [])
+        y0, alto = 270, (1290 - 270) // max(len(hitos), 1)
+        for k, hi in enumerate(hitos):
+            yy = y0 + k * alto
+            fecha = html.escape(hi.get("fecha", ""))
+            cuerpo = (f'<span class="fecha">{fecha}</span><br>{marcado(sin_punto(hi.get("texto", "")))}')
+            ancho = 640 if hi.get("ficha") is not None else 900
+            out.append(caja("txt crono", 56, yy, ancho, alto - 24, 36, cuerpo, v="center"))
+            if hi.get("ficha") is not None and hi["ficha"] < len(fotos) and fotos[hi["ficha"]]:
+                fy_ = yy + (alto - 24 - 300) // 2
+                out.append(f'<div class="ficha" style="left:744px;top:{fy_}px">'
+                           + foto_div(fotos[hi["ficha"]], 0, 0, 280, 250).replace('position:absolute', '')
+                           + f'<div class="ficha-nombre">{html.escape(hi.get("nombre", ""))}</div></div>')
     elif L == "cierre":
         fondo, tx = pal["suave"], pal["fondo"]
         out.append(fotos_area(fs, 0, 0, W, 560, pal["suave"], entra))

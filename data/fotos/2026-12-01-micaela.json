@@ -81,7 +81,13 @@
      0.06,
      0.5
     ],
-    "color": false
+    "color": false,
+    "recorte": [
+     0,
+     90,
+     960,
+     1000
+    ]
    },
    {
     "archivo": "carruseles/fotos/2026-12-01-micaela/pavon-ficha.jpg",
@@ -104,24 +110,70 @@
      0.5,
      0.45
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-micaela/pavon-wagner-collage-perfil.jpg",
+    "medio": "Perfil (collage CeDoc)",
+    "fecha": "2017",
+    "que_muestra": "Sebastián Wagner (foto oficial de su detención, 2017)",
+    "nota_url": "https://www.perfil.com/sociedad/femicidio-de-micaela-garcia-prision-perpetua-a-nestor-pavon-aRl5n5y1bknS",
+    "recorte": [
+     610,
+     0,
+     950,
+     304
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-micaela/pavon-ficha.jpg",
+    "medio": "Rosario3",
+    "fecha": "2017",
+    "que_muestra": "Néstor Pavón (foto de su ficha policial de 2017)",
+    "nota_url": "https://www.rosario3.com/informaciongeneral/a-casi-diez-anos-del-femicidio-de-micaela-garcia-condenaron-a-prision-perpetua-a-nestor-pavon-20261130-0026.html",
+    "foco": [
+     0.42,
+     0.4
+    ],
+    "recorte": [
+     560,
+     0,
+     1360,
+     714
+    ]
    }
   ],
   "slides": [
    {
-    "layout": "texto",
-    "foto": [
-     6,
-     7
-    ],
-    "titulo": "10 años después...",
-    "texto": "El lunes 30 de noviembre, el Tribunal de Juicio y Apelaciones de Gualeguay condenó a Néstor Pavón a *prisión perpetua como coautor del abuso sexual y el femicidio* y ordenó su detención inmediata",
-    "nota": "En 2017 Sebastián Wagner recibió perpetua y Pavón solo cinco años por encubrimiento agravado. En diciembre de 2024 la Corte Suprema anuló esa condena y *ordenó un juicio nuevo*"
+    "layout": "portada",
+    "titulo": "Diez años después…|Perpetua para el otro femicida de Micaela García",
+    "texto": "El lunes 30 de noviembre condenaron a *Néstor Pavón* como coautor del crimen",
+    "foto": 6
    },
    {
-    "layout": "foto_arriba",
-    "foto": 4,
-    "titulo": "“Mi Negra se comportó como una leona”",
-    "texto": "Lo dijo Néstor “Yuyo” García, el papá de Micaela, después del veredicto. También dijo *“No es un día de alegría”*"
+    "layout": "cronologia",
+    "titulo": "Cómo fue",
+    "hitos": [
+     {
+      "fecha": "1 DE ABRIL DE 2017",
+      "texto": "Micaela, de 21 años, sale de un boliche en Gualeguay y no vuelve más a su casa. Una semana después, el 8 de abril, encuentran su cuerpo en una zona rural"
+     },
+     {
+      "fecha": "OCTUBRE DE 2017",
+      "texto": "Sebastián Wagner es condenado a *prisión perpetua* como autor del femicidio, mientras que a Néstor Pavón, su jefe, le dan solo cinco años por encubrimiento",
+      "ficha": 9,
+      "nombre": "Wagner"
+     },
+     {
+      "fecha": "DICIEMBRE DE 2024",
+      "texto": "La Corte Suprema anula la condena a Pavón y ordena hacerle un juicio nuevo"
+     },
+     {
+      "fecha": "30 DE NOVIEMBRE DE 2026",
+      "texto": "El Tribunal de Juicio y Apelaciones de Gualeguay condena a Pavón a *prisión perpetua* como coautor del abuso sexual y el femicidio",
+      "ficha": 10,
+      "nombre": "Pavón"
+     }
+    ]
    },
    {
     "layout": "foto_arriba",
@@ -130,10 +182,16 @@
     "texto": "Después de su femicidio se aprobó la *Ley Micaela* (Ley 27.499, sancionada en diciembre de 2018, que alcanza a los tres poderes del Estado y considera falta grave negarse sin justa causa después de ser intimado), que obliga a todas las personas que trabajan en el Estado nacional, desde un empleado hasta el Presidente, a capacitarse en género y violencia contra las mujeres, con la idea de que *jueces, policías y funcionarios puedan darse cuenta a tiempo cuando una mujer está en peligro*"
    },
    {
-    "layout": "cierre",
+    "layout": "foto_arriba",
     "foto": 1,
     "titulo": "Casi diez años después hubo justicia por el femicidio de Micaela García",
     "texto": ""
+   },
+   {
+    "layout": "cierre",
+    "foto": 4,
+    "titulo": "“Mi Negra se comportó como una leona”",
+    "texto": "Lo dijo Néstor “Yuyo” García, el papá de Micaela, después del veredicto. También dijo *“No es un día de alegría”*"
    }
   ]
  }

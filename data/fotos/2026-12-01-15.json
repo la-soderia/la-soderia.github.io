@@ -1,50 +1,60 @@
 {
- "universidades-presupuesto-2027": {
-  "portada": "Milei no descartó vetar los fondos | *de las universidades.*",
+ "clima-aulas-pisa": {
+  "portada": "Puesto 84 de 84 | *en clima de aula.*",
   "fotos": [
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/u-marcha-15oct-a.jpg",
-    "medio": "Infobae",
-    "fecha": "15/10/2026",
-    "que_muestra": "5.ª Marcha Federal Universitaria frente al Congreso (foto de archivo, no es de esta semana)",
-    "nota_url": "https://www.infobae.com/",
+    "archivo": "carruseles/fotos/2026-12-01-15/a-aula-pasillo.jpg",
+    "medio": "La Nación",
+    "fecha": "archivo",
+    "que_muestra": "Estudiantes en el pasillo de una escuela",
+    "nota_url": "https://www.lanacion.com.ar/sociedad/argentina-tiene-el-peor-indice-de-clima-de-trabajo-en-las-aulas-segun-un-informe-basado-en-las-nid01122026/",
     "foco": [
-     0.5,
-     0.45
+     0.4,
+     0.6
     ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/u-diputados-presupuesto.jpg",
-    "medio": "La Nación (foto de Martín Cossarini)",
-    "fecha": "votación del Presupuesto 2027 en Diputados",
-    "que_muestra": "El recinto de la Cámara de Diputados con el tablero de la votación del Presupuesto 2027",
-    "nota_url": "https://www.lanacion.com.ar/politica/milei-dijo-que-podria-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-respetar-nid30112026/",
+    "archivo": "carruseles/fotos/2026-12-01-15/a-sillas-aula.jpg",
+    "medio": "Rosario3 (foto de Luke Marshall en Unsplash)",
+    "fecha": "archivo",
+    "que_muestra": "Sillas apiladas de un aula",
+    "nota_url": "https://www.rosario3.com/educacion/se-puede-aprender-en-medio-del-ruido-las-dificultades-que-atraviesan-las-aulas-argentinas-20261201-0025.html",
     "foco": [
      0.5,
-     0.35
-    ],
-    "color": true
+     0.5
+    ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/u-milei-archivo.jpg",
-    "medio": "Infobae",
+    "archivo": "carruseles/fotos/2026-12-01-15/a-aula-pasillo.jpg",
+    "medio": "La Nación",
     "fecha": "archivo",
-    "que_muestra": "Javier Milei hablando en un atril (foto de archivo)",
-    "nota_url": "https://www.infobae.com/politica/2026/11/30/milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-mantener-a-rajatabla-el-equilibrio-fiscal/",
+    "que_muestra": "Estudiantes en el pasillo de una escuela (otro recorte)",
+    "nota_url": "https://www.lanacion.com.ar/",
     "foco": [
-     0.3,
+     0.85,
      0.4
     ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/u-marcha-15oct-b.jpg",
-    "medio": "Infobae",
-    "fecha": "15/10/2026",
-    "que_muestra": "5.ª Marcha Federal Universitaria frente al Congreso (foto de archivo)",
-    "nota_url": "https://www.infobae.com/",
+    "archivo": "carruseles/fotos/2026-12-01-15/a-pizarrita.jpg",
+    "medio": "Wikimedia Commons (Rosana María Esther López)",
+    "fecha": "19/8/2026",
+    "que_muestra": "Pizarrita escolar de madera",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Pizarrita_borrador_-_(M.A.B.H_Escuela_de_la_Barranca).jpg",
     "foco": [
      0.5,
      0.5
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-15/a-aula-pasillo.jpg",
+    "medio": "La Nación",
+    "fecha": "archivo",
+    "que_muestra": "Estudiantes en el pasillo de una escuela (otro recorte)",
+    "nota_url": "https://www.lanacion.com.ar/",
+    "foco": [
+     0.15,
+     0.7
     ]
    }
   ],
@@ -52,12 +62,11 @@
    {
     "placa": 2,
     "tipo": "icono",
+    "buscar": "noise",
     "x": 580,
-    "y": 150,
-    "tam": 220,
-    "rot": -6,
-    "buscar": "graduation cap",
-    "n": 1
+    "y": 130,
+    "tam": 230,
+    "rot": -6
    },
    {
     "placa": 3,
@@ -73,71 +82,79 @@
     "curva": 0.3
    },
    {
-    "placa": 4,
+    "placa": 3,
     "tipo": "sello",
-    "texto": "¿Veto?",
-    "x": 600,
-    "y": 1010,
+    "texto": "Último",
+    "x": 560,
+    "y": 930,
     "tam": 64,
-    "rot": -8
+    "rot": -9
+   },
+   {
+    "placa": 5,
+    "tipo": "icono",
+    "buscar": "smartphone",
+    "x": 580,
+    "y": 130,
+    "tam": 220,
+    "rot": 8
    }
   ]
  },
- "argentina-lng": {
-  "portada": "Para exportar gas | *US$50.750 millones.*",
+ "libra-martinez-de-giorgi": {
+  "portada": "$LIBRA | *¿Caso cerrado?*",
   "fotos": [
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/g-vaca-muerta-obra.jpg",
-    "medio": "Página/12 (foto de EFE)",
+    "archivo": "carruseles/fotos/2026-12-01-15/l-milei-novelli.jpg",
+    "medio": "La Nación (Instagram)",
     "fecha": "archivo",
-    "que_muestra": "Obra de infraestructura de gas en Vaca Muerta",
-    "nota_url": "https://www.pagina12.com.ar/2026/11/30/argentina-lng-como-es-el-proyecto-para-exportar-el-gas-licuado-de-vaca-muerta/",
+    "que_muestra": "Selfie de Mauricio Novelli, trader que participó del lanzamiento de $LIBRA, con Javier Milei",
+    "nota_url": "https://www.lanacion.com.ar/politica/caso-libra-el-juez-marcelo-martinez-de-giorgi-rechazo-el-pedido-de-la-fiscalia-anticorrupcion-para-nid01122026/",
     "foco": [
      0.5,
-     0.5
+     0.4
     ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/g-firma-argentina-lng.jpg",
-    "medio": "Casa Rosada (foto oficial)",
-    "fecha": "30/11/2026",
-    "que_muestra": "Javier Milei en el atril durante la firma de Argentina LNG en el Palacio Libertad",
-    "nota_url": "https://www.casarosada.gob.ar/slider-principal/51448-discurso-del-presidente-javier-milei-en-la-firma-del-acuerdo-entre-ypf-eni-y-xrg-para-el-desarrollo-del-megaproyecto-de-inversion-argentina-lng-en-el-palacio-libertad",
+    "archivo": "carruseles/fotos/2026-12-01-15/l-martinez-de-giorgi.jpg",
+    "medio": "La Nación (foto de Enrique García Medina)",
+    "fecha": "archivo",
+    "que_muestra": "El juez federal Marcelo Martínez de Giorgi",
+    "nota_url": "https://www.lanacion.com.ar/politica/caso-libra-el-juez-marcelo-martinez-de-giorgi-rechazo-el-pedido-de-la-fiscalia-anticorrupcion-para-nid01122026/",
     "foco": [
-     0.35,
-     0.5
+     0.55,
+     0.3
     ],
     "color": true
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/g-abrazo-milei-marin.jpg",
-    "medio": "La Nación",
-    "fecha": "30/11/2026",
-    "que_muestra": "Javier Milei abraza a Horacio Marín, presidente de YPF, en la firma de Argentina LNG",
-    "nota_url": "https://www.lanacion.com.ar/economia/el-elogio-de-milei-que-quebro-a-horacio-marin-y-la-historia-de-los-dos-primos-que-unio-vaca-muerta-nid30112026/",
+    "archivo": "carruseles/fotos/2026-12-01-15/l-karina-milei.jpg",
+    "medio": "Wikimedia Commons (Vox España)",
+    "fecha": "8/10/2022",
+    "que_muestra": "Karina Milei, secretaria general de la Presidencia (foto de archivo)",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Karina_Milei_VIVA22.jpg",
     "foco": [
      0.5,
-     0.45
-    ],
-    "color": true
-   },
-   {
-    "archivo": "carruseles/fotos/2026-12-01-11/g-equipo-ypf-zapatillas.jpg",
-    "medio": "Infobae (foto de Maximiliano Luna)",
-    "fecha": "30/11/2026",
-    "que_muestra": "Horacio Marín y el equipo de YPF con las zapatillas de lona azules con el logo de la empresa, en el Palacio Libertad",
-    "nota_url": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
-    "foco": [
-     0.62,
-     0.5
+     0.35
     ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/g-descalzi-marin-alaryani.jpg",
-    "medio": "Infobae (foto de Maximiliano Luna)",
-    "fecha": "30/11/2026",
-    "que_muestra": "Claudio Descalzi (CEO de Eni), Horacio Marín (YPF) y Mohamed Al Aryani (XRG)",
-    "nota_url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/",
+    "archivo": "carruseles/fotos/2026-12-01-15/l-milei.jpg",
+    "medio": "Wikimedia Commons (Vox España)",
+    "fecha": "8/10/2022",
+    "que_muestra": "Javier Milei (foto de archivo)",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Javier_Milei_VIVA22.jpg",
+    "foco": [
+     0.5,
+     0.35
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-15/l-milei-sobreseido.jpg",
+    "medio": "El Cronista",
+    "fecha": "archivo",
+    "que_muestra": "Javier Milei",
+    "nota_url": "https://www.cronista.com/economia-politica/nuevo-alivio-judicial-para-milei-en-la-causa-libra-las-tres-decisiones-del-juez-en-contra-de-volver-a-investigar/",
     "foco": [
      0.5,
      0.4
@@ -148,11 +165,11 @@
    {
     "placa": 2,
     "tipo": "icono",
+    "buscar": "cryptocurrency coin",
     "x": 580,
-    "y": 140,
-    "tam": 220,
-    "rot": 4,
-    "buscar": "gas flame"
+    "y": 130,
+    "tam": 230,
+    "rot": -6
    },
    {
     "placa": 3,
@@ -170,8 +187,8 @@
    {
     "placa": 3,
     "tipo": "sello",
-    "texto": "Firmado",
-    "x": 560,
+    "texto": "Sobreseído",
+    "x": 540,
     "y": 930,
     "tam": 60,
     "rot": -9
@@ -179,67 +196,68 @@
    {
     "placa": 5,
     "tipo": "icono",
+    "buscar": "gavel",
     "x": 580,
-    "y": 140,
-    "tam": 200,
-    "rot": 6,
-    "buscar": "question mark"
+    "y": 130,
+    "tam": 220,
+    "rot": 8
    }
   ]
  },
- "vih-preservativos-test": {
-  "portada": "12 millones de preservativos | *que no llegaron.*",
+ "unc-decano-colacion": {
+  "portada": "Colación en Córdoba | *a los gritos.*",
   "fotos": [
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/s-preservativos.jpg",
-    "medio": "elDiarioAR (foto de EFE/Villar López)",
-    "fecha": "archivo",
-    "que_muestra": "Un canasto con preservativos",
-    "nota_url": "https://www.eldiarioar.com/politica/vih-denuncian-nacion-no-distribuyo-12-millones-preservativos-350-000-test-previstos-2026_1_13706306.html",
+    "archivo": "carruseles/fotos/2026-12-01-15/u-madre-colacion.jpg",
+    "medio": "Clarín (captura del video)",
+    "fecha": "colación de la Famaf",
+    "que_muestra": "La madre de pie interrumpe al decano durante la colación",
+    "nota_url": "https://www.clarin.com/politica/decano-reclamo-fondos-universitarios-acto-colacion-madre-increpo-libertarios-acusaron-adoctrinamiento-puso-modo-full-kirchnerista_0_iSz2WGsnij.html",
     "foco": [
-     0.5,
-     0.5
+     0.45,
+     0.35
     ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/s-marcha-vih.jpg",
-    "medio": "Página/12",
-    "fecha": "archivo",
-    "que_muestra": "Marcha con remeras rojas y carteles por la respuesta al VIH",
-    "nota_url": "https://www.pagina12.com.ar/2026/12/01/el-gobierno-no-entrego-preservativos-ni-test-rapidos-de-vih-en-2026/",
+    "archivo": "carruseles/fotos/2026-12-01-15/u-cruce-decano-madre.png",
+    "medio": "La Nación (capturas del video)",
+    "fecha": "colación de la Famaf",
+    "que_muestra": "El cruce entre la madre y el decano",
+    "nota_url": "https://www.lanacion.com.ar/sociedad/un-decano-reclamo-por-los-fondos-universitarios-en-un-acto-de-graduacion-y-una-madre-lo-interrumpio-nid01122026/",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-15/u-decano-perez-malvasio.jpg",
+    "medio": "Clarín",
+    "fecha": "1/12/2026",
+    "que_muestra": "Pedro Pérez Malvasio, decano de la Famaf",
+    "nota_url": "https://www.clarin.com/politica/increpado-madre-hablo-decano-famaf-deber-defender-presupuesto-proximos-puedan-tener-mismo-titulo-hijo_0_cTXTF9T2DM.html",
+    "foco": [
+     0.5,
+     0.35
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-01-15/u-pabellon-tomado-2016.jpg",
+    "medio": "Wikimedia Commons (Niamfrifruli)",
+    "fecha": "18/11/2016 (archivo)",
+    "que_muestra": "El Pabellón Argentina de la UNC durante una toma en defensa de la educación pública en 2016",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Toma_del_Pabell%C3%B3n_Argentina_de_la_Universidad_Nacional_de_C%C3%B3rdoba_-_Niamfrifruli_-_01.jpg",
     "foco": [
      0.5,
      0.4
     ]
    },
    {
-    "archivo": "carruseles/fotos/2026-12-01-11/s-autotest-vih.jpg",
-    "medio": "Infobae (imagen de Oraquick)",
-    "fecha": "producto",
-    "que_muestra": "Autotest de VIH (hisopado de encías)",
-    "nota_url": "https://www.infobae.com/salud/2026/12/01/vih-cuales-son-las-estrategias-de-prevencion-y-como-funciona-el-tratamiento/",
-    "foco": [
-     0.5,
-     0.5
-    ]
-   },
-   {
-    "archivo": "carruseles/fotos/2026-12-01-11/s-campana-testeo-huesped.jpg",
-    "medio": "El Cronista",
-    "fecha": "1/12/2026",
-    "que_muestra": "Lanzamiento de la campaña de autotest de VIH de Farmacity y Fundación Huésped",
-    "nota_url": "https://www.cronista.com/protagonistas/hacete-el-autotest-de-vih-la-campana-de-farmacity-y-fundacion-huesped-duplica-su-alcance-y-llega-por-primera-vez-al-interior-del-pais/",
-    "foco": [
-     0.5,
-     0.5
-    ]
-   },
-   {
-    "archivo": "carruseles/fotos/2026-12-01-11/s-lazo-rojo-preservativo.jpg",
-    "medio": "Rosario3",
+    "archivo": "carruseles/fotos/2026-12-01-15/u-unc.jpg",
+    "medio": "La Nación",
     "fecha": "archivo",
-    "que_muestra": "Manos con un preservativo y el lazo rojo de la lucha contra el VIH",
-    "nota_url": "https://www.rosario3.com/informaciongeneral/vih-y-sifilis-en-rosario--el-preservativo-ya-casi-no-se-conoce-20261201-0008.html",
+    "que_muestra": "La Universidad Nacional de Córdoba",
+    "nota_url": "https://www.lanacion.com.ar/",
     "foco": [
      0.5,
      0.5
@@ -249,29 +267,34 @@
   "chiches": [
    {
     "placa": 2,
-    "tipo": "sello",
-    "texto": "Denuncia",
-    "x": 560,
-    "y": 1030,
-    "tam": 64,
-    "rot": -8
+    "tipo": "icono",
+    "buscar": "graduation cap",
+    "n": 0,
+    "x": 580,
+    "y": 130,
+    "tam": 230,
+    "rot": -6
+   },
+   {
+    "placa": 3,
+    "tipo": "flecha",
+    "desde": [
+     1000,
+     575
+    ],
+    "hasta": [
+     880,
+     760
+    ],
+    "curva": 0.3
    },
    {
     "placa": 5,
-    "tipo": "icono",
-    "x": 580,
-    "y": 140,
-    "tam": 200,
-    "rot": 6,
-    "buscar": "question mark"
-   },
-   {
-    "placa": 2,
-    "tipo": "icono",
-    "buscar": "condom",
-    "x": 600,
-    "y": 140,
-    "tam": 220,
+    "tipo": "sello",
+    "texto": "Renuncias",
+    "x": 560,
+    "y": 1010,
+    "tam": 62,
     "rot": -8
    }
   ]

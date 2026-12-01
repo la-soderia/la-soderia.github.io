@@ -141,30 +141,7 @@
     "Falta el monto que aprobó Diputados para las universidades y la mayoría que haría falta para insistir ante un veto; hay que leer el dictamen del Presupuesto 2027.",
     "Todavía no se sabe si el veto alcanzaría solo al capítulo universitario o a todo el Presupuesto; ningún título lo precisa.",
     "Falta confirmar el lugar y la fecha exacta de la presentación del libro."
-   ],
-   "idea_carrusel": {
-    "formato": "narrativo",
-    "enfoque": "Cuenta la secuencia entre los fondos que la oposición sumó para las universidades nacionales y la frase de Milei que no descarta el veto. Le habla a quienes estudian o piensan estudiar en una universidad pública.",
-    "portada": "Milei no descartó *vetar* los fondos de las universidades",
-    "placas": [
-     "Milei no descartó *vetar* los fondos de las universidades.",
-     "En Diputados, la oposición sumó más plata para las universidades nacionales en el Presupuesto 2027.",
-     "Javier Milei, presidente de la Nación, presentó su nuevo libro y dijo *\"Vamos a mantener a rajatabla el equilibrio fiscal\".* Sobre el financiamiento universitario no descartó el veto.",
-     "Pero, pero, pero… ¿Y nosotros qué? *Todavía no se sabe si el veto alcanzaría solo a las universidades o a todo el Presupuesto 2027.*",
-     "El Presupuesto se discute en el Congreso durante las sesiones extraordinarias de diciembre. *Si estudiás en una universidad pública, ¿qué cambiaría para vos?* Contanos en comentarios."
-    ],
-    "copy": "¿Estudiás en una universidad pública? ¿Pensás hacerlo? Milei no descartó vetar los fondos que la oposición sumó para las universidades en el Presupuesto 2027. Te contamos qué dijo y qué todavía no se sabe.",
-    "audiovisual": [
-     "Foto de fondo de una marcha o de una facultad pública, con medio y fecha en el epígrafe.",
-     "Captura o video de la presentación del libro con la frase \"a rajatabla\" (La Nación o Infobae, 30/11/2026).",
-     "Chiches: sello \"VETO?\", flecha roja a mano hacia la frase, sticker de birrete con borde blanco."
-    ],
-    "a_chequear": [
-     "Monto aprobado por Diputados para las universidades y qué dice el dictamen.",
-     "Si el veto sería parcial o total.",
-     "Lugar y fecha de la presentación del libro."
-    ]
-   }
+   ]
   },
   {
    "id": "unc-decano-colacion",
@@ -204,7 +181,26 @@
    "alertas": [
     "Los títulos no traen el nombre del decano ni la facultad; hay que confirmarlos en la nota completa antes de publicar.",
     "Los dichos de dirigentes libertarios son acusaciones de esas personas y no hechos comprobados."
-   ]
+   ],
+   "idea_carrusel": {
+    "formato": "narrativo",
+    "enfoque": "Cuenta el cruce en la colación de la Famaf y lo que dijo el decano sobre la plata de la universidad; le habla a quienes estudian en una universidad pública.",
+    "portada": "Colación en Córdoba, a los gritos",
+    "placas": [
+     "Colación de la Facultad de Matemática, Astronomía, Física y Computación (Famaf) de la Universidad Nacional de Córdoba (UNC). *El decano habló de los recortes al presupuesto universitario.*",
+     "Una madre lo interrumpió a los gritos. *\"A un acto de placer, familiar, algo que seguramente sienten todos, lo convierten en un acto político\".*",
+     "Pedro Pérez Malvasio, el decano, le contestó *\"Desde la universidad pública, siempre afirmamos que la educación, la ciencia y el arte son actos políticos\".* Hubo aplausos para ella y abucheos.",
+     "Pero, pero, pero… ¿Y nosotros qué? El decano contó que *todos los días firma la renuncia de docentes que se van del país o buscan otro trabajo para subsistir.*",
+     "¿Se puede hablar de la plata de la universidad en una colación? *Contanos.*"
+    ],
+    "copy": "En la colación de la Famaf, en la Universidad Nacional de Córdoba, el decano Pedro Pérez Malvasio habló de los recortes y una madre lo interrumpió a los gritos. Él dice que firma todos los días renuncias de docentes que se van. ¿Vos qué pensás?",
+    "audiovisual": [
+     "Capturas del video del cruce y foto del decano."
+    ],
+    "a_chequear": [
+     "La frase de las renuncias la dijo el decano en una entrevista radial; está en La Nación."
+    ]
+   }
   },
   {
    "id": "clima-aulas-pisa",
@@ -238,7 +234,26 @@
    "alertas": [
     "El título no dice qué organización elaboró el índice ni qué año de PISA usa (un medio menciona PISA 2025); hay que buscar el informe primario y citarlo.",
     "Falta el puntaje de Argentina y el de los países que la siguen."
-   ]
+   ],
+   "idea_carrusel": {
+    "formato": "narrativo",
+    "enfoque": "Arranca con la estadística de PISA 2025 y la baja a la primaria con Aprender 2025; le habla a quienes están en la escuela.",
+    "portada": "Puesto 84 de 84 en clima de trabajo en el aula",
+    "placas": [
+     "*58%* de los estudiantes de 15 años dice que hay ruido y desorden en todas o en la mayoría de sus clases. En los países de la Organización para la Cooperación y el Desarrollo Económicos (OCDE) es el 31%.",
+     "Es el resultado de las pruebas del Programa para la Evaluación Internacional de Estudiantes (PISA) 2025. *Argentina quedó última entre 84 países y economías* en el índice de clima de trabajo en el aula.",
+     "Y empieza antes. En sexto grado, *el 72% dice que siempre o muchas veces hay mucho ruido en el aula y le cuesta concentrarse.* Lo muestran las pruebas Aprender 2025.",
+     "Pero, pero, pero… ¿Y nosotros qué? Pasa igual en escuelas estatales (72,2%) y privadas (71,6%). *Y el 55% de los estudiantes de 15 años dice que se distrae con el celular y otros dispositivos.*",
+     "¿Cómo es el clima en tu aula? *Contanos.*"
+    ],
+    "copy": "Argentina quedó última entre 84 países y economías en clima de trabajo en el aula. El 58% de los estudiantes de 15 años dice que hay ruido y desorden en casi todas sus clases. Los datos son del informe \"Aulas ruidosas\" de Argentinos por la Educación, con PISA 2025 y Aprender 2025. ¿Cómo es en tu escuela?",
+    "audiovisual": [
+     "Fotos de aulas y pasillos de escuelas argentinas."
+    ],
+    "a_chequear": [
+     "Los porcentajes salen del informe \"Aulas ruidosas\" de Argentinos por la Educación (Anabella Díaz, Eugenia Orlicki y María Sol Alzú). Conviene revisar el PDF del informe antes de publicar."
+    ]
+   }
   },
   {
    "id": "zarate-adoctrinamiento",
@@ -332,30 +347,7 @@
     "No hay cifra confirmada de puestos de trabajo ni de plazos de obra; ningún título los trae.",
     "Falta desarrollar el nombre completo de XRG con la fuente primaria.",
     "Falta el detalle del acuerdo, como la participación de cada socio y el volumen de exportación."
-   ],
-   "idea_carrusel": {
-    "formato": "narrativo",
-    "enfoque": "Cuenta qué se firmó y cuánta plata mueve, y se pregunta qué toca a la audiencia en empleo y plazos sin adelantarse. Le habla a quienes buscan su primer trabajo.",
-    "portada": "*US$50.750 millones* para exportar gas",
-    "placas": [
-     "*US$50.750 millones.* Es la inversión privada más grande de la historia argentina.",
-     "Yacimientos Petrolíferos Fiscales (YPF) y dos socios extranjeros firmaron la decisión final de inversión del proyecto para exportar gas de Vaca Muerta.",
-     "Javier Milei, presidente de la Nación, encabezó el anuncio y dijo *\"Se acabó el 'combatiendo al capital'\".*",
-     "Pero, pero, pero… ¿Y nosotros qué? *Cuántos puestos de trabajo y en qué plazo todavía hay que confirmarlo.*",
-     "Cuando se confirmen los números te los contamos. *¿Qué te gustaría saber del proyecto?* Escribinos en comentarios."
-    ],
-    "copy": "¿Buscás tu primer laburo? ¿Escuchaste hablar de Vaca Muerta? Se firmó la inversión privada más grande de la historia argentina y te contamos qué se sabe y qué todavía no.",
-    "audiovisual": [
-     "Foto del acto de firma con Milei, Horacio Marín y los socios (agencia o medio con fecha, 30/11/2026).",
-     "Video de la frase \"se acabó el combatiendo al capital\" (Infobae, 30/11/2026).",
-     "Chiches: sello \"FIRMADO\", ícono de gota de gas con borde blanco, flecha a mano hacia la cifra."
-    ],
-    "a_chequear": [
-     "Cifra exacta de la inversión (US$50.750 o 51.000 millones) con el comunicado de YPF.",
-     "Empleo directo e indirecto y cronograma de obras.",
-     "Cargo de Horacio Marín en YPF antes de nombrarlo en las placas."
-    ]
-   }
+   ]
   },
   {
    "id": "jubilaciones-asignaciones-diciembre",
@@ -435,8 +427,28 @@
    "alertas": [
     "Los títulos no dicen quién firmó el pedido de la fiscalía ni en qué juzgado radica la causa; hay que leer la resolución.",
     "Verificar contra la resolución si el rechazo alcanza también a Karina Milei; un medio fuera de la lista lo informa así.",
-    "La pérdida para inversores no figura en los títulos; la cifra tiene que salir de la causa."
-   ]
+    "La pérdida para inversores no figura en los títulos; la cifra tiene que salir de la causa.",
+    "El control de precisión toma \"$LIBRA\" como sigla sin desarrollar. Es el nombre de la criptomoneda; si la redacción lo aprueba, se suma a data/control_excepciones.json. Mientras, el nombre aparece solo en la portada del carrusel."
+   ],
+   "idea_carrusel": {
+    "formato": "narrativo",
+    "enfoque": "Cuenta en qué quedó la causa por la criptomoneda que promocionó Milei, que le pegó a muchos inversores jóvenes, sin dar por cerrado lo que todavía se puede apelar.",
+    "portada": "La cripto que promocionó Milei, ¿caso cerrado?",
+    "placas": [
+     "Javier Milei, presidente de la Nación, promocionó en X una criptomoneda. *Las denuncias hablan de más de 40.000 inversores perjudicados.*",
+     "El 23 de octubre, Marcelo Martínez de Giorgi, juez federal, *sobreseyó a Milei, a su hermana Karina Milei y a otros nueve imputados.* Lo había pedido el fiscal Eduardo Taiano.",
+     "Ahora el juez rechazó que la Procuraduría de Investigaciones Administrativas (PIA), la fiscalía especializada en corrupción, sostenga la acusación. *Para el juez, el tuit del Presidente no fue un acto de gobierno.*",
+     "Pero, pero, pero… ¿Y nosotros qué? Los damnificados pelean por volver a la causa en la Cámara Federal de Casación Penal. *Y la PIA todavía puede ir a la Cámara Federal.*",
+     "¿Perdiste plata con una cripto? *Contanos.*"
+    ],
+    "copy": "El juez federal Marcelo Martínez de Giorgi le cerró otra puerta a la causa por la criptomoneda que promocionó en X. Rechazó que la Procuraduría de Investigaciones Administrativas sostenga la acusación contra Javier Milei y Karina Milei, sobreseídos el 23 de octubre. Los damnificados siguen peleando en la Cámara Federal de Casación Penal.",
+    "audiovisual": [
+     "Fotos de Milei, Karina Milei y el juez Martínez de Giorgi."
+    ],
+    "a_chequear": [
+     "La cifra de más de 40.000 inversores perjudicados sale de las denuncias (Perfil); no es un dato judicial."
+    ]
+   }
   },
   {
    "id": "extraordinarias-mesa-politica",
@@ -568,30 +580,7 @@
     "Falta saber quién hace la denuncia y la respuesta del Ministerio de Salud de la Nación.",
     "La afirmación de La Capital sobre el presupuesto no ejecutado figura en un solo título y no está verificada con datos oficiales.",
     "Hay que confirmar los números con el informe o documento que respalda la denuncia antes de publicarlos."
-   ],
-   "idea_carrusel": {
-    "formato": "narrativo",
-    "enfoque": "Cuenta la denuncia con las cifras de lo previsto y lo no distribuido, y deja abierta la respuesta oficial. Le habla a quienes necesitan acceso a preservativos y test.",
-    "portada": "*12 millones* de preservativos que no llegaron",
-    "placas": [
-     "*12 millones de preservativos.* *350.000 test de VIH.*",
-     "Denuncian que Nación no distribuyó esa cantidad de preservativos ni de test del virus de inmunodeficiencia humana (VIH) previstos para 2026.",
-     "Son insumos gratuitos de prevención que se entregan en el sistema público de salud.",
-     "Pero, pero, pero… ¿Y nosotros qué? *Todavía falta la respuesta del Ministerio de Salud de la Nación.*",
-     "¿Conseguiste preservativos o test gratis este año? *Contanos cómo te fue* en comentarios."
-    ],
-    "copy": "¿Sabías que los preservativos y los test de VIH son gratis en el sistema público? Hay una denuncia de que no se distribuyeron los que estaban previstos para 2026. Te contamos qué se sabe y qué falta.",
-    "audiovisual": [
-     "Foto de un centro de salud o de la entrega de preservativos con medio y fecha.",
-     "Captura del título de elDiarioAR con las cifras.",
-     "Chiches: ícono de preservativo con borde blanco, sello \"DENUNCIA\", flecha a mano hacia el 12 millones."
-    ],
-    "a_chequear": [
-     "Quién hace la denuncia y qué documento la respalda.",
-     "Respuesta del Ministerio de Salud de la Nación.",
-     "Si se puede decir que los insumos son gratuitos con la fuente oficial del programa."
-    ]
-   }
+   ]
   }
  ],
  "para_chequear": [

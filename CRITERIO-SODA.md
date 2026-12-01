@@ -58,6 +58,7 @@ Las placas están en `criterio/2026-11-carrusel-espana-giro-derecha/`, en la car
 5. **Cierre.** Responsable en el círculo, sello ("EN TRÁMITE") y pregunta a la audiencia.
 
 **Lecciones de la redacción**
+- **Rindió menos de lo esperado (1/12).** Según la redacción, le faltaron las estadísticas. Tendría que haber arrancado con los números de quién ganó y quién perdió (bancas y votos de cada partido) y después pasar a lo de los pasaportes. Desde ahora, todo carrusel internacional abre con las cifras.
 - Un tema internacional entra si tiene un eje claro (el hecho) y una arista argentina chequeada. No hay que adelantarse a lo que todavía no pasó.
 - La foto de un trámite tiene que mostrar el trámite (el cartel del consulado, el pasaporte, los papeles). Una persona con una carpeta sola no se entiende.
 - Los chiches suman (íconos, stickers con borde blanco, sellos y flechas a mano). La redacción prefirió "¿Y nosotros qué?" a "¿y acá qué?" y le sumó una textura de puntos a todas las placas.

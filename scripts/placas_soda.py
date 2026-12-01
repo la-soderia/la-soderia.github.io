@@ -117,7 +117,7 @@ def foto_div(f, x, y, w, h):
 
 
 PUENTE = 72  # px de la foto de la placa siguiente que asoman en el borde derecho (como la plantilla 01)
-AREAS = {"portada": (0, 800), "foto_arriba": (0, 700), "texto": (0, 540), "foto_abajo": (740, H - 740), "cierre": (0, 560), "titular": (0, 880), "cronologia": (0, 0)}
+AREAS = {"portada": (0, 900), "foto_arriba": (0, 700), "texto": (0, 540), "foto_abajo": (740, H - 740), "cierre": (0, 560), "titular": (0, 880), "cronologia": (0, 0)}
 
 
 def area_fotos(s):
@@ -156,13 +156,13 @@ def slide_html(s, i, n, pal, fotos, seccion, entra=False, sale=None):
             out.append(foto_div(fs[1], W // 2 + 4, 0, W // 2 - 4, 800))
             out.append(f'<div class="panel" style="top:0;height:800px;left:{W//2-4}px;width:8px;background:{pal["fondo"]}"></div>')
         else:
-            out.append(foto_div(f, 0, 0, W, 800))
-        out.append(f'<div class="panel" style="top:800px;bottom:0;background:{pal["fondo"]}"></div>')
+            out.append(foto_div(f, 0, 0, W, 900))
+        out.append(f'<div class="panel" style="top:900px;bottom:0;background:{pal["fondo"]}"></div>')
         partes = [p.strip() for p in tit.split("|")]
         kick = f'<div class="bajada">{html.escape(partes[0] if len(partes) > 1 else seccion)}</div>{rayas}<br>'
-        out.append(caja("zocalo", 56, 830, 900, 350, 96, kick + zocalo(partes[-1], pal), v="start"))
+        out.append(caja("zocalo", 56, 920, 900, 270, 88, kick + zocalo(partes[-1], pal), v="start"))
         if txt:
-            out.append(caja("txt", 56, 1196, 640, 110, 32, marcado(txt), v="center"))
+            out.append(caja("txt", 56, 1206, 640, 100, 30, marcado(txt), v="center"))
         out.append(f'<img class="logo" src="{logo(pal["fondo"])}" style="right:56px;bottom:52px;height:92px">')
         num = False
     elif L == "foto_arriba":

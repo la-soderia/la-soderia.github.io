@@ -12,6 +12,7 @@ import json
 import re
 import shutil
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -53,7 +54,8 @@ def main(args):
             m = re.search(r"placa(\d+)", p.name).group(1)
             nombre = f"{n}-{s}-placa-{m}.png"
             shutil.copy(p, destino / nombre)
-            imgs.append(f'<a href="{RAW}/{eid}/{nombre}"><img src="{RAW}/{eid}/{nombre}" width="270" alt="Placa {m}"></a>')
+            v = int(time.time())  # evita que GitHub muestre una versión vieja guardada en caché
+            imgs.append(f'<a href="{RAW}/{eid}/{nombre}?v={v}"><img src="{RAW}/{eid}/{nombre}?v={v}" width="270" alt="Placa {m}"></a>')
             total += 1
         md.append(" ".join(imgs) + "\n")
         md.append(f"**Enfoque.** {limpiar(ic.get('enfoque', ''))}\n")

@@ -64,6 +64,7 @@ La cobertura especial de las elecciones generales de España terminó el 30/11/2
 
 ## Ideas de carrusel, al grano (pedido de la redacción, 1/12/2026)
 - **La noticia del día va en la portada o en la placa 2, nunca después.** El contexto que la audiencia ya conoce (qué fue $LIBRA, quién es el acusado) va después y en una línea, o no va.
+- **El hecho principal va siempre con su fecha** ("El lunes 30 de noviembre, el tribunal…"). Es básico para el periodismo, lo pidió la redacción.
 - El orden es la noticia, el dato o documento que la prueba, la consecuencia para los pibes y las pibas, y el cierre con una pregunta.
 - "Pero, pero, pero… ¿Y nosotros qué?" se usa **solo cada tanto**, como mucho en uno de los 6 carruseles del día. Hay que variar con otros recursos de Soda, como la cifra gigante, la cita textual en grande, la ironía de lista ("Delitos graves…"), el "Mientras tanto…" o el "¿Y ahora?".
 

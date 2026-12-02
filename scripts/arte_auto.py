@@ -35,6 +35,8 @@ CRIMEN = re.compile(r"femicid|asesin|homicid|crimen|mataron|matar|muert[oa]s?\b|
 MAX_BANCO = 40       # fotos del banco por tema, como tope
 MAX_POR_NOTA = 6     # fotos que se toman de cada nota, para repartir entre medios
 MAX_POR_NOMBRE_WIKI = 6
+MAX_ARCHIVO = 12     # fotos de archivo del caso que pueden sumarse por encima del tope del banco
+MAX_POR_NOTA_ARCHIVO = 3
 FOCO_1, FOCO_2 = [0.5, 0.4], [0.2, 0.3]  # encuadre normal y encuadre distinto para repetir una foto una vez
 
 
@@ -317,9 +319,10 @@ def main(a):
         banco_dir.mkdir(parents=True)
         banco, vistas, huellas = [], set(), set()
 
-        def al_banco(cands, medio, fecha, nota_url, epigrafe="", archivo=False, extra=None):
-            """Baja una foto candidata al banco si pasa el control. Devuelve True si entró."""
-            if len(banco) >= MAX_BANCO or cands[-1] in vistas:
+        def al_banco(cands, medio, fecha, nota_url, epigrafe="", archivo=False, extra=None, tope=MAX_BANCO):
+            """Baja una foto candidata al banco si pasa el control. Devuelve True si entró. Una foto de una nota cuyo epígrafe
+            dice que es de archivo o de un año anterior al de la nota también se marca "es_archivo", con su año."""
+            if len(banco) >= tope or cands[-1] in vistas:
                 return False
             vistas.update(cands)
             dest = banco_dir / f"{len(banco) + 1:02d}.jpg"
@@ -334,6 +337,10 @@ def main(a):
             huellas.add(h)
             e = {"archivo": str(dest.relative_to(RAIZ)), "medio": medio, "fecha": fecha, "nota_url": nota_url,
                  "tam": list(tam), "epigrafe": epigrafe[:300], "es_archivo": archivo}
+            if not archivo:
+                e["es_archivo"], anio_ep = banco_fotos.epigrafe_de_archivo(epigrafe, fecha)
+                if e["es_archivo"] and anio_ep:
+                    e["anio"] = anio_ep
             e.update(extra or {})
             banco.append(e)
             print(f"  {t['id']}: banco {tam[0]}x{tam[1]} de {medio}{' (archivo)' if archivo else ''}")
@@ -356,13 +363,36 @@ def main(a):
         # Wikimedia Commons con el nombre propio central del tema: retratos, edificios, lugares (de archivo, a criterio del verificador)
         for nombre in banco_fotos.nombres_propios(t):
             try:
-                hallazgos = banco_fotos.wikimedia(nombre)
+                hallazgos = banco_fotos.wikimedia_archivo(nombre)  # coincidencia estricta del nombre
             except Exception as e:
                 print(f"  Wikimedia no respondió para {nombre}: {e}")
                 continue
             for w in hallazgos[:MAX_POR_NOMBRE_WIKI]:
                 al_banco([w["url"]], "Wikimedia Commons", "", w["pagina"], w["descripcion"], archivo=True,
                          extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": nombre})
+        # Fotos de archivo del caso (si el tema es de un caso de data/casos o habla de hechos de hace años): notas viejas del
+        # mismo caso y Wikimedia con coincidencia estricta del nombre. Entran por encima del tope del banco.
+        casos = banco_fotos.casos_del_tema(t)
+        if casos:
+            print(f"  {t['id']}: caso(s) {', '.join(c['id'] for c in casos)}; busco fotos de archivo")
+        if casos or banco_fotos.anios_de_historia(t):
+            for fu in banco_fotos.notas_de_archivo(t, casos):
+                nuevas = 0
+                for cands, epigrafe in imagenes_de(fu["url"]):
+                    if nuevas >= MAX_POR_NOTA_ARCHIVO:
+                        break
+                    nuevas += al_banco(cands, fu.get("medio", ""), (fu.get("fecha") or "")[:10], fu["url"], fu.get("epigrafe") or epigrafe,
+                                       archivo=True, extra={"anio": fu.get("anio"), "caso": fu.get("caso", "")}, tope=MAX_BANCO + MAX_ARCHIVO)
+            for consulta, anio in banco_fotos.consultas_wikimedia_archivo(t, casos):
+                try:
+                    hallazgos = banco_fotos.wikimedia_archivo(consulta)
+                except Exception as e:
+                    print(f"  Wikimedia no respondió para {consulta}: {e}")
+                    continue
+                for w in hallazgos[:MAX_POR_NOMBRE_WIKI]:
+                    al_banco([w["url"]], "Wikimedia Commons", w.get("fecha", "")[:10], w["pagina"], w["descripcion"], archivo=True,
+                             extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": consulta, "anio": w.get("anio"),
+                                    "caso": casos[0]["id"] if casos else ""}, tope=MAX_BANCO + MAX_ARCHIVO)
         # Reparto por tamaño: las más grandes a las placas a sangre, las medianas a los recuadros; sin agrandar ninguna
         slides = slides_de(ic)
         usadas = asignar_fotos(slides, banco)
@@ -373,11 +403,14 @@ def main(a):
             shutil.copy(RAIZ / b["archivo"], dest)
             que = f"Foto de la nota ({b['tam'][0]}x{b['tam'][1]} px; automática, revisar que sea del hecho)"
             if b["es_archivo"]:
-                que = f"Foto de archivo de Wikimedia Commons, {b.get('licencia', '')} ({b['tam'][0]}x{b['tam'][1]} px). Verificar que sirva"
+                anio = f" de {b['anio']}" if b.get("anio") else ""
+                lic = f", {b['licencia']}" if b.get("licencia") else ""
+                que = f"Foto de archivo{anio} ({b['medio']}{lic}; {b['tam'][0]}x{b['tam'][1]} px). Si va junto a un hecho nuevo, la placa tiene que aclarar que es de archivo"
             if b["epigrafe"]:
                 que = f"{b['epigrafe'][:160]}. " + que
             fotos.append({"archivo": str(dest.relative_to(RAIZ)), "medio": b["medio"], "fecha": b["fecha"], "que_muestra": que,
-                          "nota_url": b["nota_url"], "foco": u["foco"], "color": True, "tam": b["tam"]})
+                          "nota_url": b["nota_url"], "foco": u["foco"], "color": True, "tam": b["tam"],
+                          **({"es_archivo": True, "anio": b.get("anio")} if b["es_archivo"] else {})})
         for sobra in list(carpeta.glob(f"{t['id']}-*.jpg")) + list(carpeta.glob(f"{t['id']}-*.webp")):  # restos de una corrida anterior (solo de este tema)
             if re.fullmatch(re.escape(t["id"]) + r"-\d+\.(jpg|webp)", sobra.name) and str(sobra.relative_to(RAIZ)) not in {f["archivo"] for f in fotos}:
                 sobra.unlink()

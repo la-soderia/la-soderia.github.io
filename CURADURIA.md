@@ -9,6 +9,7 @@ Soda es un medio hecho por y para jóvenes. **No defiende a ningún sector**: in
 - `data/fuentes.json`: qué medios son de la lista seria (`lista_seria: true`) y cuáles son prioritarios (`prioritaria: true`, hoy Ecofeminita).
 - `data/x.json` (más adelante): posteos de X leídos sin login. Son **alertas, nunca fuentes**.
 - `data/edicion.json`: la edición anterior, para dar continuidad y no repetir.
+- `data/transcripciones/<id_edicion>/<tema_id>.json`: las transcripciones de los videos de las notas fuente de cada tema (ver "Citas de video", más abajo). Al escribir la edición todavía no están; las usa el verificador.
 
 ## Temas que entran
 Política, economía, juventud y educación, sociedad y cultura. Deporte o espectáculos solo si se volvieron tema social o político.
@@ -129,6 +130,17 @@ Cada placa puede ser un texto ("Título|texto con *negrita*") o un objeto con `l
 - `{"layout": "texto", "titulo": "…", "rotulo": "…", "texto": "…"}`: el rótulo es la frase en caja, opcional.
 - `{"layout": "cierre", "cita": true, "titulo": "“Mi Negra se comportó como una *leona*”", "texto": "Lo dijo Néstor “Yuyo” García, el papá de Micaela, después del veredicto."}`
 - En la portada, `|` corta el renglón ("Perpetua para|*Néstor Pavón*") y `etiqueta` es la volanta.
+
+## Citas de video y fotos de archivo (desde el 2/12/2026)
+**Citas de video.** Las mejores citas de un hecho (lo que dijo la familia después de un fallo, lo que dijo un ministro en una conferencia) muchas veces están en un video y no en el texto de la nota. Cuando cambia `data/edicion.json`, el workflow `audiovisual.yml` busca los videos de las notas fuente de los 5 temas (YouTube, `<video>`, VideoObject), baja solo el audio, lo transcribe con whisper.cpp en español y deja `data/transcripciones/<id_edicion>/<tema_id>.json`. Cada video trae `url`, `medio` (el de la nota donde estaba), `canal`, `duracion_s`, `texto` (segmentos con segundo y `minuto`) y `citas` (frases completas con su minuto).
+- Termina unos 15 minutos después de la edición, antes de la verificación. El que escribe la edición puede no tenerlas todavía: en `idea_carrusel.audiovisual` conviene anotar qué video de la nota vale la pena escuchar, y el verificador suma la cita.
+- Es un reconocimiento automático: **toda cita sale marcada `"verificar": true`**. Una cita de video se atribuye igual que una escrita: quién la dijo (nombre completo y cargo o parentesco), en qué ocasión y el medio con el minuto ("Lo dijo Néstor García, el papá de Micaela, en la entrevista de TN, minuto 3:12"). Nunca "según [medio]". Si no se puede confirmar quién habla (el audio no lo dice, el video no lo muestra en la nota), la cita no va.
+- Se corrige solo lo que el audio deja claro. Una frase entrecortada, con palabras que no cierran o repetida no se usa. Si no hay `data/transcripciones` para el tema, o el video no tenía voz, no pasa nada: se sigue con el texto de las notas.
+
+**Fotos de archivo del caso.** En un caso con historia (Micaela García, 2017-2026) las fotos de las notas del día no alcanzan: la redacción usó la ficha policial de 2017 y las marchas con carteles de búsqueda. `arte_auto.py` ahora suma al banco, si el tema corresponde a un caso de `data/casos/casos.json` (por `palabras` o por el nombre completo de un protagonista), fotos de notas viejas del caso (la cronología, `archivo.notas` y las notas viejas que junta `casos.py`) y de Wikimedia Commons (`archivo.wikimedia`, con coincidencia exacta del nombre, para no traer a otra persona). Si el tema no tiene caso pero las notas hablan de hechos de hace años, busca por los nombres propios del título. También marca como de archivo las fotos de las notas del día cuyo epígrafe dice "archivo" o nombra un año anterior.
+- Esas fotos llevan `"es_archivo": true`, `"anio"` y su epígrafe en `data/fotos/<id>.json`, y pasan todas las reglas de `control_arte.py` (sin agrandar, sin frames de video, sin fotos chicas o comprimidas). Para que un caso viejo tenga fotos de archivo, cargarlo en `casos.json` aunque esté `"cerrado"`, con `"archivo": {"wikimedia": ["Micaela García"], "notas": [{"url", "medio", "anio"}]}`.
+- **Una foto de archivo presentada junto a un hecho nuevo se aclara en la placa**, en el texto ("en una foto de 2017", "la ficha policial de 2017") o con la fecha en la oración. Ninguna foto de otro año puede parecer del día del hecho.
+- Se prefieren las fotos de las notas del día, y las de archivo solo cuando suman (la cara del acusado, la historia). Las reglas de ética de "Lo que cambió la redacción en Micaela" siguen valiendo.
 
 ## Casos en desarrollo (desde el 30/11/2026)
 Son hechos que la redacción quiere seguir a medida que pasa el tiempo. Están en `data/casos/casos.json` y se ven en `casos.html` (botón "CASOS EN DESARROLLO"). El rastrillo de cada hora corre `scripts/casos.py`, que junta en `data/casos/notas/<id>.json` las notas de cada caso activo.

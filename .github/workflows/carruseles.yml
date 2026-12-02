@@ -112,7 +112,7 @@ jobs:
           E=${EDICION:-data/edicion.json}
           out=$(python3 scripts/verificacion.py $E)
           echo "$out"
-          case "$out" in
+          case "$(echo "$out" | tail -n 1)" in
             VERIFICADA*) python3 scripts/convertir_webp.py salida/edicion_verificada.json; python3 scripts/placas.py salida/edicion_verificada.json; echo "edicion=salida/edicion_verificada.json" >> "$GITHUB_OUTPUT";;
             *) echo "edicion=$E" >> "$GITHUB_OUTPUT";;
           esac
@@ -134,7 +134,7 @@ jobs:
           if [ "$FORZAR" = "true" ]; then out=$(python3 scripts/aviso_carruseles.py $E --forzar)
           else out=$(python3 scripts/aviso_carruseles.py $E); fi
           echo "$out"
-          case "$out" in LISTO*) echo "hay=1" >> "$GITHUB_OUTPUT";; esac
+          echo "$out" | grep -q "^LISTO" && echo "hay=1" >> "$GITHUB_OUTPUT" || true
       - name: Guardar placas y registro
         if: steps.aviso.outputs.hay == '1'
         run: |

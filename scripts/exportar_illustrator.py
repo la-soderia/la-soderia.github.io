@@ -128,7 +128,7 @@ def elementos(s, pal, fotos, seccion, entra=False):
 # Estilo "vertigo": la estructura de los posteos de Vértigo con el manual de marca de Soda
 # (pedido de J, 2/12/2026). Celeste Soda 0A7DC8, celeste pálido BCE3F9, hueso F3F0EA,
 # Right Grotesk, logo siempre blanco o negro. Portadas sin punto final.
-V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#141414", blanco="#FFFFFF")
+V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#141414", blanco="#FFFFFF", negro="#0B0B0B")
 LOGO_BLANCO, LOGO_NEGRO = "logo-sobre-negro.svg", "logo-sobre-blanco.svg"
 
 
@@ -142,32 +142,64 @@ def flechas_svg(color):
 
 def elementos_v(s, fotos, arte):
     L = s.get("layout", "texto")
+    # Fondo de las placas de texto: celeste Soda, o negro para crímenes y femicidios (J, 2/12/2026)
+    fondo = V["negro"] if arte.get("fondo") == "negro" else V["celeste"]
     ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
     fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
     out = []
     logo_alto = 58
     if L == "portada":
+        alto_foto = s.get("foto_alto")  # foto solo arriba y el título sobre el fondo (para que no tape nada de la foto)
+        if alto_foto:
+            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
         if fs:
-            out.append(foto(fs[0], 0, 0, W, H))
-        out.append(dict(tipo="degrade", desde=35, opacidad=82))
-        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=70, y=70, h=logo_alto))
+            out.append(foto(fs[0], 0, 0, W, alto_foto or H))
+        if not alto_foto:
+            out.append(dict(tipo="degrade", desde=35, opacidad=82))
+        # logo blanco, o negro si la foto es clara arriba ("logo": "negro"); nunca de color
+        out.append(dict(tipo="logo", archivo=LOGO_NEGRO if s.get("logo") == "negro" else LOGO_BLANCO, x=70, y=70, h=logo_alto))
         # Sin fecha en las placas (pedido de J, 2/12/2026): nunca se pone.
+        y_et = (alto_foto + 50) if alto_foto else 880
         if arte.get("etiqueta"):
-            out.append(dict(tipo="pastilla", texto=arte["etiqueta"], x=84, y=880, tam=30, color=V["blanco"], fondo=V["celeste"]))
-        out.append(txt(70, 950, 800, 340, S.sin_punto(s.get("titulo", "")), 118, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.95))
+            out.append(dict(tipo="pastilla", texto=arte["etiqueta"], x=84, y=y_et, tam=30, color=V["blanco"], fondo=V["celeste"]))
+        out.append(txt(70, y_et + 70, 800, H - (y_et + 70) - 50, S.sin_punto(s.get("titulo", "")), 118, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.95))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
     elif L == "texto":
-        # Fondo celeste Soda pleno (J, 2/12/2026), para despegarse del gris claro de Vértigo
-        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["celeste"]))
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
         lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
+        arriba = bool(s.get("foto_arriba") and fs)
+        if arriba:  # foto a lo ancho arriba y el texto abajo (para textos largos)
+            out.append(foto(fs[0], 0, 0, W, 470))
+        y_tit = 530 if arriba else 90
         if lineas:
-            out.append(txt(70, 90, 940, 96 * len(lineas) + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
-        y_txt = 90 + 96 * len(lineas) + 60
-        alto = (720 if fs else 1180) - y_txt
+            out.append(txt(70, y_tit, 940, 96 * len(lineas) + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
+        y_txt = y_tit + 96 * len(lineas) + 50
+        alto = (1170 if arriba or not fs else 720) - y_txt
         out.append(txt(70, y_txt, 940, alto, s.get("texto", ""), 46, V["blanco"], V["blanco"], inter=1.22, resaltado_negrita=True))
-        if fs:
+        if fs and not arriba:
             out.append(foto(fs[0], 70, 740, 940, 430))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1250, h=48, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+    elif L == "cronologia":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
+        out.append(txt(70, 80, 940, 110, s.get("titulo", ""), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
+        hitos = s.get("hitos", [])
+        y0, alto = 230, (1170 - 230) // max(len(hitos), 1)
+        for hi in hitos:
+            con_ficha = hi.get("ficha") is not None and hi["ficha"] < len(fotos)
+            ancho = 650 if con_ficha else 940
+            out.append(txt(70, y0, ancho, 40, hi.get("fecha", ""), 30, V["palido"], V["palido"], negra=True, mayus=True))
+            out.append(txt(70, y0 + 46, ancho, alto - 66, hi.get("texto", ""), 34, V["blanco"], V["blanco"], inter=1.2, resaltado_negrita=True))
+            if con_ficha:
+                f = foto(fotos[hi["ficha"]], 760, y0, 250, alto - 70); f["bn"] = True; out.append(f)
+                out.append(txt(760, y0 + alto - 62, 250, 40, hi.get("nombre", ""), 28, V["palido"], V["palido"], negra=True, mayus=True))
+            y0 += alto
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+    elif L == "titular":
+        if fs:
+            out.append(foto(fs[0], 0, 0, W, H))
+        out.append(dict(tipo="degrade", desde=30, opacidad=88))
+        out.append(txt(70, 820, 940, 420, s.get("titulo", ""), 100, V["blanco"], V["palido"], v="end", negra=True, mayus=True, inter=0.95))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
     elif L == "cifra":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["celeste"]))
@@ -179,6 +211,13 @@ def elementos_v(s, fotos, arte):
     elif L == "cierre":
         if fs:
             out.append(foto(fs[0], 0, 0, W, H))
+        if s.get("cita"):  # frase textual sobre la foto, sin caja
+            out.append(dict(tipo="velo", color="#000000", opacidad=60))
+            out.append(txt(80, 380, 920, 360, s.get("titulo", ""), 84, V["blanco"], V["palido"], v="end", negra=True, alin="center", inter=1.0))
+            if s.get("texto"):
+                out.append(txt(110, 770, 860, 260, s["texto"], 40, V["blanco"], V["palido"], alin="center", inter=1.22, resaltado_negrita=True))
+            out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
+            return out
         out.append(dict(tipo="velo", color="#000000", opacidad=45))
         out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
         out.append(txt(150, 555, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
@@ -239,6 +278,7 @@ def main(a):
     runtime = (RAIZ / "plantillas" / "illustrator" / "runtime.jsx").read_text(encoding="utf-8")
     jsx = "﻿// Datos del carrusel (generados por el motor de Soda)\nvar DATOS = " + json.dumps(datos, ensure_ascii=False, indent=1) + ";\n\n" + runtime
     (salida / "EJECUTAR ESTE SCRIPT - Carrusel Soda.jsx").write_text(jsx, encoding="utf-8")
+    (salida / "referencia" / "datos.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     (salida / "FOTOS.txt").write_text("Fotos usadas (originales en resolución completa)\n\n" + "\n".join(lineas), encoding="utf-8")
     (salida / "LEEME.txt").write_text(
         "Carrusel de Soda para Illustrator\n\n"

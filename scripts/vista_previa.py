@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Vista previa de un paquete de Illustrator: dibuja cada placa a partir de los mismos datos que usa el .jsx.
+
+Uso: python3 scripts/vista_previa.py "<carpeta del paquete>"
+
+Lee referencia/datos.json, imagenes/ y logos/ del paquete y deja "vista previa/placa-N.png"
+(en la Mac, con qlmanage). La letra es un reemplazo de Right Grotesk (Helvetica Neue condensada),
+así que los cortes de línea pueden variar un poco respecto de Illustrator.
+"""
+import base64
+import html
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+W, H = 1080, 1350
+NEGRA = "font-family:Impact,'Helvetica Neue';font-weight:400"  # reemplazo angosto de Right Grotesk Compact Black
+MEDIA = "font-family:'Helvetica Neue';font-weight:400"
+NEG = "font-family:'Helvetica Neue';font-weight:700"
+ETQ = "font-family:'Helvetica Neue';font-weight:800;letter-spacing:2px"
+
+
+def img64(p, tmp, lado=1600):
+    chico = tmp / (p.stem + ".jpg")
+    if not chico.exists():
+        subprocess.run(["sips", "-s", "format", "jpeg", "-Z", str(lado), str(p), "--out", str(chico)], capture_output=True)
+    return "data:image/jpeg;base64," + base64.b64encode(chico.read_bytes()).decode()
+
+
+def svg_archivo(p, x, y, alto, centrado=False):
+    src = p.read_text(encoding="utf-8")
+    vb = re.search(r'viewBox="([^"]+)"', src).group(1)
+    _, _, vw, vh = map(float, vb.split())
+    ancho = alto * vw / vh
+    if centrado:
+        x = (W - ancho) / 2
+    cuerpo = src.split(">", 1)[1].rsplit("</svg>", 1)[0]
+    return f'<svg x="{x}" y="{y}" width="{ancho}" height="{alto}" viewBox="{vb}">{cuerpo}</svg>'
+
+
+def caben(e, tam):
+    """Estimación de si el texto entra en la caja con ese tamaño (para achicar como el .jsx)."""
+    texto = "".join(p[0] for p in e["partes"])
+    ancho_letra = tam * (0.50 if e.get("negra") else 0.52)
+    por_linea = max(1, int(e["w"] / ancho_letra))
+    lineas = 0
+    for par in re.split(r"[\r\n]", texto):
+        lineas += max(1, -(-len(par) // por_linea))
+    return lineas * tam * e.get("interlineado", 1.2) <= e["h"]
+
+
+def texto(e):
+    tam = e["tam"]
+    while not caben(e, tam) and tam > 14:
+        tam -= 1
+    base = NEGRA if e.get("negra") else MEDIA
+    spans = ""
+    for t, resaltado in e["partes"]:
+        t = html.escape(t).replace("\r", "<br/>").replace("\n", "<br/>")
+        if e.get("mayus"):
+            t = t.upper().replace("<BR/>", "<br/>")
+        if resaltado:
+            st = (NEG if e.get("resaltado_negrita") else NEGRA)
+            spans += f'<span style="{st};color:{e["color_resaltado"]}">{t}</span>'
+        else:
+            spans += t
+    v = {"start": "flex-start", "center": "center", "end": "flex-end"}[e.get("v", "start")]
+    alin = e.get("alin", "left")
+    return (f'<foreignObject x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}">'
+            f'<div xmlns="http://www.w3.org/1999/xhtml" style="display:flex;flex-direction:column;justify-content:{v};height:{e["h"]}px">'
+            f'<div style="{base};font-size:{tam}px;line-height:{e.get("interlineado", 1.2)};color:{e["color"]};text-align:{alin}">{spans}</div></div></foreignObject>')
+
+
+def foto(e, paq, tmp, n):
+    p = paq / "imagenes" / e["archivo"]
+    if not p.exists():
+        return ""
+    src = img64(p, tmp)
+    filtro = "grayscale(1) contrast(1.12)" if e.get("bn") else "none"
+    mezcla = "multiply" if e.get("multiplicar") else "normal"
+    if e.get("recorte"):
+        # recorte en píxeles de la original: se muestra esa zona cubriendo la caja
+        ow, oh = e["orig"]
+        x0, y0, x1, y1 = e["recorte"]
+        k = max(e["w"] / (x1 - x0), e["h"] / (y1 - y0))
+        iw, ih = ow * k, oh * k
+        ix = e["x"] - x0 * k + (e["w"] - (x1 - x0) * k) / 2
+        iy = e["y"] - y0 * k + (e["h"] - (y1 - y0) * k) / 2
+        im = f'<image href="{src}" x="{ix}" y="{iy}" width="{iw}" height="{ih}" preserveAspectRatio="none"'
+    else:
+        fx, fy = e.get("foco", [0.5, 0.5])
+        ax = "xMin" if fx < 0.34 else ("xMax" if fx > 0.66 else "xMid")
+        ay = "YMin" if fy < 0.34 else ("YMax" if fy > 0.66 else "YMid")
+        im = f'<image href="{src}" x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" preserveAspectRatio="{ax}{ay} slice"'
+    out = (f'<clipPath id="c{n}"><rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}"/></clipPath>'
+           f'<g clip-path="url(#c{n})" style="mix-blend-mode:{mezcla}">{im} style="filter:{filtro}"/></g>')
+    if e.get("borde"):
+        out += f'<rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" fill="none" stroke="{e["borde"]}" stroke-width="{e.get("borde_ancho", 4)}"/>'
+    return out
+
+
+def placa(elems, paq, tmp):
+    capas = {"FONDOS": "", "FOTOS": "", "TEXTOS": "", "LOGO": ""}
+    for n, e in enumerate(elems):
+        t = e["tipo"]
+        if t == "rect":
+            capas["TEXTOS" if e.get("capa") == "TEXTOS" else "FONDOS"] += f'<rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" fill="{e["color"]}"/>'
+        elif t == "foto":
+            capas["FOTOS"] += foto(e, paq, tmp, n)
+        elif t == "degrade":
+            capas["FOTOS"] += (f'<linearGradient id="g{n}" x1="0" y1="0" x2="0" y2="1"><stop offset="{e.get("desde", 35) / 100}" stop-color="#000" stop-opacity="0"/>'
+                               f'<stop offset="1" stop-color="#000" stop-opacity="{e.get("opacidad", 82) / 100}"/></linearGradient><rect width="{W}" height="{H}" fill="url(#g{n})"/>')
+        elif t == "velo":
+            capas["FOTOS"] += f'<rect x="{e.get("x", 0)}" y="{e.get("y", 0)}" width="{e.get("w", W)}" height="{e.get("h", H)}" fill="{e.get("color", "#000")}" opacity="{e.get("opacidad", 40) / 100}"/>'
+        elif t == "texto":
+            capas["TEXTOS"] += texto(e)
+        elif t == "pastilla":
+            tam = e.get("tam", 30)
+            w = len(e["texto"]) * tam * 0.68 + tam * 1.2
+            capas["TEXTOS"] += (f'<rect x="{e["x"] - tam * 0.6}" y="{e["y"] - tam * 0.42}" width="{w}" height="{tam * 1.84}" rx="{tam * 0.92}" fill="{e["fondo"]}"/>'
+                                f'<text x="{e["x"]}" y="{e["y"] + tam * 0.98}" font-size="{tam}" fill="{e["color"]}" style="{ETQ}">{html.escape(e["texto"].upper())}</text>')
+        elif t in ("logo", "flechas"):
+            p = paq / "logos" / e["archivo"]
+            if p.exists():
+                capas["LOGO"] += svg_archivo(p, e.get("x", 0), e["y"], e["h"], e.get("centrado"))
+    cuerpo = capas["FONDOS"] + capas["FOTOS"] + capas["TEXTOS"] + capas["LOGO"]
+    # lienzo cuadrado (qlmanage hace miniaturas cuadradas) y después se recorta
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{H}" height="{H}" viewBox="{-(H - W) / 2} 0 {H} {H}">'
+            f'<svg x="0" y="0" width="{W}" height="{H}" viewBox="0 0 {W} {H}" overflow="hidden">{cuerpo}</svg></svg>')
+
+
+def main(a):
+    paq = Path(a[0])
+    datos = json.loads((paq / "referencia" / "datos.json").read_text(encoding="utf-8"))
+    out = paq / "vista previa"
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir()
+    tmp = Path(tempfile.mkdtemp())
+    for i, p in enumerate(datos["placas"], 1):
+        s = tmp / f"placa-{i}.svg"
+        s.write_text(placa(p["elementos"], paq, tmp), encoding="utf-8")
+        subprocess.run(["qlmanage", "-t", "-s", str(H), "-o", str(tmp), str(s)], capture_output=True)
+        subprocess.run(["sips", "--cropToHeightWidth", str(H), str(W), str(tmp / f"placa-{i}.svg.png"), "--out", str(out / f"placa-{i}.png")], capture_output=True)
+    shutil.rmtree(tmp, ignore_errors=True)
+    print(f"Vista previa en {out}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

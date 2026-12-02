@@ -76,11 +76,92 @@ def elementos(s, pal, fotos, seccion, entra=False):
         out.append(txt(56, 560, 900, 270, tit, 76, pal["fondo"], pal["acento"], v="end", barra=pal["claro"], bajada=seccion, **zoc))
         out.append(txt(56, 870, 900, 410, tx, 46, "#FFFFFF", pal["marca"], v="center"))
     elif L == "texto":
+        dy = 150 if len(fs) >= 2 else 0
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out += fotos_area(fs, 0, 0, W, 540 + dy, pal["fondo"], entra)
+        out.append(txt(56, 420 + dy, 900, 240, tit, 100 if dy else 110, pal["fondo"], pal["acento"], v="end",
+                       barra=pal["claro"], bajada=seccion, **zoc))
+        out.append(txt(56, 690 + dy, 900, 230 - dy // 2, tx, 44 if dy else 46, "#FFFFFF", pal["marca"], v="center"))
+        if nota:
+            out.append(txt(84, 990 + dy // 2, 912, 240, nota, 40, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
+    elif L == "foto_abajo":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["claro"]))
+        out.append(txt(56, 120, 900, 270, tit, 92, "#FFFFFF", pal["marca"], v="end", barra=pal["fondo"], bajada=seccion, **zoc))
+        out.append(txt(56, 410, 900, 300, tx, 46, "#0D0D0D", pal["fondo"], v="center"))
+        out += fotos_area(fs, 0, 740, W, H - 740, pal["claro"], entra)
+        if nota:
+            out.append(txt(84, H - 64 - 150, 650, 130, nota, 38, "#0D0D0D", pal["fondo"], caja_fondo="#FFFFFF"))
+    elif L == "titular":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out += fotos_area(fs, 0, 0, W, 880, pal["fondo"], entra)
+        out.append(txt(56, 990, 900, 300, tit, 104, pal["fondo"], pal["acento"], barra=pal["claro"], bajada=seccion, **zoc))
+    elif L == "cronologia":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["fondo"]))
+        out.append(txt(56, 120, 900, 110, tit, 72, pal["fondo"], pal["acento"], v="end", barra=pal["claro"], bajada=seccion, **zoc))
+        hitos = s.get("hitos", [])
+        y0, alto = 270, (1290 - 270) // max(len(hitos), 1)
+        for hi in hitos:
+            con_ficha = hi.get("ficha") is not None and hi["ficha"] < len(fotos)
+            ancho = 640 if con_ficha else 900
+            out.append(txt(70, y0 + 8, 500, 40, hi.get("fecha", ""), 29, pal["marca_tx"], pal["marca_tx"],
+                           barra=pal["marca"], negra=True))
+            out.append(txt(56, y0 + 70, ancho, alto - 100, hi.get("texto", ""), 36, "#FFFFFF", pal["marca"], v="start"))
+            if con_ficha:
+                fy = y0 + (alto - 24 - 300) // 2
+                out.append(dict(tipo="rect", x=744 + 8, y=fy + 8, w=280, h=300, color="#0D0D0D", nombre="sombra ficha"))
+                out.append(dict(tipo="rect", x=744, y=fy, w=280, h=300, color="#FFFFFF", nombre="ficha"))
+                out.append(foto(fotos[hi["ficha"]], 744, fy, 280, 250))
+                out.append(txt(756, fy + 254, 260, 42, hi.get("nombre", ""), 30, "#0D0D0D", "#0D0D0D", negra=True, mayus=True))
+            y0 += alto
+    elif L == "cierre":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=pal["suave"]))
+        out += fotos_area(fs, 0, 0, W, 560, pal["suave"], entra)
+        out.append(txt(56, 600, 900, 300, tit, 110, "#FFFFFF", pal["marca"], barra=pal["fondo"], **zoc))
+        if tx:
+            out.append(txt(56, 900, 900, 160, tx, 50, pal["fondo"], pal["fondo"]))
+        out.append(dict(tipo="rect", x=0, y=1080, w=W, h=H - 1080, color=pal["fondo"]))
+        out.append(dict(tipo="logo", archivo=Path(S.logo(pal["fondo"])).name, x=0, y=H - 70 - 120, h=120, centrado=True))
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Estilo "vertigo": la estructura de los posteos de Vértigo con el manual de marca de Soda
+# (pedido de J, 2/12/2026). Celeste Soda 0A7DC8, celeste pálido BCE3F9, hueso F3F0EA,
+# Right Grotesk, logo siempre blanco o negro. Portadas sin punto final.
+V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#141414", blanco="#FFFFFF")
+LOGO_BLANCO, LOGO_NEGRO = "logo-sobre-negro.svg", "logo-sobre-blanco.svg"
+
+
+def flechas_svg(color):
+    m2 = (RAIZ / "plantillas" / "p01-mesa2.svg").read_text(encoding="utf-8")
+    import re
+    ps = [x for x in re.findall(r'<path transform="[^"]*" d="[^"]*"', m2) if "class=" not in x][1:]
+    cuerpo = "".join(f'{x} fill="{color}"/>' for x in ps)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="884 1186 134 112">{cuerpo}</svg>'
+
+
+def elementos_v(s, fotos, arte):
+    L = s.get("layout", "texto")
+    ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
+    fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
+    out = []
+    logo_alto = 58
+    if L == "portada":
+        if fs:
+            out.append(foto(fs[0], 0, 0, W, H))
+        out.append(dict(tipo="degrade", desde=35, opacidad=82))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=70, y=70, h=logo_alto))
+        # Sin fecha en las placas (pedido de J, 2/12/2026): nunca se pone.
+        if arte.get("etiqueta"):
+            out.append(dict(tipo="pastilla", texto=arte["etiqueta"], x=84, y=880, tam=30, color=V["blanco"], fondo=V["celeste"]))
+        out.append(txt(70, 950, 800, 340, S.sin_punto(s.get("titulo", "")), 118, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.95))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+    elif L == "texto":
         # Fondo celeste Soda pleno (J, 2/12/2026), para despegarse del gris claro de Vértigo
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["celeste"]))
         lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
         if lineas:
-            out.append(txt(70, 90, 940, 96 * len(lineas) + 20, "\n".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
+            out.append(txt(70, 90, 940, 96 * len(lineas) + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
         y_txt = 90 + 96 * len(lineas) + 60
         alto = (720 if fs else 1180) - y_txt
         out.append(txt(70, y_txt, 940, alto, s.get("texto", ""), 46, V["blanco"], V["blanco"], inter=1.22, resaltado_negrita=True))

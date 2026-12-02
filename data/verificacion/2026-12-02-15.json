@@ -1,0 +1,53 @@
+{
+ "edicion": "2026-12-02-15",
+ "hora": "2026-12-02T17:08:53-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "troquel-token-farmacias": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables en el banco: la de portada (01) es de una farmacia del exterior, con escritura árabe en el guardapolvo; 03, 04 y 06 son de banco de imágenes (etiquetas en inglés, 'Magnific'); 05 y 07 están hechas con IA (epígrafe 'Imagen ilustrativa ChatGPT'), y 02 está pixelada y tiene pinta de farmacia española",
+    "No dice qué organismo dispuso el cambio ni la norma; el número de resolución difiere entre fuentes (638/2026 o 2214/2026) y no se pudo confirmar en el Boletín Oficial",
+    "No explica qué es el token digital ni cómo se usa; la placa 2 abre con la fecha en negrita; el cierre usa la pregunta genérica '¿Ya lo sabías o te enteraste ahora?'"
+   ]
+  },
+  "fila-empleo-palermo": {
+   "estado": "frenar",
+   "motivos": [
+    "Ya frenado por el código: sin fotos en el banco y solo 3 placas",
+    "Falta lo básico: nombre de la parrilla, cuántos puestos y qué pagaban; no hay notas completas en data/notas para completarlo"
+   ]
+  },
+  "desdoblamiento-santa-fe": {
+   "estado": "ok",
+   "motivos": [],
+   "correcciones": [],
+   "placas_nuevas": [
+    "SANTA FE VOTA EN ABRIL Y JUNIO",
+    "*Maximiliano Pullaro, gobernador de Santa Fe, firmó el decreto que fija el calendario electoral de 2027*, el martes 1 de diciembre. Las Primarias Abiertas, Simultáneas y Obligatorias (PASO) provinciales son el 18 de abril y las generales, el 13 de junio.",
+    "Qué se vota | *Santa Fe elige gobernador, vicegobernador, 50 diputados, 19 senadores y autoridades municipales* el 13 de junio, meses antes de las elecciones nacionales de octubre.",
+    "Ya son cinco | *Con Santa Fe, ya son cinco los gobernadores que separan sus elecciones de las nacionales de 2027*. Son Rolando Figueroa (Neuquén), Ignacio Torres (Chubut), Osvaldo Jaldo (Tucumán), Gustavo Sáenz (Salta) y Maximiliano Pullaro.",
+    "¿Vivís en Santa Fe y votás por primera vez en 2027? Contanos qué querés que se discuta en la campaña."
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-02-15/banco/desdoblamiento-santa-fe/02.jpg",
+    "3": "carruseles/fotos/2026-12-02-15/banco/desdoblamiento-santa-fe/05.jpg",
+    "4": "carruseles/fotos/2026-12-02-15/banco/desdoblamiento-santa-fe/04.jpg",
+    "5": "carruseles/fotos/2026-12-02-15/banco/desdoblamiento-santa-fe/07.jpg"
+   },
+   "copy": "¿Vivís en Santa Fe? ¿Votás por primera vez en 2027? Maximiliano Pullaro ya firmó el decreto con las fechas. Las PASO provinciales son el 18 de abril y las generales el 13 de junio, cuando se elige gobernador, Legislatura y autoridades municipales, meses antes de la elección presidencial. Con Santa Fe ya son cinco los gobernadores que despegan su elección de la nacional; te contamos quiénes son. 🗳️",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/maximiliano-pullaro-confirmo-el-calendario-electoral-en-santa-fe-y-ya-son-cinco-los-gobernadores-que-nid01122026/ (confirmación del 1/12 y 'ya son cinco')",
+    "https://www.rionegro.com.ar/politica/maximiliano-pullaro-confirmo-el-cronograma-electoral-de-santa-fe-cuando-seran-las-paso-y-las-generales-4821656/ (decreto firmado, PASO 18/4, generales 13/6, cargos que se eligen)",
+    "https://www.reconquistahoy.com/94092-pullaro-firmo-el-decreto-y-santa-fe-ya-tiene-fechas-para-las-elecciones-de-2027-que-se-elegira-en-reconquista-avellaneda-y-las-localidades-de-la-region (decreto y fechas)",
+    "https://hoydia.com.ar/politica/nacional/santa-fe-anticipa-los-comicios-y-ya-son-cinco-las-provincias-que-desdoblaran-en-2027/ (las cinco provincias: Neuquén, Chubut, Tucumán, Salta y Santa Fe)",
+    "https://www.canal26.com/politica/2026/11/29/elecciones-2027-las-cinco-provincias-que-ya-fijaron-fecha-y-los-candidatos-que-se-perfilan/ (Figueroa, Torres, Jaldo, Sáenz)",
+    "Constitución de Santa Fe (Legislatura de 50 diputados y 19 senadores)"
+   ],
+   "notas_verificador": [
+    "Se sacan las fechas de las otras cuatro provincias porque difieren entre medios (Chubut, Salta, Neuquén) y el número del decreto santafesino (2759/2026) porque aparece en una sola fuente.",
+    "Fotos: portada se queda con el retrato de archivo de Wikimedia; placa 2 pasa al retrato de Ámbito (sale la de la Conferencia Industrial de otro evento); placa 3 lleva las cabinas del Tribunal Electoral de Santa Fe; placa 4 el retrato en la Conferencia Industrial como foto de Pullaro; el cierre deja la reunión con Karina Milei (otro hecho) por Pullaro en un acto en Rosario (archivo, 2023, bajo velo)."
+   ]
+  }
+ }
+}

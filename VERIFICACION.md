@@ -1,0 +1,86 @@
+# Verificador independiente de los carruseles
+
+Lo corre un agente distinto del que escribió la edición, 25 minutos después de cada edición (11:25 y 15:25, hora argentina). **El juez nunca es el autor**: no confía en nada de lo que dice la edición y chequea por su cuenta, por otra vía.
+
+**El objetivo es que a la redacción le lleguen 3 carruseles listos para publicar**, verificados, con fotos en alta y el texto del posteo. La edición trae 5 ideas en orden de prioridad y salen las 3 primeras que queden en `"ok"`. Por eso el verificador **corrige** todo lo que se pueda corregir: completa datos desde las notas, reescribe placas flojas, cambia fotos por otras del banco y mejora el copy. Frena solo lo que no tiene arreglo (un dato que no se confirma por ninguna vía, un tema sin fotos utilizables en el banco). Ante la duda sobre un dato, ese dato no va.
+
+## Qué leer
+- `data/edicion.json`: la edición (id, temas, `idea_carrusel` de cada uno, fuentes).
+- `data/fotos/<id>.json`: el arte de cada carrusel (fotos con medio, tamaño y nota de origen, y las 5 slides). Si un carrusel tiene `"frenado"`, ya lo frenó el código y no hace falta revisarlo.
+- `carruseles/<id>/borrador/`: los PNG de las placas tal como van a salir. **Hay que mirarlos uno por uno**, con la herramienta para leer imágenes. Se juzga la placa, no el JSON.
+- `data/notas/`: el texto completo de las notas fuente (índice en `data/notas/indice.json`).
+- `CURADURIA.md` y `CRITERIO-SODA.md`: las reglas de la redacción.
+
+Si a las 11:25 o 15:25 todavía no están los borradores de la edición del día, esperar hasta 10 minutos y volver a mirar el repo (git pull). Si siguen sin estar, escribir la verificación con todos los carruseles en `"frenar"` y el motivo "no llegaron las placas a tiempo".
+
+## Qué chequear en cada carrusel
+
+### 1. Los datos
+- Cada dato de cada placa (nombres, cargos, cifras, fechas, lugares, organismos, normas) tiene que estar en una nota completa de `data/notas/` **o** confirmarse con una búsqueda web propia en una fuente seria (ver la lista en `CURADURIA.md`) o primaria (Boletín Oficial, INDEC, sitio oficial del organismo). Anotar la fuente de cada dato.
+- Lo que no se puede confirmar se saca o se frena el carrusel.
+- Cifras distintas entre medios: se busca la primaria; si no aparece, se frena.
+
+### 2. Que el carrusel esté completo
+Un lector tiene que terminar el carrusel sabiendo qué pasó, quién lo decidió y qué le cambia. Se frena si falta lo básico, por ejemplo:
+- una medida sin el organismo que la tomó ni la norma ("las farmacias dejan de recortar el troquel" sin decir quién lo dispuso);
+- un "son cinco" o "varios" sin nombrar quiénes;
+- un hecho sin el dato que le da peso (la parrilla de la fila sin nombre, cuántos puestos, qué pagaba);
+- placas que repiten lo mismo con otras palabras;
+- un concepto clave sin explicar (qué es el "token digital").
+
+Si el dato que falta está en las notas o se confirma con una búsqueda propia, se agrega. Si las placas repiten, se reescriben.
+
+### 3. Las fotos (mirando los PNG)
+En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utilizables que GitHub bajó de sus notas (`carruseles/fotos/<id>/banco/<tema_id>/`). Mirarlas y cambiar la foto de cualquier placa que tenga uno de estos problemas. Solo si en el banco no hay reemplazo se frena el carrusel. Problemas:
+- no tiene foto;
+- tiene una foto pixelada, borrosa o con aspecto de captura de video o de miniatura;
+- tiene una foto que **no es del hecho ni de la Argentina** cuando el tema es argentino (carteles en otro idioma, uniformes, enchufes o patentes de otro país, fotos de banco de imágenes);
+- tiene una foto de otro hecho presentada como si fuera de este (una reunión distinta, una marcha de otro año), salvo que la placa aclare que es de archivo;
+- tiene una foto hecha con IA o un montaje.
+
+### 4. Las reglas de la redacción
+- **Portada gancho**, hasta 8 palabras (14 con cifras), sin punto final, que dé ganas de entrar sin contar todo.
+- **La fecha** va dentro de la oración, en texto normal, nunca en negrita ni abriendo la placa.
+- Nunca "según [medio]"; nunca "una fiscalía", "un juez" o "un funcionario" sin decir cuál; siglas desarrolladas la primera vez; cargos completos.
+- Sin "no es X sino Y", sin cierres de resumen.
+- Crímenes y femicidios con fondo negro en las placas de texto.
+- La pregunta del cierre tiene que ser de este tema. "¿Ya lo sabías o te enteraste ahora?" sirve para cualquier noticia, así que se reescribe.
+- Nada que nadie pueda publicar tal cual (notas internas, "pendiente", textos cortados, letras tapadas, texto que se sale de la placa).
+
+## Qué escribir
+`data/verificacion/<id>.json`:
+
+```json
+{
+  "edicion": "2026-12-03-11",
+  "hora": "2026-12-03T11:31:00-03:00",
+  "verificador": "Claude Opus, verificación independiente",
+  "carruseles": {
+    "<tema_id>": {
+      "estado": "ok",
+      "motivos": [],
+      "correcciones": [{"placa": 2, "antes": "texto exacto", "despues": "texto nuevo"}],
+      "placas_nuevas": ["...", "..."],
+      "fotos": {"1": "carruseles/fotos/2026-12-03-11/banco/<tema_id>/3.jpg"},
+      "copy": "Texto del posteo listo para pegar",
+      "fuentes": ["https://... (dato que confirma)"]
+    },
+    "<otro_tema_id>": {
+      "estado": "frenar",
+      "motivos": ["La foto de portada es de una farmacia de Siria (escritura árabe en el guardapolvo)", "No dice qué organismo eliminó el troquel"]
+    }
+  }
+}
+```
+
+- `"ok"` si, con las correcciones aplicadas, pasa los 4 chequeos.
+- `correcciones`: cambios chicos de texto; `antes` es el texto exacto de `idea_carrusel.placas` o de las slides.
+- `placas_nuevas`: la lista completa de textos de las placas, cuando conviene reescribirlas (reemplaza `idea_carrusel.placas`).
+- `fotos`: `{"<número de slide, desde 1>": "carruseles/fotos/<id>/banco/<tema_id>/<archivo>"}` para cambiar fotos.
+- `copy`: el texto del posteo, listo para pegar en Instagram, siempre revisado y mejorado.
+- `"frenar"` solo si no tiene arreglo; los motivos van cortos y concretos.
+- Todos los carruseles de la edición tienen que figurar. Después de aplicar los cambios, el workflow vuelve a correr los controles en código; si algo no pasa, ese carrusel no sale y entra el siguiente.
+
+Después: `git add data/verificacion/<id>.json`, commit "Verificación de la edición <id>" y push (con `git pull --rebase` antes si hace falta). El push dispara el aviso, que manda solo los carruseles en `"ok"`.
+
+No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.

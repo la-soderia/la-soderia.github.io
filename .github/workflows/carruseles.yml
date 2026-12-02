@@ -3,7 +3,8 @@ name: Carruseles (aviso por mail de GitHub)
 on:
   push:
     branches: [main]
-    paths: ["data/edicion.json"]
+    # Los commits del bot (data/fotos, carruseles/, registro) no están acá: no hay bucles.
+    paths: ["data/edicion.json", "data/verificacion/**"]
   workflow_dispatch:
     inputs:
       edicion:
@@ -11,7 +12,7 @@ on:
         type: string
         default: ""
       sin_aviso:
-        description: "Solo armar las placas (artifact), sin aviso"
+        description: "Solo armar el borrador de las placas (artifact), sin aviso"
         type: boolean
         default: false
       forzar:
@@ -39,6 +40,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -50,15 +53,66 @@ jobs:
             mkdir -p salida/fuentes
             openssl enc -d -aes-256-cbc -md sha256 -pass env:FUENTES_CLAVE -in plantillas/fuentes.tar.gz.enc | tar -xzf - -C salida/fuentes
           else echo "Sin fuentes Right Grotesk: se usan reemplazos"; fi
-      - name: Fotos y diseño de Soda (los busca GitHub, que tiene internet)
+      - name: Qué toca en esta corrida
+        id: modo
+        env:
+          EVENTO: ${{ github.event_name }}
+          SIN_AVISO: ${{ inputs.sin_aviso }}
+          ANTES: ${{ github.event.before }}
+          DESPUES: ${{ github.event.after }}
+        run: |
+          # borrador = fotos + control + placas en carruseles/<id>/borrador/ (para el verificador), sin aviso
+          # aviso    = aplica la verificación, vuelve a controlar y dibuja, y manda el aviso (o dice por qué no salió)
+          borrador=0; aviso=0
+          case "$EVENTO" in
+            push)
+              cambios=$(git diff --name-only "$ANTES" "$DESPUES" 2>/dev/null || echo "data/edicion.json")
+              echo "$cambios" | grep -q '^data/edicion.json$' && borrador=1
+              echo "$cambios" | grep -q '^data/verificacion/' && aviso=1;;
+            schedule) aviso=1;;
+            *) if [ "$SIN_AVISO" = "true" ]; then borrador=1; else aviso=1; fi;;
+          esac
+          echo "borrador=$borrador" >> "$GITHUB_OUTPUT"
+          echo "aviso=$aviso" >> "$GITHUB_OUTPUT"
+          echo "borrador=$borrador aviso=$aviso"
+      - name: Fotos de Soda (las busca GitHub, que tiene internet) y control de fotos
+        if: ${{ steps.modo.outputs.borrador == '1' }}
         env:
           EDICION: ${{ inputs.edicion }}
-        run: python3 scripts/arte_auto.py ${EDICION:-data/edicion.json}
-      - name: Generar placas
+        run: |
+          python3 scripts/arte_auto.py ${EDICION:-data/edicion.json}
+          python3 scripts/control_arte.py ${EDICION:-data/edicion.json}
+      - name: Borrador de las placas
+        if: ${{ steps.modo.outputs.borrador == '1' }}
         env:
           EDICION: ${{ inputs.edicion }}
-        run: python3 scripts/placas.py ${EDICION:-data/edicion.json}
+        run: |
+          python3 scripts/placas.py ${EDICION:-data/edicion.json}
+          python3 scripts/aviso_carruseles.py ${EDICION:-data/edicion.json} --borrador
+      - name: Guardar borrador y fotos (sin aviso)
+        if: ${{ steps.modo.outputs.borrador == '1' }}
+        run: |
+          git config user.name "carruseles-bot"
+          git config user.email "carruseles-bot@users.noreply.github.com"
+          git add carruseles data/fotos
+          git diff --cached --quiet && exit 0
+          git commit -m "Carruseles: fotos y borrador de las placas para verificar"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done
+      - name: Aplicar verificación y dibujar las placas
+        id: verif
+        if: ${{ steps.modo.outputs.aviso == '1' }}
+        env:
+          EDICION: ${{ inputs.edicion }}
+        run: |
+          E=${EDICION:-data/edicion.json}
+          out=$(python3 scripts/verificacion.py $E)
+          echo "$out"
+          case "$out" in
+            VERIFICADA*) python3 scripts/placas.py salida/edicion_verificada.json; echo "edicion=salida/edicion_verificada.json" >> "$GITHUB_OUTPUT";;
+            *) echo "edicion=$E" >> "$GITHUB_OUTPUT";;
+          esac
       - name: Subir placas
+        if: ${{ steps.modo.outputs.aviso == '1' || steps.modo.outputs.borrador == '1' }}
         uses: actions/upload-artifact@v4
         with:
           name: placas
@@ -66,13 +120,12 @@ jobs:
           if-no-files-found: warn
       - name: Preparar aviso
         id: aviso
-        if: ${{ inputs.sin_aviso != true }}
+        if: ${{ steps.modo.outputs.aviso == '1' }}
         env:
           FORZAR: ${{ inputs.forzar }}
           AVISO_TITULO: ${{ inputs.titulo }}
-          EDICION: ${{ inputs.edicion }}
         run: |
-          E=${EDICION:-data/edicion.json}
+          E=${{ steps.verif.outputs.edicion }}
           if [ "$FORZAR" = "true" ]; then out=$(python3 scripts/aviso_carruseles.py $E --forzar)
           else out=$(python3 scripts/aviso_carruseles.py $E); fi
           echo "$out"

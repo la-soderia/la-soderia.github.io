@@ -2,7 +2,7 @@ name: Audiovisual (citas de los videos de las notas)
 
 # Corre en paralelo al de carruseles: cuando cambia data/edicion.json busca los videos de las notas fuente de los
 # 5 temas, baja solo el audio, lo transcribe con whisper.cpp y deja data/transcripciones/<edicion>/<tema>.json.
-# El verificador (25 minutos después de la edición) lo lee para sumar citas de video con medio y minuto.
+# El verificador espera la marca data/transcripciones/<id>/LISTO.json antes de empezar y suma las citas de video con medio y minuto.
 on:
   push:
     branches: [main]
@@ -25,7 +25,7 @@ concurrency:
 jobs:
   audiovisual:
     runs-on: ubuntu-latest
-    timeout-minutes: 60   # videos completos; cada tema se sube apenas está, y el verificador (25 minutos después) usa lo que llegó
+    timeout-minutes: 50   # videos completos; al final deja LISTO.json y recién ahí arranca la verificación
     env:
       WHISPER_DIR: ${{ github.workspace }}/salida/whisper
     steps:
@@ -65,7 +65,7 @@ jobs:
           SODA_WHISPER_MODEL: ${{ github.workspace }}/salida/whisper/ggml-base.bin
           SODA_WHISPER_MODEL_GRANDE: ${{ github.workspace }}/salida/whisper/ggml-small.bin
           SODA_YTDLP_ARGS: "--js-runtimes node"
-          SODA_AV_PRESUPUESTO_S: "3300"
+          SODA_AV_PRESUPUESTO_S: "2700"
           SODA_AV_GUARDAR: "1"
         run: |
           git config user.name "carruseles-bot"

@@ -24,8 +24,8 @@ on:
         type: string
         default: ""
   schedule:
-    - cron: "45 14 * * *"   # 11:45 hora Argentina
-    - cron: "45 18 * * *"   # 15:45 hora Argentina
+    - cron: "0 16 * * *"    # 13:00 hora Argentina (respaldo: si a esta hora no llegó la verificación, avisa)
+    - cron: "0 20 * * *"    # 17:00 hora Argentina
 
 permissions:
   contents: write

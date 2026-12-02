@@ -432,7 +432,16 @@ def main(a):
     escribir(eid, temas, por_tema, listos, salida_dir)
     total = sum(len(d) for d in ([r for r in x if not r.get("error")] for x in listos.values()))
     print(f"{eid}: {sum(len(v) for v in por_tema)} videos encontrados, {total} transcriptos, {round(time.time() - INICIO)} s")
+    listo(eid, salida_dir, f"{sum(len(v) for v in por_tema)} videos encontrados, {total} transcriptos")
     return 0
+
+
+def listo(eid, salida_dir, resumen):
+    """Marca de que el relevamiento audiovisual de la edición terminó: el verificador la espera antes de empezar."""
+    salida_dir.mkdir(parents=True, exist_ok=True)
+    (salida_dir / "LISTO.json").write_text(json.dumps({"edicion": eid, "terminado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                                       "resumen": resumen}, ensure_ascii=False, indent=1), encoding="utf-8")
+    guardar(eid, f"Audiovisual: edición {eid} terminada")
 
 
 def guardar(eid, mensaje):
@@ -468,4 +477,10 @@ if __name__ == "__main__":
         sys.exit(main(sys.argv[1:]))
     except Exception as ex:
         print("audiovisual.py falló:", str(ex)[:200], file=sys.stderr)
+        try:  # igual se marca como terminado, para que el verificador no espere de más
+            arch = Path(sys.argv[1]) if sys.argv[1:] else RAIZ / "data" / "edicion.json"
+            eid = json.loads(arch.read_text(encoding="utf-8")).get("id") or arch.stem
+            listo(eid, RAIZ / "data" / "transcripciones" / eid, "falló: " + str(ex)[:150])
+        except Exception:
+            pass
         sys.exit(0)

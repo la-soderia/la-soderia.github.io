@@ -1,6 +1,6 @@
 # Verificador independiente de los carruseles
 
-Lo corre un agente distinto del que escribió la edición, 25 minutos después de cada edición (11:25 y 15:25, hora argentina). **El juez nunca es el autor**: no confía en nada de lo que dice la edición y chequea por su cuenta, por otra vía.
+Lo corre un agente distinto del que escribió la edición, a las 12 y a las 16 (hora argentina). La edición sale cuando está completa y verificada, no a una hora fija (pedido de J, 2/12/2026): el verificador espera a que esté todo el relevamiento. **El juez nunca es el autor**: no confía en nada de lo que dice la edición y chequea por su cuenta, por otra vía.
 
 **El objetivo es que a la redacción le lleguen 3 carruseles listos para publicar**, verificados, con fotos en alta y el texto del posteo. La edición trae 5 ideas en orden de prioridad y salen las 3 primeras que queden en `"ok"`. Por eso el verificador **corrige** todo lo que se pueda corregir: completa datos desde las notas, reescribe placas flojas, cambia fotos por otras del banco y mejora el copy. Frena solo lo que no tiene arreglo (un dato que no se confirma por ninguna vía, un tema sin fotos utilizables en el banco). Ante la duda sobre un dato, ese dato no va.
 
@@ -15,7 +15,7 @@ Lo corre un agente distinto del que escribió la edición, 25 minutos después d
 - `CURADURIA.md` y `CRITERIO-SODA.md`: las reglas de la redacción.
 - `criterio/comparaciones/lecciones.md`: lo que cambió la redacción en los carruseles ya publicados (las reglas que se repiten y los ejemplos de un caso).
 
-Si a las 11:25 o 15:25 todavía no están los borradores de la edición del día, esperar hasta 10 minutos y volver a mirar el repo (git pull). Si siguen sin estar, escribir la verificación con todos los carruseles en `"frenar"` y el motivo "no llegaron las placas a tiempo".
+Antes de empezar, hacer `git pull` y comprobar que estén los borradores de la edición (`carruseles/<id>/borrador/`) y la marca de fin del relevamiento audiovisual (`data/transcripciones/<id>/LISTO.json`). Si falta algo, esperar 3 minutos con `sleep 180` y volver a mirar, hasta 45 minutos en total. Si pasados los 45 minutos faltan los borradores, escribir la verificación con todos los carruseles en `"frenar"` y el motivo "no llegaron las placas". Si solo falta la marca audiovisual, seguir sin las transcripciones y anotarlo en el primer motivo o en `fuentes`.
 
 ## Qué chequear en cada carrusel
 

@@ -113,7 +113,7 @@ La redacción reescribió el carrusel de Micaela García antes de publicarlo. Lo
 - **Pretérito, no presente histórico.** "Desapareció", "recibió", "revocó"; nunca "sale", "es condenado", "le dan".
 - **Textos cortos.** Se sacan los incisos que no suman.
 - **Nombres completos entre paréntesis** (pedido de J). La versión corta va en el texto y el nombre completo de la institución o del cargo va entre paréntesis, para que la redacción lo deje o lo saque según el caso: "El tribunal (de Juicio y Apelaciones de Gualeguay) condenó…", "La Corte Suprema (de Justicia de la Nación) revocó…". La regla de no dejar nada sin identificar sigue vigente: el paréntesis la cumple.
-- Ningún dato sin verificar (en Micaela se sacaron los "cinco años" de la pena por encubrimiento, que no estaban chequeados).
+- **Lo secundario afuera.** En Micaela la redacción sacó la pena de cinco años por encubrimiento de 2017. El dato era correcto, pero no sumaba a la noticia. Cada cifra de una placa tiene que tener su fuente (regla 13 cuando esté) y además ganarse el lugar.
 - En la cronología la fecha es el rótulo de cada hito ("Abril de 2017"). Es la única excepción a la regla 11.
 
 **Placas con diseño en `idea_carrusel.placas`**

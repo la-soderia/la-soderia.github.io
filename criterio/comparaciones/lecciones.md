@@ -8,7 +8,7 @@ Si el motor aprende, este número baja.
 
 | Fecha | Tema | Cambios | Ética | Narrativa | Escritura | Datos | Fotos | Diseño |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | micaela-garcia-pavon | 17 | 3 | 5 | 3 | 1 | 1 | 4 |
+| 2026-12-02 | micaela-garcia-pavon | 17 | 3 | 5 | 4 | 0 | 1 | 4 |
 
 ## Reglas (se repitieron en 2 carruseles o más)
 
@@ -33,11 +33,8 @@ Si el motor aprende, este número baja.
 
 - **Pretérito, no presente histórico** (micaela-garcia-pavon). Antes: «sale de un boliche y no vuelve; es condenado; le dan». Publicado: «desapareció; recibió; revocó».
 - **Forma corta en el texto y el nombre completo entre paréntesis, para que la redacción decida** (micaela-garcia-pavon). Antes: «Tribunal de Juicio y Apelaciones de Gualeguay; Superior Tribunal de Entre Ríos». Publicado: «El tribunal; la Corte Suprema».
+- **Un dato correcto que no suma a la noticia se saca (la pena de 2017 era cierta: cinco años por encubrimiento agravado)** (micaela-garcia-pavon). Antes: «le dan solo cinco años por encubrimiento». Publicado: «lo condenaron sólo por encubrimiento».
 - **En la cronología la fecha es el rótulo del hito, no abre el texto** (micaela-garcia-pavon). Antes: «El lunes 30 de noviembre condenaron…». Publicado: «30 de noviembre de 2026 como rótulo del hito».
-
-### Datos
-
-- **Ninguna cifra sin fuente** (micaela-garcia-pavon). Antes: «le dan solo cinco años por encubrimiento». Publicado: «lo condenaron sólo por encubrimiento».
 
 ### Fotos
 

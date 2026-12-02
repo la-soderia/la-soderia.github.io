@@ -20,6 +20,7 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
   7. Portada gancho: hasta 8 palabras sin contar un remate entre paréntesis; no explica
      la noticia y da ganas de entrar (la noticia va en la placa 2). Con cifras (la placa
      de estadística de los internacionales) el tope es 14.
+  8. Las portadas (y cada golpe de la portada en dos golpes) van sin punto final.
 Las excepciones legítimas se agregan en data/control_excepciones.json.
 """
 import json
@@ -160,9 +161,19 @@ def controlar(ed, exc):
         n = len(re.sub(r"\([^)]*\)", " ", plano).split())
         # La placa de estadística de los internacionales lleva cifras y necesita más lugar
         tope = MAX_PALABRAS_ESTADISTICA if re.search(r"\d", plano) else MAX_PALABRAS_PORTADA
+        # Regla 8: las portadas no llevan punto final (pedido de J, 2/12/2026)
+        for parte in [x.strip() for x in port.replace("*", "").split("|")]:
+            if parte.endswith(".") and not parte.endswith("..."):
+                fallas.append((f"{t.get('id')}.carrusel.portada", "portada con punto final", parte[-60:]))
         if n > tope:
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
+    arte = cargar_json(DATA / "fotos" / f"{ed.get('id', '')}.json", {})
+    for tid, a in (arte.items() if isinstance(arte, dict) else []):
+        port = str((a or {}).get("portada") or "") if isinstance(a, dict) else ""
+        for parte in [x.strip() for x in port.replace("*", "").split("|")]:
+            if parte.endswith(".") and not parte.endswith("..."):
+                fallas.append((f"{tid}.arte.portada", "portada con punto final", parte[-60:]))
     return fallas
 
 

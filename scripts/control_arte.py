@@ -7,7 +7,7 @@ Por cada carrusel en estilo "vertigo" lo FRENA si:
   2. alguna foto usada tiene el lado corto por debajo de 1080 px;
   3. alguna foto tiene proporción de frame de video o miniatura (más ancha que 1.9:1, como 1024x512)
      o pesa sospechosamente poco para su tamaño (imagen reescalada o muy comprimida);
-  4. la misma foto se repite en dos placas;
+  4. la misma foto se repite en dos placas, salvo una sola repetición con otro encuadre (foco distinto);
   5. el carrusel tiene menos de 5 placas (portada, 3 interiores y cierre).
 Un carrusel frenado queda marcado en el json con "frenado": [motivos legibles para un periodista];
 placas.py no lo dibuja y el aviso lo nombra con su motivo. Si en una corrida posterior pasa, se saca la marca.
@@ -92,9 +92,16 @@ def revisar(arte, raiz=RAIZ):
             if m:
                 motivos.append(f"La foto de la placa {n} {m}")
             h = _huella(ruta)
-            if h in vistas and vistas[h] != n:
-                motivos.append(f"Las placas {vistas[h]} y {n} usan la misma foto")
-            vistas.setdefault(h, n)
+            foco = fotos[k].get("foco") or [0.5, 0.5]
+            previos = vistas.setdefault(h, [])
+            if previos and previos[-1][0] != n:
+                # Se admite repetir una foto una sola vez y con otro encuadre (foco distinto)
+                distinto = abs(previos[0][1][0] - foco[0]) >= 0.2 or abs(previos[0][1][1] - foco[1]) >= 0.2
+                if len(previos) >= 2 or not distinto:
+                    motivos.append(f"Las placas {previos[0][0]} y {n} usan la misma foto" + ("" if len(previos) < 2 else " (más de dos veces)")
+                                   + ("" if distinto else " con el mismo encuadre"))
+            if not previos or previos[-1][0] != n:
+                previos.append((n, foco))
     if sin_foto:
         lista = ", ".join(map(str, sin_foto[:-1])) + (" y " if len(sin_foto) > 1 else "") + str(sin_foto[-1])
         plural = "las placas" if len(sin_foto) > 1 else "la placa"

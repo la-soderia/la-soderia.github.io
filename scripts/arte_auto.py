@@ -25,6 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from placas import tam_imagen  # noqa: E402
+import banco_fotos  # noqa: E402
 from control_arte import problema_foto, MIN_LADO  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -32,7 +33,10 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
 CRIMEN = re.compile(r"femicid|asesin|homicid|crimen|mataron|matar|muert[oa]s?\b|violaci|abuso sexual", re.I)
 
 
-MAX_BANCO = 20  # fotos del banco por tema, como tope
+MAX_BANCO = 40       # fotos del banco por tema, como tope
+MAX_POR_NOTA = 6     # fotos que se toman de cada nota, para repartir entre medios
+MAX_POR_NOMBRE_WIKI = 6
+FOCO_1, FOCO_2 = [0.5, 0.4], [0.2, 0.3]  # encuadre normal y encuadre distinto para repetir una foto una vez
 
 
 def bajar(url, timeout=25):
@@ -152,6 +156,7 @@ def mejores(u):
     q = urllib.parse.parse_qsl(p.query)
     cands = []
     if "/resizer/" in p.path:  # Arc (Infobae, La Nación, Clarín...): el original sin parámetros
+        cands.extend(banco_fotos.arc_originales(u))  # y el original de cloudfront.images.arcpublishing.com
         cands.append(urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, "", "")))
         sin_tam = [(k, v) for k, v in q if k not in ("width", "height", "smart", "quality", "w", "h")]
         cands.append(urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(sin_tam), "")))
@@ -166,7 +171,7 @@ def guardar_foto(cands, destino):
     """Baja la candidata más grande que sea una imagen de verdad y que pase el control de fotos
     (lado corto >= MIN_LADO, sin forma de frame de video, sin compresión sospechosa). Devuelve (ancho, alto) o None."""
     mejor = None
-    for u in cands[:5]:
+    for u in cands[:8]:
         try:
             b, _ = bajar(u)
         except Exception:
@@ -244,37 +249,69 @@ def main(a):
         shutil.rmtree(banco_dir, ignore_errors=True)
         banco_dir.mkdir(parents=True)
         banco, vistas, huellas = [], set(), set()
-        for fu in t.get("fuentes") or []:
-            u = fu.get("url", "")
+
+        def al_banco(cands, medio, fecha, nota_url, epigrafe="", archivo=False, extra=None):
+            """Baja una foto candidata al banco si pasa el control. Devuelve True si entró."""
+            if len(banco) >= MAX_BANCO or cands[-1] in vistas:
+                return False
+            vistas.update(cands)
+            dest = banco_dir / f"{len(banco) + 1:02d}.jpg"
+            tam = guardar_foto(cands, dest)
+            if not tam:
+                return False
+            h = hashlib.sha1(dest.read_bytes()).hexdigest()
+            if h in huellas:  # la misma foto bajada desde otra nota
+                dest.unlink()
+                return False
+            huellas.add(h)
+            e = {"archivo": str(dest.relative_to(RAIZ)), "medio": medio, "fecha": fecha, "nota_url": nota_url,
+                 "tam": list(tam), "epigrafe": epigrafe[:300], "es_archivo": archivo}
+            e.update(extra or {})
+            banco.append(e)
+            print(f"  {t['id']}: banco {tam[0]}x{tam[1]} de {medio}{' (archivo)' if archivo else ''}")
+            return True
+
+        # notas fuente, otras notas del mismo tema (medios serios y sitios oficiales de provincias) y fotos oficiales del Gobierno
+        notas = [{"url": f.get("url", ""), "medio": f.get("medio", ""), "fecha": (f.get("fecha") or "")[:10]} for f in t.get("fuentes") or []]
+        urls_vistas = {n["url"] for n in notas}
+        extra_notas = banco_fotos.notas_del_tema(t) + banco_fotos.oficiales(t, bajar)
+        notas += [dict(n, fecha=(n.get("fecha") or "")[:10]) for n in extra_notas if n["url"] not in urls_vistas]
+        for fu in notas:
+            u = fu["url"]
             if not u or "news.google.com" in u or len(banco) >= MAX_BANCO:
                 continue
+            nuevas = 0
             for cands, epigrafe in imagenes_de(u):
-                if len(banco) >= MAX_BANCO:
+                if nuevas >= MAX_POR_NOTA:
                     break
-                if cands[-1] in vistas:
-                    continue
-                vistas.update(cands)
-                dest = banco_dir / f"{len(banco) + 1:02d}.jpg"
-                tam = guardar_foto(cands, dest)
-                if not tam:
-                    continue
-                h = hashlib.sha1(dest.read_bytes()).hexdigest()
-                if h in huellas:  # la misma foto bajada desde otra nota
-                    dest.unlink()
-                    continue
-                huellas.add(h)
-                banco.append({"archivo": str(dest.relative_to(RAIZ)), "medio": fu.get("medio", ""), "fecha": (fu.get("fecha") or "")[:10],
-                              "nota_url": u, "tam": list(tam), "epigrafe": epigrafe[:300]})
-                print(f"  {t['id']}: banco {tam[0]}x{tam[1]} de {fu.get('medio')}")
+                nuevas += al_banco(cands, fu["medio"], fu["fecha"], u, epigrafe)
+        # Wikimedia Commons con el nombre propio central del tema: retratos, edificios, lugares (de archivo, a criterio del verificador)
+        for nombre in banco_fotos.nombres_propios(t):
+            try:
+                hallazgos = banco_fotos.wikimedia(nombre)
+            except Exception as e:
+                print(f"  Wikimedia no respondió para {nombre}: {e}")
+                continue
+            for w in hallazgos[:MAX_POR_NOMBRE_WIKI]:
+                al_banco([w["url"]], "Wikimedia Commons", "", w["pagina"], w["descripcion"], archivo=True,
+                         extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": nombre})
+        # Para las placas: primero las fotos de las notas, después las de archivo; si aun así faltan, se repite una foto
+        # una sola vez con otro encuadre (foco distinto). Nunca más de una repetición por foto.
+        orden = [b for b in banco if not b["es_archivo"]] + [b for b in banco if b["es_archivo"]]
+        elegidas = [(b, FOCO_1) for b in orden[:necesarias]]
+        for b in orden[:max(0, necesarias - len(elegidas))]:
+            elegidas.append((b, FOCO_2))
         fotos = []
-        for b in banco[:necesarias]:  # las placas usan las primeras del banco, cada una una sola vez
+        for b, foco in elegidas:
             dest = carpeta / f"{t['id']}-{len(fotos) + 1}.jpg"
             shutil.copy(RAIZ / b["archivo"], dest)
             que = f"Foto de la nota ({b['tam'][0]}x{b['tam'][1]} px; automática, revisar que sea del hecho)"
+            if b["es_archivo"]:
+                que = f"Foto de archivo de Wikimedia Commons, {b.get('licencia', '')} ({b['tam'][0]}x{b['tam'][1]} px). Verificar que sirva"
             if b["epigrafe"]:
-                que = f"{b['epigrafe'][:160]} ({b['tam'][0]}x{b['tam'][1]} px; automática, revisar que sea del hecho)"
+                que = f"{b['epigrafe'][:160]}. " + que
             fotos.append({"archivo": str(dest.relative_to(RAIZ)), "medio": b["medio"], "fecha": b["fecha"], "que_muestra": que,
-                          "nota_url": b["nota_url"], "foco": [0.5, 0.4], "color": True, "tam": b["tam"]})
+                          "nota_url": b["nota_url"], "foco": foco, "color": True, "tam": b["tam"]})
         for sobra in carpeta.glob(f"{t['id']}-*.jpg"):  # restos de una corrida anterior (solo de este tema)
             if re.fullmatch(re.escape(t["id"]) + r"-\d+\.jpg", sobra.name) and str(sobra.relative_to(RAIZ)) not in {f["archivo"] for f in fotos}:
                 sobra.unlink()

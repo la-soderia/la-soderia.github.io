@@ -10,6 +10,7 @@ Lo corre un agente distinto del que escribió la edición, 25 minutos después d
 - `carruseles/<id>/borrador/`: los PNG de las placas tal como van a salir. **Hay que mirarlos uno por uno**, con la herramienta para leer imágenes. Se juzga la placa, no el JSON.
 - `data/notas/`: el texto completo de las notas fuente (índice en `data/notas/indice.json`).
 - `CURADURIA.md` y `CRITERIO-SODA.md`: las reglas de la redacción.
+- `criterio/comparaciones/lecciones.md`: lo que cambió la redacción en los carruseles ya publicados (las reglas que se repiten y los ejemplos de un caso).
 
 Si a las 11:25 o 15:25 todavía no están los borradores de la edición del día, esperar hasta 10 minutos y volver a mirar el repo (git pull). Si siguen sin estar, escribir la verificación con todos los carruseles en `"frenar"` y el motivo "no llegaron las placas a tiempo".
 

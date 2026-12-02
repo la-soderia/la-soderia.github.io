@@ -91,8 +91,11 @@ Salen del carrusel "España giró a la derecha", publicado el 30/11 (referencia 
 - **"Por qué importa" y claves.** Valen las mismas reglas. No se afirma algo de memoria, por ejemplo cuál es la comunidad extranjera más grande; se usa el dato oficial (Censo, INDEC) o se saca.
 - **Audiovisual.** Se proponen fotos que muestren el hecho, con medio y fecha. Si el tema es un trámite, la foto tiene que mostrar el trámite (el cartel del organismo, el documento, los papeles en la mano). Se proponen también chiches (íconos, stickers con borde blanco, sellos y flechas a mano), porque sin ellos el diseño queda sobrio.
 
+## Lecciones de las comparaciones (leer antes de escribir)
+Cada carrusel que la redacción publica se compara con lo que armó el motor (`scripts/comparacion.py`). Las lecciones quedan en `criterio/comparaciones/lecciones.md`: las que se repitieron en 2 carruseles o más son reglas; las demás son ejemplos de un caso, que orientan pero no se copian donde no corresponden. Leerlo entero antes de redactar las ideas.
+
 ## Lo que cambió la redacción en Micaela (2/12/2026)
-La redacción reescribió el carrusel de Micaela García antes de publicarlo. Lo publicado es la referencia (placas en `criterio/2026-12-micaela-publicado/`). Desde el 2/12/2026 vale para todos los carruseles, y sobre todo para los casos judiciales.
+La redacción reescribió el carrusel de Micaela García antes de publicarlo. Lo publicado es la referencia (placas en `criterio/comparaciones/2026-12-02-micaela-garcia-pavon/publicado/`). Desde el 2/12/2026 vale para todos los carruseles, y sobre todo para los casos judiciales.
 
 **Ética**
 - **La portada de un caso judicial lleva la cara del acusado o condenado** (su ficha o una foto del juicio), nunca la sonrisa de la víctima. La víctima aparece al final, con las palabras de su familia.

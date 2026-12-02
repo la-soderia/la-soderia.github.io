@@ -411,6 +411,25 @@ def main(args):
         arte = fotos_ed.get(t.get("id"), [])
         if isinstance(arte, list):
             arte = {"fotos": arte}
+        if arte.get("estilo") == "vertigo" and arte.get("slides"):
+            # Estilo de Soda desde el 2/12/2026: el mismo dibujo que arma Illustrator, más su paquete
+            import zipfile
+            import exportar_illustrator
+            import vista_previa
+            paq = RAIZ / "salida" / "illustrator" / eid / f"c{n}"
+            exportar_illustrator.main([str(archivo), t["id"], str(paq)])
+            datos = json.loads((paq / "referencia" / "datos.json").read_text(encoding="utf-8"))
+            hechos = vista_previa.png_chrome(datos, paq, out, chrome, FUENTES_DIR, f"c{n}-placa")
+            n_png += hechos
+            for f in (paq / "referencia").glob("placa-*.png"):
+                f.unlink()
+            for i in range(1, hechos + 1):
+                shutil.copy(out / f"c{n}-placa{i}.png", paq / "referencia" / f"placa-{i}.png")
+            with zipfile.ZipFile(out / f"c{n}-illustrator.zip", "w", zipfile.ZIP_DEFLATED) as z:
+                for f in sorted(paq.rglob("*")):
+                    if f.is_file():
+                        z.write(f, Path(f"Soda carrusel {n} para Illustrator") / f.relative_to(paq))
+            continue
         if arte.get("estilo") == "editorial" and arte.get("slides"):
             fotos = []
             for f in arte.get("fotos", []):

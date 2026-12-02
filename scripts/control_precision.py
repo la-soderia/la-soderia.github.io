@@ -21,6 +21,7 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
      la noticia y da ganas de entrar (la noticia va en la placa 2). Con cifras (la placa
      de estadística de los internacionales) el tope es 14.
   8. Las portadas (y cada golpe de la portada en dos golpes) van sin punto final.
+  9. Desde el 3/12/2026, cada carrusel tiene su arte en estilo "vertigo", con 5 slides, foto en cada placa y sin fecha.
 Las excepciones legítimas se agregan en data/control_excepciones.json.
 """
 import json
@@ -44,6 +45,7 @@ RE_SINO = re.compile(r"\bno\s+(es|son|era|fue|se\s+trata\s+de)\b[^.;]{1,80}?,?\s
 RE_CIERRE = re.compile(r"\b(en\s+resumen|en\s+definitiva|en\s+síntesis)\b", re.I)
 RE_SIGLA = re.compile(r"(?<![\w(])([A-ZÁÉÍÓÚÑ]{3,}[0-9]?)(?![\w)])")
 MAX_PALABRAS_PORTADA = 8
+DESDE_VERTIGO = "2026-12-03"  # las ediciones desde el 3/12 ya salen con el estilo nuevo
 MAX_PALABRAS_ESTADISTICA = 14
 RE_DOS_PUNTOS = re.compile(r":(?!\d)")  # deja pasar horas (11:30)
 
@@ -169,6 +171,21 @@ def controlar(ed, exc):
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
     arte = cargar_json(DATA / "fotos" / f"{ed.get('id', '')}.json", {})
+    # Regla 9: desde el 2/12/2026 los carruseles del motor salen en el estilo de Soda "vertigo" (pedido de J)
+    if str(ed.get("id", "")) >= DESDE_VERTIGO and ed.get("tipo") != "especial":
+        for t in [t for t in (ed.get("temas") or []) if (t.get("idea_carrusel") or {}).get("portada")][:3]:
+            a = arte.get(t.get("id")) if isinstance(arte, dict) else None
+            if not isinstance(a, dict) or a.get("estilo") != "vertigo":
+                fallas.append((f"{t.get('id')}.arte", "carrusel sin el estilo de Soda", 'falta "estilo": "vertigo" en data/fotos/<id>.json'))
+                continue
+            sl = a.get("slides") or []
+            if len(sl) < 4 or sl[0].get("layout") != "portada":
+                fallas.append((f"{t.get('id')}.arte", "carrusel incompleto", f"{len(sl)} slides; van 5 y la primera es la portada"))
+            if "fecha" in a:
+                fallas.append((f"{t.get('id')}.arte", "fecha en las placas", "nunca va la fecha como elemento gráfico"))
+            for k, x in enumerate(sl, 1):
+                if x.get("layout") in ("portada", "texto", "cifra", "titular", "cierre") and x.get("foto") is None:
+                    fallas.append((f"{t.get('id')}.arte.slide{k}", "placa sin foto", "todas las placas llevan foto"))
     for tid, a in (arte.items() if isinstance(arte, dict) else []):
         port = str((a or {}).get("portada") or "") if isinstance(a, dict) else ""
         for parte in [x.strip() for x in port.replace("*", "").split("|")]:

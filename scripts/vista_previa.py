@@ -18,13 +18,25 @@ import tempfile
 from pathlib import Path
 
 W, H = 1080, 1350
-NEGRA = "font-family:Impact,'Helvetica Neue';font-weight:400"  # reemplazo angosto de Right Grotesk Compact Black
-MEDIA = "font-family:'Helvetica Neue';font-weight:400"
-NEG = "font-family:'Helvetica Neue';font-weight:700"
-ETQ = "font-family:'Helvetica Neue';font-weight:800;letter-spacing:2px"
+# Con Right Grotesk instalada (en GitHub se descifra en salida/fuentes) se usa la real; si no, reemplazos.
+NEGRA = "font-family:'RG CompactBlack',Impact,'Helvetica Neue';font-weight:400"
+MEDIA = "font-family:'RG Medium','Helvetica Neue',Arial;font-weight:400"
+NEG = "font-family:'RG Bold','RG CompactBlack','Helvetica Neue',Arial;font-weight:700"
+ETQ = "font-family:'RG WideMedium','RG Medium','Helvetica Neue',Arial;font-weight:800;letter-spacing:2px"
+
+
+def css_fuentes(carpeta):
+    reglas = []
+    for nombre in ("Medium", "CompactBlack", "Bold", "WideMedium"):
+        f = Path(carpeta) / f"RightGrotesk-{nombre}.otf"
+        if f.exists():
+            reglas.append(f"@font-face{{font-family:'RG {nombre}';src:url('{f.resolve().as_uri()}')}}")
+    return "".join(reglas)
 
 
 def img64(p, tmp, lado=1600):
+    if not shutil.which("sips"):
+        return p.resolve().as_uri()
     chico = tmp / (p.stem + ".jpg")
     if not chico.exists():
         subprocess.run(["sips", "-s", "format", "jpeg", "-Z", str(lado), str(p), "--out", str(chico)], capture_output=True)
@@ -103,7 +115,7 @@ def foto(e, paq, tmp, n):
     return out
 
 
-def placa(elems, paq, tmp):
+def placa(elems, paq, tmp, cuadrado=True):
     capas = {"FONDOS": "", "FOTOS": "", "TEXTOS": "", "LOGO": ""}
     for n, e in enumerate(elems):
         t = e["tipo"]
@@ -128,6 +140,8 @@ def placa(elems, paq, tmp):
             if p.exists():
                 capas["LOGO"] += svg_archivo(p, e.get("x", 0), e["y"], e["h"], e.get("centrado"))
     cuerpo = capas["FONDOS"] + capas["FOTOS"] + capas["TEXTOS"] + capas["LOGO"]
+    if not cuadrado:
+        return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{cuerpo}</svg>'
     # lienzo cuadrado (qlmanage hace miniaturas cuadradas) y después se recorta
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{H}" height="{H}" viewBox="{-(H - W) / 2} 0 {H} {H}">'
             f'<svg x="0" y="0" width="{W}" height="{H}" viewBox="0 0 {W} {H}" overflow="hidden">{cuerpo}</svg></svg>')
@@ -147,6 +161,27 @@ def main(a):
         subprocess.run(["sips", "--cropToHeightWidth", str(H), str(W), str(tmp / f"placa-{i}.svg.png"), "--out", str(out / f"placa-{i}.png")], capture_output=True)
     shutil.rmtree(tmp, ignore_errors=True)
     print(f"Vista previa en {out}")
+
+
+def png_chrome(datos, paq, out, chrome, fuentes_dir, prefijo):
+    """Placas PNG con Chrome (lo usa el workflow de GitHub). Devuelve la cantidad de PNG."""
+    tmp = Path(tempfile.mkdtemp())
+    css = css_fuentes(fuentes_dir) + "*{margin:0;padding:0}body{width:1080px;height:1350px;overflow:hidden}"
+    n = 0
+    for i, p in enumerate(datos["placas"], 1):
+        h = tmp / f"placa-{i}.html"
+        h.write_text(f"<!doctype html><meta charset=utf-8><style>{css}</style>" + placa(p["elementos"], paq, tmp, False), encoding="utf-8")
+        png = Path(out) / f"{prefijo}{i}.png"
+        subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", f"--screenshot={png}",
+                        "--window-size=1080,1350", "--hide-scrollbars", "--force-device-scale-factor=1",
+                        "--allow-file-access-from-files", "--virtual-time-budget=8000", h.as_uri()],
+                       capture_output=True, text=True, timeout=120)
+        if png.exists():
+            n += 1
+        else:
+            print(f"Falló {png.name}")
+    shutil.rmtree(tmp, ignore_errors=True)
+    return n
 
 
 if __name__ == "__main__":

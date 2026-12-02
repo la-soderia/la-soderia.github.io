@@ -60,6 +60,11 @@ def main(args):
             imgs.append(f'<a href="{RAW}/{eid}/{nombre}?v={v}"><img src="{RAW}/{eid}/{nombre}?v={v}" width="270" alt="Placa {m}"></a>')
             total += 1
         md.append(" ".join(imgs) + "\n")
+        paq = origen / f"c{n}-illustrator.zip"
+        if paq.exists():  # paquete para Illustrator (estilo de Soda): script .jsx, fotos originales y logos
+            znombre = f"{n}-{s}-illustrator.zip"
+            shutil.copy(paq, destino / znombre)
+            md.append(f"**[⬇ Paquete para Illustrator (.zip)]({RAW}/{eid}/{znombre}?v={int(time.time())})**\n")
         md.append(f"**Enfoque.** {limpiar(ic.get('enfoque', ''))}\n")
         md.append(f"**Copy para el posteo**\n\n> {limpiar(ic.get('copy', ''))}\n")
         chq = ic.get("a_chequear") or []
@@ -78,7 +83,7 @@ def main(args):
         zname = f"Soda-carruseles-{eid}.zip"
         with zipfile.ZipFile(destino / zname, "w", zipfile.ZIP_STORED) as z:
             for f in sorted(destino.glob("*.png")):
-                z.write(f, f.name)
+                z.write(f, f.name)  # solo las placas; los paquetes de Illustrator van aparte
         md.insert(1, f"\n### [⬇ Descargar todas las placas juntas (.zip)]({RAW}/{eid}/{zname}?v={int(time.time())})\n")
         iconos = []
         for t in temas:

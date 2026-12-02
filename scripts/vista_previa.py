@@ -135,6 +135,13 @@ def placa(elems, paq, tmp, cuadrado=True):
             w = len(e["texto"]) * tam * 0.68 + tam * 1.2
             capas["TEXTOS"] += (f'<rect x="{e["x"] - tam * 0.6}" y="{e["y"] - tam * 0.42}" width="{w}" height="{tam * 1.84}" rx="{tam * 0.92}" fill="{e["fondo"]}"/>'
                                 f'<text x="{e["x"]}" y="{e["y"] + tam * 0.98}" font-size="{tam}" fill="{e["color"]}" style="{ETQ}">{html.escape(e["texto"].upper())}</text>')
+        elif t == "textura":  # polvo (Oscurecer) y trama (Superponer), como en el .ai de la redacción
+            tp = paq / "logos" / e["archivo"]
+            if tp.exists():
+                src = img64(tp, tmp, 1700)
+                capas["FOTOS"] += (f'<clipPath id="x{n}"><rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}"/></clipPath>'
+                                   f'<g clip-path="url(#x{n})"><image href="{src}" x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" preserveAspectRatio="xMidYMid slice"'
+                                   f' opacity="{e.get("opacidad", 100) / 100}" style="mix-blend-mode:{e.get("modo", "normal")}"/></g>')
         elif t == "trama":  # trama de semitono sobre la foto
             tp = paq / "logos" / e["archivo"]
             if tp.exists():

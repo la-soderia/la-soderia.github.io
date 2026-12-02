@@ -275,6 +275,22 @@ function trama(layer, mesa, e) {
   g.opacity = e.opacidad || 22; g.name = "trama de semitono";
 }
 
+// Textura (polvo en Oscurecer, trama en Superponer) recortada a su recuadro, como en el .ai de la redacción
+function textura(layer, mesa, e) {
+  var f = new File(CARPETA + "/logos/" + e.archivo);
+  if (!f.exists) { avisos.push("Falta " + e.archivo); return; }
+  var g = layer.groupItems.add();
+  var pi = g.placedItems.add(); pi.file = f;
+  var k = Math.max(e.w / pi.width, e.h / pi.height);
+  pi.width = pi.width * k; pi.height = pi.height * k;
+  var p = P(mesa, e.x, e.y);
+  pi.position = [p[0] - (pi.width - e.w) / 2, p[1] + (pi.height - e.h) / 2]; pi.embed();
+  var m = g.pathItems.rectangle(p[1], p[0], e.w, e.h); m.clipping = true; g.clipped = true;
+  g.opacity = e.opacidad || 100;
+  g.blendingMode = e.modo === "overlay" ? BlendModes.OVERLAY : (e.modo === "darken" ? BlendModes.DARKEN : BlendModes.NORMAL);
+  g.name = "textura " + e.archivo + " (" + e.modo + ")";
+}
+
 // Punto de la línea de tiempo
 function circulo(layer, mesa, e) {
   var p = P(mesa, e.cx - e.r, e.cy - e.r);
@@ -335,6 +351,7 @@ function armar() {
         else if (e.tipo === "velo") velo(cFotos, mesa, e);
         else if (e.tipo === "flechas") flechas(cLogo, mesa, e);
         else if (e.tipo === "trama") trama(cFotos, mesa, e);
+        else if (e.tipo === "textura") textura(cFotos, mesa, e);
         else if (e.tipo === "circulo") circulo(cTextos, mesa, e);
         else if (e.tipo === "rotulo") rotuloV(cTextos, mesa, e);
       } catch (err) { avisos.push("Placa " + (k + 1) + ", " + e.tipo + ": " + err); }

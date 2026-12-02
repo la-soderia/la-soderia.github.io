@@ -1,0 +1,78 @@
+name: Audiovisual (citas de los videos de las notas)
+
+# Corre en paralelo al de carruseles: cuando cambia data/edicion.json busca los videos de las notas fuente de los
+# 5 temas, baja solo el audio, lo transcribe con whisper.cpp y deja data/transcripciones/<edicion>/<tema>.json.
+# El verificador (25 minutos después de la edición) lo lee para sumar citas de video con medio y minuto.
+on:
+  push:
+    branches: [main]
+    paths: ["data/edicion.json"]
+  workflow_dispatch:
+    inputs:
+      edicion:
+        description: "Archivo de la edición (vacío = data/edicion.json)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+# Grupo propio: no espera ni frena al de carruseles (que usa el grupo "datos").
+concurrency:
+  group: audiovisual
+  cancel-in-progress: false
+
+jobs:
+  audiovisual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 17   # la verificación corre 25 minutos después de la edición; esto tiene que estar antes
+    env:
+      WHISPER_DIR: ${{ github.workspace }}/salida/whisper
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Herramientas (ffmpeg y yt-dlp, libres y gratis)
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || echo "No se pudo instalar ffmpeg"
+          python3 -m pip install --quiet --upgrade "yt-dlp[default]"
+          yt-dlp --version
+      - name: Binario y modelos de whisper.cpp (cache)
+        id: cache_whisper
+        uses: actions/cache@v4
+        with:
+          path: salida/whisper
+          key: whisper-cpp-v1-${{ runner.os }}-base-small
+      - name: Compilar whisper.cpp y bajar modelos (solo si no estaban en el cache)
+        if: steps.cache_whisper.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$WHISPER_DIR"
+          git clone --depth 1 https://github.com/ggml-org/whisper.cpp /tmp/whisper.cpp
+          cd /tmp/whisper.cpp
+          # sin -march=native: el binario cacheado tiene que andar en cualquier runner
+          cmake -B build -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DBUILD_SHARED_LIBS=OFF -DWHISPER_BUILD_TESTS=OFF -DCMAKE_BUILD_TYPE=Release >/dev/null
+          cmake --build build -j"$(nproc)" --target whisper-cli >/dev/null
+          cp build/bin/whisper-cli "$WHISPER_DIR/whisper-cli"
+          for m in base small; do
+            curl -sSL --retry 3 -o "$WHISPER_DIR/ggml-$m.bin" "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-$m.bin"
+          done
+          ls -la "$WHISPER_DIR"
+      - name: Transcribir los videos de las notas
+        env:
+          EDICION: ${{ inputs.edicion }}
+          SODA_WHISPER_CLI: ${{ github.workspace }}/salida/whisper/whisper-cli
+          SODA_WHISPER_MODEL: ${{ github.workspace }}/salida/whisper/ggml-base.bin
+          SODA_WHISPER_MODEL_GRANDE: ${{ github.workspace }}/salida/whisper/ggml-small.bin
+          SODA_YTDLP_ARGS: "--js-runtimes node"
+          SODA_AV_PRESUPUESTO_S: "600"
+        run: |
+          python3 scripts/audiovisual.py ${EDICION:-data/edicion.json}
+      - name: Guardar transcripciones
+        run: |
+          git config user.name "carruseles-bot"
+          git config user.email "carruseles-bot@users.noreply.github.com"
+          git add data/transcripciones
+          git diff --cached --quiet && exit 0
+          git commit -m "Audiovisual: transcripciones de los videos de las notas"
+          for i in 1 2 3 4; do git pull --rebase -X theirs -q && git push && break; sleep 5; done

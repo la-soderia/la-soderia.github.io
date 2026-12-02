@@ -9,6 +9,7 @@ Lo corre un agente distinto del que escribió la edición, 25 minutos después d
 - `data/fotos/<id>.json`: el arte de cada carrusel (fotos con medio, tamaño y nota de origen, y las 5 slides). Si un carrusel tiene `"frenado"`, ya lo frenó el código y no hace falta revisarlo.
 - `carruseles/<id>/borrador/`: los PNG de las placas tal como van a salir. **Hay que mirarlos uno por uno**, con la herramienta para leer imágenes. Se juzga la placa, no el JSON.
 - `data/notas/`: el texto completo de las notas fuente (índice en `data/notas/indice.json`).
+- `data/transcripciones/<id_edicion>/<tema_id>.json`: las transcripciones de los videos de las notas fuente (las deja el workflow `audiovisual.yml`, que termina antes de que empiece la verificación). Si falta el archivo del tema o `videos` está vacío, se sigue sin ellas.
 - `CURADURIA.md` y `CRITERIO-SODA.md`: las reglas de la redacción.
 
 Si a las 11:25 o 15:25 todavía no están los borradores de la edición del día, esperar hasta 10 minutos y volver a mirar el repo (git pull). Si siguen sin estar, escribir la verificación con todos los carruseles en `"frenar"` y el motivo "no llegaron las placas a tiempo".
@@ -51,6 +52,13 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
   - nada de fotos íntimas de la familia que no informen.
 - La pregunta del cierre tiene que ser de este tema. "¿Ya lo sabías o te enteraste ahora?" sirve para cualquier noticia, así que se reescribe.
 - Nada que nadie pueda publicar tal cual (notas internas, "pendiente", textos cortados, letras tapadas, texto que se sale de la placa).
+
+### 5. Citas de video y fotos de archivo
+- **Citas de video.** Si el tema tiene transcripciones, leer las `citas` y el `texto` y buscar la voz que falta en el texto de las notas: la familia, la víctima, el funcionario, la persona involucrada. Una cita de video **se atribuye igual que una escrita**: nombre completo y cargo o parentesco de quien la dijo, en qué ocasión, y el medio con el minuto ("TN, minuto 3:12"). Nunca "según [medio]".
+  - Es un reconocimiento automático de voz, por eso trae `"verificar": true`. Chequear por otra vía (la misma frase en el texto de otra nota, o el video en el minuto indicado) antes de dejarla. Si no se puede confirmar la frase textual o quién la dice, no va.
+  - Se corrige solo lo que el audio deja claro. Las frases entrecortadas o con palabras que no cierran se descartan, no se arreglan de memoria.
+  - Se suma con `correcciones` o `placas_nuevas` (placa `cierre` con `"cita": true` o el `cita` de la cronología) y se anota en los motivos de qué video salió.
+- **Fotos de archivo.** En `data/fotos/<id>.json`, las fotos del banco con `"es_archivo": true` (con `"anio"` y epígrafe) son de otro momento: la ficha de 2017, la marcha de hace años. Sirven, en especial en un caso judicial con historia, pero si una placa las muestra junto a un hecho nuevo **la placa tiene que aclarar que es de archivo** ("en una foto de 2017"). Si no lo aclara, se agrega la aclaración o se cambia la foto. Una foto de archivo con licencia de Wikimedia Commons se revisa que sea de la persona o del hecho (no un homónimo).
 
 ## Qué escribir
 `data/verificacion/<id>.json`:

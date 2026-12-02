@@ -124,12 +124,80 @@ def elementos(s, pal, fotos, seccion, entra=False):
     return out
 
 
+# ---------------------------------------------------------------------------
+# Estilo "vertigo": la estructura de los posteos de Vértigo con el manual de marca de Soda
+# (pedido de J, 2/12/2026). Celeste Soda 0A7DC8, celeste pálido BCE3F9, hueso F3F0EA,
+# Right Grotesk, logo siempre blanco o negro. Portadas sin punto final.
+V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#141414", blanco="#FFFFFF")
+LOGO_BLANCO, LOGO_NEGRO = "logo-sobre-negro.svg", "logo-sobre-blanco.svg"
+
+
+def flechas_svg(color):
+    m2 = (RAIZ / "plantillas" / "p01-mesa2.svg").read_text(encoding="utf-8")
+    import re
+    ps = [x for x in re.findall(r'<path transform="[^"]*" d="[^"]*"', m2) if "class=" not in x][1:]
+    cuerpo = "".join(f'{x} fill="{color}"/>' for x in ps)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="884 1186 134 112">{cuerpo}</svg>'
+
+
+def elementos_v(s, fotos, arte):
+    L = s.get("layout", "texto")
+    ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
+    fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
+    out = []
+    logo_alto = 58
+    if L == "portada":
+        if fs:
+            out.append(foto(fs[0], 0, 0, W, H))
+        out.append(dict(tipo="degrade", desde=35, opacidad=82))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=70, y=70, h=logo_alto))
+        if arte.get("fecha"):
+            out.append(dict(tipo="pastilla", texto=arte["fecha"], x=830, y=78, derecha=1010, tam=28, color=V["tinta"], fondo=V["hueso"]))
+        if arte.get("etiqueta"):
+            out.append(dict(tipo="pastilla", texto=arte["etiqueta"], x=84, y=880, tam=30, color=V["blanco"], fondo=V["celeste"]))
+        out.append(txt(70, 950, 800, 340, S.sin_punto(s.get("titulo", "")), 118, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.95))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+    elif L == "texto":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["hueso"]))
+        lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
+        if lineas:
+            out.append(dict(tipo="marcador", lineas=lineas, x=80, y=110, tam=84, color=V["tinta"], fondo=V["palido"]))
+        y_txt = 110 + 86 * len(lineas) + 50
+        alto = (720 if fs else 1180) - y_txt
+        out.append(txt(70, y_txt, 940, alto, s.get("texto", ""), 46, V["tinta"], V["tinta"], inter=1.22, resaltado_negrita=True))
+        if fs:
+            f = foto(fs[0], 70, 740, 940, 430); f.update(borde=V["celeste"], borde_ancho=4); out.append(f)
+        out.append(dict(tipo="logo", archivo=LOGO_NEGRO, x=0, y=1250, h=48, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-negras.svg", x=892, y=1192, h=100))
+    elif L == "cifra":
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["celeste"]))
+        if fs:
+            f = foto(fs[0], 0, 0, W, H); f.update(multiplicar=True, bn=True); out.append(f)
+        out.append(txt(40, 520, 1000, 300, s.get("titulo", ""), 250, V["blanco"], V["blanco"], v="end", negra=True, alin="center", inter=0.9))
+        out.append(txt(90, 850, 900, 180, s.get("texto", ""), 44, V["blanco"], V["blanco"], alin="center", inter=1.2, resaltado_negrita=True))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1232, h=48, centrado=True))
+    elif L == "cierre":
+        if fs:
+            out.append(foto(fs[0], 0, 0, W, H))
+        out.append(dict(tipo="velo", color="#000000", opacidad=45))
+        out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
+        out.append(txt(150, 555, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
+                       50, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center", inter=1.05))
+        if s.get("texto"):
+            out.append(txt(150, 715, 780, 70, "*" + S.sin_punto(s["texto"]).replace("*", "") + "*", 40, V["celeste"], V["celeste"],
+                           v="center", alin="center", resaltado_negrita=True))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
+    return out
+
+
 def main(a):
     ed_path, tema_id, salida = Path(a[0]), a[1], Path(a[2])
     originales = Path(a[a.index("--originales") + 1]) if "--originales" in a else None
     ed = json.loads(ed_path.read_text(encoding="utf-8"))
     eid = ed.get("id") or ed_path.stem
-    arte = json.loads((RAIZ / "data" / "fotos" / f"{eid}.json").read_text(encoding="utf-8"))[tema_id]
+    arte_path = Path(a[a.index("--arte") + 1]) if "--arte" in a else RAIZ / "data" / "fotos" / f"{eid}.json"
+    arte = json.loads(arte_path.read_text(encoding="utf-8"))[tema_id]
+    vertigo = arte.get("estilo") == "vertigo"
     pal = S.PALETAS.get(arte.get("paleta", "serio"), S.PALETAS["serio"])
     fotos = arte["fotos"]
     shutil.rmtree(salida, ignore_errors=True)
@@ -148,16 +216,25 @@ def main(a):
         shutil.copy(src, salida / "imagenes" / nombre)
         lineas.append(f"{nombre}\n  {f.get('que_muestra', '')}\n  {f.get('medio', '')}, {f.get('fecha', '')}\n  {f.get('nota_url', '')}\n")
     for lg in (S.LOGOS).glob("*.svg"):
+        if vertigo and lg.name not in (LOGO_BLANCO, LOGO_NEGRO):
+            continue  # en el estilo nuevo el logo va siempre blanco o negro
         shutil.copy(lg, salida / "logos" / lg.name)
+    (salida / "logos" / "flechas-blancas.svg").write_text(flechas_svg("#FFFFFF"), encoding="utf-8")
+    (salida / "logos" / "flechas-negras.svg").write_text(flechas_svg(V["tinta"]), encoding="utf-8")
     ref_dir = RAIZ / "carruseles" / eid
     placas = []
     for i, s in enumerate(arte["slides"], 1):
         ref = next(iter(sorted(ref_dir.glob(f"*-placa-{i}.png"))), None)
+        if "--referencias" in a:  # placas de referencia propias (por ejemplo, la maqueta del estilo nuevo)
+            ref = next(iter(sorted(Path(a[a.index("--referencias") + 1]).glob(f"{i}-*.png"))), None)
         if ref:
             shutil.copy(ref, salida / "referencia" / f"placa-{i}.png")
         entra = i > 1 and bool(s.get("foto") is not None)
-        placas.append(dict(referencia=f"placa-{i}.png", elementos=elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)))
-    nombre_ai = f"Carrusel Soda - {ed['temas'][0]['titulo'][:60] if ed.get('temas') else eid}.ai".replace("/", "-")
+        els = elementos_v(s, fotos, arte) if vertigo else elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)
+        placas.append(dict(referencia=f"placa-{i}.png", elementos=els))
+    tema = next((t for t in ed.get("temas") or [] if t.get("id") == tema_id), None)
+    base = S.sin_punto(arte["slides"][0].get("titulo", "")).replace("*", "").replace("|", " ") if vertigo else (tema or {}).get("titulo", tema_id)
+    nombre_ai = f"Carrusel Soda - {' '.join(base.split())[:60]}.ai".replace("/", "-")
     datos = dict(salida=nombre_ai, placas=placas)
     runtime = (RAIZ / "plantillas" / "illustrator" / "runtime.jsx").read_text(encoding="utf-8")
     jsx = "﻿// Datos del carrusel (generados por el motor de Soda)\nvar DATOS = " + json.dumps(datos, ensure_ascii=False, indent=1) + ";\n\n" + runtime
@@ -172,6 +249,9 @@ def main(a):
         "4. Se crea un .ai en esta misma carpeta, con una mesa por placa y capas:\n"
         "   FONDOS, FOTOS (con máscara: doble clic para reencuadrar), TEXTOS, LOGO y\n"
         "   REFERENCIA (las placas como las armó el motor; está oculta, prendela para comparar).\n\n"
+        + ("Estilo nuevo (celeste Soda, estructura Vértigo). En el cierre la foto va con un velo oscuro;\n"
+           "si querés el desenfoque, seleccioná la foto y aplicá Efecto > Desenfocar > Desenfoque gaussiano.\n"
+           "La foto de la cifra va en blanco y negro: Edición > Editar colores > Convertir a escala de grises.\n\n" if vertigo else "") +
         "Las fotos de la carpeta imagenes/ son los originales en la mayor resolución disponible.\n"
         "En FOTOS.txt está de dónde sale cada una.\n", encoding="utf-8")
     print(f"Paquete listo en {salida}")

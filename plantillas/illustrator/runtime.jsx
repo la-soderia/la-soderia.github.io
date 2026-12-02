@@ -24,7 +24,7 @@ function fuente(nombres) {
   try { return app.textFonts.getByName("ArialMT"); } catch (e2) { return null; }
 }
 
-var F_BLACK, F_MEDIUM;
+var F_BLACK, F_MEDIUM, F_NEG, F_ETQ;
 
 function capa(doc, nombre) {
   try { return doc.layers.getByName(nombre); } catch (e) {}
@@ -67,6 +67,11 @@ function foto(layer, mesa, e) {
   pi.embed();
   var m = g.pathItems.rectangle(p[1], p[0], e.w, e.h);
   m.clipping = true; g.clipped = true;
+  if (e.multiplicar) g.blendingMode = BlendModes.MULTIPLY;
+  if (e.borde) {
+    var bo = layer.pathItems.rectangle(p[1], p[0], e.w, e.h);
+    bo.filled = false; bo.stroked = true; bo.strokeColor = rgb(e.borde); bo.strokeWidth = e.borde_ancho || 4; bo.name = "borde foto";
+  }
   g.name = "FOTO " + e.archivo + (e.bn ? " (va en blanco y negro: Edición > Editar colores > Convertir a escala de grises)" : "") + " (doble clic para reencuadrar)";
 }
 
@@ -116,7 +121,8 @@ function texto(layer, mesa, e) {
     if (e.partes[j][1] && largo) {
       for (var c = pos; c < pos + largo; c++) {
         var ch = tf.characters[c];
-        if (F_BLACK) ch.characterAttributes.textFont = F_BLACK;
+        var fr = e.resaltado_negrita ? F_NEG : F_BLACK;
+        if (fr) ch.characterAttributes.textFont = fr;
         ch.characterAttributes.fillColor = rgb(e.color_resaltado);
       }
     }
@@ -178,6 +184,81 @@ function texto(layer, mesa, e) {
   return tf;
 }
 
+
+// ---------------------------------------------------------------------------
+// Estilo "vertigo" (estructura de Vértigo con el manual de marca de Soda, 2/12/2026)
+
+function puntual(layer, mesa, x, y, contenido, f, tam, color, track) {
+  var t = layer.textFrames.add();
+  t.contents = contenido;
+  var ca = t.textRange.characterAttributes;
+  if (f) ca.textFont = f;
+  ca.size = tam; ca.fillColor = rgb(color);
+  if (track) ca.tracking = track;
+  var p = P(mesa, x, y);
+  t.position = p;
+  return t;
+}
+
+// Pastilla: texto en mayúsculas sobre un rectángulo redondeado (fecha y etiqueta de contexto)
+function pastilla(layer, mesa, e) {
+  var t = puntual(layer, mesa, e.x, e.y, e.texto.toUpperCase(), F_ETQ, e.tam || 30, e.color, 40);
+  var b = contornoAlto(t), px = (e.tam || 30) * 0.6, py = (e.tam || 30) * 0.42;
+  var h = (b[1] - b[3]) + py * 2;
+  var r = layer.pathItems.roundedRectangle(b[1] + py, b[0] - px, (b[2] - b[0]) + px * 2, h, h / 2, h / 2);
+  r.filled = true; r.fillColor = rgb(e.fondo); r.stroked = false; r.name = "pastilla";
+  r.move(t, ElementPlacement.PLACEAFTER);
+  if (e.derecha) { // alinear el borde derecho de la pastilla a x + derecha
+    var dx = (P(mesa, e.derecha, 0)[0]) - (b[2] + px);
+    t.translate(dx, 0); r.translate(dx, 0);
+  }
+  t.name = "pastilla " + e.texto;
+}
+
+// Título con resaltado de marcador: una línea por renglón, cada una con su franja detrás
+function marcador(layer, mesa, e) {
+  var y = e.y;
+  for (var i = 0; i < e.lineas.length; i++) {
+    var t = puntual(layer, mesa, e.x, y, e.lineas[i].toUpperCase(), F_BLACK, e.tam, e.color, 0);
+    var b = contornoAlto(t), pad = e.tam * 0.12;
+    var r = layer.pathItems.rectangle(b[1] + pad, b[0] - pad, (b[2] - b[0]) + pad * 2, (b[1] - b[3]) + pad * 2);
+    r.filled = true; r.fillColor = rgb(e.fondo); r.stroked = false; r.name = "marcador";
+    r.move(t, ElementPlacement.PLACEAFTER);
+    t.name = "título " + (i + 1);
+    y += e.tam * 1.02;
+  }
+}
+
+// Degradé a negro en la parte de abajo de la portada, para que se lea el título
+function degrade(layer, mesa, e) {
+  var gr = app.activeDocument.gradients.add();
+  gr.name = "Soda degradé portada"; gr.type = GradientType.LINEAR;
+  var s0 = gr.gradientStops[0], s1 = gr.gradientStops[1];
+  s0.rampPoint = e.desde || 35; s0.color = rgb("#000000"); s0.opacity = 0;
+  s1.rampPoint = 100; s1.color = rgb("#000000"); s1.opacity = e.opacidad || 82;
+  var p = P(mesa, 0, 0);
+  var r = layer.pathItems.rectangle(p[1], p[0], 1080, 1350);
+  var gc = new GradientColor(); gc.gradient = gr;
+  r.filled = true; r.fillColor = gc; r.stroked = false;
+  r.rotate(-90, false, false, true, false, Transformation.CENTER); // de arriba (transparente) hacia abajo (negro)
+  r.name = "degradé";
+}
+
+function velo(layer, mesa, e) {
+  var p = P(mesa, e.x || 0, e.y || 0);
+  var r = layer.pathItems.rectangle(p[1], p[0], e.w || 1080, e.h || 1350);
+  r.filled = true; r.fillColor = rgb(e.color || "#000000"); r.stroked = false; r.opacity = e.opacidad || 40; r.name = "velo";
+}
+
+// Las flechas » de la plantilla de Soda
+function flechas(layer, mesa, e) {
+  var f = new File(CARPETA + "/logos/" + e.archivo);
+  if (!f.exists) { avisos.push("Falta " + e.archivo); return; }
+  var g = layer.groupItems.createFromFile(f);
+  var k = e.h / g.height; g.resize(k * 100, k * 100);
+  g.position = P(mesa, e.x, e.y); g.name = "FLECHAS »";
+}
+
 function referencia(layer, mesa, archivo) {
   var f = new File(CARPETA + "/referencia/" + archivo);
   if (!f.exists) return;
@@ -189,6 +270,8 @@ function referencia(layer, mesa, archivo) {
 function armar() {
   F_BLACK = fuente(["RightGrotesk-CompactBlack", "Right Grotesk Compact Black", "Arial-Black"]);
   F_MEDIUM = fuente(["RightGrotesk-Medium", "Right Grotesk Medium", "ArialMT"]);
+  F_NEG = fuente(["RightGrotesk-Bold", "RightGrotesk-TightBold", "RightGrotesk-CompactBlack", "Arial-BoldMT"]);
+  F_ETQ = fuente(["RightGrotesk-WideMedium", "Right Grotesk Wide Medium", "RightGrotesk-Medium", "Arial-BoldMT"]);
   var n = DATOS.placas.length, sep = 0; // mesas pegadas: las fotos que cruzan siguen de una placa a la otra
   var doc = app.documents.add(DocumentColorSpace.RGB, 1080, 1350);
   doc.artboards[0].artboardRect = [0, 0, 1080, -1350];
@@ -208,6 +291,11 @@ function armar() {
         else if (e.tipo === "foto") foto(cFotos, mesa, e);
         else if (e.tipo === "texto") texto(cTextos, mesa, e);
         else if (e.tipo === "logo") logo(cLogo, mesa, e);
+        else if (e.tipo === "pastilla") pastilla(cTextos, mesa, e);
+        else if (e.tipo === "marcador") marcador(cTextos, mesa, e);
+        else if (e.tipo === "degrade") degrade(cFotos, mesa, e);
+        else if (e.tipo === "velo") velo(cFotos, mesa, e);
+        else if (e.tipo === "flechas") flechas(cLogo, mesa, e);
       } catch (err) { avisos.push("Placa " + (k + 1) + ", " + e.tipo + ": " + err); }
     }
   }

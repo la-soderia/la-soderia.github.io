@@ -24,9 +24,8 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from placas import tam_imagen  # noqa: E402
 import banco_fotos  # noqa: E402
-from control_arte import problema_foto, MIN_LADO  # noqa: E402
+from control_arte import problema_foto, tam_imagen, es_webp, escala, caja_de, ESCALA_MAX  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
@@ -168,17 +167,19 @@ def mejores(u):
 
 
 def guardar_foto(cands, destino):
-    """Baja la candidata más grande que sea una imagen de verdad y que pase el control de fotos
-    (lado corto >= MIN_LADO, sin forma de frame de video, sin compresión sospechosa). Devuelve (ancho, alto) o None."""
+    """Baja la candidata más grande que sea una imagen de verdad (jpg, png o webp) y que pase el control de fotos
+    (cabe en algún recuadro de las placas, sin forma de frame de video, sin compresión sospechosa).
+    Devuelve (ancho, alto, ruta final) o None; el webp se guarda con su extensión."""
     mejor = None
     for u in cands[:8]:
         try:
             b, _ = bajar(u)
         except Exception:
             continue
-        if not (b[:3] == b"\xff\xd8\xff" or b[:8] == b"\x89PNG\r\n\x1a\n"):
+        webp = es_webp(b[:16])
+        if not (webp or b[:3] == b"\xff\xd8\xff" or b[:8] == b"\x89PNG\r\n\x1a\n"):
             continue
-        tmp = destino.with_suffix(".tmp")
+        tmp = destino.with_suffix(".tmpw.webp" if webp else ".tmp.jpg")
         tmp.write_bytes(b)
         try:
             t = tam_imagen(tmp)
@@ -187,11 +188,51 @@ def guardar_foto(cands, destino):
         motivo = problema_foto(tmp) if t else "ilegible"
         tmp.unlink(missing_ok=True)
         if t and not motivo and (not mejor or t[0] * t[1] > mejor[1][0] * mejor[1][1]):
-            mejor = (b, t)
+            mejor = (b, t, webp)
     if not mejor:
         return None
+    destino = destino.with_suffix(".webp") if mejor[2] else destino
     destino.write_bytes(mejor[0])
-    return mejor[1]
+    return mejor[1][0], mejor[1][1], destino
+
+
+def asignar_fotos(slides, banco):
+    """Reparte las fotos del banco entre las placas según su tamaño, sin agrandar ninguna en su recuadro (escala <= ESCALA_MAX):
+    primero las placas a sangre (cierre y portada, que piden las más grandes) y después los recuadros chicos, cada vez con la
+    foto más chica que alcance. Prefiere las de las notas a las de archivo. Si la portada no puede ir a sangre, se pone
+    "foto_alto" (la foto arriba y el título sobre el fondo). Si faltan fotos, una puede repetirse UNA vez con otro foco.
+    Modifica slides[i]["foto"] y devuelve la lista `fotos` que va en data/fotos/<id>.json."""
+    usadas, fotos = {}, []
+
+    def servir(i, caja, foco):
+        cands = [(b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
+                 if escala(b["tam"], caja) <= ESCALA_MAX and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)]
+        if not cands:
+            return False
+        k = min(cands)[2]
+        usadas[k] = usadas.get(k, 0) + 1
+        b = banco[k]
+        dest = RAIZ / b["archivo"]
+        fotos.append({"banco": k, "foco": foco, "tam": b["tam"]})
+        slides[i]["foto"] = len(fotos) - 1
+        return True
+
+    orden = sorted(range(len(slides)), key=lambda i: {"cierre": 0, "portada": 1}.get(slides[i]["layout"], 2))
+    for pasada in (FOCO_1, FOCO_2):
+        for i in orden:
+            if slides[i].get("foto") is not None:
+                continue
+            sl = slides[i]
+            if servir(i, caja_de(sl), pasada):
+                continue
+            if sl["layout"] == "portada":  # la portada que no puede ir a sangre, con la foto arriba
+                for alto in (900, 820, 700):
+                    sl["foto_alto"] = alto
+                    if servir(i, caja_de(sl), pasada):
+                        break
+                else:
+                    sl.pop("foto_alto", None)
+    return fotos
 
 
 def limpiar(t):
@@ -202,7 +243,7 @@ def normal(t):
     return re.sub(r"[^a-z0-9áéíóúñü]+", "", limpiar(t).replace("*", "").lower())
 
 
-def slides_de(ic, n_fotos):
+def slides_de(ic, n_fotos=0):
     portada = limpiar(ic.get("portada"))
     placas = [limpiar(p) for p in ic.get("placas") or [] if limpiar(p)]
     # la primera placa suele repetir la portada
@@ -210,11 +251,9 @@ def slides_de(ic, n_fotos):
         placas = placas[1:]
     # notas internas de la curaduría que nunca pueden salir publicadas
     placas = [p for p in placas if not re.search(r"pendiente|a chequear|cuando se confirme|completar|\bTODO\b", p, re.I)]
-    foto = iter(range(1, 99))
-    def f():  # cada foto una sola vez; si no alcanzan, la placa va sin foto
-        k = next(foto)
-        return k if k < n_fotos else None
-    sl = [{"layout": "portada", "foto": 0 if n_fotos else None, "titulo": portada}]
+    def f():  # las fotos se reparten después (asignar_fotos), según el tamaño de cada una
+        return None
+    sl = [{"layout": "portada", "foto": None, "titulo": portada}]
     cierre = placas.pop() if placas and "?" in placas[-1] else None
     for p in placas[:3]:
         tit, _, tx = p.partition("|") if "|" in p else ("", "", p)
@@ -242,7 +281,6 @@ def main(a):
         ic = t["idea_carrusel"]
         carpeta = RAIZ / "carruseles" / "fotos" / eid
         carpeta.mkdir(parents=True, exist_ok=True)
-        necesarias = len(slides_de(ic, 99))  # una foto distinta por placa
         # Banco de fotos: TODAS las utilizables (lado corto >= 1080, sin forma de frame de video) de todas las notas fuente.
         # De ahí salen las de las placas, y el verificador puede cambiar una eligiendo otra del banco.
         banco_dir = carpeta / "banco" / t["id"]
@@ -256,9 +294,10 @@ def main(a):
                 return False
             vistas.update(cands)
             dest = banco_dir / f"{len(banco) + 1:02d}.jpg"
-            tam = guardar_foto(cands, dest)
-            if not tam:
+            hecho = guardar_foto(cands, dest)
+            if not hecho:
                 return False
+            tam, dest = hecho[:2], hecho[2]
             h = hashlib.sha1(dest.read_bytes()).hexdigest()
             if h in huellas:  # la misma foto bajada desde otra nota
                 dest.unlink()
@@ -295,15 +334,13 @@ def main(a):
             for w in hallazgos[:MAX_POR_NOMBRE_WIKI]:
                 al_banco([w["url"]], "Wikimedia Commons", "", w["pagina"], w["descripcion"], archivo=True,
                          extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": nombre})
-        # Para las placas: primero las fotos de las notas, después las de archivo; si aun así faltan, se repite una foto
-        # una sola vez con otro encuadre (foco distinto). Nunca más de una repetición por foto.
-        orden = [b for b in banco if not b["es_archivo"]] + [b for b in banco if b["es_archivo"]]
-        elegidas = [(b, FOCO_1) for b in orden[:necesarias]]
-        for b in orden[:max(0, necesarias - len(elegidas))]:
-            elegidas.append((b, FOCO_2))
+        # Reparto por tamaño: las más grandes a las placas a sangre, las medianas a los recuadros; sin agrandar ninguna
+        slides = slides_de(ic)
+        usadas = asignar_fotos(slides, banco)
         fotos = []
-        for b, foco in elegidas:
-            dest = carpeta / f"{t['id']}-{len(fotos) + 1}.jpg"
+        for u in usadas:
+            b = banco[u["banco"]]
+            dest = carpeta / f"{t['id']}-{len(fotos) + 1}{Path(b['archivo']).suffix}"
             shutil.copy(RAIZ / b["archivo"], dest)
             que = f"Foto de la nota ({b['tam'][0]}x{b['tam'][1]} px; automática, revisar que sea del hecho)"
             if b["es_archivo"]:
@@ -311,13 +348,13 @@ def main(a):
             if b["epigrafe"]:
                 que = f"{b['epigrafe'][:160]}. " + que
             fotos.append({"archivo": str(dest.relative_to(RAIZ)), "medio": b["medio"], "fecha": b["fecha"], "que_muestra": que,
-                          "nota_url": b["nota_url"], "foco": foco, "color": True, "tam": b["tam"]})
-        for sobra in carpeta.glob(f"{t['id']}-*.jpg"):  # restos de una corrida anterior (solo de este tema)
-            if re.fullmatch(re.escape(t["id"]) + r"-\d+\.jpg", sobra.name) and str(sobra.relative_to(RAIZ)) not in {f["archivo"] for f in fotos}:
+                          "nota_url": b["nota_url"], "foco": u["foco"], "color": True, "tam": b["tam"]})
+        for sobra in list(carpeta.glob(f"{t['id']}-*.jpg")) + list(carpeta.glob(f"{t['id']}-*.webp")):  # restos de una corrida anterior (solo de este tema)
+            if re.fullmatch(re.escape(t["id"]) + r"-\d+\.(jpg|webp)", sobra.name) and str(sobra.relative_to(RAIZ)) not in {f["archivo"] for f in fotos}:
                 sobra.unlink()
         texto_tema = " ".join([t.get("titulo", ""), t.get("resumen", "")])
         nuevo = {"estilo": "vertigo", "auto": True, "etiqueta": ic.get("etiqueta") or t.get("seccion", ""),
-                 "fotos": fotos, "banco": banco, "slides": slides_de(ic, len(fotos))}
+                 "fotos": fotos, "banco": banco, "slides": slides}
         if CRIMEN.search(texto_tema):
             nuevo["fondo"] = "negro"
         arte[t["id"]] = nuevo

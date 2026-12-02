@@ -4,7 +4,8 @@
 Corre en el workflow después de arte_auto.py y antes de placas.py, sobre data/fotos/<id>.json.
 Por cada carrusel en estilo "vertigo" lo FRENA si:
   1. alguna placa (incluidas portada y cierre) no tiene foto real (la cronología cuenta con las fichas de sus protagonistas);
-  2. alguna foto usada tiene el lado corto por debajo de 1080 px;
+  2. alguna foto se agrandaría en su lugar de la placa: recortada al recuadro con "cover" (como la dibuja
+     exportar_illustrator.py) la escala necesaria pasa de 1.1 ("la foto de la placa 2 se agrandaría 1.3 veces");
   3. alguna foto tiene proporción de frame de video o miniatura (más ancha que 1.9:1, como 1024x512)
      o pesa sospechosamente poco para su tamaño (imagen reescalada o muy comprimida);
   4. la misma foto se repite en dos placas, salvo una sola repetición con otro encuadre (foco distinto);
@@ -12,9 +13,9 @@ Por cada carrusel en estilo "vertigo" lo FRENA si:
 Un carrusel frenado queda marcado en el json con "frenado": [motivos legibles para un periodista];
 placas.py no lo dibuja y el aviso lo nombra con su motivo. Si en una corrida posterior pasa, se saca la marca.
 
-Las fichas de la cronología (retratos chicos de los protagonistas) quedan exentas de la regla de tamaño,
-pero no de la de forma ni de la de existencia. El lado corto admite 2 px de tolerancia (los 16:9 de 1920x1080
-se guardan a veces como 1920x1079).
+Recuadros (medidas de elementos_v en exportar_illustrator.py, placa de 1080x1350): portada a sangre 1080x1350
+o 1080 x foto_alto; texto 940x430 (o 1080x470 con foto_arriba); titular, cifra y cierre a sangre 1080x1350;
+fichas de la cronología 250 x (940 / n.° de hitos - 70). Se leen .jpg, .png y .webp.
 
 Uso:
     python3 scripts/control_arte.py [edicion.json]
@@ -26,14 +27,62 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from placas import tam_imagen  # noqa: E402
+from placas import tam_imagen as _tam_imagen  # noqa: E402
+import struct  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
-MIN_LADO = 1080          # lado corto mínimo de una foto usada en una placa
-TOLERANCIA = 2           # px
+ESCALA_MAX = 1.1         # una foto no puede agrandarse más que esto en su recuadro
+W, H = 1080, 1350        # la placa
+CAJA_MIN = (940, 430)    # el recuadro más chico donde va una foto (texto con foto)
 MAX_PROPORCION = 1.9     # más ancha que esto es un frame de video o una miniatura
 MIN_BYTES_POR_PX = 0.05  # por debajo, la foto está reescalada o aplastada por compresión
 PLACAS = 5
+
+
+def tam_webp(b):
+    """(ancho, alto) de un .webp leyendo la cabecera (VP8, VP8L o VP8X); None si no es un webp."""
+    if b[:4] != b"RIFF" or b[8:12] != b"WEBP":
+        return None
+    t = b[12:16]
+    if t == b"VP8 ":
+        w, h = struct.unpack("<HH", b[26:30])
+        return w & 0x3FFF, h & 0x3FFF
+    if t == b"VP8L":
+        bits = int.from_bytes(b[21:25], "little")
+        return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    if t == b"VP8X":
+        return int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+    return None
+
+
+def tam_imagen(p):
+    """(ancho, alto) de un .jpg, .png o .webp."""
+    p = Path(p)
+    t = tam_webp(p.read_bytes()[:40])
+    return t or _tam_imagen(p)
+
+
+def es_webp(b):
+    return b[:4] == b"RIFF" and b[8:12] == b"WEBP"
+
+
+def escala(tam, caja):
+    """Cuánto hay que agrandar la foto (tam) para cubrir (cover) un recuadro (w, h)."""
+    return max(caja[0] / tam[0], caja[1] / tam[1])
+
+
+def caja_de(slide):
+    """Recuadro (w, h) de la foto principal de una placa, según su layout."""
+    L = slide.get("layout", "texto")
+    if L == "portada":
+        return (W, slide.get("foto_alto") or H)
+    if L in ("titular", "cifra", "cierre"):
+        return (W, H)
+    return (W, 470) if slide.get("foto_arriba") else (940, 430)
+
+
+def cabe_en_alguna(tam):
+    return escala(tam, CAJA_MIN) <= ESCALA_MAX
 
 
 def problema_foto(ruta, ficha=False):
@@ -50,9 +99,10 @@ def problema_foto(ruta, ficha=False):
     w, h = t
     if max(w, h) / max(1, min(w, h)) > MAX_PROPORCION:
         return f"tiene forma de frame de video o miniatura ({w}x{h} px)"
-    if not ficha and min(w, h) < MIN_LADO - TOLERANCIA:
-        return f"es de baja resolución ({w}x{h} px; hacen falta {MIN_LADO} px de lado corto)"
-    if p.stat().st_size / (w * h) < MIN_BYTES_POR_PX:
+    if not ficha and not cabe_en_alguna((w, h)):
+        return f"es demasiado chica ({w}x{h} px) para cualquier recuadro de las placas"
+    minimo = MIN_BYTES_POR_PX * (0.7 if p.suffix == ".webp" else 1)  # el webp comprime mejor
+    if p.stat().st_size / (w * h) < minimo:
         return f"pesa muy poco para su tamaño ({w}x{h} px, {p.stat().st_size // 1024} KB): parece reescalada o muy comprimida"
     return None
 
@@ -63,13 +113,14 @@ def _huella(ruta):
 
 
 def usos(slide):
-    """[(índice de foto, es_ficha)] que usa una placa."""
+    """[(índice de foto, es_ficha, recuadro)] que usa una placa."""
     u = []
     if isinstance(slide.get("foto"), int):
-        u.append((slide["foto"], False))
-    for h in slide.get("hitos") or []:
+        u.append((slide["foto"], False, caja_de(slide)))
+    hitos = slide.get("hitos") or []
+    for h in hitos:
         if isinstance(h.get("ficha"), int):
-            u.append((h["ficha"], True))
+            u.append((h["ficha"], True, (250, max(1, 940 // max(len(hitos), 1) - 70))))
     return u
 
 
@@ -82,15 +133,23 @@ def revisar(arte, raiz=RAIZ):
     if len(slides) < PLACAS:
         motivos.append(f"Tiene solo {len(slides)} placas y hacen falta {PLACAS}")
     for n, s in enumerate(slides, 1):
-        validas = [(k, f) for k, f in usos(s) if 0 <= k < len(fotos)]
+        validas = [(k, f, c) for k, f, c in usos(s) if 0 <= k < len(fotos)]
         if not validas:
             sin_foto.append(n)
             continue
-        for k, ficha in validas:
+        for k, ficha, caja in validas:
             ruta = raiz / fotos[k].get("archivo", "")
             m = problema_foto(ruta, ficha)
             if m:
                 motivos.append(f"La foto de la placa {n} {m}")
+            else:
+                try:
+                    t = tam_imagen(ruta)
+                    e = escala(t, caja)
+                    if e > ESCALA_MAX:
+                        motivos.append(f"La foto de la placa {n} se agrandaría {e:.1f} veces ({t[0]}x{t[1]} px en un recuadro de {caja[0]}x{caja[1]})".replace(".", ","))
+                except Exception:
+                    pass
             h = _huella(ruta)
             foco = fotos[k].get("foco") or [0.5, 0.5]
             previos = vistas.setdefault(h, [])

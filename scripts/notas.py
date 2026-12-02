@@ -25,6 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import arte_auto  # noqa: E402
+import control_arte  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 DIR = RAIZ / "data" / "notas"
@@ -114,6 +115,9 @@ def _parrafos(h):
 
 
 def tam_bytes(b):
+    w = control_arte.tam_webp(b[:40])
+    if w:
+        return list(w)
     if b[:8] == b"\x89PNG\r\n\x1a\n":
         return list(struct.unpack(">II", b[16:24]))
     i = 2
@@ -169,8 +173,15 @@ def extraer(url):
             if t:
                 fotos.append({"url": u, "epigrafe": epi, "tam": t})
                 break
+    # la foto más grande de la nota y si sirve de portada (a sangre en 1080x1350 sin agrandarse más de 1.1 veces)
+    mayor = max(fotos, key=lambda f: f["tam"][0] * f["tam"][1], default=None)
+    foto_mayor = None
+    if mayor:
+        e = control_arte.escala(mayor["tam"], (control_arte.W, control_arte.H))
+        foto_mayor = dict(mayor, portada_a_sangre=e <= control_arte.ESCALA_MAX,
+                          portada_con_foto_arriba=control_arte.escala(mayor["tam"], (control_arte.W, 820)) <= control_arte.ESCALA_MAX)
     return {"url": url, "url_final": final, "titulo": titulo, "bajada": bajada, "autor": autor, "fecha": fecha,
-            "texto": texto, "fotos": fotos, "bajada_el": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            "texto": texto, "foto_mayor": foto_mayor, "fotos": fotos, "bajada_el": datetime.now(timezone.utc).isoformat(timespec="seconds")}
 
 
 def urls_para_bajar(cands, indice):

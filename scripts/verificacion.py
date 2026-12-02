@@ -111,9 +111,11 @@ def aplicar(archivo):
             ic["placas"] = [str(x) for x in v["placas_nuevas"]]
             if a and a.get("auto"):
                 viejas = a.get("slides") or []
-                nuevas = arte_auto.slides_de(ic, 99)
+                nuevas = arte_auto.slides_de(ic)
                 for i, sl in enumerate(nuevas):
                     sl["foto"] = viejas[i].get("foto") if i < len(viejas) else None
+                    if i < len(viejas) and viejas[i].get("foto_alto") and sl["layout"] == "portada":
+                        sl["foto_alto"] = viejas[i]["foto_alto"]
                 a["slides"] = nuevas
             else:
                 no_aplicadas.append(f"{tid}: placas_nuevas cambió la idea pero el arte es hecho a mano; revisar las placas del arte")

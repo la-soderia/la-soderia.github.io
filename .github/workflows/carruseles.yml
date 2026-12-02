@@ -75,6 +75,10 @@ jobs:
           echo "borrador=$borrador" >> "$GITHUB_OUTPUT"
           echo "aviso=$aviso" >> "$GITHUB_OUTPUT"
           echo "borrador=$borrador aviso=$aviso"
+      - name: Conversor de webp (para el paquete de Illustrator)
+        if: ${{ steps.modo.outputs.borrador == '1' || steps.modo.outputs.aviso == '1' }}
+        run: |
+          if ! command -v dwebp >/dev/null 2>&1; then sudo apt-get install -y -qq webp imagemagick >/dev/null 2>&1 || echo "No se pudo instalar webp; las fotos webp quedan como están"; fi
       - name: Fotos de Soda (las busca GitHub, que tiene internet) y control de fotos
         if: ${{ steps.modo.outputs.borrador == '1' }}
         env:
@@ -82,6 +86,7 @@ jobs:
         run: |
           python3 scripts/arte_auto.py ${EDICION:-data/edicion.json}
           python3 scripts/control_arte.py ${EDICION:-data/edicion.json}
+          python3 scripts/convertir_webp.py ${EDICION:-data/edicion.json}
       - name: Borrador de las placas
         if: ${{ steps.modo.outputs.borrador == '1' }}
         env:
@@ -108,7 +113,7 @@ jobs:
           out=$(python3 scripts/verificacion.py $E)
           echo "$out"
           case "$out" in
-            VERIFICADA*) python3 scripts/placas.py salida/edicion_verificada.json; echo "edicion=salida/edicion_verificada.json" >> "$GITHUB_OUTPUT";;
+            VERIFICADA*) python3 scripts/convertir_webp.py salida/edicion_verificada.json; python3 scripts/placas.py salida/edicion_verificada.json; echo "edicion=salida/edicion_verificada.json" >> "$GITHUB_OUTPUT";;
             *) echo "edicion=$E" >> "$GITHUB_OUTPUT";;
           esac
       - name: Subir placas

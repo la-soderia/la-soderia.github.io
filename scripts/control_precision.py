@@ -16,6 +16,10 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
   3. Siglas desarrolladas la primera vez: "Instituto ... (INDEC)".
   4. Estilo: sin "no es X, sino Y", sin dos puntos, sin "en resumen" o "en definitiva".
   5. Al menos 3 temas con idea de carrusel completa (portada y 3 placas o más).
+  6. A las 15, 3 carruseles distintos de los de las 11.
+  7. Portada gancho: hasta 8 palabras sin contar un remate entre paréntesis; no explica
+     la noticia y da ganas de entrar (la noticia va en la placa 2). Con cifras (la placa
+     de estadística de los internacionales) el tope es 14.
 Las excepciones legítimas se agregan en data/control_excepciones.json.
 """
 import json
@@ -38,6 +42,8 @@ RE_GENERICO = re.compile(rf"\b(un|una)\s+({GENERICOS})\b", re.I)
 RE_SINO = re.compile(r"\bno\s+(es|son|era|fue|se\s+trata\s+de)\b[^.;]{1,80}?,?\s+sino\b", re.I)
 RE_CIERRE = re.compile(r"\b(en\s+resumen|en\s+definitiva|en\s+síntesis)\b", re.I)
 RE_SIGLA = re.compile(r"(?<![\w(])([A-ZÁÉÍÓÚÑ]{3,}[0-9]?)(?![\w)])")
+MAX_PALABRAS_PORTADA = 8
+MAX_PALABRAS_ESTADISTICA = 14
 RE_DOS_PUNTOS = re.compile(r":(?!\d)")  # deja pasar horas (11:30)
 
 MEDIOS_BASE = [
@@ -146,6 +152,17 @@ def controlar(ed, exc):
         if repetidos:
             fallas.append(("carruseles", "carrusel repetido de las 11",
                            "a las 15 van 3 temas nuevos; se repiten " + ", ".join(sorted(repetidos))))
+    # Regla 7: portada gancho, como Vértigo. Corta, no explica, da ganas de entrar (J, 2/12/2026).
+    for t in ed.get("temas", []) or []:
+        port = str((t.get("idea_carrusel") or {}).get("portada") or "")
+        plano = port.replace("*", "").replace("|", " ")
+        # El remate entre paréntesis es parte del gancho ("Delitos graves… (y cómo lidiar con ellos)")
+        n = len(re.sub(r"\([^)]*\)", " ", plano).split())
+        # La placa de estadística de los internacionales lleva cifras y necesita más lugar
+        tope = MAX_PALABRAS_ESTADISTICA if re.search(r"\d", plano) else MAX_PALABRAS_PORTADA
+        if n > tope:
+            fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
+                           f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
     return fallas
 
 

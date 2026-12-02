@@ -180,8 +180,17 @@ def extraer(url):
         e = control_arte.escala(mayor["tam"], (control_arte.W, control_arte.H))
         foto_mayor = dict(mayor, portada_a_sangre=e <= control_arte.ESCALA_MAX,
                           portada_con_foto_arriba=control_arte.escala(mayor["tam"], (control_arte.W, 820)) <= control_arte.ESCALA_MAX)
+    # links a documentos oficiales (Justicia, Boletín Oficial...) que cita la nota: los lee scripts/primarias.py
+    oficiales = []
+    for u in re.findall(r'href=["\'](https?://[^"\']+)', h):
+        u = htmllib.unescape(u)
+        if re.search(r"(?:^|\.)(cij\.gov\.ar|csjn\.gov\.ar|mpf\.gob\.ar|fiscales\.gob\.ar|pjn\.gov\.ar|boletinoficial\.gob\.ar|"
+                     r"jusentrerios\.gov\.ar|justiciacordoba\.gob\.ar|scba\.gov\.ar|mpba\.gov\.ar|jus\.mendoza\.gov\.ar|"
+                     r"infoleg\.gob\.ar|argentina\.gob\.ar|jusbaires\.gob\.ar|mpd\.gov\.ar)$", urllib.parse.urlsplit(u).netloc.lower()) \
+                and len(urllib.parse.urlsplit(u).path.strip("/")) > 3 and u not in oficiales:
+            oficiales.append(u)
     return {"url": url, "url_final": final, "titulo": titulo, "bajada": bajada, "autor": autor, "fecha": fecha,
-            "texto": texto, "foto_mayor": foto_mayor, "fotos": fotos, "bajada_el": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            "enlaces_oficiales": oficiales[:10], "texto": texto, "foto_mayor": foto_mayor, "fotos": fotos, "bajada_el": datetime.now(timezone.utc).isoformat(timespec="seconds")}
 
 
 def urls_para_bajar(cands, indice):

@@ -27,7 +27,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 PLANT = RAIZ / "plantillas"
 FUENTES_DIR = RAIZ / "salida" / "fuentes"
-MAX_CARRUSELES = 3
+MAX_CARRUSELES = 5
 W, H = 1080, 1350
 
 # Cajas de texto medidas sobre la plantilla 01 (px desde arriba a la izquierda).
@@ -411,6 +411,9 @@ def main(args):
         arte = fotos_ed.get(t.get("id"), [])
         if isinstance(arte, list):
             arte = {"fotos": arte}
+        if arte.get("frenado"):  # control_arte.py lo frenó (faltan fotos en alta, etc.): no se dibuja
+            print(f"c{n} {t.get('id')}: FRENADO, no se dibuja. " + "; ".join(arte["frenado"]))
+            continue
         if arte.get("estilo") == "vertigo" and arte.get("slides"):
             # Estilo de Soda desde el 2/12/2026: el mismo dibujo que arma Illustrator, más su paquete
             import zipfile

@@ -24,6 +24,11 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
   9. El arte no lleva la fecha como elemento gráfico (el arte "vertigo" lo completa arte_auto.py en GitHub).
  10. Las placas no llevan notas internas ("Pendiente", "cuando se confirme"...).
  12. La portada no califica a un acusado o condenado ("el otro femicida"): lo nombra; el rol jurídico va en la volanta.
+ 13. Cifra sin fuente: cada número de las placas (penas, montos, porcentajes, cantidades de personas, normas) tiene
+     que estar en el texto de alguna nota completa de las fuentes del tema (data/notas), en data/primarias o en las
+     "fuentes" de data/verificacion/<id>.json. No cuentan los años ni los días de fecha ni las horas. Se escriben en
+     letras (cinco, treinta y cinco) o en cifras (50.750, 50,7 %, US$50.750 millones) y se comparan por valor.
+     Las excepciones van en data/control_excepciones.json ("cifras": [...] o "cifras_temas": {"tema_id": [...]}).
  11. La fecha va dentro de la oración, en texto normal: ninguna placa empieza con una fecha ("El martes 1 de
      diciembre", "Desde el 1 de enero", "Hoy", "Ayer"...) ni lleva una fecha entre *asteriscos* (negrita).
 Las excepciones legítimas se agregan en data/control_excepciones.json.
@@ -31,6 +36,7 @@ Las excepciones legítimas se agregan en data/control_excepciones.json.
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -71,6 +77,8 @@ RE_ABRE_CON_FECHA = re.compile(
     rf"|(?:(?:el|este|desde\s+el|desde|hasta\s+el|a\s+partir\s+del|para\s+el|durante\s+el)\s+)(?:pasado\s+)?{_FECHA}\b"
     rf"|(?:en|desde|durante)\s+(?:{MESES})\b)", re.I)
 
+
+SIN_NOTAS = []  # (edición, tema) sin ninguna nota completa que leer: la regla 13 no pudo chequear
 
 CALIFICATIVO = re.compile(r"\b(femicidas?|asesin[oa]s?|violador(es)?|homicidas?|monstruos?|bestias?|depravad[oa]s?|degenerad[oa]s?)\b", re.I)
 
@@ -131,6 +139,206 @@ def textos(ed):
                 yield f"{tid}.carrusel.{campo}", ic[campo]
         for j, pl in enumerate(ic.get("placas", []) or []):
             yield f"{tid}.carrusel.placa{j + 1}", texto_placa(pl)
+
+
+# ---------------------------------------------------------------- Regla 13: cifra sin fuente
+UNIDADES = {"dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9, "diez": 10,
+            "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciséis": 16, "dieciseis": 16,
+            "diecisiete": 17, "dieciocho": 18, "diecinueve": 19, "veinte": 20, "veintiuno": 21, "veintiún": 21,
+            "veintidós": 22, "veintidos": 22, "veintitrés": 23, "veintitres": 23, "veinticuatro": 24,
+            "veinticinco": 25, "veintiséis": 26, "veintiseis": 26, "veintisiete": 27, "veintiocho": 28,
+            "veintinueve": 29, "treinta": 30, "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70,
+            "ochenta": 80, "noventa": 90, "cien": 100, "ciento": 100, "doscientos": 200, "doscientas": 200,
+            "trescientos": 300, "trescientas": 300, "cuatrocientos": 400, "cuatrocientas": 400,
+            "quinientos": 500, "quinientas": 500, "seiscientos": 600, "seiscientas": 600, "setecientos": 700,
+            "setecientas": 700, "ochocientos": 800, "ochocientas": 800, "novecientos": 900, "novecientas": 900}
+ESCALAS = {"mil": 1_000, "millón": 1_000_000, "millon": 1_000_000, "millones": 1_000_000}
+_PAL_NUM = "|".join(sorted(list(UNIDADES) + list(ESCALAS), key=len, reverse=True))
+RE_NUM_LETRAS = re.compile(rf"(?<![\wáéíóúñ])(?:(?:un\s+)?(?:{_PAL_NUM})(?:\s+y\s+(?:{_PAL_NUM})|\s+(?:{_PAL_NUM}))*)(?![\wáéíóúñ])", re.I)
+RE_NUM_CIFRAS = re.compile(r"(?<![\wáéíóúñ.,])(?<![A-Za-z]-)(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?)(?![\wáéíóúñ]|[°º]|ª)"
+                           r"(?:\s*(mil\s+millones|miles\s+de\s+millones|millones|millón|mil|billones|billón)\b)?", re.I)
+RE_FECHAS_FUERA = re.compile(
+    rf"\b\d{{1,2}}\s*(?:[°º])?\s+de\s+(?:{MESES})(?:\s+de\s+\d{{4}})?|\b(?:{DIAS_SEM})\s+\d{{1,2}}\b|\b\d{{1,2}}/\d{{1,2}}(?:/\d{{2,4}})?\b"
+    rf"|\b\d{{1,2}}:\d{{2}}\b|\b\d{{1,2}}\s*(?:hs|h)\b\.?|\b(?:{MESES})\s+(?:de\s+)?\d{{4}}|\bde\s+\d{{4}}\b", re.I)
+SUFIJO_ESCALA = {"mil": 1e3, "millón": 1e6, "millon": 1e6, "millones": 1e6, "mil millones": 1e9, "miles de millones": 1e9,
+                 "billón": 1e12, "billon": 1e12, "billones": 1e12}
+EDITORIAL = re.compile(r"^\s*(claves?|razones|puntos|cosas|datos|preguntas|motivos|pasos|placas|ideas|tips|mitos|cifras|"
+                       r"gestos|maneras|formas|lecciones)\b", re.I)
+
+
+def _dec(txt):
+    """Valor de un número escrito en cifras al modo argentino (50.750 / 50,7 / 1.5)."""
+    t = txt.strip()
+    if re.fullmatch(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?", t):
+        t = t.replace(".", "").replace(",", ".")
+    elif "," in t:
+        t = t.replace(",", ".")
+    try:
+        return float(t)
+    except ValueError:
+        return None
+
+
+def _letras(txt):
+    """Valor de una secuencia de números en letras ("treinta y cinco", "dos mil", "un millón")."""
+    total = actual = 0
+    for p in re.findall(r"[a-záéíóúñ]+", txt.lower()):
+        if p in UNIDADES:
+            actual += UNIDADES[p]
+        elif p in ESCALAS:
+            mult = ESCALAS[p]
+            if mult >= 1_000_000:
+                total += (actual or 1) * mult
+            else:
+                total += (actual or 1) * mult
+            actual = 0
+    return total + actual
+
+
+def _con_unidad(crudo, resto):
+    """Para el mensaje: «cinco años» en vez de «cinco»."""
+    m = re.match(r"\s*(%|[a-záéíóúñ]+(?:\s+de\s+[a-záéíóúñ]+)?)", resto, re.I)
+    if m and not re.match(r"(?i)(y|de|en|a|por|con|que|la|el|los|las|del|se|al|e|o|u|para)\b", m.group(1)):
+        return f"{crudo} {m.group(1)}".replace(" %", " %")
+    return crudo
+
+
+UNIDADES_ESTRICTAS = {"ano", "mes", "dia", "semana", "%", "peso", "dolar", "persona", "voto", "banca", "hora", "inversor",
+                      "imputado", "detenido", "muerto", "victima", "causa", "proyecto", "estudiante", "empleo", "puesto"}
+
+
+def unidad_de(crudo):
+    """Unidad que sigue a una cifra ("años", "%", "personas"), normalizada, o ''."""
+    for tok in re.findall(r"%|[a-záéíóúñ]+|[\d.,]+", crudo.lower()):
+        if tok == "%":
+            return "%"
+        if re.fullmatch(r"[\d.,]+", tok) or tok in UNIDADES or tok in ESCALAS or tok in ("y", "un", "una", "uno", "de", "miles", "billon", "billones"):
+            continue
+        u = "".join(c for c in unicodedata.normalize("NFD", tok) if unicodedata.category(c) != "Mn")
+        if u.endswith("es") and u[:-2] in UNIDADES_ESTRICTAS:
+            return u[:-2]
+        if u.endswith("s") and u[:-1] in UNIDADES_ESTRICTAS:
+            return u[:-1]
+        return u
+    return ""
+
+
+def cifras_de(texto, quitar_fechas=True, para_fuente=False):
+    """[(texto_original, {valores})] de los números de un texto. Las placas excluyen años, días de fecha y horas."""
+    t = str(texto).replace("*", "").replace("|", " ")
+    t = re.sub(r"(?i)\b(?:u\$s|us\$|u\$d|usd|ars)\s*", "$ ", t).replace("$", " $ ")
+    t = re.sub(r"(?<=\d)\s*%", " %", t)
+    if quitar_fechas:
+        t = RE_FECHAS_FUERA.sub(" ", t)
+    sal = []
+    ocupado = []
+    for m in RE_NUM_CIFRAS.finditer(t):
+        v = _dec(m.group(1))
+        if v is None:
+            continue
+        crudo = m.group(1)
+        escala = SUFIJO_ESCALA.get(re.sub(r"\s+", " ", (m.group(2) or "").lower()), 1)
+        if (not para_fuente) and re.fullmatch(r"(19|20)\d\d", crudo):
+            continue  # años
+        if (not para_fuente) and EDITORIAL.match(t[m.end():m.end() + 20]):
+            continue
+        vals = {round(v, 6), round(v * escala, 6)}
+        sal.append((_con_unidad(m.group(0).strip(), t[m.end():]), vals, m.span()))
+        ocupado.append(m.span())
+    for m in RE_NUM_LETRAS.finditer(t):
+        if any(a <= m.start() < b for a, b in ocupado):
+            continue
+        crudo = m.group(0).strip()
+        v = _letras(crudo)
+        if not v or (re.fullmatch(r"(?i)un\s+(mil)", crudo)):
+            continue
+        # "mil" o "millones" sueltos ("miles de personas") no son una cifra
+        if re.fullmatch(r"(?i)(mil|millón|millon|millones)", crudo):
+            continue
+        # al leer una cifra en letras, mirar si sigue "mil millones"
+        if (not para_fuente) and EDITORIAL.match(t[m.end():m.end() + 20]):
+            continue
+        sal.append((_con_unidad(crudo, t[m.end():]), {float(v)}, m.span()))
+    return [(c, v) for c, v, _ in sorted(sal, key=lambda x: x[2])]
+
+
+def valores_fuente(texto):
+    """(todos los valores, {(valor, unidad)}) de los números de las fuentes."""
+    vs, pares = set(), set()
+    for crudo, v in cifras_de(texto, quitar_fechas=False, para_fuente=True):
+        vs |= v
+        u = unidad_de(crudo)
+        pares |= {(x, u) for x in v}
+    return vs, pares
+
+
+def textos_fuente_tema(tema, ed_id, cache):
+    """Texto de las notas completas, documentos primarios y fuentes de la verificación de un tema; y cuántas notas hubo."""
+    if "indice" not in cache:
+        cache["indice"] = cargar_json(DATA / "notas" / "indice.json", {})
+        cache["prim"] = cargar_json(DATA / "primarias" / "indice.json", {})
+        cache["verif"] = cargar_json(DATA / "verificacion" / f"{ed_id}.json", {})
+    urls = [f.get("url") for f in (tema.get("fuentes") or []) + (tema.get("otras") or []) if isinstance(f, dict) and f.get("url")]
+    prim = tema.get("primaria") or {}
+    if isinstance(prim, dict) and prim.get("url"):
+        urls.append(prim["url"])
+    partes, notas = [], 0
+    for f in (tema.get("fuentes") or []) + (tema.get("otras") or []):
+        if isinstance(f, dict):
+            partes.append(str(f.get("titulo") or ""))
+    for u in urls:
+        arch = cache["indice"].get(u)
+        if arch:
+            n = cargar_json(DATA / "notas" / arch, {})
+            if n.get("texto"):
+                notas += 1
+                partes += [n.get("titulo", ""), n.get("bajada", ""), n["texto"]]
+    for u, arch in cache["prim"].items():
+        d = cargar_json(DATA / "primarias" / arch, {})
+        if d.get("nota_origen") in urls or u in urls:
+            partes += [d.get("titulo", ""), d.get("texto", "")]
+            notas += 1
+    v = (cache["verif"].get("carruseles") or {}).get(tema.get("id"), {}) if isinstance(cache["verif"], dict) else {}
+    for fu in (v.get("fuentes") or []) if isinstance(v, dict) else []:
+        partes.append(str(fu))
+    return "\n".join(partes), notas
+
+
+def falla_cifras(tema, ed_id, exc, cache):
+    """Regla 13. Devuelve (fallas, sin_notas): fallas = [(ruta, motivo, fragmento)]; sin_notas True si no hubo ninguna fuente que leer."""
+    ic = tema.get("idea_carrusel") or {}
+    piezas = []
+    if ic.get("portada"):
+        piezas.append(("portada", str(ic["portada"])))
+    for j, pl in enumerate(ic.get("placas") or [], 1):
+        piezas.append((f"placa{j}", texto_placa(pl)))
+    cifras = [(r, c, v) for r, t in piezas for c, v in cifras_de(t)]
+    if not cifras:
+        return [], False
+    permitidas = {norm_cifra(x) for x in exc.get("cifras", [])}
+    permitidas |= {norm_cifra(x) for x in (exc.get("cifras_temas") or {}).get(tema.get("id"), [])}
+    base, notas = textos_fuente_tema(tema, ed_id, cache)
+    if not notas and not base.strip():
+        return [], True
+    fuente, pares = valores_fuente(base)
+    fallas, vistas = [], set()
+    for ruta, crudo, vals in cifras:
+        if norm_cifra(crudo) in permitidas or any(norm_cifra(str(int(v)) if v == int(v) else str(v)) in permitidas for v in vals):
+            continue
+        u = unidad_de(crudo)
+        # con unidad estricta ("cinco años", "35 %") el número tiene que aparecer con esa misma unidad
+        esta = any((x, u) in pares for x in vals) if u in UNIDADES_ESTRICTAS or u == "%" else bool(vals & fuente)
+        if esta or norm_cifra(crudo) in vistas:
+            continue
+        vistas.add(norm_cifra(crudo))
+        fallas.append((f"{tema.get('id')}.carrusel.{ruta}", "cifra sin fuente",
+                       f"«{crudo}» no aparece en ninguna nota fuente ni documento oficial de este tema; "
+                       f"agregar la nota o el documento donde está, o sacar la cifra"))
+    return fallas, False
+
+
+def norm_cifra(t):
+    return re.sub(r"\s+", " ", str(t).lower().replace("*", "")).strip()
 
 
 def controlar(ed, exc):
@@ -220,6 +428,15 @@ def controlar(ed, exc):
         if n > tope:
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
+    # Regla 13: cada cifra de las placas tiene que estar en una fuente del tema (notas completas, primarias, verificación)
+    cache = {}
+    for t in ed.get("temas", []) or []:
+        if not (t.get("idea_carrusel") or {}).get("placas"):
+            continue
+        f13, sin = falla_cifras(t, str(ed.get("id", "")), exc, cache)
+        fallas += f13
+        if sin:
+            SIN_NOTAS.append((str(ed.get("id", "")), t.get("id")))
     arte = cargar_json(DATA / "fotos" / f"{ed.get('id', '')}.json", {})
     # Regla 11: la fecha no abre la placa ni va en negrita (salvo ediciones ya aprobadas, en "fecha_ediciones" de las excepciones)
     for t in ([] if str(ed.get("id", "")) in exc.get("fecha_ediciones", []) else ed.get("temas", []) or []):
@@ -260,9 +477,13 @@ def main(args):
             for ruta, regla, frag in f:
                 print(f"   - {ruta} · {regla} · «{frag}»")
         print(f"\nTotal: {total} fallas en {len(archivos)} ediciones.")
+        if SIN_NOTAS:
+            print(f"La regla 13 no pudo chequear cifras en {len(SIN_NOTAS)} temas sin ninguna nota completa en data/notas (las notas se borran a los 3 días).")
         return 0
     archivo = Path(args[0]) if args else DATA / "edicion.json"
     fallas = controlar(cargar_json(archivo, {}), exc)
+    for eid, tid in SIN_NOTAS:
+        print(f"AVISO · {tid}: sin ninguna nota completa de sus fuentes en data/notas; la regla 13 no pudo chequear las cifras.")
     if not fallas:
         print(f"OK · {archivo.name} pasa el control de precisión.")
         return 0

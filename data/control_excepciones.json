@@ -1,8 +1,10 @@
 {
- "_nota": "Excepciones del control de precisión (scripts/control_precision.py). 'siglas': siglas que se pueden usar sin desarrollar. 'frases': fragmentos que el control debe dejar pasar. Agregar solo con el OK de la redacción.",
+ "_nota": "Excepciones del control de precisión (scripts/control_precision.py). 'siglas': siglas que se pueden usar sin desarrollar. 'frases': fragmentos que el control debe dejar pasar. Agregar solo con el OK de la redacción. 'cifras': cifras (texto o numero, por ejemplo '35 años') que la regla 13 deja pasar en cualquier tema. 'cifras_temas': {'tema_id': ['35 años']} para un solo tema.",
  "siglas": [],
  "frases": [],
  "fecha_ediciones": [
   "2026-12-01-micaela"
- ]
+ ],
+ "cifras": [],
+ "cifras_temas": {}
 }

@@ -65,6 +65,10 @@ function foto(layer, mesa, e) {
   }
   pi.position = [izq, arr];
   pi.embed();
+  if (e.bn) { // a escala de grises (Edición > Editar colores > Convertir a escala de grises)
+    try { app.activeDocument.selection = null; g.pageItems[0].selected = true; app.executeMenuCommand("Colors7"); app.activeDocument.selection = null; }
+    catch (eg) { avisos.push("Pasá a blanco y negro la foto " + e.archivo + " (Edición > Editar colores > Convertir a escala de grises)"); }
+  }
   var m = g.pathItems.rectangle(p[1], p[0], e.w, e.h);
   m.clipping = true; g.clipped = true;
   if (e.multiplicar) g.blendingMode = BlendModes.MULTIPLY;
@@ -259,6 +263,40 @@ function flechas(layer, mesa, e) {
   g.position = P(mesa, e.x, e.y); g.name = "FLECHAS »";
 }
 
+// Trama de semitono (logos/trama.png) sobre la foto, recortada a su recuadro
+function trama(layer, mesa, e) {
+  var f = new File(CARPETA + "/logos/" + e.archivo);
+  if (!f.exists) { avisos.push("Falta " + e.archivo); return; }
+  var g = layer.groupItems.add();
+  var pi = g.placedItems.add(); pi.file = f;
+  pi.width = 1080; pi.height = 1350; pi.position = P(mesa, 0, 0); pi.embed();
+  var p = P(mesa, e.x, e.y);
+  var m = g.pathItems.rectangle(p[1], p[0], e.w, e.h); m.clipping = true; g.clipped = true;
+  g.opacity = e.opacidad || 22; g.name = "trama de semitono";
+}
+
+// Punto de la línea de tiempo
+function circulo(layer, mesa, e) {
+  var p = P(mesa, e.cx - e.r, e.cy - e.r);
+  var c = layer.pathItems.ellipse(p[1], p[0], e.r * 2, e.r * 2);
+  c.filled = true; c.fillColor = rgb(e.color); c.stroked = false; c.name = "punto";
+}
+
+// Rótulo: texto en mayúsculas en una caja rectangular con sombra desplazada (renglones separados con |)
+function rotuloV(layer, mesa, e) {
+  var lineas = e.texto.toUpperCase().split("|"), tam = e.tam;
+  var t = puntual(layer, mesa, e.x + tam * 0.32, e.y + tam * 0.16, lineas.join("\r"), e.negra ? F_BLACK : F_MEDIUM, tam, e.color, 0);
+  try { t.textRange.paragraphAttributes.autoLeadingAmount = 108; } catch (er) {}
+  var b = contornoAlto(t), px = tam * 0.32, py = tam * 0.16;
+  var w = e.w || ((b[2] - b[0]) + px * 2), h = (b[1] - b[3]) + py * 2, s = Math.max(6, Math.round(tam * 0.22));
+  var r = layer.pathItems.rectangle(b[1] + py, b[0] - px, w, h);
+  r.filled = true; r.fillColor = rgb(e.fondo); r.stroked = false; r.name = "caja " + (e.nombre || "rótulo");
+  var sh = layer.pathItems.rectangle(b[1] + py - s, b[0] - px + s, w, h);
+  sh.filled = true; sh.fillColor = rgb(e.sombra); sh.stroked = false; sh.name = "sombra " + (e.nombre || "rótulo");
+  r.move(t, ElementPlacement.PLACEAFTER); sh.move(r, ElementPlacement.PLACEAFTER);
+  t.name = (e.nombre || "rótulo") + " " + lineas.join(" ");
+}
+
 function referencia(layer, mesa, archivo) {
   var f = new File(CARPETA + "/referencia/" + archivo);
   if (!f.exists) return;
@@ -296,6 +334,9 @@ function armar() {
         else if (e.tipo === "degrade") degrade(cFotos, mesa, e);
         else if (e.tipo === "velo") velo(cFotos, mesa, e);
         else if (e.tipo === "flechas") flechas(cLogo, mesa, e);
+        else if (e.tipo === "trama") trama(cFotos, mesa, e);
+        else if (e.tipo === "circulo") circulo(cTextos, mesa, e);
+        else if (e.tipo === "rotulo") rotuloV(cTextos, mesa, e);
       } catch (err) { avisos.push("Placa " + (k + 1) + ", " + e.tipo + ": " + err); }
     }
   }

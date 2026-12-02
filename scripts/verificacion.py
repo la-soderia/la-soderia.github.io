@@ -9,7 +9,8 @@ Este script, antes de dibujar el aviso:
   - aplica las correcciones (reemplazo de texto) en las placas de data/fotos/<id>.json (slides, en el lugar)
     y en la idea_carrusel de una copia de la edición, salida/edicion_verificada.json (la edición original no se toca);
   - además de las correcciones de texto, cada carrusel puede traer "fotos": {numero_de_placa: "ruta/del/banco.jpg"}
-    (cambia la foto de esa placa por una del banco de fotos, data/fotos/<id>.json -> "banco"), "placas_nuevas":
+    (cambia la foto de esa placa por una del banco de fotos, data/fotos/<id>.json -> "banco"; "3.2" pone la ficha
+    del hito 2 de la cronología de la placa 3), "placas_nuevas":
     lista completa de textos que reemplaza idea_carrusel.placas (las placas del arte automático se rearman con los
     textos nuevos y conservan sus fotos) y "copy" nuevo para el posteo;
   - vuelve a correr control_arte y control_precision sobre el resultado: un carrusel que no pasa queda en
@@ -33,7 +34,7 @@ import control_arte  # noqa: E402
 import control_precision  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
-CAMPOS_SLIDE = ("titulo", "texto")
+CAMPOS_SLIDE = ("titulo", "texto", "rotulo", "cita", "cita_rotulo")
 
 
 def ruta_verificacion(eid):
@@ -72,8 +73,15 @@ def _en_slide(s, antes, despues):
             s[c], h = reemplazar(s[c], antes, despues)
             hecho = hecho or h
     for hito in s.get("hitos") or []:
-        hito["texto"], h = reemplazar(hito.get("texto"), antes, despues)
-        hecho = hecho or h
+        for c in ("texto", "fecha", "nombre"):
+            if c in hito:
+                hito[c], h = reemplazar(hito.get(c), antes, despues)
+                hecho = hecho or h
+    for sec in s.get("secciones") or []:
+        for c in ("titulo", "rotulo", "texto"):
+            if c in sec:
+                sec[c], h = reemplazar(sec.get(c), antes, despues)
+                hecho = hecho or h
     return hecho
 
 
@@ -85,7 +93,10 @@ def _en_idea(ic, antes, despues):
             hecho = hecho or h
     placas = ic.get("placas") or []
     for i, p in enumerate(placas):
-        placas[i], h = reemplazar(p, antes, despues)
+        if isinstance(p, dict):
+            h = _en_slide(p, antes, despues)
+        else:
+            placas[i], h = reemplazar(p, antes, despues)
         hecho = hecho or h
     return hecho
 
@@ -108,22 +119,30 @@ def aplicar(archivo):
         ic = (tema or {}).get("idea_carrusel") or {}
         # textos nuevos: reemplazan las placas de la idea y rearman el texto de las placas del arte automático
         if isinstance(v.get("placas_nuevas"), list) and v["placas_nuevas"] and tema:
-            ic["placas"] = [str(x) for x in v["placas_nuevas"]]
+            ic["placas"] = [x if isinstance(x, dict) else str(x) for x in v["placas_nuevas"]]
             if a and a.get("auto"):
                 viejas = a.get("slides") or []
                 nuevas = arte_auto.slides_de(ic)
                 for i, sl in enumerate(nuevas):
                     sl["foto"] = viejas[i].get("foto") if i < len(viejas) else None
+                    for k, h in enumerate(sl.get("hitos") or []):  # las fichas ya elegidas se conservan
+                        vh = (viejas[i].get("hitos") or []) if i < len(viejas) else []
+                        if "ficha" not in h and k < len(vh) and isinstance(vh[k].get("ficha"), int):
+                            h["ficha"] = vh[k]["ficha"]
                     if i < len(viejas) and viejas[i].get("foto_alto") and sl["layout"] == "portada":
                         sl["foto_alto"] = viejas[i]["foto_alto"]
+                    if i < len(viejas) and viejas[i].get("foto_franja") and sl["layout"] == "texto":
+                        sl["foto_franja"] = True
                 a["slides"] = nuevas
             else:
                 no_aplicadas.append(f"{tid}: placas_nuevas cambió la idea pero el arte es hecho a mano; revisar las placas del arte")
         if v.get("copy") and tema:
             ic["copy"] = str(v["copy"])
         for k, ruta in (v.get("fotos") or {}).items():
+            hito = None  # "3.2": la ficha del hito 2 de la placa 3 (cronología)
             try:
-                n = int(k)
+                n, _, hh = str(k).partition(".")
+                n, hito = int(n), (int(hh) if hh else None)
             except ValueError:
                 n = 0
             slides = (a or {}).get("slides") or []
@@ -142,7 +161,22 @@ def aplicar(archivo):
                     "que_muestra": (b.get("epigrafe") or "Foto elegida del banco") + " (elegida por el verificador)",
                     "foco": [0.5, 0.4], "color": True, "tam": b.get("tam")})
                 idx = len(a["fotos"]) - 1
-            slides[n - 1]["foto"] = idx
+            if hito is None:
+                slides[n - 1]["foto"] = idx
+                sl = slides[n - 1]
+                if sl.get("layout") == "texto":  # si la foto nueva no da para ir a sangre, va en franja (y al revés)
+                    sl.pop("foto_franja", None)
+                    try:
+                        t = control_arte.tam_imagen(RAIZ / ruta)
+                        if control_arte.escala(t, control_arte.caja_de(sl)) > control_arte.limite_de(sl):
+                            sl["foto_franja"] = True
+                    except Exception:
+                        pass
+            elif 1 <= hito <= len(slides[n - 1].get("hitos") or []):
+                slides[n - 1]["hitos"][hito - 1]["ficha"] = idx
+                slides[n - 1]["hitos"][hito - 1]["color"] = False
+            else:
+                no_aplicadas.append(f"{tid}, placa {n}: no tiene el hito {hito} para poner la ficha")
         for c in v.get("correcciones") or []:
             antes, despues, n = c.get("antes", ""), c.get("despues", ""), c.get("placa")
             hecho = False

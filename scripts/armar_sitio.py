@@ -132,7 +132,16 @@ def idea(i):
         if i.get(k):
             partes.append(f'<p><b>{lab}.</b> {rojo(i[k])}</p>')
     if i.get("placas"):
-        partes.append("<div><b>Placas</b><ol>" + "".join(f"<li>{rojo(p)}</li>" for p in i["placas"]) + "</ol></div>")
+        def legible(p):  # placa con diseño (cronología, preguntas, cita): su texto en orden de lectura
+            if not isinstance(p, dict):
+                return rojo(p)
+            filas = [p.get("titulo", ""), p.get("rotulo", "")]
+            filas += [f"{h.get('fecha', '')}. {h.get('texto', '')}" for h in p.get("hitos") or []]
+            for sec in p.get("secciones") or []:
+                filas += [sec.get("titulo", ""), sec.get("rotulo", ""), sec.get("texto", "")]
+            filas += [p.get("texto", "") if p.get("hitos") is None else "", p.get("cita", ""), p.get("cita_rotulo", "")]
+            return "<br>".join(rojo(str(x).replace("|", " ")) for x in filas if x)
+        partes.append("<div><b>Placas</b><ol>" + "".join(f"<li>{legible(p)}</li>" for p in i["placas"]) + "</ol></div>")
     if i.get("audiovisual"):
         av = i["audiovisual"]
         av = "".join(f"<li>{e(x)}</li>" for x in av) if isinstance(av, list) else f"<li>{e(av)}</li>"

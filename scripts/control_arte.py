@@ -13,9 +13,12 @@ Por cada carrusel en estilo "vertigo" lo FRENA si:
 Un carrusel frenado queda marcado en el json con "frenado": [motivos legibles para un periodista];
 placas.py no lo dibuja y el aviso lo nombra con su motivo. Si en una corrida posterior pasa, se saca la marca.
 
-Recuadros (medidas de elementos_v en exportar_illustrator.py, placa de 1080x1350): portada a sangre 1080x1350
-o 1080 x foto_alto; texto 940x430 (o 1080x470 con foto_arriba); titular, cifra y cierre a sangre 1080x1350;
-fichas de la cronología 250 x (940 / n.° de hitos - 70). Se leen .jpg, .png y .webp.
+Recuadros (medidas de elementos_v en exportar_illustrator.py, placa de 1080x1350; diseño del 2/12/2026, aprendido
+del carrusel de Micaela tal como se publicó): todas las fotos van a sangre (1080x1350, o 1080 x foto_alto en la portada; en las placas de texto, si la foto no da,
+va en una franja de 1080x620 abajo con "foto_franja");
+fichas de la cronología 400x360. Escala máxima 1,1 donde la foto se ve limpia (portada, titular, cifra, cierre) y 1,5
+donde va de fondo bajo velo oscuro y trama (texto, preguntas, cronología, cierre con cita) y en las fichas (que pueden
+repetir la foto de la portada, como la ficha del condenado). Se leen .jpg, .png y .webp.
 
 Uso:
     python3 scripts/control_arte.py [edicion.json]
@@ -32,6 +35,7 @@ import struct  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 ESCALA_MAX = 1.1         # una foto no puede agrandarse más que esto en su recuadro
+ESCALA_FONDO = 1.5       # la foto de fondo de una placa de texto (velo oscuro y trama encima) y las fichas en blanco y negro
 W, H = 1080, 1350        # la placa
 CAJA_MIN = (940, 430)    # el recuadro más chico donde va una foto (texto con foto)
 MAX_PROPORCION = 1.9     # más ancha que esto es un frame de video o una miniatura
@@ -72,17 +76,30 @@ def escala(tam, caja):
 
 
 def caja_de(slide):
-    """Recuadro (w, h) de la foto principal de una placa, según su layout."""
+    """Recuadro (w, h) de la foto principal de una placa, según su layout (diseño del 2/12/2026: todo a sangre)."""
     L = slide.get("layout", "texto")
     if L == "portada":
         return (W, slide.get("foto_alto") or H)
-    if L in ("titular", "cifra", "cierre"):
-        return (W, H)
-    return (W, 470) if slide.get("foto_arriba") else (940, 430)
+    if L == "texto" and slide.get("foto_franja"):
+        return (W, FRANJA)
+    return (W, H)
+
+
+def limite_de(slide):
+    """Cuánto puede agrandarse la foto principal: 1,1 si se ve limpia (portada, titular, cifra, cierre);
+    1,5 si va de fondo bajo el velo oscuro y la trama (texto, preguntas, cronología)."""
+    L = slide.get("layout", "texto")
+    if L == "texto" and slide.get("foto_franja"):
+        return ESCALA_MAX
+    return ESCALA_FONDO if L in ("texto", "preguntas", "cronologia") or (L == "cierre" and slide.get("cita")) else ESCALA_MAX
+
+
+FRANJA = 620             # foto en franja de las placas de texto que no pueden ir a sangre
+CAJA_FICHA = (340, 300)  # fichas de la cronología (las mismas de exportar_illustrator.py)
 
 
 def cabe_en_alguna(tam):
-    return escala(tam, CAJA_MIN) <= ESCALA_MAX
+    return escala(tam, (W, FRANJA)) <= ESCALA_MAX or escala(tam, (W, H)) <= ESCALA_FONDO
 
 
 def problema_foto(ruta, ficha=False):
@@ -113,14 +130,13 @@ def _huella(ruta):
 
 
 def usos(slide):
-    """[(índice de foto, es_ficha, recuadro)] que usa una placa."""
+    """[(índice de foto, es_ficha, recuadro, escala máxima)] que usa una placa."""
     u = []
     if isinstance(slide.get("foto"), int):
-        u.append((slide["foto"], False, caja_de(slide)))
-    hitos = slide.get("hitos") or []
-    for h in hitos:
+        u.append((slide["foto"], False, caja_de(slide), limite_de(slide)))
+    for h in slide.get("hitos") or []:
         if isinstance(h.get("ficha"), int):
-            u.append((h["ficha"], True, (250, max(1, 940 // max(len(hitos), 1) - 70))))
+            u.append((h["ficha"], True, CAJA_FICHA, ESCALA_FONDO))
     return u
 
 
@@ -133,11 +149,11 @@ def revisar(arte, raiz=RAIZ):
     if len(slides) < PLACAS:
         motivos.append(f"Tiene solo {len(slides)} placas y hacen falta {PLACAS}")
     for n, s in enumerate(slides, 1):
-        validas = [(k, f, c) for k, f, c in usos(s) if 0 <= k < len(fotos)]
+        validas = [(k, f, c, lim) for k, f, c, lim in usos(s) if 0 <= k < len(fotos)]
         if not validas:
             sin_foto.append(n)
             continue
-        for k, ficha, caja in validas:
+        for k, ficha, caja, lim in validas:
             ruta = raiz / fotos[k].get("archivo", "")
             m = problema_foto(ruta, ficha)
             if m:
@@ -146,10 +162,12 @@ def revisar(arte, raiz=RAIZ):
                 try:
                     t = tam_imagen(ruta)
                     e = escala(t, caja)
-                    if e > ESCALA_MAX:
+                    if e > lim:
                         motivos.append(f"La foto de la placa {n} se agrandaría {e:.1f} veces ({t[0]}x{t[1]} px en un recuadro de {caja[0]}x{caja[1]})".replace(".", ","))
                 except Exception:
                     pass
+            if ficha:  # la ficha del condenado puede repetir la foto de la portada (así se publicó Micaela)
+                continue
             h = _huella(ruta)
             foco = fotos[k].get("foco") or [0.5, 0.5]
             previos = vistas.setdefault(h, [])

@@ -92,7 +92,7 @@ def foto(e, paq, tmp, n):
     if not p.exists():
         return ""
     src = img64(p, tmp)
-    filtro = "grayscale(1) contrast(1.12)" if e.get("bn") else "none"
+    filtro = ' filter="url(#bn)"' if e.get("bn") else ""
     mezcla = "multiply" if e.get("multiplicar") else "normal"
     if e.get("recorte"):
         # recorte en píxeles de la original: se muestra esa zona cubriendo la caja
@@ -109,7 +109,7 @@ def foto(e, paq, tmp, n):
         ay = "YMin" if fy < 0.34 else ("YMax" if fy > 0.66 else "YMid")
         im = f'<image href="{src}" x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" preserveAspectRatio="{ax}{ay} slice"'
     out = (f'<clipPath id="c{n}"><rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}"/></clipPath>'
-           f'<g clip-path="url(#c{n})" style="mix-blend-mode:{mezcla}">{im} style="filter:{filtro}"/></g>')
+           f'<g clip-path="url(#c{n})" style="mix-blend-mode:{mezcla}">{im}{filtro}/></g>')
     if e.get("borde"):
         out += f'<rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" fill="none" stroke="{e["borde"]}" stroke-width="{e.get("borde_ancho", 4)}"/>'
     return out
@@ -135,11 +135,32 @@ def placa(elems, paq, tmp, cuadrado=True):
             w = len(e["texto"]) * tam * 0.68 + tam * 1.2
             capas["TEXTOS"] += (f'<rect x="{e["x"] - tam * 0.6}" y="{e["y"] - tam * 0.42}" width="{w}" height="{tam * 1.84}" rx="{tam * 0.92}" fill="{e["fondo"]}"/>'
                                 f'<text x="{e["x"]}" y="{e["y"] + tam * 0.98}" font-size="{tam}" fill="{e["color"]}" style="{ETQ}">{html.escape(e["texto"].upper())}</text>')
+        elif t == "trama":  # trama de semitono sobre la foto
+            tp = paq / "logos" / e["archivo"]
+            if tp.exists():
+                src = "data:image/png;base64," + base64.b64encode(tp.read_bytes()).decode()
+                capas["FOTOS"] += (f'<clipPath id="t{n}"><rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}"/></clipPath>'
+                                   f'<image href="{src}" x="0" y="0" width="{W}" height="{H}" clip-path="url(#t{n})" opacity="{e.get("opacidad", 22) / 100}"/>')
+        elif t == "circulo":
+            capas["TEXTOS"] += f'<circle cx="{e["cx"]}" cy="{e["cy"]}" r="{e["r"]}" fill="{e["color"]}"/>'
+        elif t == "rotulo":  # caja rectangular con sombra desplazada; el ancho sigue al texto
+            tam = e["tam"]
+            fuente = NEGRA if e.get("negra") else MEDIA
+            ancho = f"width:{e['w']}px;" if e.get("w") else ""
+            lineas = "<br/>".join(html.escape(x.strip().upper()) for x in e["texto"].split("|"))
+            sombra = max(6, int(tam * 0.22))
+            capas["TEXTOS"] += (f'<foreignObject x="{e["x"]}" y="{e["y"]}" width="{W - e["x"]}" height="{(e["texto"].count("|") + 1) * tam * 1.2 + tam + 40}">'
+                                f'<div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap;{ancho}{fuente};font-size:{tam}px;line-height:1.08;'
+                                f'color:{e["color"]};background:{e["fondo"]};padding:{tam * 0.16}px {tam * 0.32}px {tam * 0.12}px;'
+                                f'box-shadow:{sombra}px {sombra}px 0 {e["sombra"]};text-align:{e.get("alin", "left")}">{lineas}</div></foreignObject>')
         elif t in ("logo", "flechas"):
             p = paq / "logos" / e["archivo"]
             if p.exists():
                 capas["LOGO"] += svg_archivo(p, e.get("x", 0), e["y"], e["h"], e.get("centrado"))
-    cuerpo = capas["FONDOS"] + capas["FOTOS"] + capas["TEXTOS"] + capas["LOGO"]
+    defs = ('<defs><filter id="bn" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/>'
+            '<feComponentTransfer><feFuncR type="linear" slope="1.12" intercept="-0.06"/><feFuncG type="linear" slope="1.12" intercept="-0.06"/>'
+            '<feFuncB type="linear" slope="1.12" intercept="-0.06"/></feComponentTransfer></filter></defs>')
+    cuerpo = defs + capas["FONDOS"] + capas["FOTOS"] + capas["TEXTOS"] + capas["LOGO"]
     if not cuadrado:
         return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{cuerpo}</svg>'
     # lienzo cuadrado (qlmanage hace miniaturas cuadradas) y después se recorta

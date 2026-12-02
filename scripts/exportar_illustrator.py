@@ -128,7 +128,10 @@ def elementos(s, pal, fotos, seccion, entra=False):
 # Estilo "vertigo": la estructura de los posteos de Vértigo con el manual de marca de Soda
 # (pedido de J, 2/12/2026). Celeste Soda 0A7DC8, celeste pálido BCE3F9, hueso F3F0EA,
 # Right Grotesk, logo siempre blanco o negro. Portadas sin punto final.
-V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#141414", blanco="#FFFFFF", negro="#0B0B0B")
+V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#141414", blanco="#FFFFFF", negro="#0B0B0B", azul="#163E8C")
+FRANJA = 620  # alto de la foto en franja de las placas de texto (la mide también control_arte.py)
+CAJA_FICHA = (340, 300)  # fichas de la cronología (las mide también control_arte.py)
+TRAMA = 22  # opacidad de la trama de semitono sobre las fotos
 LOGO_BLANCO, LOGO_NEGRO = "logo-sobre-negro.svg", "logo-sobre-blanco.svg"
 
 
@@ -140,91 +143,167 @@ def flechas_svg(color):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="884 1186 134 112">{cuerpo}</svg>'
 
 
+def fondo_foto(out, fs, arte, s, opacidad=None, degrade=False):
+    """Foto a sangre en blanco y negro, con trama de semitono y velo oscuro (como se publicó Micaela, 2/12/2026)."""
+    crimen = arte.get("fondo") == "negro"
+    out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"]))
+    if fs:
+        f = foto(fs[0], 0, 0, W, H)
+        f["bn"] = not s.get("color")
+        out.append(f)
+        out.append(dict(tipo="trama", archivo="trama.png", x=0, y=0, w=W, h=H, opacidad=TRAMA))
+    if degrade:
+        out.append(dict(tipo="degrade", desde=30, opacidad=88))
+    else:
+        out.append(dict(tipo="velo", color="#000000", opacidad=opacidad or (62 if crimen else 52)))
+
+
+def rotulo(x, y, texto, tam, color, fondo, sombra, negra=False, w=None, alin="left", nombre="rótulo"):
+    """Rótulo rectangular con sombra desplazada (volantas, fechas de cronología, títulos en caja).
+    Los renglones se separan con |. Si no se da w, el ancho sigue al texto."""
+    return dict(tipo="rotulo", x=x, y=y, texto=str(texto).replace("*", ""), tam=tam, color=color, fondo=fondo,
+                sombra=sombra, negra=negra, w=w, alin=alin, nombre=nombre)
+
+
+def alto_rotulo(texto, tam):
+    return int((str(texto).count("|") + 1) * tam * 1.12 + tam * 0.7)
+
+
+def renglones(t, tam, ancho, negra=True):
+    """Renglones estimados de un texto en un ancho (para apilar bloques)."""
+    por = max(1, int(ancho / (tam * (0.47 if negra else 0.5))))
+    return sum(max(1, -(-len(par.replace("*", "")) // por)) for par in str(t).split("|"))
+
+
 def elementos_v(s, fotos, arte):
+    """Diseño de Soda desde el 2/12/2026, aprendido del carrusel de Micaela García tal como lo publicó la redacción:
+    todas las placas con la foto a sangre en blanco y negro, trama de semitono y velo oscuro; el texto encima;
+    rótulos rectangulares con sombra celeste desplazada; línea de tiempo que sigue de una placa a la otra;
+    fichas grandes con el apellido en un cartel; citas en mayúsculas con la parte clave en celeste pálido."""
     L = s.get("layout", "texto")
-    # Fondo de las placas de texto: celeste Soda, o negro para crímenes y femicidios (J, 2/12/2026)
-    fondo = V["negro"] if arte.get("fondo") == "negro" else V["celeste"]
     ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
     fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
     out = []
-    logo_alto = 58
-    if not fs and L in ("portada", "titular", "cierre", "cifra"):  # sin foto: placa lisa del color de fondo
-        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
     if L == "portada":
-        alto_foto = s.get("foto_alto")  # foto solo arriba y el título sobre el fondo (para que no tape nada de la foto)
-        if alto_foto:
-            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
+        alto_foto = s.get("foto_alto")  # foto arriba y el título sobre negro, para que no tape la cara
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"]))
         if fs:
-            out.append(foto(fs[0], 0, 0, W, alto_foto or H))
+            f = foto(fs[0], 0, 0, W, alto_foto or H)
+            f["bn"] = not s.get("color")
+            out.append(f)
+            out.append(dict(tipo="trama", archivo="trama.png", x=0, y=0, w=W, h=alto_foto or H, opacidad=TRAMA))
         if not alto_foto:
-            out.append(dict(tipo="degrade", desde=35, opacidad=82))
-        # logo blanco, o negro si la foto es clara arriba ("logo": "negro"); nunca de color
-        out.append(dict(tipo="logo", archivo=LOGO_NEGRO if s.get("logo") == "negro" else LOGO_BLANCO, x=70, y=70, h=logo_alto))
-        # Sin fecha en las placas (pedido de J, 2/12/2026): nunca se pone.
-        y_et = (alto_foto + 50) if alto_foto else 880
+            out.append(dict(tipo="degrade", desde=35, opacidad=86))
+        out.append(dict(tipo="logo", archivo=LOGO_NEGRO if s.get("logo") == "negro" else LOGO_BLANCO, x=80, y=95, h=62))
+        y_et = (alto_foto + 60) if alto_foto else 840
         if arte.get("etiqueta"):
-            out.append(dict(tipo="pastilla", texto=arte["etiqueta"], x=84, y=y_et, tam=30, color=V["blanco"], fondo=V["celeste"]))
-        out.append(txt(70, y_et + 70, 800, H - (y_et + 70) - 50, S.sin_punto(s.get("titulo", "")), 118, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.95))
-        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+            out.append(rotulo(80, y_et, arte["etiqueta"], 28, V["blanco"], V["celeste"], V["palido"]))
+            y_et += 85
+        titulo = "\r".join(x.strip() for x in S.sin_punto(s.get("titulo", "")).split("|"))
+        out.append(txt(70, y_et, 800, H - y_et - 50, titulo, 128, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.93))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "texto":
-        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
-        lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
-        arriba = bool(s.get("foto_arriba") and fs)
-        if arriba:  # foto a lo ancho arriba y el texto abajo (para textos largos)
-            out.append(foto(fs[0], 0, 0, W, 470))
-        y_tit = 530 if arriba else 90
-        if lineas:
-            out.append(txt(70, y_tit, 940, 96 * len(lineas) + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
-        y_txt = y_tit + 96 * len(lineas) + 50
-        alto = (1170 if arriba or not fs else 720) - y_txt
-        if not fs:  # sin foto: el texto más grande y centrado en la placa, sin hueco abajo
-            out.append(txt(70, y_txt, 940, 1150 - y_txt, s.get("texto", ""), 60, V["blanco"], V["blanco"], v="center", inter=1.2, resaltado_negrita=True))
+        if s.get("foto_franja") and fs:  # la foto no da para ir a sangre: va en una franja abajo, a todo el ancho
+            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"]))
+            f = foto(fs[0], 0, H - FRANJA, W, FRANJA)
+            f["bn"] = not s.get("color")
+            out.append(f)
+            out.append(dict(tipo="trama", archivo="trama.png", x=0, y=H - FRANJA, w=W, h=FRANJA, opacidad=TRAMA))
+            out.append(dict(tipo="velo", color="#000000", opacidad=25, x=0, y=H - FRANJA, w=W, h=FRANJA))
         else:
-            out.append(txt(70, y_txt, 940, alto, s.get("texto", ""), 46, V["blanco"], V["blanco"], inter=1.22, resaltado_negrita=True))
-        if fs and not arriba:
-            out.append(foto(fs[0], 70, 740, 940, 430))
-        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1250, h=48, centrado=True))
-        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+            fondo_foto(out, fs, arte, s)
+        lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
+        y = 110
+        if lineas:
+            n = sum(renglones(x, 96, 900) for x in lineas)
+            out.append(txt(85, y, 910, 96 * n + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.95))
+            y += 96 * n + 45
+        if s.get("rotulo"):
+            out.append(rotulo(85, y, s["rotulo"], 36, V["blanco"], V["celeste"], V["azul"]))
+            y += alto_rotulo(s["rotulo"], 36) + 45
+        fin = (H - FRANJA - 40) if s.get("foto_franja") and fs else 1170
+        out.append(txt(85, y, 910, fin - y, s.get("texto", ""), 40, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
+    elif L == "preguntas":
+        # "¿Qué cambió en este juicio?" / "¿Por qué importa este fallo?": hasta dos preguntas con su respuesta
+        fondo_foto(out, fs, arte, s)
+        y = 95
+        for sec in (s.get("secciones") or [])[:2]:
+            tit = [x.strip() for x in str(sec.get("titulo", "")).split("|") if x.strip()]
+            n = sum(renglones(x, 88, 900) for x in tit)
+            out.append(txt(85, y, 910, 88 * n + 10, "\r".join(tit), 88, V["palido"], V["palido"], negra=True, mayus=True, inter=0.95))
+            y += 88 * n + 30
+            if sec.get("rotulo"):
+                out.append(rotulo(85, y, sec["rotulo"], 34, V["blanco"], V["celeste"], V["azul"]))
+                y += alto_rotulo(sec["rotulo"], 34) + 35
+            r = renglones(sec.get("texto", ""), 34, 910, negra=False)
+            out.append(txt(85, y, 910, int(34 * 1.3 * r) + 20, sec.get("texto", ""), 34, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
+            y += int(34 * 1.3 * r) + 55
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "cronologia":
-        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
-        out.append(txt(70, 80, 940, 110, s.get("titulo", ""), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
-        hitos = s.get("hitos", [])
-        y0, alto = 230, (1170 - 230) // max(len(hitos), 1)
-        for hi in hitos:
-            con_ficha = hi.get("ficha") is not None and hi["ficha"] < len(fotos)
-            ancho = 650 if con_ficha else 940
-            out.append(txt(70, y0, ancho, 40, hi.get("fecha", ""), 30, V["palido"], V["palido"], negra=True, mayus=True))
-            out.append(txt(70, y0 + 46, ancho, alto - 66, hi.get("texto", ""), 34, V["blanco"], V["blanco"], inter=1.2, resaltado_negrita=True))
-            if con_ficha:
-                f = foto(fotos[hi["ficha"]], 760, y0, 250, alto - 70); f["bn"] = True; out.append(f)
-                out.append(txt(760, y0 + alto - 62, 250, 40, hi.get("nombre", ""), 28, V["palido"], V["palido"], negra=True, mayus=True))
-            y0 += alto
-        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+        # Línea de tiempo horizontal. "viene": la línea entra desde la placa anterior; "sigue": continúa en la próxima.
+        fondo_foto(out, fs, arte, s, opacidad=58)
+        y_linea = 268
+        if s.get("titulo"):
+            out.append(rotulo(88, 105, s["titulo"], 72, V["azul"], V["blanco"], V["azul"], negra=True, nombre="título"))
+        hitos = (s.get("hitos") or [])[:3]
+        n = max(len(hitos), 1)
+        colw = (W - 85 - 50 - 40 * (n - 1)) // n
+        xs = [85 + k * (colw + 40) for k in range(len(hitos))]
+        x0 = 0 if s.get("viene") else xs[0] + 25 if xs else 100
+        x1 = W if s.get("sigue") else (xs[-1] + 25 if xs else W - 100)
+        out.append(dict(tipo="rect", capa="TEXTOS", x=x0, y=y_linea - 3, w=x1 - x0, h=6, color=V["blanco"], nombre="línea de tiempo"))
+        for k, x in enumerate(xs):
+            grande = (k == 0 and not s.get("viene")) or (k == len(xs) - 1 and not s.get("sigue"))
+            out.append(dict(tipo="circulo", cx=x + 25, cy=y_linea, r=20 if grande else 11, color=V["blanco"]))
+        y_f = y_linea + 55
+        fichas = [h for h in hitos if isinstance(h.get("ficha"), int) and h["ficha"] < len(fotos)]
+        cita = s.get("cita") and not fichas
+        alto_tx = 330 if (fichas or cita) else 700
+        for h, x in zip(hitos, xs):
+            out.append(rotulo(x, y_f, h.get("fecha", ""), 34, V["azul"], V["palido"], V["celeste"], negra=True, nombre="fecha"))
+            out.append(txt(x, y_f + 75, colw, alto_tx, h.get("texto", ""), 32, V["blanco"], V["blanco"], inter=1.32, resaltado_negrita=True))
+        if fichas:
+            fw, fh, gap, yf = CAJA_FICHA[0], CAJA_FICHA[1], 117, 770
+            xf = (W - (len(fichas[:2]) * fw + (len(fichas[:2]) - 1) * gap)) // 2
+            for h in fichas[:2]:
+                out.append(dict(tipo="rect", x=xf + 12, y=yf + 12, w=fw, h=fh + 75, color=V["palido"], nombre="sombra ficha"))
+                f = foto(fotos[h["ficha"]], xf, yf, fw, fh)
+                f["bn"] = True
+                out.append(f)
+                out.append(dict(tipo="trama", archivo="trama.png", x=xf, y=yf, w=fw, h=fh, opacidad=TRAMA))
+                out.append(dict(tipo="rect", capa="TEXTOS", x=xf, y=yf + fh, w=fw, h=75, color=V["blanco"], nombre="cartel nombre"))
+                out.append(txt(xf, yf + fh + 6, fw, 66, h.get("nombre", ""), 56, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center"))
+                xf += fw + gap
+        elif cita:
+            out.append(txt(80, 760, 960, 300, s["cita"], 90, V["blanco"], V["palido"], v="end", negra=True, mayus=True, inter=0.96))
+            if s.get("cita_rotulo"):
+                out.append(rotulo(95, 1080, s["cita_rotulo"], 25, V["blanco"], V["celeste"], V["palido"]))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "titular":
-        if fs:
-            out.append(foto(fs[0], 0, 0, W, H))
-        out.append(dict(tipo="degrade", desde=30, opacidad=88))
-        out.append(txt(70, 820, 940, 420, s.get("titulo", ""), 100, V["blanco"], V["palido"], v="end", negra=True, mayus=True, inter=0.95))
-        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=892, y=1192, h=100))
+        fondo_foto(out, fs, arte, s, degrade=True)
+        out.append(txt(80, 820, 920, 420, s.get("titulo", ""), 110, V["blanco"], V["palido"], v="end", negra=True, mayus=True, inter=0.95))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "cifra":
         out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["celeste"]))
         if fs:
             f = foto(fs[0], 0, 0, W, H); f.update(multiplicar=True, bn=True); out.append(f)
+            out.append(dict(tipo="trama", archivo="trama.png", x=0, y=0, w=W, h=H, opacidad=TRAMA))
         out.append(txt(40, 520, 1000, 300, s.get("titulo", ""), 250, V["blanco"], V["blanco"], v="end", negra=True, alin="center", inter=0.9))
         out.append(txt(90, 850, 900, 180, s.get("texto", ""), 44, V["blanco"], V["blanco"], alin="center", inter=1.2, resaltado_negrita=True))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1232, h=48, centrado=True))
     elif L == "cierre":
-        if fs:
-            out.append(foto(fs[0], 0, 0, W, H))
-        if s.get("cita"):  # frase textual sobre la foto, sin caja
-            out.append(dict(tipo="velo", color="#000000", opacidad=60))
-            out.append(txt(80, 380, 920, 360, s.get("titulo", ""), 84, V["blanco"], V["palido"], v="end", negra=True, alin="center", inter=1.0))
+        if s.get("cita"):  # la frase textual en grande sobre la foto
+            fondo_foto(out, fs, arte, s, opacidad=55)
+            out.append(txt(50, 330, 980, 400, s.get("titulo", ""), 100, V["palido"], V["palido"], v="end", negra=True, mayus=True, alin="center", inter=0.95))
             if s.get("texto"):
-                out.append(txt(110, 770, 860, 260, s["texto"], 40, V["blanco"], V["palido"], alin="center", inter=1.22, resaltado_negrita=True))
-            out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
+                out.append(txt(110, 760, 860, 250, s["texto"], 40, V["blanco"], V["palido"], alin="center", inter=1.3, resaltado_negrita=True))
+            out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1110, h=150, centrado=True))
             return out
-        if fs:
-            out.append(dict(tipo="velo", color="#000000", opacidad=45))
+        fondo_foto(out, fs, arte, s, opacidad=45)
+        out.append(dict(tipo="rect", capa="TEXTOS", x=134, y=534, w=840, h=290, color=V["celeste"], nombre="sombra pregunta"))
         out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
         out.append(txt(150, 555, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
                        50, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center", inter=1.05))
@@ -233,6 +312,28 @@ def elementos_v(s, fotos, arte):
                            v="center", alin="center", resaltado_negrita=True))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
     return out
+
+
+def trama_png(destino, paso=7, radio=1.6):
+    """Trama de semitono (puntos negros sobre transparente, 1080x1350) en PNG, con la librería estándar."""
+    import struct
+    import zlib
+    filas = []
+    for y in range(paso):
+        fila = bytearray()
+        for x in range(W):
+            dx, dy = (x % paso) - paso / 2 + 0.5, y - paso / 2 + 0.5
+            d = (dx * dx + dy * dy) ** 0.5
+            a = max(0.0, min(1.0, radio + 0.5 - d))
+            fila += bytes((0, 0, 0, int(a * 255)))
+        filas.append(b"\x00" + bytes(fila))
+    crudo = b"".join(filas[y % paso] for y in range(H))
+
+    def trozo(tipo, datos):
+        return struct.pack(">I", len(datos)) + tipo + datos + struct.pack(">I", zlib.crc32(tipo + datos) & 0xFFFFFFFF)
+    png = (b"\x89PNG\r\n\x1a\n" + trozo(b"IHDR", struct.pack(">IIBBBBB", W, H, 8, 6, 0, 0, 0))
+           + trozo(b"IDAT", zlib.compress(crudo, 9)) + trozo(b"IEND", b""))
+    Path(destino).write_bytes(png)
 
 
 def main(a):
@@ -266,6 +367,8 @@ def main(a):
         shutil.copy(lg, salida / "logos" / lg.name)
     (salida / "logos" / "flechas-blancas.svg").write_text(flechas_svg("#FFFFFF"), encoding="utf-8")
     (salida / "logos" / "flechas-negras.svg").write_text(flechas_svg(V["tinta"]), encoding="utf-8")
+    if vertigo:
+        trama_png(salida / "logos" / "trama.png")
     ref_dir = RAIZ / "carruseles" / eid
     placas = []
     for i, s in enumerate(arte["slides"], 1):
@@ -298,6 +401,7 @@ def main(a):
         + ("Estilo nuevo (celeste Soda, estructura Vértigo). En el cierre la foto va con un velo oscuro;\n"
            "si querés el desenfoque, seleccioná la foto y aplicá Efecto > Desenfocar > Desenfoque gaussiano.\n"
            "La foto de la cifra va en blanco y negro: Edición > Editar colores > Convertir a escala de grises.\n\n" if vertigo else "") +
+        ("Las fotos van en blanco y negro, con la trama de semitono (logos/trama.png) y un velo oscuro encima.\n\n" if vertigo else "") +
         "Las fotos de la carpeta imagenes/ son los originales en la mayor resolución disponible.\n"
         "En FOTOS.txt está de dónde sale cada una.\n", encoding="utf-8")
     print(f"Paquete listo en {salida}")

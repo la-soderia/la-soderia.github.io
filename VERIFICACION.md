@@ -43,7 +43,12 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
 - **La fecha** va dentro de la oración, en texto normal, nunca en negrita ni abriendo la placa.
 - Nunca "según [medio]"; nunca "una fiscalía", "un juez" o "un funcionario" sin decir cuál; siglas desarrolladas la primera vez; cargos completos.
 - Sin "no es X sino Y", sin cierres de resumen.
-- Crímenes y femicidios con fondo negro en las placas de texto.
+- Lo que aprendió la redacción con Micaela (sección "Lo que cambió la redacción en Micaela" de `CURADURIA.md`):
+  - en un caso judicial, la portada lleva la cara del acusado o condenado con su nombre, nunca un calificativo ("el otro femicida"); el rol jurídico va en la volanta y la víctima va al final, con las palabras de su familia;
+  - una placa explica qué cambió y por qué importa;
+  - la historia va en pretérito, no en presente histórico;
+  - el nombre completo de una institución o de un cargo va entre paréntesis después de la forma corta ("el tribunal (de Juicio y Apelaciones de Gualeguay)");
+  - nada de fotos íntimas de la familia que no informen.
 - La pregunta del cierre tiene que ser de este tema. "¿Ya lo sabías o te enteraste ahora?" sirve para cualquier noticia, así que se reescribe.
 - Nada que nadie pueda publicar tal cual (notas internas, "pendiente", textos cortados, letras tapadas, texto que se sale de la placa).
 
@@ -75,8 +80,8 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
 
 - `"ok"` si, con las correcciones aplicadas, pasa los 4 chequeos.
 - `correcciones`: cambios chicos de texto; `antes` es el texto exacto de `idea_carrusel.placas` o de las slides.
-- `placas_nuevas`: la lista completa de textos de las placas, cuando conviene reescribirlas (reemplaza `idea_carrusel.placas`).
-- `fotos`: `{"<número de slide, desde 1>": "carruseles/fotos/<id>/banco/<tema_id>/<archivo>"}` para cambiar fotos.
+- `placas_nuevas`: la lista completa de las placas, cuando conviene reescribirlas (reemplaza `idea_carrusel.placas`). Cada una puede ser un texto o una placa con diseño (`cronologia`, `preguntas`, `cierre` con cita), en el formato de `CURADURIA.md`. Así se puede reordenar la narrativa, por ejemplo para pasar un caso judicial al arco de Micaela.
+- `fotos`: `{"<número de slide, desde 1>": "carruseles/fotos/<id>/banco/<tema_id>/<archivo>"}` para cambiar fotos. Para la ficha de un hito de la cronología se usa `"<placa>.<hito>"` (por ejemplo, `"2.3"` es la ficha del tercer hito de la placa 2). Una foto puede repetirse como ficha y en la portada, como la ficha del condenado. Si la foto nueva de una placa de texto no da para ir a sangre, el motor la pone sola en franja.
 - `copy`: el texto del posteo, listo para pegar en Instagram, siempre revisado y mejorado.
 - `"frenar"` solo si no tiene arreglo; los motivos van cortos y concretos.
 - Todos los carruseles de la edición tienen que figurar. Después de aplicar los cambios, el workflow vuelve a correr los controles en código; si algo no pasa, ese carrusel no sale y entra el siguiente.

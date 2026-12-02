@@ -25,7 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import banco_fotos  # noqa: E402
-from control_arte import problema_foto, tam_imagen, es_webp, escala, caja_de, ESCALA_MAX  # noqa: E402
+from control_arte import problema_foto, tam_imagen, es_webp, escala, caja_de, limite_de, ESCALA_MAX  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
@@ -206,7 +206,7 @@ def asignar_fotos(slides, banco):
 
     def servir(i, caja, foco):
         cands = [(b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
-                 if escala(b["tam"], caja) <= ESCALA_MAX and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)]
+                 if escala(b["tam"], caja) <= limite_de(slides[i]) and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)]
         if not cands:
             return False
         k = min(cands)[2]
@@ -232,6 +232,10 @@ def asignar_fotos(slides, banco):
                         break
                 else:
                     sl.pop("foto_alto", None)
+            elif sl["layout"] == "texto":  # la placa de texto que no puede ir a sangre, con la foto en franja abajo
+                sl["foto_franja"] = True
+                if not servir(i, caja_de(sl), pasada):
+                    sl.pop("foto_franja", None)
     return fotos
 
 
@@ -243,24 +247,49 @@ def normal(t):
     return re.sub(r"[^a-z0-9áéíóúñü]+", "", limpiar(t).replace("*", "").lower())
 
 
+DISENOS = ("texto", "cronologia", "preguntas", "cifra", "titular", "cierre")
+
+
+def texto_placa(p):
+    """Todo el texto de una placa, sea un string o una placa con diseño (dict)."""
+    if isinstance(p, dict):
+        partes = [p.get(c, "") for c in ("titulo", "rotulo", "texto", "cita", "cita_rotulo")]
+        for h in p.get("hitos") or []:
+            partes += [h.get("fecha", ""), h.get("texto", ""), h.get("nombre", "")]
+        for sec in p.get("secciones") or []:
+            partes += [sec.get("titulo", ""), sec.get("rotulo", ""), sec.get("texto", "")]
+        return " ".join(str(x) for x in partes if x)
+    return str(p or "")
+
+
 def slides_de(ic, n_fotos=0):
+    """Las 5 placas del arte a partir de la idea. Cada placa de `idea_carrusel.placas` puede ser un texto
+    ("Título|texto con *negrita*") o una placa con diseño, un objeto con "layout" (cronologia, preguntas, cifra,
+    titular, cierre con "cita": true...) y sus campos, como en data/fotos. Las fotos se reparten después."""
     portada = limpiar(ic.get("portada"))
-    placas = [limpiar(p) for p in ic.get("placas") or [] if limpiar(p)]
+    placas = [p for p in ic.get("placas") or [] if (isinstance(p, dict) and p.get("layout") in DISENOS) or limpiar(texto_placa(p))]
+    placas = [p if isinstance(p, dict) else limpiar(p) for p in placas]
     # la primera placa suele repetir la portada
-    if placas and (normal(placas[0]).startswith(normal(portada)) or normal(portada).startswith(normal(placas[0].split("|")[0]))):
+    if placas and isinstance(placas[0], str) and (normal(placas[0]).startswith(normal(portada)) or normal(portada).startswith(normal(placas[0].split("|")[0]))):
         placas = placas[1:]
     # notas internas de la curaduría que nunca pueden salir publicadas
-    placas = [p for p in placas if not re.search(r"pendiente|a chequear|cuando se confirme|completar|\bTODO\b", p, re.I)]
-    def f():  # las fotos se reparten después (asignar_fotos), según el tamaño de cada una
-        return None
+    placas = [p for p in placas if not re.search(r"pendiente|a chequear|cuando se confirme|completar|\bTODO\b", texto_placa(p), re.I)]
     sl = [{"layout": "portada", "foto": None, "titulo": portada}]
-    cierre = placas.pop() if placas and "?" in placas[-1] else None
+    ultima = placas[-1] if placas else None
+    cierre = None
+    if isinstance(ultima, dict) and ultima.get("layout") == "cierre":
+        cierre = dict(placas.pop(), foto=None)
+    elif isinstance(ultima, str) and "?" in ultima:
+        preg, _, resto = placas.pop().replace("*", "").partition("?")
+        cierre = {"layout": "cierre", "foto": None, "titulo": limpiar(preg) + "?", "texto": limpiar(resto) or "Contanos en comentarios"}
     for p in placas[:3]:
+        if isinstance(p, dict):
+            sl.append(dict(p, foto=None))
+            continue
         tit, _, tx = p.partition("|") if "|" in p else ("", "", p)
-        sl.append({"layout": "texto", "foto": f(), "titulo": limpiar(tit).replace("*", ""), "texto": limpiar(tx)})
+        sl.append({"layout": "texto", "foto": None, "titulo": limpiar(tit).replace("*", ""), "texto": limpiar(tx)})
     if cierre:
-        preg, _, resto = cierre.replace("*", "").partition("?")
-        sl.append({"layout": "cierre", "foto": f(), "titulo": limpiar(preg) + "?", "texto": limpiar(resto) or "Contanos en comentarios"})
+        sl.append(cierre)
     return sl
 
 

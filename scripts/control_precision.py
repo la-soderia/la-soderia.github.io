@@ -23,6 +23,7 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
   8. Las portadas (y cada golpe de la portada en dos golpes) van sin punto final.
   9. El arte no lleva la fecha como elemento gráfico (el arte "vertigo" lo completa arte_auto.py en GitHub).
  10. Las placas no llevan notas internas ("Pendiente", "cuando se confirme"...).
+ 12. La portada no califica a un acusado o condenado ("el otro femicida"): lo nombra; el rol jurídico va en la volanta.
  11. La fecha va dentro de la oración, en texto normal: ninguna placa empieza con una fecha ("El martes 1 de
      diciembre", "Desde el 1 de enero", "Hoy", "Ayer"...) ni lleva una fecha entre *asteriscos* (negrita).
 Las excepciones legítimas se agregan en data/control_excepciones.json.
@@ -71,6 +72,9 @@ RE_ABRE_CON_FECHA = re.compile(
     rf"|(?:en|desde|durante)\s+(?:{MESES})\b)", re.I)
 
 
+CALIFICATIVO = re.compile(r"\b(femicidas?|asesin[oa]s?|violador(es)?|homicidas?|monstruos?|bestias?|depravad[oa]s?|degenerad[oa]s?)\b", re.I)
+
+
 def falla_fecha(texto):
     """Regla 11: motivo si la placa abre con una fecha o lleva una fecha en negrita; None si está bien."""
     for parte in str(texto).split("|"):
@@ -99,6 +103,18 @@ def medios():
     return sorted(nombres, key=len, reverse=True)
 
 
+def texto_placa(p):
+    """Todo el texto de una placa, sea un string o una placa con diseño (dict)."""
+    if isinstance(p, dict):
+        partes = [p.get(c, "") for c in ("titulo", "rotulo", "texto", "cita", "cita_rotulo")]
+        for h in p.get("hitos") or []:
+            partes += [h.get("fecha", ""), h.get("texto", ""), h.get("nombre", "")]
+        for sec in p.get("secciones") or []:
+            partes += [sec.get("titulo", ""), sec.get("rotulo", ""), sec.get("texto", "")]
+        return " ".join(str(x) for x in partes if x)
+    return str(p or "")
+
+
 def textos(ed):
     """(ruta, texto) de todo lo redactado por la curaduría, en orden de lectura."""
     for i, c in enumerate(ed.get("claves", []) or []):
@@ -114,7 +130,7 @@ def textos(ed):
             if ic.get(campo):
                 yield f"{tid}.carrusel.{campo}", ic[campo]
         for j, pl in enumerate(ic.get("placas", []) or []):
-            yield f"{tid}.carrusel.placa{j + 1}", pl
+            yield f"{tid}.carrusel.placa{j + 1}", texto_placa(pl)
 
 
 def controlar(ed, exc):
@@ -164,7 +180,7 @@ def controlar(ed, exc):
     completas = 0
     for t in ed.get("temas", []) or []:
         ic = t.get("idea_carrusel") or {}
-        placas = [p for p in (ic.get("placas") or []) if str(p).strip()]
+        placas = [texto_placa(p) for p in (ic.get("placas") or []) if texto_placa(p).strip()]
         for k, p in enumerate(placas, 1):  # Regla 10: nada de notas internas en lo que se publica
             if re.search(r"pendiente|cuando se confirme|completar|\bTODO\b", str(p), re.I):
                 fallas.append((f"{t.get('id')}.carrusel.placa{k}", "nota interna en una placa", str(p)[:80]))
@@ -195,6 +211,12 @@ def controlar(ed, exc):
         for parte in [x.strip() for x in port.replace("*", "").split("|")]:
             if parte.endswith(".") and not parte.endswith("..."):
                 fallas.append((f"{t.get('id')}.carrusel.portada", "portada con punto final", parte[-60:]))
+        # Regla 12: en la portada se nombra al acusado o condenado con su rol jurídico, nunca un calificativo
+        # ("Perpetua para el otro femicida" se publicó como "Perpetua para Néstor Pavón", J, 2/12/2026)
+        m = CALIFICATIVO.search(plano)
+        if m:
+            fallas.append((f"{t.get('id')}.carrusel.portada", "calificativo en la portada",
+                           f"«{m.group(0)}»: va el nombre de la persona y, en la volanta, su rol jurídico (condenado, coautor, imputado)"))
         if n > tope:
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
@@ -203,6 +225,8 @@ def controlar(ed, exc):
     for t in ([] if str(ed.get("id", "")) in exc.get("fecha_ediciones", []) else ed.get("temas", []) or []):
         ic = t.get("idea_carrusel") or {}
         for j, pl in enumerate(ic.get("placas", []) or []):
+            if isinstance(pl, dict):  # en la cronología la fecha va como rótulo de cada hito (así se publicó Micaela)
+                pl = texto_placa(dict(pl, hitos=[dict(h, fecha="") for h in pl.get("hitos") or []]))
             m = falla_fecha(pl)
             if m:
                 fallas.append((f"{t.get('id')}.carrusel.placa{j + 1}", "fecha mal puesta", f"{m}: «{str(pl)[:70]}»"))

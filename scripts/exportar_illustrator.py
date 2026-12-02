@@ -148,6 +148,8 @@ def elementos_v(s, fotos, arte):
     fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
     out = []
     logo_alto = 58
+    if not fs and L in ("portada", "titular", "cierre", "cifra"):  # sin foto: placa lisa del color de fondo
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=fondo))
     if L == "portada":
         alto_foto = s.get("foto_alto")  # foto solo arriba y el título sobre el fondo (para que no tape nada de la foto)
         if alto_foto:

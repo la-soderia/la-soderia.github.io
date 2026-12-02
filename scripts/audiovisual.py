@@ -6,8 +6,9 @@ Uso: python3 scripts/audiovisual.py [edicion.json]
 Para cada uno de los temas de la edición:
   1. abre las notas fuente y busca videos (iframes de YouTube, <video> y <source> con mp4 o m3u8, og:video y
      VideoObject del JSON-LD); descarta los de publicidad;
-  2. baja SOLO el audio con yt-dlp (nunca el video) y lo corta a los primeros 10 minutos con ffmpeg;
-  3. lo transcribe en español con whisper.cpp (whisper-cli) y arma frases completas con su segundo;
+  2. en YouTube baja primero los subtítulos en español (del canal o los automáticos de Google), del video completo, en segundos;
+  3. si no hay, baja SOLO el audio con yt-dlp y lo transcribe completo en español con whisper.cpp (whisper-cli);
+     cada tema se guarda y se sube apenas está, así el verificador tiene lo que llegó aunque falten videos largos;
   4. guarda data/transcripciones/<id_edicion>/<tema_id>.json con la url del video, el medio, la duración, el
      texto con marcas de tiempo y una lista de citas candidatas.
 Las citas salen de un reconocimiento automático de voz: son candidatas y hay que escucharlas antes de publicarlas.
@@ -33,10 +34,10 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-PRESUPUESTO_S = int(os.environ.get("SODA_AV_PRESUPUESTO_S", "660"))
-MAX_VIDEOS = int(os.environ.get("SODA_AV_MAX_VIDEOS", "6"))
+PRESUPUESTO_S = int(os.environ.get("SODA_AV_PRESUPUESTO_S", "3300"))
+MAX_VIDEOS = int(os.environ.get("SODA_AV_MAX_VIDEOS", "10"))
 MAX_POR_TEMA = 2
-MAX_SEG = int(os.environ.get("SODA_AV_MAX_SEG", "600"))
+MAX_SEG = int(os.environ.get("SODA_AV_MAX_SEG", "0"))  # 0 = el video completo (pedido de J, 2/12/2026: nada de cortar a 10 minutos)
 CLI = os.environ.get("SODA_WHISPER_CLI") or "whisper-cli"
 MODELO = os.environ.get("SODA_WHISPER_MODEL") or str(RAIZ / "salida" / "whisper" / "ggml-base.bin")
 # Si hay un solo video para transcribir y existe este modelo (más lento y más preciso), se usa este
@@ -153,6 +154,11 @@ def videos_del_tema(t):
         u = f.get("url") or ""
         if not u:
             continue
+        if _youtube(u):  # la fuente es el video mismo
+            if u not in vistos:
+                vistos.add(u)
+                hallados.append({"url": u, "tipo": "youtube", "titulo": f.get("titulo", ""), "medio": f.get("medio", ""), "nota_url": u})
+            continue
         try:
             if "news.google.com" in u:
                 real = resolver_google(u)
@@ -211,10 +217,55 @@ def bajar_audio(url, carpeta, timeout):
     return None, motivo
 
 
+def subtitulos_youtube(url, carpeta, timeout=90):
+    """Subtítulos de YouTube en español, del video completo: los que subió el canal o, si no hay, los automáticos de Google
+    (muy buenos en castellano rioplatense, con puntuación). Tardan segundos aunque el video dure horas.
+    Devuelve (segmentos [{t, hasta, texto}], info, origen) o (None, motivo, None)."""
+    base = yt_dlp_cmd() + ["--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", "es,es-419,es-AR,es-orig",
+                           "--sub-format", "json3", "--no-playlist", "--no-warnings", "-q", "--socket-timeout", "20",
+                           "-o", str(Path(carpeta) / "sub"), "--print-json", "--no-simulate"] + os.environ.get("SODA_YTDLP_ARGS", "").split()
+    motivo = "sin subtítulos en español"
+    for extra in ([], ["--extractor-args", "youtube:player_client=android_vr"]):
+        for viejo in Path(carpeta).glob("sub*"):
+            viejo.unlink()
+        try:
+            r = subprocess.run(base + extra + [url], capture_output=True, text=True, timeout=timeout)
+        except Exception as e:
+            motivo = f"yt-dlp no corrió: {str(e)[:100]}"
+            continue
+        try:
+            info = json.loads(r.stdout.strip().splitlines()[-1])
+        except Exception:
+            info = {}
+        if r.returncode != 0 and not info:
+            motivo = "yt-dlp: " + (r.stderr.strip().splitlines() or ["sin detalle"])[-1][:200]
+            continue
+        arch = sorted(Path(carpeta).glob("sub*.json3"), key=lambda a: (".es-orig." in a.name, a.name))
+        if not arch:
+            continue
+        manuales = set((info.get("subtitles") or {}).keys())
+        lang = arch[0].name.split(".")[-2]
+        origen = "subtítulos del canal en YouTube" if lang in manuales else "subtítulos automáticos de YouTube (reconocimiento de voz de Google)"
+        try:
+            d = json.loads(arch[0].read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        segs = []
+        for e in d.get("events") or []:
+            tx = limpiar("".join(x.get("utf8", "") for x in e.get("segs") or []))
+            if not tx:
+                continue
+            t = e.get("tStartMs", 0) / 1000
+            segs.append({"t": round(t), "hasta": round(t + e.get("dDurationMs", 0) / 1000), "texto": tx})
+        if segs:
+            return segs, info, origen
+    return None, motivo, None
+
+
 def a_wav(audio, wav, seg):
     """WAV 16 kHz mono de los primeros `seg` segundos. ffmpeg en el runner; afconvert en una Mac sin ffmpeg."""
     if shutil.which("ffmpeg"):
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(audio), "-t", str(seg), "-vn", "-ac", "1", "-ar", "16000", str(wav)]
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(audio)] + (["-t", str(seg)] if seg else []) + ["-vn", "-ac", "1", "-ar", "16000", str(wav)]
     elif shutil.which("afconvert"):
         cmd = ["afconvert", "-f", "WAVE", "-d", "LEI16@16000", "-c", "1", str(audio), str(wav)]
     else:
@@ -228,7 +279,7 @@ def a_wav(audio, wav, seg):
 def transcribir(wav, seg, timeout, modelo=None):
     """whisper-cli sobre el WAV. Devuelve lista de segmentos [{t, hasta, texto}] (segundos) o None."""
     base = str(Path(wav).with_suffix(""))
-    cmd = [CLI, "-m", modelo or MODELO, "-l", "es", "-mc", "0", "-t", str(os.cpu_count() or 4), "-oj", "-of", base, "-f", str(wav), "-d", str(seg * 1000)]
+    cmd = [CLI, "-m", modelo or MODELO, "-l", "es", "-mc", "0", "-t", str(os.cpu_count() or 4), "-oj", "-of", base, "-f", str(wav)] + (["-d", str(seg * 1000)] if seg else [])
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=max(30, timeout))
     except subprocess.TimeoutExpired:
@@ -296,6 +347,17 @@ def procesar_video(v, tema_id, numero, preciso=False):
     """Baja y transcribe un video. Devuelve el dict de salida (con "error" si no se pudo)."""
     res = {"url": v["url"], "medio": v.get("medio", ""), "nota_url": v.get("nota_url", ""), "tipo": v.get("tipo", "")}
     t0 = time.time()
+    if _youtube(v["url"]):  # primero los subtítulos de YouTube: el video completo en segundos
+        with tempfile.TemporaryDirectory(prefix="av-sub-") as tmp:
+            segs, info, origen = subtitulos_youtube(v["url"], tmp)
+        if segs:
+            res.update({"titulo": info.get("title") or v.get("titulo", ""), "canal": info.get("channel") or info.get("uploader") or "",
+                        "duracion_s": info.get("duration"), "fecha_video": info.get("upload_date") or "",
+                        "es_vivo": bool(info.get("is_live") or info.get("was_live")), "fuente_texto": origen,
+                        "segundos_transcripcion": round(time.time() - t0), "duracion_transcripta_s": info.get("duration") or segs[-1]["hasta"],
+                        "texto": [dict(x, minuto=marca(x["t"])) for x in segs], "citas": citas_candidatas(segs)})
+            return res
+        res["subtitulos"] = info  # motivo por el que no hubo subtítulos; sigue con la transcripción propia
     with tempfile.TemporaryDirectory(prefix="av-") as tmp:
         audio, info = bajar_audio(v["url"], tmp, min(240, restante() - 60))
         if not audio:
@@ -315,6 +377,7 @@ def procesar_video(v, tema_id, numero, preciso=False):
         t1 = time.time()
         modelo = MODELO_GRANDE if preciso and Path(MODELO_GRANDE).exists() else MODELO
         res["modelo"] = Path(modelo).stem.replace("ggml-", "")
+        res["fuente_texto"] = "transcripción propia (whisper.cpp, modelo " + res["modelo"] + ")"
         segs = transcribir(wav, MAX_SEG, restante() - 20, modelo)
         res["segundos_transcripcion"] = round(time.time() - t1)
         if not segs:
@@ -324,7 +387,7 @@ def procesar_video(v, tema_id, numero, preciso=False):
             res["error"] = "sin voz (solo música o ruido)"
             return res
     dur = info.get("duration") or 0
-    res["duracion_transcripta_s"] = min(MAX_SEG, dur) if dur else segs[-1]["hasta"]
+    res["duracion_transcripta_s"] = (min(MAX_SEG, dur) if MAX_SEG else dur) if dur else segs[-1]["hasta"]
     res["texto"] = [dict(s, minuto=marca(s["t"])) for s in segs]
     res["citas"] = citas_candidatas(segs)
     return res
@@ -346,10 +409,11 @@ def main(a):
     cli_ok = shutil.which(CLI) or Path(CLI).exists()
     # el primer video de cada tema primero, después los segundos, para repartir el tiempo entre temas
     cola = [(t, vs[k]) for k in range(MAX_POR_TEMA) for t, vs in zip(temas, por_tema) if len(vs) > k]
+    cola.sort(key=lambda tv: 0 if _youtube(tv[1]["url"]) else 1)  # YouTube primero: los subtítulos salen en segundos
     for t, v in cola:
         if hecho >= MAX_VIDEOS:
             break
-        if not cli_ok or not Path(MODELO).exists():
+        if not _youtube(v["url"]) and (not cli_ok or not Path(MODELO).exists()):
             r = {"url": v["url"], "medio": v["medio"], "nota_url": v["nota_url"], "error": "falta whisper-cli o el modelo"}
         elif restante() < 150:
             r = {"url": v["url"], "medio": v["medio"], "nota_url": v["nota_url"], "error": "sin_tiempo"}
@@ -360,21 +424,43 @@ def main(a):
                 r = {"url": v["url"], "medio": v["medio"], "nota_url": v["nota_url"], "error": f"falló: {str(e)[:150]}"}
             hecho += 1
         print(f"  {t['id']}: {r['url']} -> " + (r["error"] if r.get("error") else
-              f"{len(r['texto'])} segmentos, {len(r['citas'])} citas ({r.get('segundos_transcripcion')} s de transcripción)"))
+              f"{len(r['texto'])} segmentos, {len(r['citas'])} citas ({r.get('segundos_transcripcion')} s; {r.get('fuente_texto', '')})"))
         listos[t["id"]].append(r)
+        if not r.get("error"):  # se guarda apenas está, para que el verificador lo tenga aunque falten videos largos
+            escribir(eid, temas, por_tema, listos, salida_dir)
+            guardar(eid, f"Audiovisual: {t['id']}")
+    escribir(eid, temas, por_tema, listos, salida_dir)
+    total = sum(len(d) for d in ([r for r in x if not r.get("error")] for x in listos.values()))
+    print(f"{eid}: {sum(len(v) for v in por_tema)} videos encontrados, {total} transcriptos, {round(time.time() - INICIO)} s")
+    return 0
+
+
+def guardar(eid, mensaje):
+    """Commit y push de las transcripciones de la edición (solo en GitHub, con SODA_AV_GUARDAR=1)."""
+    if os.environ.get("SODA_AV_GUARDAR") != "1":
+        return
+    g = lambda *c: subprocess.run(["git", *c], capture_output=True, text=True, cwd=RAIZ)
+    g("add", f"data/transcripciones/{eid}")
+    if g("diff", "--cached", "--quiet").returncode == 0:
+        return
+    g("commit", "-q", "-m", mensaje)
+    for _ in range(4):
+        if g("pull", "--rebase", "-X", "theirs", "-q").returncode == 0 and g("push", "-q").returncode == 0:
+            return
+        time.sleep(5)
+
+
+def escribir(eid, temas, por_tema, listos, salida_dir):
     ahora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for t, vs in zip(temas, por_tema):
         encontrados = {r["url"] for r in listos[t["id"]]}
         sin_procesar = [{"url": v["url"], "medio": v["medio"], "nota_url": v["nota_url"], "error": "no se procesó (tope por tema o por corrida)"}
                         for v in vs if v["url"] not in encontrados]
-        doc = {"edicion": eid, "tema_id": t["id"], "generado": ahora, "aviso": "Transcripción automática (whisper.cpp): puede tener errores. "
+        doc = {"edicion": eid, "tema_id": t["id"], "generado": ahora, "aviso": "Texto automático (subtítulos de YouTube o whisper.cpp; ver fuente_texto de cada video): puede tener errores. "
                "Escuchar el video antes de usar una cita; se atribuye como una cita escrita, con medio y minuto.",
                "videos_en_notas": len(vs), "videos": [r for r in listos[t["id"]] if not r.get("error")],
                "no_procesados": [r for r in listos[t["id"]] if r.get("error")] + sin_procesar}
         (salida_dir / f"{t['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
-    total = sum(len(d) for d in ([r for r in x if not r.get("error")] for x in listos.values()))
-    print(f"{eid}: {sum(len(v) for v in por_tema)} videos encontrados, {total} transcriptos, {round(time.time() - INICIO)} s")
-    return 0
 
 
 if __name__ == "__main__":

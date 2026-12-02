@@ -25,7 +25,7 @@ concurrency:
 jobs:
   audiovisual:
     runs-on: ubuntu-latest
-    timeout-minutes: 17   # la verificación corre 25 minutos después de la edición; esto tiene que estar antes
+    timeout-minutes: 60   # videos completos; cada tema se sube apenas está, y el verificador (25 minutos después) usa lo que llegó
     env:
       WHISPER_DIR: ${{ github.workspace }}/salida/whisper
     steps:
@@ -65,8 +65,11 @@ jobs:
           SODA_WHISPER_MODEL: ${{ github.workspace }}/salida/whisper/ggml-base.bin
           SODA_WHISPER_MODEL_GRANDE: ${{ github.workspace }}/salida/whisper/ggml-small.bin
           SODA_YTDLP_ARGS: "--js-runtimes node"
-          SODA_AV_PRESUPUESTO_S: "600"
+          SODA_AV_PRESUPUESTO_S: "3300"
+          SODA_AV_GUARDAR: "1"
         run: |
+          git config user.name "carruseles-bot"
+          git config user.email "carruseles-bot@users.noreply.github.com"
           python3 scripts/audiovisual.py ${EDICION:-data/edicion.json}
       - name: Guardar transcripciones
         run: |

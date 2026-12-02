@@ -177,7 +177,10 @@ def elementos_v(s, fotos, arte):
             out.append(txt(70, y_tit, 940, 96 * len(lineas) + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.96))
         y_txt = y_tit + 96 * len(lineas) + 50
         alto = (1170 if arriba or not fs else 720) - y_txt
-        out.append(txt(70, y_txt, 940, alto, s.get("texto", ""), 46, V["blanco"], V["blanco"], inter=1.22, resaltado_negrita=True))
+        if not fs:  # sin foto: el texto más grande y centrado en la placa, sin hueco abajo
+            out.append(txt(70, y_txt, 940, 1150 - y_txt, s.get("texto", ""), 60, V["blanco"], V["blanco"], v="center", inter=1.2, resaltado_negrita=True))
+        else:
+            out.append(txt(70, y_txt, 940, alto, s.get("texto", ""), 46, V["blanco"], V["blanco"], inter=1.22, resaltado_negrita=True))
         if fs and not arriba:
             out.append(foto(fs[0], 70, 740, 940, 430))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1250, h=48, centrado=True))
@@ -220,7 +223,8 @@ def elementos_v(s, fotos, arte):
                 out.append(txt(110, 770, 860, 260, s["texto"], 40, V["blanco"], V["palido"], alin="center", inter=1.22, resaltado_negrita=True))
             out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
             return out
-        out.append(dict(tipo="velo", color="#000000", opacidad=45))
+        if fs:
+            out.append(dict(tipo="velo", color="#000000", opacidad=45))
         out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
         out.append(txt(150, 555, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
                        50, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center", inter=1.05))

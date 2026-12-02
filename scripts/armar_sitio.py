@@ -379,7 +379,8 @@ def ediciones_por_fecha():
         fecha = (ed.get("id") or f.stem)[:10]
         out.setdefault(fecha, []).append(ed)
     for v in out.values():
-        v.sort(key=lambda x: x.get("id", ""), reverse=True)
+        # Las curadas van primero: una edición especial (un solo carrusel) nunca tapa la portada.
+        v.sort(key=lambda x: (x.get("tipo") != "especial", x.get("id", "")), reverse=True)
     return dict(sorted(out.items(), reverse=True))
 
 

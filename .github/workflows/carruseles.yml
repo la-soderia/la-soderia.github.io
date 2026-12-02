@@ -18,6 +18,10 @@ on:
         description: "Reenviar aunque la edición ya se haya mandado"
         type: boolean
         default: false
+      titulo:
+        description: "Título del aviso (vacío = el de siempre)"
+        type: string
+        default: ""
   schedule:
     - cron: "45 14 * * *"   # 11:45 hora Argentina
     - cron: "45 18 * * *"   # 15:45 hora Argentina
@@ -65,6 +69,7 @@ jobs:
         if: ${{ inputs.sin_aviso != true }}
         env:
           FORZAR: ${{ inputs.forzar }}
+          AVISO_TITULO: ${{ inputs.titulo }}
           EDICION: ${{ inputs.edicion }}
         run: |
           E=${EDICION:-data/edicion.json}

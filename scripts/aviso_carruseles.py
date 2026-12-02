@@ -9,6 +9,7 @@ Uso: python3 scripts/aviso_carruseles.py [edicion.json] [--forzar]
 Sale con código 0 e imprime "NADA" si la edición ya se avisó.
 """
 import json
+import os
 import re
 import shutil
 import sys
@@ -41,7 +42,7 @@ def main(args):
     for viejo in list(destino.glob("*.png")) + list(destino.glob("*.zip")):
         viejo.unlink()  # sin restos de una corrida anterior
     dia, hora = fecha_hora(ed)
-    titulo = ed.get("titulo_aviso") or f"Carruseles de las {hora} h · {DIAS[dia.weekday()]} {dia.day}/{dia.month}"
+    titulo = os.environ.get("AVISO_TITULO") or ed.get("titulo_aviso") or f"Carruseles de las {hora} h · {DIAS[dia.weekday()]} {dia.day}/{dia.month}"
     temas = [t for t in ed.get("temas", []) if (t.get("idea_carrusel") or {}).get("portada")][:3]
     md = [f"@la-soderia, placas de la edición `{eid}`. Para bajar un PNG, tocalo y guardalo.\n"]
     total = 0

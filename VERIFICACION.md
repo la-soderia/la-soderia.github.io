@@ -9,6 +9,8 @@ Lo corre un agente distinto del que escribió la edición, 25 minutos después d
 - `data/fotos/<id>.json`: el arte de cada carrusel (fotos con medio, tamaño y nota de origen, y las 5 slides). Si un carrusel tiene `"frenado"`, ya lo frenó el código y no hace falta revisarlo.
 - `carruseles/<id>/borrador/`: los PNG de las placas tal como van a salir. **Hay que mirarlos uno por uno**, con la herramienta para leer imágenes. Se juzga la placa, no el JSON.
 - `data/notas/`: el texto completo de las notas fuente (índice en `data/notas/indice.json`).
+- `data/voces/indice.json`: las citas textuales de esas notas, con quién las dijo y su rol. Sirve para comprobar que cada cita de una placa existe, está bien atribuida y no se cortó para decir otra cosa, y para encontrar la voz de las personas afectadas cuando el carrusel no la trae.
+- `data/primarias/`: comunicados y documentos oficiales de los temas judiciales (índice en `data/primarias/indice.json`). Si el tema explica un fallo, se lee el documento antes de dar por buena la explicación.
 - `CURADURIA.md` y `CRITERIO-SODA.md`: las reglas de la redacción.
 
 Si a las 11:25 o 15:25 todavía no están los borradores de la edición del día, esperar hasta 10 minutos y volver a mirar el repo (git pull). Si siguen sin estar, escribir la verificación con todos los carruseles en `"frenar"` y el motivo "no llegaron las placas a tiempo".
@@ -17,6 +19,9 @@ Si a las 11:25 o 15:25 todavía no están los borradores de la edición del día
 
 ### 1. Los datos
 - Cada dato de cada placa (nombres, cargos, cifras, fechas, lugares, organismos, normas) tiene que estar en una nota completa de `data/notas/` **o** confirmarse con una búsqueda web propia en una fuente seria (ver la lista en `CURADURIA.md`) o primaria (Boletín Oficial, INDEC, sitio oficial del organismo). Anotar la fuente de cada dato.
+- **Fallos y causas judiciales.** Se lee la fuente primaria (`data/primarias/`, o una búsqueda propia en el poder judicial o el Ministerio Público Fiscal que corresponda) y se compara con lo que dice la placa: qué decidió el tribunal, con qué pena, si la sentencia está firme, qué cambió respecto de antes. Si la placa explica el fallo distinto de como lo escribió el tribunal, se reescribe con las palabras del documento. Si no hay documento oficial legible (los sitios del Centro de Información Judicial y de la Corte Suprema no abren desde GitHub), se exige que al menos dos medios coincidan y se aclara en la placa lo que todavía no está firme.
+- **Cifras.** La regla 13 de `control_precision.py` frena cualquier número de las placas que no esté en una nota completa, en un documento primario o en las `fuentes` de esta verificación. Cuando el verificador confirma una cifra por su cuenta, la escribe en `fuentes` con el número igual que en la placa ("https://... (pena de cinco años por encubrimiento agravado)"), así el control la reconoce. Una pena, un monto o una cantidad que ninguna fuente respalda se saca de la placa.
+- **Voces.** Cada cita textual de una placa se busca en `data/voces/` o en la nota completa. Tiene que figurar tal cual, con quien la dijo y su cargo bien puestos. En un caso con víctima, se revisa si hay una voz de la familia en `data/voces/indice.json` que la redacción pueda usar y no se incluyó.
 - Lo que no se puede confirmar se saca o se frena el carrusel.
 - Cifras distintas entre medios: se busca la primaria; si no aparece, se frena.
 

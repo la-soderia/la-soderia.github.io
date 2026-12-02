@@ -15,14 +15,16 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
   2. Jamás "un/una" para algo identificable (un juez, una fiscalía, un informe...).
   3. Siglas desarrolladas la primera vez: "Instituto ... (INDEC)".
   4. Estilo: sin "no es X, sino Y", sin dos puntos, sin "en resumen" o "en definitiva".
-  5. Al menos 3 temas con idea de carrusel completa (portada y 3 placas o más).
-  6. A las 15, 3 carruseles distintos de los de las 11.
+  5. 5 temas con idea de carrusel completa (portada y 3 placas o más), ordenados por prioridad: salen los 3 primeros que pasen la verificación.
+  6. A las 15, carruseles distintos de los de las 11.
   7. Portada gancho: hasta 8 palabras sin contar un remate entre paréntesis; no explica
      la noticia y da ganas de entrar (la noticia va en la placa 2). Con cifras (la placa
      de estadística de los internacionales) el tope es 14.
   8. Las portadas (y cada golpe de la portada en dos golpes) van sin punto final.
   9. El arte no lleva la fecha como elemento gráfico (el arte "vertigo" lo completa arte_auto.py en GitHub).
  10. Las placas no llevan notas internas ("Pendiente", "cuando se confirme"...).
+ 11. La fecha va dentro de la oración, en texto normal: ninguna placa empieza con una fecha ("El martes 1 de
+     diciembre", "Desde el 1 de enero", "Hoy", "Ayer"...) ni lleva una fecha entre *asteriscos* (negrita).
 Las excepciones legítimas se agregan en data/control_excepciones.json.
 """
 import json
@@ -56,6 +58,29 @@ MEDIOS_BASE = [
     "Revista Cítrica", "Tiempo Argentino", "La Izquierda Diario", "Noticias Argentinas",
     "Télam", "Reuters", "AFP", "EFE", "Bloomberg", "El País", "Río Negro", "Parlamentario",
 ]
+
+
+DIAS_SEM = "lunes|martes|miércoles|miercoles|jueves|viernes|sábado|sabado|domingo"
+MESES = "enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre"
+_FECHA = (rf"(?:(?:{DIAS_SEM})(?:\s+\d{{1,2}}(?:\s+de\s+(?:{MESES}))?)?|\d{{1,2}}\s+de\s+(?:{MESES})(?:\s+de\s+\d{{4}})?"
+          rf"|\d{{1,2}}/\d{{1,2}}(?:/\d{{2,4}})?)")
+RE_FECHA = re.compile(rf"\b{_FECHA}\b", re.I)
+RE_ABRE_CON_FECHA = re.compile(
+    rf"^[\W_]*(?:(?:hoy|ayer|anoche|anteayer|antes\s+de\s+ayer|esta\s+(?:mañana|tarde|noche))\b"
+    rf"|(?:(?:el|este|desde\s+el|desde|hasta\s+el|a\s+partir\s+del|para\s+el|durante\s+el)\s+)(?:pasado\s+)?{_FECHA}\b"
+    rf"|(?:en|desde|durante)\s+(?:{MESES})\b)", re.I)
+
+
+def falla_fecha(texto):
+    """Regla 11: motivo si la placa abre con una fecha o lleva una fecha en negrita; None si está bien."""
+    for parte in str(texto).split("|"):
+        if RE_ABRE_CON_FECHA.match(parte.strip()):
+            return "la placa abre con una fecha (va primero el sujeto y el hecho; la fecha, dentro de la oración)"
+    segs = str(texto).split("*")
+    for seg in segs[1::2]:
+        if RE_FECHA.search(seg):
+            return "fecha en negrita (la fecha va en texto normal, dentro de la oración)"
+    return None
 
 
 def cargar_json(p, defecto):
@@ -145,19 +170,19 @@ def controlar(ed, exc):
                 fallas.append((f"{t.get('id')}.carrusel.placa{k}", "nota interna en una placa", str(p)[:80]))
         if str(ic.get("portada") or "").strip() and len(placas) >= 3:
             completas += 1
-    if completas < 3:
+    if completas < 5:
         fallas.append(("carruseles", "faltan ideas de carrusel",
-                       f"hay {completas} con portada y 3 placas o más; tienen que ser 3"))
+                       f"hay {completas} con portada y 3 placas o más; tienen que ser 5, ordenadas por prioridad (salen los 3 primeros que verifique el verificador)"))
     # Regla 6: la edición de las 15 propone 3 carruseles DISTINTOS de los de las 11 (la redacción quiere 6 por día)
     eid = str(ed.get("id", ""))
     if eid.endswith("-15"):
         manana = cargar_json(DATA / "ediciones" / f"{eid[:-3]}-11.json", {})
         def ids(e):
-            return [t.get("id") for t in (e.get("temas") or []) if (t.get("idea_carrusel") or {}).get("portada")][:3]
+            return [t.get("id") for t in (e.get("temas") or []) if (t.get("idea_carrusel") or {}).get("portada")][:5]
         repetidos = set(ids(ed)) & set(ids(manana))
         if repetidos:
             fallas.append(("carruseles", "carrusel repetido de las 11",
-                           "a las 15 van 3 temas nuevos; se repiten " + ", ".join(sorted(repetidos))))
+                           "a las 15 van temas nuevos; se repiten " + ", ".join(sorted(repetidos))))
     # Regla 7: portada gancho, como Vértigo. Corta, no explica, da ganas de entrar (J, 2/12/2026).
     for t in ed.get("temas", []) or []:
         port = str((t.get("idea_carrusel") or {}).get("portada") or "")
@@ -174,6 +199,19 @@ def controlar(ed, exc):
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
     arte = cargar_json(DATA / "fotos" / f"{ed.get('id', '')}.json", {})
+    # Regla 11: la fecha no abre la placa ni va en negrita (salvo ediciones ya aprobadas, en "fecha_ediciones" de las excepciones)
+    for t in ([] if str(ed.get("id", "")) in exc.get("fecha_ediciones", []) else ed.get("temas", []) or []):
+        ic = t.get("idea_carrusel") or {}
+        for j, pl in enumerate(ic.get("placas", []) or []):
+            m = falla_fecha(pl)
+            if m:
+                fallas.append((f"{t.get('id')}.carrusel.placa{j + 1}", "fecha mal puesta", f"{m}: «{str(pl)[:70]}»"))
+        a = arte.get(t.get("id")) if isinstance(arte, dict) else None
+        for k, sl in enumerate((a or {}).get("slides") or [] if isinstance(a, dict) else [], 1):
+            for campo in ("titulo", "texto"):
+                m = falla_fecha(sl.get(campo, "")) if sl.get(campo) else None
+                if m:
+                    fallas.append((f"{t.get('id')}.arte.placa{k}", "fecha mal puesta", f"{m}: «{str(sl[campo])[:70]}»"))
     # Regla 9: el arte del estilo de Soda lo completa GitHub (arte_auto.py); si la curaduría lo escribe, va sin fecha
     for tid, a in (arte.items() if isinstance(arte, dict) else []):
         if isinstance(a, dict) and "fecha" in a:

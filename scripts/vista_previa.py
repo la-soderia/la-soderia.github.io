@@ -140,8 +140,8 @@ def placa(elems, paq, tmp, cuadrado=True):
             if tp.exists():
                 src = img64(tp, tmp, 1700)
                 capas["FOTOS"] += (f'<clipPath id="x{n}"><rect x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}"/></clipPath>'
-                                   f'<g clip-path="url(#x{n})"><image href="{src}" x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" preserveAspectRatio="xMidYMid slice"'
-                                   f' opacity="{e.get("opacidad", 100) / 100}" style="mix-blend-mode:{e.get("modo", "normal")}"/></g>')
+                                   f'<g clip-path="url(#x{n})" style="mix-blend-mode:{e.get("modo", "normal")}"><image href="{src}" x="{e["x"]}" y="{e["y"]}" width="{e["w"]}" height="{e["h"]}" preserveAspectRatio="xMidYMid slice"'
+                                   f' opacity="{e.get("opacidad", 100) / 100}"/></g>')  # la mezcla va en el grupo: adentro, se mezclaba con nada y tapaba la foto
         elif t == "trama":  # trama de semitono sobre la foto
             tp = paq / "logos" / e["archivo"]
             if tp.exists():
@@ -191,6 +191,39 @@ def main(a):
     print(f"Vista previa en {out}")
 
 
+def _captura(chrome, html_path, png):
+    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", f"--screenshot={png}",
+                    "--window-size=1080,1350", "--hide-scrollbars", "--force-device-scale-factor=1",
+                    "--allow-file-access-from-files", "--virtual-time-budget=8000", html_path.as_uri()],
+                   capture_output=True, text=True, timeout=120)
+
+
+def fotos_visibles(elems, paq, tmp, css, chrome, png, i):
+    """Control en código (2/12/2026, edición de las 21: salieron placas con la foto tapada por la textura).
+    Dibuja la placa sin sus fotos y la compara con la final dentro del recuadro de cada foto. Si casi no cambia,
+    la foto no se ve: corta todo, para que nunca salga un mail con placas sin foto."""
+    fotos = [e for e in elems if e["tipo"] == "foto"]
+    if not fotos:
+        return
+    try:
+        from PIL import Image, ImageChops, ImageStat
+    except ImportError:
+        print("Sin Pillow: no se pudo controlar que las fotos se vean")
+        return
+    h = tmp / f"sinfoto-{i}.html"
+    h.write_text(f"<!doctype html><meta charset=utf-8><style>{css}</style>" + placa([e for e in elems if e["tipo"] != "foto"], paq, tmp, False), encoding="utf-8")
+    sin = tmp / f"sinfoto-{i}.png"
+    _captura(chrome, h, sin)
+    if not sin.exists():
+        return
+    a, b = Image.open(png).convert("L"), Image.open(sin).convert("L")
+    for e in fotos:
+        caja = (max(0, int(e["x"])), max(0, int(e["y"])), min(W, int(e["x"] + e["w"])), min(H, int(e["y"] + e["h"])))
+        dif = ImageStat.Stat(ImageChops.difference(a.crop(caja), b.crop(caja))).mean[0]
+        if dif < 6:
+            raise SystemExit(f"FOTO TAPADA en {png.name}: la foto {e.get('archivo', '')} no se ve (diferencia {dif:.1f}). No se manda nada.")
+
+
 def png_chrome(datos, paq, out, chrome, fuentes_dir, prefijo):
     """Placas PNG con Chrome (lo usa el workflow de GitHub). Devuelve la cantidad de PNG."""
     tmp = Path(tempfile.mkdtemp())
@@ -206,6 +239,7 @@ def png_chrome(datos, paq, out, chrome, fuentes_dir, prefijo):
                        capture_output=True, text=True, timeout=120)
         if png.exists():
             n += 1
+            fotos_visibles(p["elementos"], paq, tmp, css, chrome, png, i)
         else:
             print(f"Falló {png.name}")
     shutil.rmtree(tmp, ignore_errors=True)

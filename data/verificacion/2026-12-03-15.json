@@ -1,0 +1,163 @@
+{
+ "edicion": "2026-12-03-15",
+ "hora": "2026-12-03T15:23:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "reforma-politica-paso-dictamen": {
+   "estado": "ok",
+   "motivos": [
+    "Datos confirmados en las notas completas de Ámbito, La Capital y La Nación (39 y 24 firmas, 43 a 29 en el Senado, contenido del dictamen)",
+    "Se explica qué es Ficha Limpia, quiénes firmaron el dictamen y cuántos votos necesita el oficialismo en el recinto",
+    "La fecha de la sesión es una intención del oficialismo (15 o 16 de diciembre según el medio): va como 'mediados de diciembre'",
+    "Sin transcripciones de video: el relevamiento audiovisual encontró 0 videos"
+   ],
+   "correcciones": [],
+   "placas_nuevas": [
+    "Suspender las PASO|*ya tiene dictamen*",
+    "*Las comisiones de Asuntos Constitucionales y de Justicia de Diputados firmaron el dictamen de mayoría de la reforma política*, el miércoles 2 de diciembre, con 39 firmas de La Libertad Avanza (LLA), Propuesta Republicana (PRO), la Unión Cívica Radical (UCR) y Provincias Unidas. El dictamen de minoría de Unión por la Patria reunió 24.",
+    "El texto *suspende las Primarias Abiertas, Simultáneas y Obligatorias (PASO) por única vez en 2027* y reduce al 50% la publicidad electoral en radio y televisión. El debate presidencial queda obligatorio solo si hay segunda vuelta.",
+    "*También incorpora Ficha Limpia*, que impide ser candidato a quien tenga una condena por un delito doloso confirmada en segunda instancia. El Senado ya la había aprobado con 43 a favor y 29 en contra.",
+    "El oficialismo necesita 129 votos en el recinto y apunta a votarla a mediados de diciembre. ¿Las PASO te sirven para elegir?"
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-03-15/banco/reforma-politica-paso-dictamen/07.jpg",
+    "2": "carruseles/fotos/2026-12-03-15/banco/reforma-politica-paso-dictamen/06.jpg",
+    "3": "carruseles/fotos/2026-12-03-15/banco/reforma-politica-paso-dictamen/05.jpg",
+    "4": "carruseles/fotos/2026-12-03-15/banco/reforma-politica-paso-dictamen/08.jpg",
+    "5": "carruseles/fotos/2026-12-03-15/banco/reforma-politica-paso-dictamen/03.jpg"
+   },
+   "copy": "¿Vas a votar en 2027? Diputados ya tiene el dictamen de la reforma política que suspende las PASO por única vez, incorpora Ficha Limpia y recorta la publicidad electoral en radio y televisión. El oficialismo necesita 129 votos y apunta a votarla a mediados de diciembre. Te contamos qué cambia 👇",
+   "fuentes": [
+    "https://www.ambito.com/politica/diputados-la-reforma-que-suspende-las-paso-quedo-lista-ser-llevada-al-recinto-n6351878 (39 firmas; publicidad al 50%; debate solo en segunda vuelta; Senado 43 a 29)",
+    "https://www.lacapital.com.ar/politica/la-reforma-electoral-que-suspende-las-paso-esta-lista-ser-llevada-al-recinto-diputados-n10295480.html (39 firmas de LLA, PRO, UCR y Provincias Unidas; minoría 24; 129 votos; sesión 15 o 16 de diciembre)",
+    "https://www.lanacion.com.ar/politica/la-reforma-electoral-obtuvo-dictamen-en-comision-y-se-tratara-en-diputados-nid02122026/ (39 y 24 firmas; Ficha Limpia con condena por delito doloso confirmada en segunda instancia; 43 a 29; 130 avales, uno más de los 129 que exige la Constitución)"
+   ]
+  },
+  "pobreza-uca-43-4": {
+   "estado": "ok",
+   "motivos": [
+    "El código lo frenó por una foto repetida: se cambiaron las fotos por cinco distintas del banco",
+    "Se sacó 'La UCA defendió su medición y pidió actualizar la metodología del INDEC': ninguna nota confirma una respuesta de la UCA a la ministra",
+    "La cita de Pettovello se copió textual (Ámbito, La Nación, Perfil) y se explica por qué las dos mediciones no son comparables (elDiarioAR, La Nación)",
+    "Se sumó el dato de estrés económico (52,2%) del mismo informe"
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "*El Observatorio de la Deuda Social Argentina (ODSA) de la UCA midió una pobreza del 43,4%* en el tercer trimestre de 2026, frente al 36,3% del mismo período de 2025. La indigencia llegó al 9,8%.",
+     "despues": "*El Observatorio de la Deuda Social Argentina (ODSA) de la Universidad Católica Argentina (UCA) midió una pobreza del 43,4%* en el tercer trimestre de 2026, 7,1 puntos más que un año antes. La indigencia pasó de 6,8% a 9,8%."
+    },
+    {
+     "placa": 3,
+     "antes": "*Sandra Pettovello, ministra de Capital Humano, respondió en X* que las únicas mediciones oficiales son las del Instituto Nacional de Estadística y Censos (INDEC), que tiene la encuesta más robusta del país.",
+     "despues": "*Sandra Pettovello, ministra de Capital Humano de la Nación, rechazó el dato en X.* Escribió que las únicas mediciones oficiales son las del Instituto Nacional de Estadística y Censos (INDEC), “que cuenta con la encuesta más robusta del país”."
+    },
+    {
+     "placa": 4,
+     "antes": "El INDEC midió *32,3% de pobreza* en el primer semestre de 2026, 4,1 puntos más que en el semestre anterior. Cada informe mide períodos distintos y la UCA cuenta población urbana.",
+     "despues": "*El INDEC midió 32,3% de pobreza* en el primer semestre de 2026, 4,1 puntos más que en el semestre anterior. La UCA usa las canastas del INDEC pero hace su propia encuesta, en otro momento del año y en distritos que el organismo oficial no releva."
+    },
+    {
+     "placa": 5,
+     "antes": "La UCA defendió su medición y pidió actualizar la metodología del INDEC. ¿Te alcanza la plata a fin de mes?",
+     "despues": "Según el informe de la UCA, el 52,2% de las personas vive en hogares cuyos ingresos no cubren sus gastos. ¿A vos te alcanza?"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-03-15/banco/pobreza-uca-43-4/04.jpg",
+    "2": "carruseles/fotos/2026-12-03-15/banco/pobreza-uca-43-4/07.jpg",
+    "3": "carruseles/fotos/2026-12-03-15/banco/pobreza-uca-43-4/01.jpg",
+    "4": "carruseles/fotos/2026-12-03-15/banco/pobreza-uca-43-4/02.jpg",
+    "5": "carruseles/fotos/2026-12-03-15/banco/pobreza-uca-43-4/06.jpg"
+   },
+   "copy": "¿Te alcanza la plata a fin de mes? La UCA midió una pobreza del 43,4% en el tercer trimestre de 2026, 7,1 puntos más que un año antes. La ministra de Capital Humano, Sandra Pettovello, respondió que la única medición oficial es la del INDEC, que marcó 32,3% en el primer semestre y también subió. Te mostramos las dos cifras y por qué no miden lo mismo 👇",
+   "fuentes": [
+    "https://www.eldiarioar.com/sociedad/uca-pobreza-subio-43-4-mitad-poblacion-no-llega-cubrir-gastos_1_13712681.html (43,4%; indigencia de 6,8% a 9,8%; 52,2% no cubre sus gastos; INDEC 32,3% con 4,1 puntos más; la UCA releva distritos que el INDEC no)",
+    "https://www.lanacion.com.ar/economia/segun-la-uca-hubo-un-fuerte-salto-en-la-pobreza-llego-al-434-en-el-tercer-trimestre-y-volvio-a-nid02122026/ (43,4%; 7,1 puntos más que el 36,3%; usa las canastas del INDEC)",
+    "https://www.ambito.com/politica/sandra-pettovello-cuestiono-el-dato-pobreza-la-uca-y-revindico-las-estadisticas-del-indec-n6352091 (cita textual de Pettovello; INDEC 32,3%, 4,1 puntos más)",
+    "https://www.lanacion.com.ar/politica/el-gobierno-cuestiono-el-dato-de-pobreza-que-arrojo-la-uca-el-mas-alto-desde-2022-nid03122026/ (cita de Pettovello en X)"
+   ]
+  },
+  "milei-video-ia-periodistas": {
+   "estado": "ok",
+   "motivos": [
+    "Las placas 2 y 4 tenían la captura de un tuit de Milei contra Luciana Vázquez, de otra noticia: se cambiaron por cuadros del video y por dos fotos reales de Milei hablando en público (de la edición del 1/12)",
+    "Se sacó la respuesta de Santiago Oría ('Jajajajaja, muy bueno'): solo la publica Perfil y no se pudo confirmar el posteo por otra vía",
+    "Las imágenes del video son de inteligencia artificial, pero son el objeto de la noticia y las placas lo dicen",
+    "Se completó la lista de los ocho periodistas y se sumó el párrafo de FOPEA sobre violencia de género"
+   ],
+   "correcciones": [],
+   "placas_nuevas": [
+    "Milei difundió|*un video golpeando periodistas*",
+    "*El presidente Javier Milei compartió en X un video hecho con inteligencia artificial en el que golpea a periodistas.* Lo publicó la cuenta Juventud Nacional de La Libertad Avanza el miércoles 2 de diciembre, para convocar a su Congreso Nacional de la Juventud en Rosario.",
+    "Aparecen recreaciones de *Nelson Castro, Luis Novaresio, Julia Mengolini, Ernesto Tenembaum, Jorge Rial, Pedro Rosemblat, Diego Iglesias y Manu Jove*. Al final, un cartel dice “Los periodistas lo operan desde el día 1. Salgamos a defenderlo a la calle”.",
+    "*El Foro de Periodismo Argentino (FOPEA) repudió la difusión* y advirtió que la inclusión de una periodista mujer entre las personas agredidas “agrega una dimensión de violencia de género”.",
+    "Para FOPEA, que lo difunda el Presidente “legitima la agresión como respuesta al trabajo periodístico”. ¿Vos qué pensás?"
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-03-15/banco/milei-video-ia-periodistas/04.jpg",
+    "2": "carruseles/fotos/2026-12-01-11/g-firma-argentina-lng.jpg",
+    "3": "carruseles/fotos/2026-12-03-15/banco/milei-video-ia-periodistas/03.jpg",
+    "4": "carruseles/fotos/2026-12-03-15/banco/milei-video-ia-periodistas/01.jpg",
+    "5": "carruseles/fotos/2026-12-01-11/u-milei-archivo.jpg"
+   },
+   "copy": "¿Te informás con periodistas? El presidente Javier Milei compartió en X un video hecho con inteligencia artificial en el que golpea a recreaciones de ocho periodistas. Lo publicó la juventud de La Libertad Avanza para convocar a su congreso del sábado 5 en Rosario, y el Foro de Periodismo Argentino (FOPEA) lo repudió. Te contamos qué muestra 👇",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/javier-milei-difundio-un-video-producido-con-ia-en-el-que-golpea-violentamente-a-periodistas-nid03122026/ (video con IA difundido por Milei; los ocho periodistas; texto final; comunicado de FOPEA)",
+    "https://www.perfil.com/politica/milei-golpea-a-castro-tenenbaum-novaresio-y-mengolini-en-un-video-libertario-aZTX02z3oiuT (lo publicó Juventud Nacional La Libertad Avanza el miércoles y Milei lo compartió; Congreso de la Juventud el sábado 5 en Rosario; texto final 'desde el día 1')"
+   ]
+  },
+  "provincias-menos-recursos-nacionales": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene 2 fotos para 5 placas y no hay reemplazo",
+    "Solo una nota completa (Perfil) respalda las cifras del informe del CEPA; la de Página/12 no está en las notas"
+   ]
+  },
+  "ypf-corte-suprema-eeuu": {
+   "estado": "ok",
+   "motivos": [
+    "La portada tenía una foto de la Selección Sub-17 y la placa 3 una moto de Boca (fotos de otras notas de Elonce): se cambiaron por la Corte Suprema de Estados Unidos y la sede de YPF",
+    "La placa 4 tenía a la jueza Loretta Preska sin nombrarla: ahora va en la placa que explica su condena",
+    "El reclamo de US$ 14.400 millones ante el Centro Internacional de Arreglo de Diferencias relativas a Inversiones (CIADI) sale del informe de la Jefatura de Gabinete al Senado (Perfil, dos notas)",
+    "Reserva: entra solo si cae alguno de los anteriores"
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "*La Procuración del Tesoro de la Nación pidió a la Corte Suprema de Estados Unidos que no revise el fallo del caso YPF*, en un escrito del miércoles 2 de diciembre (expediente 26-442).",
+     "despues": "*La Procuración del Tesoro de la Nación pidió a la Corte Suprema de Estados Unidos que no revise el fallo que favoreció a la Argentina en el caso YPF*, en un escrito presentado el miércoles 2 de diciembre."
+    },
+    {
+     "placa": 3,
+     "antes": "La Cámara de Apelaciones del Segundo Circuito *revirtió la condena por US$ 16.100 millones* contra la Argentina, el 27 de marzo.",
+     "despues": "*La Cámara de Apelaciones (del Segundo Circuito de Nueva York) revirtió la condena por US$ 16.100 millones* que había dictado la jueza Loretta Preska por la expropiación de YPF, el 27 de marzo. Los fondos Petersen y Eton Park pidieron que la Corte la revise."
+    },
+    {
+     "placa": 4,
+     "antes": "Los fondos Petersen y Eton Park pidieron la revisión. *Burford Capital compró los derechos de Petersen en marzo de 2015 por 15 millones de euros*, recuerda el escrito argentino.",
+     "despues": "El escrito argentino recuerda que *Burford Capital, el fondo que financia la demanda, compró los derechos de Petersen por 15 millones de euros*, en marzo de 2015, y describe el juicio como una “apuesta”."
+    },
+    {
+     "placa": 5,
+     "antes": "Burford también reclama ante el Centro Internacional de Arreglo de Diferencias relativas a Inversiones (CIADI) por US$ 14.400 millones. ¿Sabías cuánto puede costar un juicio así?",
+     "despues": "Si la Corte lo rechaza, el fallo queda firme. Igual Burford reclama US$ 14.400 millones en el arbitraje del Banco Mundial. ¿Lo sabías?"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-03-15/banco/ypf-corte-suprema-eeuu/10.jpg",
+    "2": "carruseles/fotos/2026-12-03-15/banco/ypf-corte-suprema-eeuu/04.jpg",
+    "3": "carruseles/fotos/2026-12-03-15/banco/ypf-corte-suprema-eeuu/12.jpg",
+    "4": "carruseles/fotos/2026-12-03-15/banco/ypf-corte-suprema-eeuu/05.jpg",
+    "5": "carruseles/fotos/2026-12-03-15/banco/ypf-corte-suprema-eeuu/07.jpg"
+   },
+   "copy": "¿Sabías que el juicio por YPF sigue abierto? La Argentina le pidió a la Corte Suprema de Estados Unidos que no revise el fallo que revirtió la condena de US$ 16.100 millones. Te contamos en qué está la causa y qué frente le queda abierto a Burford 👇",
+   "fuentes": [
+    "https://www.cronista.com/economia-politica/caso-ypf-la-argentina-pidio-a-la-corte-suprema-de-estados-unidos-que-no-revise-el-fallo-favorable-al-pais/ (escrito del miércoles; fallo del 27 de marzo; US$ 16.100 millones; Burford compró en marzo de 2015 por 15 millones de euros; 'apuesta')",
+    "https://www.lanacion.com.ar/economia/juicio-por-ypf-la-argentina-pidio-a-la-corte-suprema-de-eeuu-que-rechace-el-pedido-de-los-nid02122026/ (Segundo Circuito de Nueva York; 15 millones de euros; jueza Preska; si rechaza, queda firme)",
+    "https://www.perfil.com/actualidad/argentina-le-pidio-a-la-corte-de-ee.uu.-que-no-revise-el-fallo-favorable-a-ypf-aW6LJ2S4ena0 (presentación del miércoles 2 de diciembre; CIADI US$ 14.400 millones según el informe de la Jefatura de Gabinete al Senado)",
+    "https://perfil.com/politica/juicio-por-ypf-burford-reclama-us-14.400-millones-a-la-argentina-en-una-nueva-demanda-ante-el-ciadi-a9N088Q6EPqD (US$ 14.400 millones ante el CIADI)"
+   ]
+  }
+ }
+}

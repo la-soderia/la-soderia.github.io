@@ -154,7 +154,7 @@ def problema_foto(ruta, ficha=False):
 
 
 NOTA_INTERNA = re.compile(r"pendiente|cuando se confirme|completar|\bTODO\b|fotos? (\w+ ){0,4}(es|son) de archivo|"
-                          r"\(de (?:la |el |los |las )?[A-ZÁÉÍÓÚ][\w ]+\)|en la foto de archivo", re.I)
+                          r"\((?:de|del) (?:la |el |los |las )?[A-ZÁÉÍÓÚ][\w ]+\)|en la foto de archivo", re.I)
 
 
 def corregir_textos(arte):
@@ -167,7 +167,7 @@ def corregir_textos(arte):
             v = s.get(c)
             if not isinstance(v, str):
                 continue
-            n = re.sub(r" \((de (?:la |el |los |las )?[A-ZÁÉÍÓÚ][^()]{1,40})\)", r" \1", v)
+            n = re.sub(r" \(((?:de|del) (?:la |el |los |las )?[A-ZÁÉÍÓÚ][^()]{1,40})\)", r" \1", v)
             n = re.sub(r"\s*[^.]*\b(fotos?|im[aá]gen(es)?)\b[^.]*\bde archivo\b[^.]*\.?", "", n, flags=re.I).strip()
             if n != v:
                 s[c] = n

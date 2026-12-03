@@ -7,7 +7,7 @@ Lo corre un agente distinto del que escribió la edición, a las 12 y a las 16 (
 ## Qué leer
 - `data/edicion.json`: la edición (id, temas, `idea_carrusel` de cada uno, fuentes).
 - `data/fotos/<id>.json`: el arte de cada carrusel (fotos con medio, tamaño y nota de origen, y las 5 slides). Si un carrusel tiene `"frenado"`, ya lo frenó el código y no hace falta revisarlo.
-- `carruseles/<id>/borrador/`: los PNG de las placas tal como van a salir. **Hay que mirarlos uno por uno**, con la herramienta para leer imágenes. Se juzga la placa, no el JSON.
+- `carruseles/<id>/borrador/`: los PNG de las placas tal como van a salir. **Hay que mirarlos uno por uno**, con la herramienta para leer imágenes. Se juzga la placa, no el JSON. **Si una placa sale mal dibujada (sin la foto, con la foto tapada, con texto cortado), ese carrusel no sale como "ok" aunque las fotos estén en el paquete de Illustrator**: la redacción recibe los PNG y los mira en el teléfono. Se marca "frenar" con el motivo "error de dibujo" (2/12/2026, edición de las 21: salió un carrusel con las fotos tapadas).
 - `data/notas/`: el texto completo de las notas fuente (índice en `data/notas/indice.json`).
 - `data/voces/indice.json`: las citas textuales de esas notas, con quién las dijo y su rol. Sirve para comprobar que cada cita de una placa existe, está bien atribuida y no se cortó para decir otra cosa, y para encontrar la voz de las personas afectadas cuando el carrusel no la trae.
 - `data/primarias/`: comunicados y documentos oficiales de los temas judiciales (índice en `data/primarias/indice.json`). Si el tema explica un fallo, se lee el documento antes de dar por buena la explicación.

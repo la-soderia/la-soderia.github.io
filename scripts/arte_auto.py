@@ -150,6 +150,11 @@ def imagenes_de_html(h, final, kw=None):
     urls += [(u, c) for u, c in _imagenes_cuerpo(h) if kw is None or banco_fotos.claves(c) & kw]
     grupos, ids = [], set()
     for u, cap in urls:
+        # una foto con epígrafe que no habla del tema es de otra noticia (Elonce mete en sus datos las fotos de otras notas:
+        # "la remontada de la Selección", "una moto ploteada de Boca" en una nota de YPF, 3/12/2026)
+        if kw is not None and cap and len(banco_fotos.claves(html_unescape_todo(cap))) >= 3 \
+                and not banco_fotos.claves(html_unescape_todo(cap)) & kw:
+            continue
         # foto de banco de imágenes o "ilustrativa": el crédito suele estar en el epígrafe o al lado de la imagen
         clave_u = re.sub(r"[?#].*$", "", str(u or ""))
         pos = h.find(clave_u.rsplit("/", 1)[-1][:40]) if clave_u else -1
@@ -165,6 +170,11 @@ def imagenes_de_html(h, final, kw=None):
         ids.add(clave)
         grupos.append((list(dict.fromkeys(mejores(u) + [u])), cap))
     return grupos
+
+
+def html_unescape_todo(s):
+    import html as _h
+    return _h.unescape(str(s or ""))
 
 
 def html_unescape(s):
@@ -430,6 +440,14 @@ def main(a):
                 continue
             limpio.append(b)
         banco[:] = limpio
+        # la misma escena en cadena (A como B y B como C) se cuela en la comparación de a pares: una por escena
+        from huella_foto import escenas
+        vistas_esc, unico = set(), []
+        for b, e in zip(banco, escenas([RAIZ / b["archivo"] for b in banco])):
+            if e not in vistas_esc:
+                vistas_esc.add(e)
+                unico.append(b)
+        banco[:] = unico
         # Reparto por tamaño: las más grandes a las placas a sangre, las medianas a los recuadros; sin agrandar ninguna
         slides = slides_de(ic)
         usadas = asignar_fotos(slides, banco)

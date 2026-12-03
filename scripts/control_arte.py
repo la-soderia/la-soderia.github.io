@@ -116,12 +116,16 @@ def plana(ruta):
             g = im.convert("L")
             g.thumbnail((240, 240))
         mx, mn = list(g.filter(ImageFilter.MaxFilter(3)).getdata()), list(g.filter(ImageFilter.MinFilter(3)).getdata())
-        return sum(1 for a, b in zip(mx, mn) if a - b <= 3) / len(mx)
+        lisa = sum(1 for a, b in zip(mx, mn) if a - b <= 3) / len(mx)
+        # captura de un tuit con una foto adentro (3/12/2026, 15 h): 0,46 lisa pero 62% de blanco puro; las fotos reales
+        # no pasan de 20% de blanco puro
+        blanco = sum(1 for v in g.getdata() if v > 235) / len(mx)
+        return max(lisa, MAX_PLANA) if (blanco >= 0.4 and lisa >= 0.3) else lisa
     except Exception:
         return None
 
 
-MAX_PLANA = 0.5
+MAX_PLANA = 0.55  # fotos reales con fondo liso llegan a 0,48 (Pettovello, 3/12); las capturas blancas las agarra el blanco puro
 
 
 def problema_foto(ruta, ficha=False):

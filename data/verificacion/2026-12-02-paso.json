@@ -1,0 +1,37 @@
+{
+ "edicion": "2026-12-02-paso",
+ "hora": "2026-12-02T23:45:00-03:00",
+ "verificador": "Claude Sonnet, verificación independiente",
+ "carruseles": {
+  "suspension-paso-2027": {
+   "estado": "ok",
+   "motivos": [
+    "Votos del Senado 43 a 29 el 26 de noviembre: Perfil (nota del dictamen en Diputados) y La Capital (media sanción 'el jueves anterior'); dos medios coinciden.",
+    "Dictamen de Diputados con 39 firmas de mayoría (LLA, PRO, UCR y Provincias Unidas; 24 de minoría de Unión por la Patria): Perfil y La Capital. Es del 2 de diciembre según Página/12 y la edición.",
+    "129 votos como mayoría absoluta en Diputados: Perfil y La Capital (cuenta de 129 con aliados).",
+    "Fecha de la sesión: Página/12 dice 16 de diciembre; La Capital, 15 o 16; Perfil se contradice entre 15 y 16. 'Mediados de diciembre' se sostiene y no se afirma día.",
+    "Ya pasó en 2025: en febrero de 2025 el Congreso suspendió las PASO de ese año (Senado 43 a 20, con 6 abstenciones; Chequeado, Ámbito y otros).",
+    "Karina Milei secretaria general y presidenta de La Libertad Avanza, y que quiere sostener la eliminación de las PASO para conservar el cierre de listas: La Nación (6/5/2026). Que 'para eliminarlas no nos dan los votos' lo dijo Patricia Bullrich en esa nota. La parte de las intenciones de Karina es lectura de La Nación, por eso la placa 4 se reescribe como mecanismo (con primarias, PRO y UCR podrían disputar candidaturas) y no como propósito.",
+    "Placa 4: la placa decía que Javier Milei considera que son internas que paga el Estado. Lo que se confirma es el argumento del Gobierno (gasto del Estado, las internas las resuelven los partidos; Bloomberg Línea, Perfil, Casa Rosada vía La Nación), no una frase de Milei. Se pasa a 'El Gobierno de Javier Milei'.",
+    "Kicillof (gobernador de Buenos Aires) rechaza eliminar o suspender las PASO (Perfil, Infobae 6/10/2026); Massa coincide según Infobae. Cargo de Massa: exministro de Economía (2022-2023). Se saca 'esa pelea se define en la conducción del PJ' y 'para resolver con votos' como motivación, por ser inferencia no respaldada.",
+    "Galmarini, diputado nacional de Unión por la Patria: dijo 'Y además pretenden dividir al peronismo' (El Economista, 8/5/2026; Ámbito 1/5/2026 coincide en el sentido). Era 'el objetivo del Gobierno', paráfrasis más fuerte que la frase; pasa a 'pretende dividir al peronismo'. Es una declaración de mayo, no nueva.",
+    "Fotos: la placa 5 usa una foto de archivo (Infobae, pie 'Otros tiempos') de Massa, Cristina Fernández de Kirchner y Kicillof; la placa ahora lo aclara. Portada (Karina Milei y Patricia Bullrich) y recinto del Senado son de archivo y de la Argentina, sin conflicto con el texto.",
+    "Diseño de las seis placas visto en PNG: ninguna cara tapada por texto (el logo de Soda roza el borde del fondo en la portada, sin tapar caras), texto legible, sin dos puntos, fecha en texto normal dentro de la oración. Con el texto nuevo de la placa 5 queda margen antes de la foto; conviene confirmar al redibujar que no se salga.",
+    "No pude confirmar por fuente propia la frase exacta de Milei sobre 'internas que paga el Estado' ni que Massa haya hablado de las PASO recientemente (sólo Infobae). Ambos quedan atribuidos al Gobierno o a la posición, no a una cita.",
+    "Ajuste de la redacción (no del verificador): se saca la aclaración de que la foto es de archivo, que J pidió no poner en las placas. La frase de Galmarini es del plenario del 2/12/2026 (Perfil, minuto a minuto), no solo de mayo."
+   ],
+   "correcciones": [
+    {
+     "placa": 4,
+     "antes": "Javier Milei considera que las PASO son *internas de los partidos que paga el Estado* y quería eliminarlas, pero no consiguió los votos. Sin primarias, *Karina Milei, secretaria general de la Presidencia y presidenta de La Libertad Avanza, maneja el cierre de listas* sin que aliados como Propuesta Republicana (PRO) y la Unión Cívica Radical (UCR) le disputen candidaturas con votos.",
+     "despues": "El Gobierno de Javier Milei considera que las PASO son *internas de los partidos que paga el Estado* y quería eliminarlas, pero no consiguió los votos. *Karina Milei, secretaria general de la Presidencia y presidenta de La Libertad Avanza, maneja el cierre de listas* del oficialismo. Con primarias, aliados como Propuesta Republicana (PRO) y la Unión Cívica Radical (UCR) podrían disputarle candidaturas con votos."
+    },
+    {
+     "placa": 5,
+     "antes": "*Axel Kicillof, gobernador de Buenos Aires, y Sergio Massa, exministro de Economía, defienden las PASO* para resolver con votos la candidatura presidencial. Sin primarias, esa pelea se define en la conducción del Partido Justicialista. Sebastián Galmarini, diputado de Unión por la Patria, dijo que el objetivo del Gobierno es *dividir al peronismo*.",
+     "despues": "*Axel Kicillof, gobernador de Buenos Aires, y Sergio Massa, exministro de Economía, defienden las PASO.* Con primarias, la candidatura presidencial del peronismo se resuelve con votos; sin ellas, se define puertas adentro. Sebastián Galmarini, diputado de Unión por la Patria, dijo que el Gobierno pretende *dividir al peronismo*."
+    }
+   ]
+  }
+ }
+}

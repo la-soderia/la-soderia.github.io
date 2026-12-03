@@ -394,7 +394,8 @@ def controlar(ed, exc):
                 fallas.append((f"{t.get('id')}.carrusel.placa{k}", "nota interna en una placa", str(p)[:80]))
         if str(ic.get("portada") or "").strip() and len(placas) >= 3:
             completas += 1
-    if completas < 5:
+    # una edición especial (un carrusel pedido por la redacción) no tiene que traer 5 ideas: alcanza con las suyas
+    if completas < (len(ed.get("temas") or []) or 1 if ed.get("tipo") == "especial" else 5):
         fallas.append(("carruseles", "faltan ideas de carrusel",
                        f"hay {completas} con portada y 3 placas o más; tienen que ser 5, ordenadas por prioridad (salen los 3 primeros que verifique el verificador)"))
     # Regla 6: la edición de las 15 propone 3 carruseles DISTINTOS de los de las 11 (la redacción quiere 6 por día)

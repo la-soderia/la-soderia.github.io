@@ -17,7 +17,7 @@ Nunca rompe el workflow: ante cualquier problema sale con 0 y deja constancia. T
 total (SODA_AV_PRESUPUESTO_S, 660 s por defecto): lo que no llega se anota como "sin_tiempo".
 YouTube bloquea a GitHub, así que los videos de YouTube los baja la Mac de J cuando está prendida (pedido de J, 2/12/2026):
   - SODA_AV_MODO=mac (lo corre ~/Proyectos/motor-soda/mac/vigia.sh): solo YouTube; deja data/transcripciones/<id>/mac/<tema>.json
-    y la marca mac/LISTO.json;
+    y la marca mac/HECHO.json (otro nombre, para no disparar al verificador);
   - SODA_AV_ESPERAR_MAC=<segundos> (en GitHub): no intenta YouTube, transcribe el resto, espera la marca de la Mac hasta
     ese tiempo desde que arrancó y suma lo que trajo la Mac. Si la Mac está apagada, sigue sin YouTube.
 Variables: SODA_WHISPER_CLI, SODA_WHISPER_MODEL (rutas), SODA_AV_MAX_VIDEOS (por corrida, 6), SODA_AV_MAX_SEG (600).
@@ -453,13 +453,13 @@ def main(a):
 
 
 def sumar_mac(eid, temas, por_tema, listos):
-    """Espera la marca de la Mac (data/transcripciones/<id>/mac/LISTO.json en origin/main) y suma sus videos de YouTube."""
+    """Espera la marca de la Mac (data/transcripciones/<id>/mac/HECHO.json en origin/main) y suma sus videos de YouTube."""
     ruta = f"data/transcripciones/{eid}/mac"
     g = lambda *c: subprocess.run(["git", *c], capture_output=True, text=True, cwd=RAIZ)
     llego = False
     while True:
         g("fetch", "-q", "origin", "main")
-        if g("cat-file", "-e", f"origin/main:{ruta}/LISTO.json").returncode == 0:
+        if g("cat-file", "-e", f"origin/main:{ruta}/HECHO.json").returncode == 0:
             llego = True
             break
         if time.time() - INICIO > ESPERAR_MAC:
@@ -489,7 +489,7 @@ def sumar_mac(eid, temas, por_tema, listos):
 def listo(eid, salida_dir, resumen):
     """Marca de que el relevamiento audiovisual de la edición terminó: el verificador la espera antes de empezar."""
     salida_dir.mkdir(parents=True, exist_ok=True)
-    (salida_dir / "LISTO.json").write_text(json.dumps({"edicion": eid, "terminado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    (salida_dir / ("HECHO.json" if MODO_MAC else "LISTO.json")).write_text(json.dumps({"edicion": eid, "terminado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                                        "resumen": resumen}, ensure_ascii=False, indent=1), encoding="utf-8")
     guardar(eid, f"Audiovisual: edición {eid} terminada")
 

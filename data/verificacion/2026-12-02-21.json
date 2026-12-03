@@ -1,0 +1,89 @@
+{
+ "edicion": "2026-12-02-21",
+ "hora": "2026-12-02T21:58:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "menem-reelecto-diputados": {
+   "estado": "ok",
+   "motivos": [
+    "Placas reescritas. La placa 3 decía que la izquierda no lo acompañó y la Coalición Cívica tampoco; las notas coinciden en que la Coalición Cívica se abstuvo y en que Unión por la Patria no lo votó, y sobre la izquierda difieren (abstención o rechazo), así que queda como que no lo acompañó.",
+    "La cita de Maximiliano Ferraro sale distinta en Perfil («se alcen») y en El Ciudadano («se están alzando»); la placa la decía con otra palabra («se alzan»). Va sin comillas, con lo que coincide en las dos.",
+    "Se suman las tres vicepresidencias (Moreau, Petri, Agüero), que es el reparto que cuestionó Ferraro, y las siglas desarrolladas.",
+    "La portada es una foto de Martín Menem con su padre, Eduardo Menem, de otro momento (La Nación); la placa 2 aclara que es de archivo. Es la única foto del banco con la cara de Menem que da para portada sin agrandarse.",
+    "El cierre pasa a la suspensión de las PASO, que Menem quiere aprobar antes de fin de año y le toca a quien vota por primera vez en 2027.",
+    "Ojo con el dibujo: en el borrador las placas 2 a 5 salieron sin foto visible. Es un error de scripts/vista_previa.py (la textura de polvo al 100 % va dentro de un grupo con clip-path y no se fusiona), no de las fotos; las fotos están en el paquete de Illustrator."
+   ],
+   "placas_nuevas": [
+    "MENEM, *REELECTO*",
+    "*Martín Menem fue reelecto presidente de la Cámara de Diputados* por cuarta vez, el miércoles 2 de diciembre, y seguirá en el cargo hasta diciembre de 2027. En la portada está con su padre, Eduardo Menem, en una foto de archivo.",
+    "*Lo votaron La Libertad Avanza, el PRO (Propuesta Republicana), la UCR (Unión Cívica Radical), Provincias Unidas y bloques provinciales.* Unión por la Patria y la izquierda no lo acompañaron, y la Coalición Cívica se abstuvo.",
+    "*Las vicepresidencias quedaron para Cecilia Moreau (Unión por la Patria), Luis Petri (La Libertad Avanza) y Guillermo Agüero (UCR).* Maximiliano Ferraro, diputado de la Coalición Cívica, objetó que 116 diputados, sin llegar a 129, se quedaran con tres de los cuatro cargos.",
+    "Menem quiere suspender antes de fin de año las primarias (PASO) de 2027. ¿Votarías sin primarias?"
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-02-21/banco/menem-reelecto-diputados/06.jpg",
+    "2": "carruseles/fotos/2026-12-02-21/banco/menem-reelecto-diputados/04.jpg",
+    "3": "carruseles/fotos/2026-12-02-21/banco/menem-reelecto-diputados/09.jpg",
+    "4": "carruseles/fotos/2026-12-02-21/banco/menem-reelecto-diputados/05.jpg",
+    "5": "carruseles/fotos/2026-12-02-21/banco/menem-reelecto-diputados/07.jpg"
+   },
+   "copy": "¿Sabés quién maneja la agenda de Diputados? Martín Menem fue reelecto presidente de la Cámara por cuarta vez y seguirá hasta diciembre de 2027. Lo votaron La Libertad Avanza y sus aliados, y la oposición cuestionó que se quedaran con tres de los cuatro cargos de la conducción. Antes de fin de año, Menem quiere aprobar la suspensión de las PASO de 2027. ¿Querés votar sin primarias? Te leemos en comentarios.",
+   "fuentes": [
+    "https://www.perfil.com/politica/martin-menem-busca-ser-reelecto-por-cuarta-vez-como-presidente-de-la-camara-de-diputados-aRb032I2q3yh (reelección del 2 de diciembre, quiénes lo votaron, Coalición Cívica se abstuvo, vicepresidencias, 116 diputados que no llegan a 129, tres de las cuatro autoridades)",
+    "https://elciudadanoweb.com/diputados-martin-menem-fue-reelecto-como-presidente-con-criticas-del-peronismo-y-la-izquierda/ (cuarta vez, hasta diciembre de 2027, vicepresidencias, 116 y 129 en la frase de Ferraro)",
+    "https://www.ambito.com/politica/martin-menem-fue-reelegido-al-frente-diputados-y-hubo-cruces-el-reparto-las-vicepresidencias-n6351844 (Unión por la Patria no acompañó; Coalición Cívica e izquierda se abstuvieron; Petri de LLA)",
+    "https://www.lanacion.com.ar/politica/menem-fue-reelegido-al-frente-de-diputados-pondero-a-karina-milei-y-reconocio-las-dificultades-nid02122026/ (cuarto mandato; busca aprobar antes de fin de año la suspensión de las PASO en 2027; foto de Martín y Eduardo Menem)"
+   ]
+  },
+  "reforma-politica-paso-dictamen": {
+   "estado": "frenar",
+   "motivos": [
+    "En el banco hay una sola foto (Página/12); faltan fotos para las placas 2, 3 y 4 y no hay reemplazo.",
+    "Ninguna de las dos fuentes tiene la nota completa en data/notas. Por búsqueda propia se confirma el dictamen con 39 firmas en el plenario de Asuntos Constitucionales y Justicia, el rechazo de Unión por la Patria con 24 firmas y la sesión prevista para el 16 de diciembre, pero la placa 4 tenía una nota interna («Falta confirmar el texto final») y no decía qué más incluye el proyecto (Ficha Limpia, menos publicidad electoral)."
+   ]
+  },
+  "pobreza-uca-43-4": {
+   "estado": "frenar",
+   "motivos": [
+    "Los datos se confirman (43,4 %, 36,3 %, indigencia de 6,8 % a 9,8 %, INDEC 32,3 %), pero en el banco hay solo tres fotos utilizables (la vista aérea de la Villa 31, Agustín Salvia y la entrega de alimentos de Rosario3). Las otras cuatro son gráficos del informe y los carruseles van sin gráficos; las placas 4 y 5 usaban gráficos. No alcanzan para cinco placas sin repetir."
+   ]
+  },
+  "mercado-pago-licencia-banco": {
+   "estado": "ok",
+   "motivos": [
+    "La portada era una foto de un celular con una pantalla de acciones de Estados Unidos (S&P 500); pasa a la fachada del Banco Central, que es el que dio la licencia.",
+    "Se suma quién decidió (el Banco Central) y qué cambia de verdad, que ahora puede prestar con la plata de los depósitos y antes prestaba con capital propio.",
+    "Se suma la advertencia sobre estafas con supuestas migraciones de cuenta, que está en la nota de elDiarioAR y le sirve a quien usa la billetera.",
+    "No se nombra a Juan Martín De la Serna como CEO del grupo (lo dice solo La Nación y no se pudo confirmar el cargo); el plazo de 9 a 12 meses está en La Capital y en La Nación.",
+    "Ojo con el dibujo: en el borrador las placas 2 a 5 salieron sin foto visible. Es un error de scripts/vista_previa.py (la textura de polvo al 100 % va dentro de un grupo con clip-path y no se fusiona), no de las fotos; las fotos están en el paquete de Illustrator."
+   ],
+   "placas_nuevas": [
+    "MERCADO PAGO, *BANCO*",
+    "*El Banco Central le dio a Mercado Pago la licencia para operar como banco digital.* La empresa lo anunció el martes 1 de diciembre, un mes después de la aprobación técnica de la Superintendencia de Entidades Financieras (y Cambiarias).",
+    "*Va a poder pagar sueldos y jubilaciones, tomar plazos fijos y prestar con la plata de los depósitos de sus clientes*, como un banco. Hasta ahora, como billetera, prestaba solo con capital propio.",
+    "*Por ahora no cambia nada para quienes usan la app*; la empresa sumará los servicios de a poco, en un proceso de 9 a 12 meses. Si te piden claves o códigos por llamada o mensaje para migrar tu cuenta, desconfiá.",
+    "¿Cobrarías tu sueldo en Mercado Pago? Contanos en comentarios"
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-02-21/banco/mercado-pago-licencia-banco/04.jpg",
+    "2": "carruseles/fotos/2026-12-02-21/banco/mercado-pago-licencia-banco/05.jpg",
+    "3": "carruseles/fotos/2026-12-02-21/banco/mercado-pago-licencia-banco/06.jpg",
+    "4": "carruseles/fotos/2026-12-02-21/banco/mercado-pago-licencia-banco/09.jpg",
+    "5": "carruseles/fotos/2026-12-02-21/banco/mercado-pago-licencia-banco/02.jpg"
+   },
+   "copy": "¿Cobrás, pagás y ahorrás con Mercado Pago? El Banco Central le dio la licencia para operar como banco digital. Va a poder pagar sueldos y jubilaciones, tomar plazos fijos y prestar con la plata de los depósitos. Por ahora no cambia nada en la app y los servicios llegan de a poco, en 9 a 12 meses. Y ojo, si alguien te pide claves o códigos por llamada o mensaje para migrar tu cuenta, desconfiá. ¿Cobrarías tu sueldo ahí?",
+   "fuentes": [
+    "https://www.eldiarioar.com/economia/mercado-pago-consiguio-aprobacion-bcra-empezar-operar-banco-digital-argentina_1_13710530.html (licencia del BCRA anunciada el martes; a un mes de la aprobación técnica de la Superintendencia; salarios, jubilaciones, plazos fijos, créditos con fondos de clientes frente a capital propio; advertencia sobre fraudes con migraciones de cuenta)",
+    "https://www.lacapital.com.ar/economia/mercado-pago-licencia-del-banco-central-operar-como-banco-que-servicios-ofrecera-n10295332 (no hay cambios inmediatos; proceso de 9 a 12 meses; aprobación técnica a fines de octubre)",
+    "https://www.lanacion.com.ar/economia/que-significa-que-mercado-pago-tenga-licencia-del-bcra-para-operar-como-banco-nid02122026/ (en 9 o 12 meses; plazos fijos y préstamos; sin cambios a corto plazo)"
+   ]
+  },
+  "fal-fondo-asistencia-laboral": {
+   "estado": "frenar",
+   "motivos": [
+    "No hay ninguna foto en el banco (0 fotos); las cinco placas quedan sin foto.",
+    "Los datos se confirman por búsqueda propia (inicio el 1 de diciembre, aportes de 2,5 % para pymes y 1 % para grandes empresas de la Ley 27.802, estimación de $4,3 billones del IARAF citada por la CGT), pero sin fotos no puede salir."
+   ]
+  }
+ }
+}

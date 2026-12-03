@@ -36,6 +36,8 @@ CRIMEN = re.compile(r"femicid|asesin|homicid|crimen|mataron|matar|muert[oa]s?\b|
 NO_LUTO = re.compile(r"\bley\b|proyecto|legislatura|senado|diputados|sancion|decreto|reforma|c[oó]digo|ficha limpia|presupuesto", re.I)
 
 
+STOCK = re.compile(r"shutterstock|getty\s*images|istock|freepik|depositphotos|adobe\s*stock|stock\.adobe|dreamstime|123rf|pexels|unsplash|pixabay|ilustrativa", re.I)
+SIN_FOTOS = re.compile(r"derechadiario\.com", re.I)  # sus fotos de portada son montajes (Milei con el escudo, 3/12/2026)
 MAX_BANCO = 40       # fotos del banco por tema, como tope
 MAX_POR_NOTA = 6     # fotos que se toman de cada nota, para repartir entre medios
 MAX_POR_NOMBRE_WIKI = 6
@@ -79,14 +81,19 @@ def _imagenes_cuerpo(h):
         for tag in re.findall(r"<img\b[^>]*>", fig, re.I):
             u = _url_img(tag)
             if u:
-                salida.append((u, cap))
+                salida.append((u, cap or _alt(tag)))
     for tag in re.findall(r"<img\b[^>]*>", h, re.I):  # <img> sueltos con tamaño declarado grande
         w = re.search(r'\bwidth=["\']?(\d+)', tag)
         if w and int(w.group(1)) >= 600:
             u = _url_img(tag)
             if u:
-                salida.append((u, ""))
+                salida.append((u, _alt(tag)))
     return salida
+
+
+def _alt(tag):
+    m = re.search(r'\balt=["\']([^"\']*)', tag)
+    return limpiar(html_unescape(m.group(1))) if m else ""
 
 
 def _url_img(tag):
@@ -112,7 +119,7 @@ def _url_img(tag):
     return mejor
 
 
-def imagenes_de(url_nota):
+def imagenes_de(url_nota, kw=None):
     """Fotos de la nota: lista de (candidatas, epígrafe); cada grupo es una foto, de la versión más grande a la más chica.
     Primero las que el medio declara (og:image, ImageObject del JSON-LD) y después las <img> grandes del cuerpo."""
     try:
@@ -120,10 +127,10 @@ def imagenes_de(url_nota):
     except Exception as e:
         print(f"  no pude abrir {url_nota[:80]}: {e}")
         return []
-    return imagenes_de_html(html.decode("utf-8", "ignore"), final)
+    return imagenes_de_html(html.decode("utf-8", "ignore"), final, kw)
 
 
-def imagenes_de_html(h, final):
+def imagenes_de_html(h, final, kw=None):
     """Lo mismo que imagenes_de pero sobre un HTML ya bajado (lo usa también notas.py)."""
     urls = []
     for m in re.findall(r"<meta[^>]+>", h):
@@ -137,9 +144,17 @@ def imagenes_de_html(h, final):
         except Exception:
             continue
         _imagenes_ld(d, urls)
-    urls += _imagenes_cuerpo(h)
+    # Las <img> del cuerpo incluyen las de "otras noticias" (un playero de YPF en una nota de Megatone, 3/12/2026):
+    # con kw (palabras del tema) solo entran si su epígrafe o su texto alternativo hablan del tema.
+    urls += [(u, c) for u, c in _imagenes_cuerpo(h) if kw is None or banco_fotos.claves(c) & kw]
     grupos, ids = [], set()
     for u, cap in urls:
+        # foto de banco de imágenes o "ilustrativa": el crédito suele estar en el epígrafe o al lado de la imagen
+        clave_u = re.sub(r"[?#].*$", "", str(u or ""))
+        pos = h.find(clave_u.rsplit("/", 1)[-1][:40]) if clave_u else -1
+        cerca = (h[max(0, pos - 600):pos + 900] if pos >= 0 else "") + " " + str(cap or "")
+        if STOCK.search(cerca) or STOCK.search(clave_u):
+            continue
         if not u or not isinstance(u, str):
             continue
         u = urllib.parse.urljoin(final, html_unescape(u))
@@ -208,15 +223,17 @@ def asignar_fotos(slides, banco):
     foto más chica que alcance. Prefiere las de las notas a las de archivo. Si la portada no puede ir a sangre, se pone
     "foto_alto" (la foto arriba y el título sobre el fondo). Si faltan fotos, una puede repetirse UNA vez con otro foco.
     Modifica slides[i]["foto"] y devuelve la lista `fotos` que va en data/fotos/<id>.json."""
-    usadas, fotos = {}, []
+    usadas, fotos, donde = {}, [], {}
 
     def servir(i, caja, foco):
         cands = [(b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
-                 if escala(b["tam"], caja) <= limite_de(slides[i]) and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)]
+                 if escala(b["tam"], caja) <= limite_de(slides[i]) and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)
+                 and not any(abs(j - i) == 1 for j in donde.get(k, []))]  # nunca la misma foto en placas seguidas
         if not cands:
             return False
         k = min(cands)[2]
         usadas[k] = usadas.get(k, 0) + 1
+        donde.setdefault(k, []).append(i)
         b = banco[k]
         dest = RAIZ / b["archivo"]
         fotos.append({"banco": k, "foco": foco, "tam": b["tam"]})
@@ -231,8 +248,8 @@ def asignar_fotos(slides, banco):
             sl = slides[i]
             if servir(i, caja_de(sl), pasada):
                 continue
-            if sl["layout"] == "portada":  # la portada que no puede ir a sangre, con la foto arriba
-                for alto in (900, 820, 700):
+            if sl["layout"] in ("portada", "cierre") and not sl.get("cita"):  # sin foto a sangre: la foto arriba
+                for alto in ((900, 820, 700) if sl["layout"] == "portada" else (820, 720, 640)):
                     sl["foto_alto"] = alto
                     if servir(i, caja_de(sl), pasada):
                         break
@@ -354,17 +371,21 @@ def main(a):
         urls_vistas = {n["url"] for n in notas}
         extra_notas = banco_fotos.notas_del_tema(t) + banco_fotos.oficiales(t, bajar)
         notas += [dict(n, fecha=(n.get("fecha") or "")[:10]) for n in extra_notas if n["url"] not in urls_vistas]
+        urls_vistas |= {n["url"] for n in notas}
+        notas += [n for n in banco_fotos.notas_buscador(t, bajar, ya=urls_vistas) if n["url"] not in urls_vistas]
+        kw_tema = banco_fotos.claves(t.get("titulo", "") + " " + t.get("resumen", ""))
         for fu in notas:
             u = fu["url"]
-            if not u or "news.google.com" in u or len(banco) >= MAX_BANCO:
+            if not u or "news.google.com" in u or len(banco) >= MAX_BANCO or SIN_FOTOS.search(u):
                 continue
             nuevas = 0
-            for cands, epigrafe in imagenes_de(u):
+            for cands, epigrafe in imagenes_de(u, kw_tema):
                 if nuevas >= MAX_POR_NOTA:
                     break
-                nuevas += al_banco(cands, fu["medio"], fu["fecha"], u, epigrafe)
+                nuevas += al_banco(cands, fu["medio"], fu["fecha"], u, epigrafe,
+                                   extra={"buscador": True, "titulo_nota": fu.get("titulo", "")} if fu.get("buscador") else None)
         # Wikimedia Commons con el nombre propio central del tema: retratos, edificios, lugares (de archivo, a criterio del verificador)
-        for nombre in banco_fotos.nombres_propios(t):
+        for nombre in [n for n in banco_fotos.nombres_propios(t) if banco_fotos.es_persona(n)]:
             try:
                 hallazgos = banco_fotos.wikimedia_archivo(nombre)  # coincidencia estricta del nombre
             except Exception as e:
@@ -386,7 +407,7 @@ def main(a):
                         break
                     nuevas += al_banco(cands, fu.get("medio", ""), (fu.get("fecha") or "")[:10], fu["url"], fu.get("epigrafe") or epigrafe,
                                        archivo=True, extra={"anio": fu.get("anio"), "caso": fu.get("caso", "")}, tope=MAX_BANCO + MAX_ARCHIVO)
-            for consulta, anio in banco_fotos.consultas_wikimedia_archivo(t, casos):
+            for consulta, anio in [c for c in banco_fotos.consultas_wikimedia_archivo(t, casos) if banco_fotos.es_persona(c[0])]:
                 try:
                     hallazgos = banco_fotos.wikimedia_archivo(consulta)
                 except Exception as e:

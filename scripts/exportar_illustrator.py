@@ -313,8 +313,10 @@ def elementos_v(s, fotos, arte):
     if L == "portada":
         alto_foto = s.get("foto_alto")  # foto arriba y el título sobre un fondo liso, para que no tape la cara
         foco = None
+        alto_tit = (85 if arte.get("etiqueta") else 0) + 131 * 0.95 * max(2, renglones(s.get("titulo", ""), 131, 820)) + 60
+        if alto_foto:  # que el título entre entero debajo de la foto (Ficha Limpia, 3/12/2026: "LIMPIA" quedó cortado)
+            alto_foto = int(min(alto_foto, H - alto_tit - 120))
         if fs and not alto_foto:
-            alto_tit = (85 if arte.get("etiqueta") else 0) + 131 * 0.95 * max(2, renglones(s.get("titulo", ""), 131, 820)) + 60
             foco, _ = ubicar(fs[0], [("abajo", H - 60 - alto_tit - 40, H)])
             if foco is None:  # ningún encuadre deja libre el título: la foto arriba y el título abajo, sobre el fondo
                 alto_foto = int(H - alto_tit - 120)
@@ -457,9 +459,21 @@ def elementos_v(s, fotos, arte):
                 out.append(txt(110, 760, 860, 250, s["texto"], 40, V["blanco"], V["palido"], alin="center", inter=1.3, resaltado_negrita=True))
             out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1110, h=150, centrado=True))
             return out
-        foco, zona = ubicar(fs[0], [("520", 500, 830), ("200", 180, 510), ("830", 810, 1140)]) if fs else (None, "520")
-        dy = int(zona or 520) - 520  # la caja de la pregunta donde no tape caras (si no hay lugar, al medio)
-        fondo_foto(out, fs, arte, s, opacidad=45, foco=foco)
+        alto_foto = s.get("foto_alto")
+        if alto_foto and fs:  # foto horizontal: arriba, fundida en el fondo, y la pregunta abajo sobre el liso (3/12/2026)
+            luto = es_luto(arte)
+            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"] if luto else V["poder"]))
+            out.append(foto_v(fs[0], 0, 0, W, alto_foto, luto, s))
+            if luto:
+                out.extend(texturas(0, 0, W, alto_foto))
+            out.append(dict(tipo="degrade", color=V["negro"] if luto else V["poder"], hacia="abajo", desde=0, opacidad=100,
+                            x=0, y=alto_foto - 160, w=W, h=160))
+            dy = max(0, alto_foto - 150) - 520 + 0
+            dy = min(dy, 1140 - 290 - 520)
+        else:
+            foco, zona = ubicar(fs[0], [("520", 500, 830), ("200", 180, 510), ("830", 810, 1140)]) if fs else (None, "520")
+            dy = int(zona or 520) - 520  # la caja de la pregunta donde no tape caras (si no hay lugar, al medio)
+            fondo_foto(out, fs, arte, s, opacidad=45, foco=foco)
         out.append(dict(tipo="rect", capa="TEXTOS", x=134, y=534 + dy, w=840, h=290, color=V["celeste"], nombre="sombra pregunta"))
         out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520 + dy, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
         out.append(txt(150, 555 + dy, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),

@@ -174,6 +174,18 @@ def agrupar_formas(mesas):
 
 
 def tam_imagen(p):
+    t = _tam_bytes(Path(p))
+    if t:
+        return t
+    try:  # webp, JPEG con marcadores raros: que lo mida Pillow
+        from PIL import Image
+        with Image.open(p) as im:
+            return im.size
+    except Exception:
+        return None
+
+
+def _tam_bytes(p):
     b = p.read_bytes()
     if b[:8] == b'\x89PNG\r\n\x1a\n':
         return struct.unpack('>II', b[16:24])

@@ -5,6 +5,10 @@
     en data/candidatos.json o coincidencia fuerte de palabras del título en data/crudo.json), además de las `fuentes`;
   - arc_originales: la versión original de una foto de Arc en cloudfront-us-east-1.images.arcpublishing.com/<medio>/<ID>.jpg;
   - wikimedia: Wikimedia Commons por su API pública (retratos, edificios, lugares) con el nombre propio central del tema;
+  - notas_buscador: más notas del mismo hecho en Bing Noticias (RSS público, links directos a cada medio, también
+    regionales). Cada nota trae en general UNA foto buena (la principal) y el resto son miniaturas de otras noticias, así
+    que hacen falta 6 a 10 medios distintos para llegar a 5 fotos distintas (3/12/2026: 4 de 5 carruseles se frenaron
+    con bancos de 2 o 3 fotos). Estas fotos van marcadas "buscador": el verificador revisa que sean del hecho;
   - oficiales: noticias de casarosada.gob.ar y argentina.gob.ar si el tema es del Gobierno nacional;
   - fotos de archivo de un caso con historia (casos_del_tema, notas_de_archivo, wikimedia_archivo): si el tema corresponde a
     un caso de data/casos/casos.json (o las notas mencionan hechos de hace años), se suman fotos de notas viejas del caso
@@ -102,6 +106,21 @@ def nombres_propios(t):
     return unicos[:2]  # solo nombres de dos palabras o más: un nombre suelto ("Palermo") trae fotos de cualquier otro lugar
 
 
+NO_PERSONA = re.compile(r"\b(naciones|unidas|ministerio|consejo|gobierno|universidad(es)?|nacional(es)?|c[aá]mara|senado|"
+                        r"legislatura|fondo|banco|calendario|ciudad|provincia|avenida|corte|justicia|capital|humano|"
+                        r"federaci[oó]n|asociaci[oó]n|instituto|secretar[ií]a|direcci[oó]n|oficina|programa|plan|ley|"
+                        r"diputados|entre|r[ií]os|buenos|aires|argentina|estados|observatorio|monitor|econ[oó]mico|social|"
+                        r"rep[uú]blica|congreso|partido|frente|libertad|avanza|casa|rosada|tribunal|polic[ií]a|fuerza)\b", re.I)
+
+
+def es_persona(nombre):
+    """True si el nombre propio parece de una persona ("Sandra Pettovello"), no de una institución o un lugar. Wikimedia
+    con "Naciones Unidas" trajo la avenida Naciones Unidas de Quito y una negociación en Ecuador (3/12/2026)."""
+    n = RE_ANIO.sub(" ", nombre).strip() if "RE_ANIO" in globals() else nombre
+    palabras = n.split()
+    return 2 <= len(palabras) <= 4 and not NO_PERSONA.search(n) and all(p[0].isupper() for p in palabras if len(p) > 3)
+
+
 def wikimedia(nombre, lado_min=1080, limite=12):
     """Fotos de Wikimedia Commons (archivos) para `nombre`: lista de dicts con url, tam, licencia y descripción."""
     q = urllib.parse.urlencode({
@@ -124,6 +143,73 @@ def wikimedia(nombre, lado_min=1080, limite=12):
                        "titulo": pag.get("title", ""), "fecha": val("DateTimeOriginal") or val("DateTime"),
                        "descripcion": val("ImageDescription") or val("ObjectName") or pag.get("title", ""),
                        "autor": val("Artist")[:80], "pagina": ii.get("descriptionurl", "")})
+    return salida
+
+
+MAX_NOTAS_BUSCADOR = 14
+DIAS_BUSCADOR = 4
+
+
+def _consultas(t):
+    """Consultas para el buscador: el título con sus palabras fuertes y los nombres propios con dos palabras del tema."""
+    tit = t.get("titulo", "")
+    palabras = [w for w in re.findall(r"[\wáéíóúñÁÉÍÓÚÑ%$,.]+", tit) if norm(w).strip(".,") not in STOP and len(w) > 2]
+    qs = [" ".join(palabras[:8]), " ".join(palabras[:4])]
+    fuertes = [w for w in palabras if not w[0].isupper()][:2]
+    qs += [f"{n} {' '.join(fuertes)}" for n in nombres_propios(t)]
+    # informes y datos ("Cuatro de cada diez chicos..."): siglas y nombres del título más las palabras más largas
+    siglas = re.findall(r"\(([A-ZÁÉÍÓÚ]{3,})\)|\b([A-Z]{3,})\b", tit + " " + t.get("resumen", "")[:200])
+    siglas = list(dict.fromkeys(a or b for a, b in siglas))[:2]
+    largas = sorted({w for w in palabras if not w[0].isupper() and not re.search(r"\d", w)}, key=len, reverse=True)[:3]
+    if siglas or largas:
+        qs.append(" ".join(siglas + largas))
+    return [q for q in dict.fromkeys(q.strip() for q in qs) if q]
+
+
+def notas_buscador(t, bajar, ya=(), maximo=MAX_NOTAS_BUSCADOR):
+    """Notas del mismo hecho en Bing Noticias (RSS, sin clave): lista de {url, medio, fecha}, una por medio, de los
+    últimos días y que comparten palabras fuertes con el título del tema."""
+    import email.utils
+    import html as H
+    kw = claves(t.get("titulo", "") + " " + " ".join(f.get("titulo", "") for f in t.get("fuentes") or []))
+    kw_tit = claves(t.get("titulo", ""))
+    dominios = {urllib.parse.urlsplit(u).netloc.replace("www.", "") for u in ya}
+    limite = datetime.now(timezone.utc) - timedelta(days=DIAS_BUSCADOR)
+    salida = []
+    for q in _consultas(t):
+        url = "https://www.bing.com/news/search?" + urllib.parse.urlencode({"q": q, "format": "rss", "cc": "AR", "setlang": "es"})
+        try:
+            x = bajar(url)[0].decode("utf-8", "ignore")
+        except Exception as e:
+            print(f"  Bing Noticias no respondió ({q}): {e}")
+            continue
+        for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+            def campo(n):
+                m = re.search(rf"<{n}>(.*?)</{n}>", it, re.S)
+                return H.unescape(m.group(1)).strip() if m else ""
+            link = campo("link")
+            m = re.search(r"[?&]url=([^&]+)", link)
+            u = urllib.parse.unquote(m.group(1)) if m else link
+            dom = urllib.parse.urlsplit(u).netloc.replace("www.", "")
+            if not u.startswith("http") or dom in dominios:
+                continue
+            try:
+                f = email.utils.parsedate_to_datetime(campo("pubDate"))
+                if f.tzinfo is None:
+                    f = f.replace(tzinfo=timezone.utc)
+                if f < limite:
+                    continue
+                fecha = f.strftime("%Y-%m-%d")
+            except Exception:
+                fecha = ""
+            titulo = campo("title")
+            comunes = len(kw & claves(titulo))
+            if comunes < 2 or len(kw_tit & claves(titulo)) < 2:
+                continue  # otro hecho
+            dominios.add(dom)
+            salida.append({"url": u, "medio": campo("News:Source") or dom, "fecha": fecha, "titulo": titulo, "buscador": True})
+            if len(salida) >= maximo:
+                return salida
     return salida
 
 

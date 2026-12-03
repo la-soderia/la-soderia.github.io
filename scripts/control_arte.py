@@ -83,7 +83,7 @@ def escala(tam, caja):
 def caja_de(slide):
     """Recuadro (w, h) de la foto principal de una placa, según su layout (diseño del 2/12/2026: todo a sangre)."""
     L = slide.get("layout", "texto")
-    if L == "portada":
+    if L in ("portada", "cierre"):
         return (W, slide.get("foto_alto") or H)
     if L == "texto" and slide.get("foto_franja"):
         return (W, FRANJA)
@@ -107,6 +107,23 @@ def cabe_en_alguna(tam):
     return escala(tam, (W, FRANJA)) <= ESCALA_MAX or escala(tam, (W, H)) <= ESCALA_FONDO
 
 
+def plana(ruta):
+    """Fracción de la imagen que es lisa (sin textura de foto). Las capturas de tuits y documentos y los logos dan 0,5 o
+    más; las fotos reales, 0,4 o menos (medido con las fotos del 3/12/2026). None si no hay Pillow."""
+    try:
+        from PIL import Image, ImageFilter
+        with Image.open(ruta) as im:
+            g = im.convert("L")
+            g.thumbnail((240, 240))
+        mx, mn = list(g.filter(ImageFilter.MaxFilter(3)).getdata()), list(g.filter(ImageFilter.MinFilter(3)).getdata())
+        return sum(1 for a, b in zip(mx, mn) if a - b <= 3) / len(mx)
+    except Exception:
+        return None
+
+
+MAX_PLANA = 0.5
+
+
 def problema_foto(ruta, ficha=False):
     """Motivo (texto para un periodista) por el que una foto no sirve, o None si sirve."""
     p = Path(ruta)
@@ -123,6 +140,9 @@ def problema_foto(ruta, ficha=False):
         return f"tiene forma de frame de video o miniatura ({w}x{h} px)"
     if not ficha and not cabe_en_alguna((w, h)):
         return f"es demasiado chica ({w}x{h} px) para cualquier recuadro de las placas"
+    lisa = plana(p)
+    if lisa is not None and lisa >= MAX_PLANA:
+        return "es una captura, un documento o un gráfico, no una foto (J: nada de capturas)"
     minimo = MIN_BYTES_POR_PX * (0.7 if p.suffix == ".webp" else 1)  # el webp comprime mejor
     if p.stat().st_size / (w * h) < minimo:
         return f"pesa muy poco para su tamaño ({w}x{h} px, {p.stat().st_size // 1024} KB): parece reescalada o muy comprimida"
@@ -209,6 +229,8 @@ def revisar(arte, raiz=RAIZ):
                                    + ("" if distinto else " con el mismo encuadre"))
             if previos and previos[-1][0] != n:
                 repetidas += 1
+                if n - previos[-1][0] == 1:  # la chica de la curita en las placas 4 y 5 de vacunas (3/12/2026)
+                    motivos.append(f"Las placas {previos[-1][0]} y {n}, seguidas, usan la misma foto")
             if not previos or previos[-1][0] != n:
                 previos.append((n, foco))
     from insultos import buscar as insulto

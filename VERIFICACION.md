@@ -118,3 +118,6 @@ No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.
 - arte_auto.py junta notas de muchos medios (Bing Noticias) y un clasificador (clasificar_fotos.py) marca las fotos que parecen de banco de imágenes, renders o ilustraciones. Las casi seguras ya no entran; las dudosas llegan con esa marca en "que_muestra".
 - Mirá cada foto marcada. Si no muestra el hecho, la persona o el lugar de la noticia (un negocio genérico, una jeringa, unas llaves, una persona posando), cambiala por otra del banco. Si no queda ninguna real para esa placa, frená el carrusel con ese motivo.
 - Tampoco van capturas de tuits o documentos, montajes ni fotos de otra noticia (el control frena las capturas; los montajes y las fotos ajenas los ves vos).
+
+## Devolución de la redacción del 3/12/2026
+Además de los datos, el verificador corrige estilo con lo que marcó la redacción (sección "Lo que marcó la redacción el 3/12/2026" de `CURADURIA.md`): placa 2 corta, palabras simples sin jerga judicial, casos con historia explicados desde el origen, portada y foto con gancho, "lo niega" cuando un funcionario descarta un dato, contexto que no deje parado al Gobierno por omisión, y frenar un tema que Soda ya mandó (mirar `data/carruseles_enviados.json`).

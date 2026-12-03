@@ -194,3 +194,12 @@ Esto vale para los resúmenes, las claves, el "por qué importa" y las ideas de 
 
 ## Línea editorial de Soda (J, 3/12/2026)
 Soda hace periodismo. Los escándalos y errores de los funcionarios se cuentan con dureza, con hechos y fuentes, sin suavizar. **Jamás se insulta** a nadie, y en especial a ningún funcionario nacional, ni se lo llama corrupto o chorro sin condena: se cuenta la causa. Regla 14 de control_precision.py (scripts/insultos.py).
+
+## Lo que marcó la redacción el 3/12/2026 (devolución de Malena sobre PASO, pobreza UCA y YPF)
+- **Placa 2 corta.** La noticia en una o dos oraciones. Lo secundario (quién firmó, cuántas firmas tuvo la minoría) va afuera.
+- **Palabras simples, nunca de abogado.** "Anuló la condena", no "revirtió el fallo"; "compró el juicio", no "adquirió los derechos litigiosos"; "un tribunal de arbitraje del Banco Mundial", no "CIADI". Que lo entienda cualquiera.
+- **Explicar el caso desde el origen.** Un tema con historia (YPF) arranca con "¿Qué es el caso…?": qué pasó, cuándo, quién reclama y por qué. No se da por sabido.
+- **Portada y foto de portada con gancho.** Una pregunta o un dato que pique, y la cara de quien decide (Karina Milei en las PASO), no una sala de comisión.
+- **El verbo justo para el Gobierno.** Cuando un funcionario descarta un dato, la portada dice "lo niega", no "lo rechazó".
+- **No dejar parado al Gobierno por falta de contexto.** Si un funcionario descalifica una medición, el carrusel explica cómo mide cada uno y qué críticas tiene la oficial (canasta del INDEC con consumos de 2004/05), y si el funcionario usó antes la misma fuente cuando le convenía (Capital Humano celebró a la UCA en diciembre de 2024).
+- **No repetir lo que Soda ya hizo.** Antes de proponer un tema, mirar los carruseles ya enviados (data/carruseles_enviados.json): las PASO salieron el 2/12 a la noche y volvieron a salir el 3/12 a las 15.

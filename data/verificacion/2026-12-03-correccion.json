@@ -1,0 +1,116 @@
+{
+ "edicion": "2026-12-03-correccion",
+ "hora": "2026-12-03T18:00:00-03:00",
+ "verificador": "Claude, verificación independiente",
+ "carruseles": {
+  "reforma-politica-paso-dictamen": {
+   "estado": "ok",
+   "motivos": [
+    "Placa 5: 'cuenta 130 votos' no se confirma. La Nación (2/12) dice que el oficialismo tiene una base de 128 diputados y busca sumar dos del MID para llegar a 130; hoy no los cuenta. Se cambia a 'busca'.",
+    "Placa 4: lo que baja a la mitad es el tiempo gratuito que radio y TV deben ceder (de 5% a 2,5% de la programación), no toda la publicidad electoral; se precisa.",
+    "Foto de portada: Wikimedia Commons (Cámara de Diputados, 2/2/2024) la rotula como Karina Milei y Manuel Adorni en la Cámara de Diputados; coincide con la placa."
+   ],
+   "correcciones": [
+    {
+     "placa": 4,
+     "antes": "y *corta a la mitad la publicidad electoral* en radio y televisión",
+     "despues": "y *corta a la mitad el tiempo gratuito de publicidad electoral* en radio y televisión"
+    },
+    {
+     "placa": 5,
+     "antes": "El oficialismo cuenta 130 votos, uno más de los 129 que necesita en Diputados.",
+     "despues": "El oficialismo busca 130 votos, uno más de los 129 que necesita en Diputados."
+    }
+   ],
+   "copy": "Diputados ya tiene el dictamen para suspender las PASO de 2027. El Senado lo aprobó el 26 de noviembre y el oficialismo quiere votarlo en el recinto a mediados de diciembre. La reforma también suma Ficha Limpia y baja a la mitad el tiempo gratuito de publicidad electoral en radio y televisión. Sin PASO, cada partido define sus candidatos y se vota directo en la general. El oficialismo busca 130 votos, uno más de los 129 que necesita. ¿Las PASO te sirven para elegir?",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/la-reforma-electoral-obtuvo-dictamen-en-comision-y-se-tratara-en-diputados-nid02122026/ (dictamen en Diputados el miércoles 2 de diciembre; el oficialismo espera 130 votos, uno más de los necesarios, con base de 128; Ficha Limpia: condena confirmada en segunda instancia; Senado la aprobó 'la semana pasada')",
+    "https://www.a24.com/politica/el-senado-aprobo-la-reforma-electoral-y-suspendio-las-paso-2027-n1620335 (el Senado aprobó el 26 de noviembre por 43 votos a 29; en Diputados necesita 129 votos)",
+    "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD (129 votos; Ficha Limpia; suspensión de las PASO por única vez en 2027; publicidad electoral gratuita a la mitad, 2,5%)",
+    "https://www.perfil.com/noticias/amp/politica/dictamen-para-suspender-las-paso-en-2027-el-oficialismo-elimino-las-listas-colectoras-tras-negociar-con-bloques-dialoguistas-ab5Lg4I7OyrJ.phtml (el dictamen reduce 50% los espacios cedidos por los medios para campañas)",
+    "https://perfil.com/politica/sin-primarias-lla-no-tiene-como-ordenar-a-sus-candidatos-y-la-casa-rosada-negocia-con-los-gobernadores-aXPMm6F5Ua7X (Karina Milei tiene la última palabra sobre candidaturas de La Libertad Avanza; es secretaria general de la Presidencia)",
+    "https://commons.wikimedia.org/wiki/File:AdorniKarinaDiputados.jpg (foto de Karina Milei y Manuel Adorni en la Cámara de Diputados)"
+   ]
+  },
+  "pobreza-uca-43-4": {
+   "estado": "ok",
+   "motivos": [
+    "'Lo niega': se mantiene por pedido de la redacción, pero ojo: Pettovello no negó que la UCA haya medido 43,4%; cuestionó la validez ('mediciones alternativas poseen menor cobertura geográfica y menor cantidad de encuestas'). Los medios dicen 'cuestionó' (Ámbito, Diario UNO) o 'rechazó' (Perfil). Alternativa más precisa y igual de corta: 'y el Gobierno lo cuestiona'.",
+    "Placa 4: la UCA no encuesta 'barrios del conurbano' sueltos; su cobertura del AMBA incluye 30 partidos, 6 de ellos del tercer cordón, que la EPH del INDEC (CABA y 24 partidos) no releva. Se precisa. 'Casa por casa' se cambia por 'en hogares' (la fuente habla de 875 hogares; no dice puerta a puerta).",
+    "Placa 5: 'la luz, el gas y el transporte pesaban menos' no se confirma; las fuentes dicen que en la encuesta de 2017/18 los servicios pesan más. Se deja 'los servicios'.",
+    "Placa 5: los 'más de cinco puntos' salen de una nota de economis.com.ar del 5/4/2026 sobre un informe del CEDLAS (Universidad Nacional de La Plata), no de Infobae (no la encontré). La nota habla de 'diferencias superiores a 5 puntos porcentuales' sin aclarar si es promedio o máximo y no cita el informe original; otros cálculos (Equilibra, UNLPam) dan 8 a 17 puntos con distintas metodologías. Se deja la cifra atribuida al CEDLAS como 'más de cinco puntos'. En la placa se escribe 'un centro de estudios de la Universidad Nacional de La Plata' para no dejar la sigla CEDLAS sin desarrollar.",
+    "Placa 6: 'celebró' es fuerte. Capital Humano (Consejo Nacional de Coordinación de Políticas Sociales) usó el informe de la UCA de diciembre de 2024 para mostrar un 'fuerte descenso sostenido' y dijo que los indicios permiten 'ser optimistas'; se cambia por 'destacó la baja'.",
+    "Sin confirmar con fuente directa: que la UCA use las canastas del INDEC (la fuente UCA-Salvia habla de un desajuste en la CBT oficial del INDEC, lo que supone que parte de esa canasta); lo afirma la redacción y es consistente con la metodología conocida."
+   ],
+   "correcciones": [
+    {
+     "placa": 4,
+     "antes": "*Hace su propia encuesta casa por casa* en ciudades grandes, incluidos barrios del conurbano que el Instituto Nacional de Estadística y Censos (INDEC) no releva. Para decir quién es pobre usa *las mismas canastas del INDEC*.",
+     "despues": "*Hace su propia encuesta en hogares* de ciudades grandes y suma seis partidos del tercer cordón del conurbano que el Instituto Nacional de Estadística y Censos (INDEC) no releva. Para decir quién es pobre usa *las mismas canastas del INDEC*."
+    },
+    {
+     "placa": 5,
+     "antes": "cuando la luz, el gas y el transporte pesaban menos. Con la encuesta de 2017 y 2018, la Universidad Nacional de La Plata calculó *más de cinco puntos más de pobreza*.",
+     "despues": "cuando los servicios pesaban menos. Con la encuesta de 2017 y 2018, un centro de estudios de la Universidad Nacional de La Plata calculó una *pobreza más de cinco puntos mayor*."
+    },
+    {
+     "placa": 6,
+     "antes": "*Capital Humano celebró los datos de la UCA* en diciembre de 2024, cuando marcaban una baja.",
+     "despues": "*Capital Humano destacó los datos de la UCA* en diciembre de 2024, cuando marcaban una baja."
+    }
+   ],
+   "copy": "La Universidad Católica Argentina (UCA) midió 43,4% de pobreza en el tercer trimestre de 2026, siete puntos más que un año antes. La indigencia pasó de 6,8% a 9,8%. La ministra de Capital Humano, Sandra Pettovello, lo negó en X y dijo que las únicas mediciones oficiales son las del INDEC, que dio 32,3% en el primer semestre. La UCA hace su propia encuesta en hogares y usa las canastas del INDEC, que se arman con los gastos de 2004 y 2005. En diciembre de 2024, Capital Humano había destacado los datos de la UCA porque marcaban una baja. ¿A vos te alcanza?",
+   "fuentes": [
+    "https://www.perfil.com/politica/pobreza-el-gobierno-rechazo-el-informe-de-la-uca-y-senalo-que-la-unica-medicion-valida-es-del-indec-aRaqd5V4DqK1 (43,4% en el tercer trimestre de 2026, 7,1 puntos más que un año antes, siete puntos; frase de Pettovello en X)",
+    "https://eleditorplatense.com/economia/la-uca-midio-434-de-pobreza-y-pettovello-cuestiono-el-relevamiento-nbfff1a51-9613-475c-8404-c0f3990a571c (43,4% frente a 36,3%; indigencia de 6,8% a 9,8%; INDEC 32,3% primer semestre 2026; frase 'las únicas mediciones oficiales de pobreza son las que realiza el INDEC'; encuesta EDSA en hogares)",
+    "https://www.ambito.com/politica/sandra-pettovello-cuestiono-el-dato-pobreza-la-uca-y-revindico-las-estadisticas-del-indec-n6352091 (32,3% INDEC primer semestre de 2026; Pettovello en X el 3 de diciembre de 2026)",
+    "https://economis.com.ar/un-prestigioso-centro-de-estudios-analizo-las-mediciones-oficiales-y-sostuvo-que-el-indec-exagera-la-baja-de-la-pobreza/ (5/4/2026: CEDLAS de la Universidad Nacional de La Plata; la canasta del INDEC usa patrones de 2004 y 2005; con la encuesta de 2017 y 2018, diferencias de más de cinco puntos, cinco puntos)",
+    "https://www.eco.unlpam.edu.ar/wp-content/uploads/2025/08/Nuevas-lineas-de-pobreza-en-Argentina_-actualizacion-de-canastas-y-correccion-por-subdeclaracion-de-ingresos.pdf (el INDEC usa ponderadores de la ENGHo 2004/05, es decir 2004 y 2005, para la canasta básica total; la encuesta 2017/18 da más peso a los servicios)",
+    "https://repositorio.uca.edu.ar/bitstream/123456789/21692/1/pobreza-multidimensional-en-el-amba.pdf (el AMBA de la EDSA incluye 30 partidos del conurbano, 24 clásicos y seis del tercer cordón; la EPH del INDEC cubre CABA y 24 partidos)",
+    "https://www.noticiasnqn.com.ar/amp/noticias/2024/12/06/306903-que-dijo-el-ministerio-de-capital-humano-sobre-la-pobreza-tras-el-informe-de-la-uca (6/12/2024: Capital Humano usó el informe de la UCA para destacar el descenso de la pobreza, 49,9% en el tercer trimestre de 2024)",
+    "https://dolarhoy.com/economia/el-gobierno-aseguro-que-la-pobreza-seguira-en-descenso-tras-el-informe-de-la-uca-202412611500 (6 de diciembre de 2024: reacción del Gobierno al informe de la UCA)",
+    "https://www.infobae.com/economia/2026/04/05/un-prestigioso-centro-de-estudios-analizo-las-mediciones-oficiales-y-sostuvo-que-el-indec-exagera-la-baja-de-la-pobreza/ (CEDLAS, Universidad Nacional de La Plata: con la ENGHo 2017/18 la pobreza da más alta, con brechas superiores a cinco puntos; la CBT usa ponderadores de la ENGHo 2004/05)"
+   ]
+  },
+  "ypf-corte-suprema-eeuu": {
+   "estado": "ok",
+   "motivos": [
+    "Placa 3: 'compró el juicio de Petersen por 15 millones de euros' no es un hecho firme. Figura en el escrito argentino y en el fallo del Segundo Circuito, pero el administrador concursal de las empresas Petersen en España (Armando Betancor, La Nación 30/4/2026) lo desmiente: dice que Burford nunca compró los derechos, que los financia. Se saca la compra y los 15 millones y queda 'el fondo que financia el juicio de Petersen'.",
+    "Placa 4: 'con las leyes argentinas, los fondos no podían cobrarle esa plata al Estado' se reescribe más simple y fiel al fallo (los estatutos de YPF no crean un vínculo con los accionistas minoritarios).",
+    "Placa 5: 'anulada para siempre' es exagerado (Burford sigue con el CIADI); se dice que la anulación queda firme, como dice Perfil/Cronista.",
+    "Placa 6: el CIADI no es un tribunal del Banco Mundial; depende administrativamente de él. Se nombra el CIADI y se lo describe como centro de arbitraje del Banco Mundial.",
+    "Confirmado: Burford presentó la demanda en el CIADI a mediados de septiembre de 2026 y el Gobierno informó al Senado un reclamo de US$ 14.400 millones (Perfil 25/11/2026)."
+   ],
+   "correcciones": [
+    {
+     "placa": 3,
+     "antes": "un fondo que en 2015 compró el juicio de Petersen por 15 millones de euros.",
+     "despues": "el fondo que financia el juicio de Petersen."
+    },
+    {
+     "placa": 4,
+     "antes": "Dijo que, con las leyes argentinas, los fondos no podían cobrarle esa plata al Estado.",
+     "despues": "Dijo que, según la ley argentina, los fondos no tenían derecho a reclamarle esa plata al Estado."
+    },
+    {
+     "placa": 5,
+     "antes": "Si la Corte dice que no, la condena queda anulada para siempre.",
+     "despues": "Si la Corte dice que no, la anulación de la condena queda firme."
+    },
+    {
+     "placa": 6,
+     "antes": "*US$ 14.400 millones en el tribunal de arbitraje del Banco Mundial*.",
+     "despues": "*US$ 14.400 millones en el CIADI, el centro de arbitraje del Banco Mundial*."
+    }
+   ],
+   "copy": "En 2012 el gobierno de Cristina Fernández de Kirchner expropió el 51% de YPF, que estaba en manos de la española Repsol. Los fondos Petersen y Eton Park dijeron que el Estado tenía que comprarles sus acciones y fueron a juicio en Nueva York. En 2023 la jueza Loretta Preska condenó a la Argentina a pagar US$ 16.100 millones, pero la Cámara de Apelaciones anuló la condena el 27 de marzo. Ahora la Argentina le pidió a la Corte Suprema de Estados Unidos que no revise el caso. Burford, el fondo que financia el juicio de Petersen, igual reclama US$ 14.400 millones en el Centro Internacional de Arreglo de Diferencias Relativas a Inversiones (CIADI), el centro de arbitraje del Banco Mundial. ¿Sabías de este juicio?",
+   "fuentes": [
+    "https://www.cronista.com/economia-politica/caso-ypf-la-argentina-pidio-a-la-corte-suprema-de-estados-unidos-que-no-revise-el-fallo-favorable-al-pais/ (escrito del 2 de diciembre ante la Corte Suprema; la Cámara del Segundo Circuito revirtió la condena de US$ 16.100 millones el 27 de marzo)",
+    "https://www.cronista.com/economia-politica/una-decada-de-batalla-judicial-la-cronologia-completa-del-caso-ypf-vs-burford-capital (expropiación del 51% en 2012 por el gobierno de Cristina Kirchner a Repsol; Petersen y Eton Park sin oferta pública; Preska condenó en 2023 a US$ 16.100 millones; Cámara 27 de marzo de 2026)",
+    "https://www.cronista.com/economia-politica/juicio-por-ypf-que-juega-a-favor-y-en-contra-de-burford-en-la-corte-suprema-de-eeuu-y-el-ciadi (si la Corte rechaza se agotan las vías en EE. UU.; el CIADI depende del Banco Mundial)",
+    "https://perfil.com/politica/juicio-por-ypf-burford-reclama-us-14.400-millones-a-la-argentina-en-una-nueva-demanda-ante-el-ciadi-a9N088Q6EPqD (Burford reclama US$ 14.400 millones ante el CIADI, que depende administrativamente del Banco Mundial)",
+    "https://www.lanacion.com.ar/economia/el-concurso-de-las-empresas-petersen-en-espana-desmintio-que-le-haya-vendido-el-juicio-a-burford-y-nid30042026/ (Burford financia el juicio; los 15 millones de euros por compra de derechos están en disputa y no se usan)"
+   ]
+  }
+ }
+}

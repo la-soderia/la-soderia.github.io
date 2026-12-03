@@ -16,6 +16,7 @@ No toca el arte que ya existe en estilo "vertigo".
 """
 import hashlib
 from huella_foto import misma_escena
+import clasificar_fotos
 import json
 import shutil
 import re
@@ -226,12 +227,12 @@ def asignar_fotos(slides, banco):
     usadas, fotos, donde = {}, [], {}
 
     def servir(i, caja, foco):
-        cands = [(b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
+        cands = [(b.get("stock", 0) >= clasificar_fotos.SOSPECHA, b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
                  if escala(b["tam"], caja) <= limite_de(slides[i]) and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)
                  and not any(abs(j - i) == 1 for j in donde.get(k, []))]  # nunca la misma foto en placas seguidas
         if not cands:
             return False
-        k = min(cands)[2]
+        k = min(cands)[-1]
         usadas[k] = usadas.get(k, 0) + 1
         donde.setdefault(k, []).append(i)
         b = banco[k]
@@ -417,6 +418,18 @@ def main(a):
                     al_banco([w["url"]], "Wikimedia Commons", w.get("fecha", "")[:10], w["pagina"], w["descripcion"], archivo=True,
                              extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": consulta, "anio": w.get("anio"),
                                     "caso": casos[0]["id"] if casos else ""}, tope=MAX_BANCO + MAX_ARCHIVO)
+        # Fotos de banco de imágenes sin crédito (clasificar_fotos.py): las casi seguras afuera, las dudosas al final y marcadas
+        limpio = []
+        for b in banco:
+            sc = clasificar_fotos.puntaje_stock(RAIZ / b["archivo"])
+            if sc is not None:
+                b["stock"] = sc
+            if sc is not None and sc >= clasificar_fotos.DESCARTE:
+                print(f"  {t['id']}: descarto {Path(b['archivo']).name} de {b['medio']} (foto de banco de imágenes, {sc})")
+                (RAIZ / b["archivo"]).unlink(missing_ok=True)
+                continue
+            limpio.append(b)
+        banco[:] = limpio
         # Reparto por tamaño: las más grandes a las placas a sangre, las medianas a los recuadros; sin agrandar ninguna
         slides = slides_de(ic)
         usadas = asignar_fotos(slides, banco)
@@ -432,6 +445,8 @@ def main(a):
                 que = f"Foto de archivo{anio} ({b['medio']}{lic}; {b['tam'][0]}x{b['tam'][1]} px). No va donde se pueda confundir con el hecho nuevo (una votación vieja junto a una votación de hoy); las placas nunca aclaran las fotos en el texto"
             if b["epigrafe"]:
                 que = f"{b['epigrafe'][:160]}. " + que
+            if b.get("stock", 0) >= clasificar_fotos.SOSPECHA:
+                que = f"POSIBLE FOTO DE BANCO DE IMÁGENES ({b['stock']}): revisar que sea del hecho y cambiarla si no lo es. " + que
             fotos.append({"archivo": str(dest.relative_to(RAIZ)), "medio": b["medio"], "fecha": b["fecha"], "que_muestra": que,
                           "nota_url": b["nota_url"], "foco": u["foco"], "color": True, "tam": b["tam"],
                           **({"es_archivo": True, "anio": b.get("anio")} if b["es_archivo"] else {})})

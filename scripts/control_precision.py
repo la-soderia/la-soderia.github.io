@@ -29,6 +29,8 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
      "fuentes" de data/verificacion/<id>.json. No cuentan los años ni los días de fecha ni las horas. Se escriben en
      letras (cinco, treinta y cinco) o en cifras (50.750, 50,7 %, US$50.750 millones) y se comparan por valor.
      Las excepciones van en data/control_excepciones.json ("cifras": [...] o "cifras_temas": {"tema_id": [...]}).
+ 14. Sin insultos ni agravios (3/12/2026): los hechos se cuentan con dureza, pero nunca se insulta a nadie ni a ningún
+     funcionario nacional (scripts/insultos.py). No mira las citas textuales entre comillas.
  11. La fecha va dentro de la oración, en texto normal: ninguna placa empieza con una fecha ("El martes 1 de
      diciembre", "Desde el 1 de enero", "Hoy", "Ayer"...) ni lleva una fecha entre *asteriscos* (negrita).
 Las excepciones legítimas se agregan en data/control_excepciones.json.
@@ -458,6 +460,17 @@ def controlar(ed, exc):
     for tid, a in (arte.items() if isinstance(arte, dict) else []):
         if isinstance(a, dict) and "fecha" in a:
             fallas.append((f"{tid}.arte", "fecha en las placas", "nunca va la fecha como elemento gráfico"))
+    # Regla 14: línea editorial, sin insultos en portada, placas, copy ni arte (J, 3/12/2026)
+    from insultos import buscar as insulto
+    for t in ed.get("temas", []) or []:
+        ic = t.get("idea_carrusel") or {}
+        partes = [("portada", ic.get("portada")), ("copy", ic.get("copy"))] + \
+                 [(f"placa{k}", texto_placa(p)) for k, p in enumerate(ic.get("placas") or [], 1)]
+        for donde, txt in partes:
+            m = insulto(txt)
+            if m:
+                fallas.append((f"{t.get('id')}.carrusel.{donde}", "insulto o agravio",
+                               f"«{m}»: se cuentan los hechos y se deja mal parado con datos, nunca se insulta"))
     for tid, a in (arte.items() if isinstance(arte, dict) else []):
         port = str((a or {}).get("portada") or "") if isinstance(a, dict) else ""
         for parte in [x.strip() for x in port.replace("*", "").split("|")]:

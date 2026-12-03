@@ -15,6 +15,7 @@ puede bajar fotos. Este paso corre en GitHub (con internet) antes de armar las p
 No toca el arte que ya existe en estilo "vertigo".
 """
 import hashlib
+from huella_foto import misma_escena
 import json
 import shutil
 import re
@@ -30,6 +31,9 @@ from control_arte import problema_foto, tam_imagen, es_webp, escala, caja_de, li
 RAIZ = Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 CRIMEN = re.compile(r"femicid|asesin|homicid|crimen|mataron|matar|muert[oa]s?\b|violaci|abuso sexual", re.I)
+# Una ley, un proyecto o una política sobre delitos no es un luto: va en azul "poder" (3/12/2026, Ficha Limpia
+# salió en blanco y negro porque su resumen nombraba homicidio y femicidio). El luto es para el hecho mismo.
+NO_LUTO = re.compile(r"\bley\b|proyecto|legislatura|senado|diputados|sancion|decreto|reforma|c[oó]digo|ficha limpia|presupuesto", re.I)
 
 
 MAX_BANCO = 40       # fotos del banco por tema, como tope
@@ -330,11 +334,10 @@ def main(a):
             if not hecho:
                 return False
             tam, dest = hecho[:2], hecho[2]
-            h = hashlib.sha1(dest.read_bytes()).hexdigest()
-            if h in huellas:  # la misma foto bajada desde otra nota
+            # la misma foto bajada desde otra nota, aunque venga en otro tamaño, formato o recorte (huella_foto.py)
+            if any(misma_escena(RAIZ / b["archivo"], dest) for b in banco):
                 dest.unlink()
                 return False
-            huellas.add(h)
             e = {"archivo": str(dest.relative_to(RAIZ)), "medio": medio, "fecha": fecha, "nota_url": nota_url,
                  "tam": list(tam), "epigrafe": epigrafe[:300], "es_archivo": archivo}
             if not archivo:
@@ -405,7 +408,7 @@ def main(a):
             if b["es_archivo"]:
                 anio = f" de {b['anio']}" if b.get("anio") else ""
                 lic = f", {b['licencia']}" if b.get("licencia") else ""
-                que = f"Foto de archivo{anio} ({b['medio']}{lic}; {b['tam'][0]}x{b['tam'][1]} px). Si va junto a un hecho nuevo, la placa tiene que aclarar que es de archivo"
+                que = f"Foto de archivo{anio} ({b['medio']}{lic}; {b['tam'][0]}x{b['tam'][1]} px). No va donde se pueda confundir con el hecho nuevo (una votación vieja junto a una votación de hoy); las placas nunca aclaran las fotos en el texto"
             if b["epigrafe"]:
                 que = f"{b['epigrafe'][:160]}. " + que
             fotos.append({"archivo": str(dest.relative_to(RAIZ)), "medio": b["medio"], "fecha": b["fecha"], "que_muestra": que,
@@ -417,7 +420,8 @@ def main(a):
         texto_tema = " ".join([t.get("titulo", ""), t.get("resumen", "")])
         nuevo = {"estilo": "vertigo", "auto": True, "etiqueta": ic.get("etiqueta") or t.get("seccion", ""),
                  "fotos": fotos, "banco": banco, "slides": slides}
-        if CRIMEN.search(texto_tema):
+        if ic.get("luto") is True or (ic.get("luto") is None and CRIMEN.search(t.get("titulo", ""))
+                                       and not NO_LUTO.search(texto_tema)):
             nuevo["fondo"] = "negro"
         arte[t["id"]] = nuevo
         cambios += 1

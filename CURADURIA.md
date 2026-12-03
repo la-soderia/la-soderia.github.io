@@ -188,5 +188,9 @@ Esto vale para los resúmenes, las claves, el "por qué importa" y las ideas de 
 - **Siempre gratis**: nada de APIs ni servicios pagos.
 
 ## Diseño "poder" y luto; el texto nunca tapa una cara (J, 2/12/2026, noche)
-- **El diseño a sangre en blanco y negro (velo negro, polvo, trama) es solo para asesinatos y luto** (`"fondo": "negro"` en data/fotos, que arte_auto pone solo si el tema es un crimen o una muerte). Todo lo demás va con el diseño **"poder"**: fotos en color, azul profundo 0C2B66 pleno detrás del texto que se abre hacia la foto, rótulos celeste, títulos en celeste pálido. Sin texturas.
+- **El diseño a sangre en blanco y negro (velo negro, polvo, trama) es solo para asesinatos y luto** (`"fondo": "negro"` en data/fotos). arte_auto lo pone si el TÍTULO es un crimen o una muerte y el tema no es una ley, un proyecto o una política sobre delitos (Ficha Limpia salió en luto el 3/12 por error). La curaduría puede decidirlo con `"luto": true` o `"luto": false` en `idea_carrusel`. Todo lo demás va con el diseño **"poder"**: fotos en color, azul profundo 0C2B66 pleno detrás del texto que se abre hacia la foto, rótulos celeste, títulos en celeste pálido. Sin texturas.
 - **El texto nunca va encima de una cara.** exportar_illustrator.py detecta las caras (YuNet de OpenCV, gratis, plantillas/modelos/) y elige dónde va el texto: arriba o abajo, cambia el encuadre o baja la foto a una franja que llega hasta el texto. En la portada, si el título taparía una cara, la foto va arriba y el título abajo sobre el azul. En el cierre, la caja de la pregunta se mueve a donde no haya caras.
+
+
+## Línea editorial de Soda (J, 3/12/2026)
+Soda hace periodismo. Los escándalos y errores de los funcionarios se cuentan con dureza, con hechos y fuentes, sin suavizar. **Jamás se insulta** a nadie, y en especial a ningún funcionario nacional, ni se lo llama corrupto o chorro sin condena: se cuenta la causa. Regla 14 de control_precision.py (scripts/insultos.py).

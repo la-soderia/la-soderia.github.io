@@ -42,7 +42,7 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
 - no tiene foto;
 - tiene una foto pixelada, borrosa o con aspecto de captura de video o de miniatura;
 - tiene una foto que **no es del hecho ni de la Argentina** cuando el tema es argentino (carteles en otro idioma, uniformes, enchufes o patentes de otro país, fotos de banco de imágenes);
-- tiene una foto de otro hecho presentada como si fuera de este (una reunión distinta, una marcha de otro año), salvo que la placa aclare que es de archivo;
+- tiene una foto de otro hecho presentada como si fuera de este (una reunión distinta, una marcha de otro año), y la placa NO lo arregla con una aclaración en el texto: se cambia la foto;
 - tiene una foto hecha con IA o un montaje.
 
 ### 4. Las reglas de la redacción
@@ -64,7 +64,7 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
   - Es un reconocimiento automático de voz, por eso trae `"verificar": true`. Chequear por otra vía (la misma frase en el texto de otra nota, o el video en el minuto indicado) antes de dejarla. Si no se puede confirmar la frase textual o quién la dice, no va.
   - Se corrige solo lo que el audio deja claro. Las frases entrecortadas o con palabras que no cierran se descartan, no se arreglan de memoria.
   - Se suma con `correcciones` o `placas_nuevas` (placa `cierre` con `"cita": true` o el `cita` de la cronología) y se anota en los motivos de qué video salió.
-- **Fotos de archivo.** En `data/fotos/<id>.json`, las fotos del banco con `"es_archivo": true` (con `"anio"` y epígrafe) son de otro momento: la ficha de 2017, la marcha de hace años. Sirven, en especial en un caso judicial con historia, pero si una placa las muestra junto a un hecho nuevo **la placa tiene que aclarar que es de archivo** ("en una foto de 2017"). Si no lo aclara, se agrega la aclaración o se cambia la foto. Una foto de archivo con licencia de Wikimedia Commons se revisa que sea de la persona o del hecho (no un homónimo).
+- **Fotos de archivo.** En `data/fotos/<id>.json`, las fotos del banco con `"es_archivo": true` (con `"anio"` y epígrafe) son de otro momento: la ficha de 2017, la marcha de hace años. Sirven, en especial en un caso judicial con historia, pero **las placas nunca aclaran las fotos en el texto** ("Las fotos de Frigerio son de archivo", "en la foto de archivo...": J lo pidió el 2/12 y control_arte.py lo frena desde el 3/12). Si una foto de archivo se puede confundir con el hecho nuevo (una votación vieja en una placa sobre la votación de hoy), se cambia la foto; si no se confunde (un retrato del funcionario), va sin aclarar. Una foto de archivo con licencia de Wikimedia Commons se revisa que sea de la persona o del hecho (no un homónimo).
 
 ## Qué escribir
 `data/verificacion/<id>.json`:
@@ -103,3 +103,13 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
 Después: `git add data/verificacion/<id>.json`, commit "Verificación de la edición <id>" y push (con `git pull --rebase` antes si hace falta). El push dispara el aviso, que manda solo los carruseles en `"ok"`.
 
 No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.
+
+
+## Sin insultos (3/12/2026)
+- Los escándalos y errores de los funcionarios se cuentan con dureza, con hechos y fuentes, sin suavizar.
+- **Jamás se insulta** a nadie, y en especial a ningún funcionario nacional, ni en placas, ni en la portada, ni en el copy. Tampoco se califica de "corrupto", "chorro" o "delincuente" a alguien sin condena: se cuenta la causa. Las citas textuales de otros entre comillas son información y pueden ir. Lo frena en código `scripts/insultos.py` (regla 14 de control_precision y control_arte).
+- El verificador corrige el agravio reescribiendo con el hecho que lo sostiene, no lo frena.
+
+## Fotos repetidas (3/12/2026)
+- En todo el carrusel se repite como mucho UNA foto. La misma toma bajada de dos medios, en otro tamaño o con otro recorte, cuenta como la misma (control_arte.py la reconoce con `huella_foto.py`). Ficha Limpia salió con dos escenas en cinco placas y no puede volver a pasar.
+- Si el banco no alcanza, buscar más fotos (otras notas del tema, Casa Rosada, Congreso, Legislaturas, Wikimedia) antes de repetir; si igual no alcanza, se frena con ese motivo.

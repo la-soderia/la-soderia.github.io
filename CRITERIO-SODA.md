@@ -2,6 +2,9 @@
 
 Este archivo guía la `idea_carrusel` de cada edición. **El carrusel lo redacta la redacción de Soda**; el motor solo recomienda un enfoque y un borrador de placas. Se actualiza cada vez que la redacción comparte carruseles nuevos o corrige el criterio.
 
+## Línea editorial (J, 3/12/2026)
+Soda hace periodismo. Cuando un funcionario se equivoca o hay un escándalo, se cuenta con dureza y sin suavizar, con hechos chequeados y fuentes. Jamás se insulta a nadie, y menos a un funcionario nacional. Lo que deja mal parado es el dato chequeado, nunca el adjetivo.
+
 ## Referencia principal: "Cómo garcar a un tren lleno de gente" (tren San Martín)
 Las placas están en `criterio/2026-carrusel-tren-san-martin/`, en la carpeta del proyecto. Este es el modelo a seguir.
 

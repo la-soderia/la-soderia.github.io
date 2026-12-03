@@ -8,7 +8,11 @@ Por cada carrusel en estilo "vertigo" lo FRENA si:
      exportar_illustrator.py) la escala necesaria pasa de 1.1 ("la foto de la placa 2 se agrandaría 1.3 veces");
   3. alguna foto tiene proporción de frame de video o miniatura (más ancha que 1.9:1, como 1024x512)
      o pesa sospechosamente poco para su tamaño (imagen reescalada o muy comprimida);
-  4. la misma foto se repite en dos placas, salvo una sola repetición con otro encuadre (foco distinto);
+  4. la misma foto se repite en dos placas, salvo una sola repetición con otro encuadre (foco distinto),
+     y en todo el carrusel hay como mucho UNA placa que repite (3/12/2026: Ficha Limpia salió con dos escenas en
+     cinco placas). "Misma foto" = misma escena aunque cambie el archivo, el tamaño o el recorte (huella_foto.py);
+  6. el texto final de una placa (después del verificador) tiene notas internas o aclaraciones sobre las fotos
+     ("Las fotos de Frigerio son de archivo", 3/12/2026) o un insulto (insultos.py, línea editorial de Soda);
   5. el carrusel tiene menos de 5 placas (portada, 3 interiores y cierre).
 Un carrusel frenado queda marcado en el json con "frenado": [motivos legibles para un periodista];
 placas.py no lo dibuja y el aviso lo nombra con su motivo. Si en una corrida posterior pasa, se saca la marca.
@@ -26,6 +30,7 @@ Uso:
 """
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -124,9 +129,32 @@ def problema_foto(ruta, ficha=False):
     return None
 
 
-def _huella(ruta):
-    p = Path(ruta)
-    return hashlib.sha1(p.read_bytes()).hexdigest() if p.exists() else str(ruta)
+NOTA_INTERNA = re.compile(r"pendiente|cuando se confirme|completar|\bTODO\b|fotos? (\w+ ){0,4}(es|son) de archivo|"
+                          r"\(de (?:la |el |los |las )?[A-ZÁÉÍÓÚ][\w ]+\)|en la foto de archivo", re.I)
+
+
+def corregir_textos(arte):
+    """Arregla en el lugar lo que tiene arreglo sin criterio (J: los controles corrigen, no solo frenan):
+    "Capital Humano (de la Nación)" pasa a "Capital Humano de la Nación" y se borran las oraciones que aclaran fotos
+    ("Las fotos de Frigerio son de archivo."). Devuelve True si cambió algo."""
+    cambio = False
+    for s in arte.get("slides") or []:
+        for c in ("titulo", "texto", "volanta"):
+            v = s.get(c)
+            if not isinstance(v, str):
+                continue
+            n = re.sub(r" \((de (?:la |el |los |las )?[A-ZÁÉÍÓÚ][^()]{1,40})\)", r" \1", v)
+            n = re.sub(r"\s*[^.]*\b(fotos?|im[aá]gen(es)?)\b[^.]*\bde archivo\b[^.]*\.?", "", n, flags=re.I).strip()
+            if n != v:
+                s[c] = n
+                cambio = True
+    return cambio
+
+
+def _escenas(fotos, raiz):
+    """Número de escena de cada foto del carrusel (la misma toma bajada de dos medios cuenta como una)."""
+    from huella_foto import escenas
+    return escenas([raiz / f.get("archivo", "") for f in fotos])
 
 
 def usos(slide):
@@ -146,6 +174,8 @@ def revisar(arte, raiz=RAIZ):
     slides = arte.get("slides") or []
     motivos = []
     sin_foto, vistas = [], {}
+    escena = _escenas(fotos, raiz)
+    repetidas = 0
     if len(slides) < PLACAS:
         motivos.append(f"Tiene solo {len(slides)} placas y hacen falta {PLACAS}")
     for n, s in enumerate(slides, 1):
@@ -168,7 +198,7 @@ def revisar(arte, raiz=RAIZ):
                     pass
             if ficha:  # la ficha del condenado puede repetir la foto de la portada (así se publicó Micaela)
                 continue
-            h = _huella(ruta)
+            h = escena[k]
             foco = fotos[k].get("foco") or [0.5, 0.5]
             previos = vistas.setdefault(h, [])
             if previos and previos[-1][0] != n:
@@ -177,8 +207,23 @@ def revisar(arte, raiz=RAIZ):
                 if len(previos) >= 2 or not distinto:
                     motivos.append(f"Las placas {previos[0][0]} y {n} usan la misma foto" + ("" if len(previos) < 2 else " (más de dos veces)")
                                    + ("" if distinto else " con el mismo encuadre"))
+            if previos and previos[-1][0] != n:
+                repetidas += 1
             if not previos or previos[-1][0] != n:
                 previos.append((n, foco))
+    from insultos import buscar as insulto
+    for n, s in enumerate(slides, 1):
+        txt = " ".join(str(s.get(c) or "") for c in ("titulo", "texto", "volanta"))
+        m = NOTA_INTERNA.search(txt)
+        if m:
+            motivos.append(f"La placa {n} tiene una nota interna («{m.group(0)}»): lo que no va publicado no va en la placa")
+        m = insulto(txt)
+        if m:
+            motivos.append(f"La placa {n} tiene un insulto («{m}»): se informa y se deja mal parado con hechos, nunca se insulta")
+    if repetidas > 1:
+        distintas = len({escena[k] for s_ in slides for k, f, _, _ in usos(s_) if 0 <= k < len(fotos) and not f})
+        motivos.append(f"El carrusel tiene {distintas} fotos distintas para {len(slides)} placas: "
+                       "se admite repetir una sola vez (la misma toma de otro medio o con otro recorte cuenta como repetida)")
     if sin_foto:
         lista = ", ".join(map(str, sin_foto[:-1])) + (" y " if len(sin_foto) > 1 else "") + str(sin_foto[-1])
         plural = "las placas" if len(sin_foto) > 1 else "la placa"
@@ -210,6 +255,7 @@ def main(args):
             motivos = ["No se armó el arte del carrusel: no hay fotos"]
             arte[t["id"]] = a = {"estilo": "vertigo", "fotos": [], "slides": []}
         else:
+            cambio |= corregir_textos(a)
             motivos = revisar(a)
         if motivos:
             if a.get("frenado") != motivos:

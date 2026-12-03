@@ -15,6 +15,11 @@ Las citas salen de un reconocimiento automático de voz: son candidatas y hay qu
 
 Nunca rompe el workflow: ante cualquier problema sale con 0 y deja constancia. Tiene un presupuesto de tiempo
 total (SODA_AV_PRESUPUESTO_S, 660 s por defecto): lo que no llega se anota como "sin_tiempo".
+YouTube bloquea a GitHub, así que los videos de YouTube los baja la Mac de J cuando está prendida (pedido de J, 2/12/2026):
+  - SODA_AV_MODO=mac (lo corre ~/Proyectos/motor-soda/mac/vigia.sh): solo YouTube; deja data/transcripciones/<id>/mac/<tema>.json
+    y la marca mac/LISTO.json;
+  - SODA_AV_ESPERAR_MAC=<segundos> (en GitHub): no intenta YouTube, transcribe el resto, espera la marca de la Mac hasta
+    ese tiempo desde que arrancó y suma lo que trajo la Mac. Si la Mac está apagada, sigue sin YouTube.
 Variables: SODA_WHISPER_CLI, SODA_WHISPER_MODEL (rutas), SODA_AV_MAX_VIDEOS (por corrida, 6), SODA_AV_MAX_SEG (600).
 """
 import html as htmllib
@@ -43,6 +48,8 @@ MODELO = os.environ.get("SODA_WHISPER_MODEL") or str(RAIZ / "salida" / "whisper"
 # Si hay un solo video para transcribir y existe este modelo (más lento y más preciso), se usa este
 MODELO_GRANDE = os.environ.get("SODA_WHISPER_MODEL_GRANDE") or str(Path(MODELO).with_name("ggml-small.bin"))
 INICIO = time.time()
+MODO_MAC = os.environ.get("SODA_AV_MODO") == "mac"
+ESPERAR_MAC = int(os.environ.get("SODA_AV_ESPERAR_MAC", "0") or 0)
 PUBLICIDAD = re.compile(r"doubleclick|googlesyndication|adservice|/ads?/|publicidad|vast|imasdk|taboola|outbrain", re.I)
 
 
@@ -399,6 +406,8 @@ def main(a):
     eid = ed.get("id") or archivo.stem
     temas = (ed.get("temas") or [])[:5]
     salida_dir = RAIZ / "data" / "transcripciones" / eid
+    if MODO_MAC:
+        salida_dir = salida_dir / "mac"
     salida_dir.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=5) as ex:
         por_tema = list(ex.map(videos_del_tema, temas))
@@ -410,6 +419,11 @@ def main(a):
     # el primer video de cada tema primero, después los segundos, para repartir el tiempo entre temas
     cola = [(t, vs[k]) for k in range(MAX_POR_TEMA) for t, vs in zip(temas, por_tema) if len(vs) > k]
     cola.sort(key=lambda tv: 0 if _youtube(tv[1]["url"]) else 1)  # YouTube primero: los subtítulos salen en segundos
+    hay_youtube = any(_youtube(v["url"]) for _, v in cola)
+    if MODO_MAC:
+        cola = [tv for tv in cola if _youtube(tv[1]["url"])]
+    elif ESPERAR_MAC:
+        cola = [tv for tv in cola if not _youtube(tv[1]["url"])]
     for t, v in cola:
         if hecho >= MAX_VIDEOS:
             break
@@ -429,11 +443,47 @@ def main(a):
         if not r.get("error"):  # se guarda apenas está, para que el verificador lo tenga aunque falten videos largos
             escribir(eid, temas, por_tema, listos, salida_dir)
             guardar(eid, f"Audiovisual: {t['id']}")
+    if ESPERAR_MAC and not MODO_MAC and hay_youtube:
+        sumar_mac(eid, temas, por_tema, listos)
     escribir(eid, temas, por_tema, listos, salida_dir)
     total = sum(len(d) for d in ([r for r in x if not r.get("error")] for x in listos.values()))
     print(f"{eid}: {sum(len(v) for v in por_tema)} videos encontrados, {total} transcriptos, {round(time.time() - INICIO)} s")
     listo(eid, salida_dir, f"{sum(len(v) for v in por_tema)} videos encontrados, {total} transcriptos")
     return 0
+
+
+def sumar_mac(eid, temas, por_tema, listos):
+    """Espera la marca de la Mac (data/transcripciones/<id>/mac/LISTO.json en origin/main) y suma sus videos de YouTube."""
+    ruta = f"data/transcripciones/{eid}/mac"
+    g = lambda *c: subprocess.run(["git", *c], capture_output=True, text=True, cwd=RAIZ)
+    llego = False
+    while True:
+        g("fetch", "-q", "origin", "main")
+        if g("cat-file", "-e", f"origin/main:{ruta}/LISTO.json").returncode == 0:
+            llego = True
+            break
+        if time.time() - INICIO > ESPERAR_MAC:
+            break
+        print("  esperando los videos de YouTube de la Mac...")
+        time.sleep(30)
+    for t, vs in zip(temas, por_tema):
+        tiene_yt = [v for v in vs[:MAX_POR_TEMA] if _youtube(v["url"])]
+        if not tiene_yt:
+            continue
+        doc = {}
+        if llego:
+            r = g("show", f"origin/main:{ruta}/{t['id']}.json")
+            if r.returncode == 0:
+                try:
+                    doc = json.loads(r.stdout)
+                except ValueError:
+                    doc = {}
+        traidos = {x["url"] for x in doc.get("videos", [])}
+        listos[t["id"]].extend(doc.get("videos", []))
+        motivo = "YouTube: la Mac no lo pudo bajar" if llego else "YouTube: la Mac estaba apagada (no llegó a tiempo)"
+        listos[t["id"]].extend({"url": v["url"], "medio": v["medio"], "nota_url": v["nota_url"], "error": motivo}
+                               for v in tiene_yt if v["url"] not in traidos)
+    print("  Mac:", "llegaron sus videos de YouTube" if llego else "no llegó a tiempo, sigo sin YouTube")
 
 
 def listo(eid, salida_dir, resumen):
@@ -480,7 +530,7 @@ if __name__ == "__main__":
         try:  # igual se marca como terminado, para que el verificador no espere de más
             arch = Path(sys.argv[1]) if sys.argv[1:] else RAIZ / "data" / "edicion.json"
             eid = json.loads(arch.read_text(encoding="utf-8")).get("id") or arch.stem
-            listo(eid, RAIZ / "data" / "transcripciones" / eid, "falló: " + str(ex)[:150])
+            listo(eid, RAIZ / "data" / "transcripciones" / eid / ("mac" if MODO_MAC else ""), "falló: " + str(ex)[:150])
         except Exception:
             pass
         sys.exit(0)

@@ -67,6 +67,7 @@ jobs:
           SODA_YTDLP_ARGS: "--js-runtimes node"
           SODA_AV_PRESUPUESTO_S: "2700"
           SODA_AV_GUARDAR: "1"
+          SODA_AV_ESPERAR_MAC: "600"   # YouTube lo baja la Mac de J (vigia.sh); se la espera hasta 10 minutos
         run: |
           git config user.name "carruseles-bot"
           git config user.email "carruseles-bot@users.noreply.github.com"

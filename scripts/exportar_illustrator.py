@@ -128,7 +128,8 @@ def elementos(s, pal, fotos, seccion, entra=False):
 # Estilo "vertigo": la estructura de los posteos de Vértigo con el manual de marca de Soda
 # (pedido de J, 2/12/2026). Celeste Soda 0A7DC8, celeste pálido BCE3F9, hueso F3F0EA,
 # Right Grotesk, logo siempre blanco o negro. Portadas sin punto final.
-V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#0D0D0D", blanco="#FFFFFF", negro="#0B0B0B", azul="#144488")
+V = dict(hueso="#F3F0EA", celeste="#0A7DC8", palido="#BCE3F9", tinta="#0D0D0D", blanco="#FFFFFF", negro="#0B0B0B", azul="#144488",
+         poder="#0C2B66")  # azul profundo del diseño "poder" (todo lo que no es luto)
 FRANJA = 620  # alto de la foto en franja de las placas de texto (la mide también control_arte.py)
 CAJA_FICHA = (340, 300)  # fichas de la cronología (las mide también control_arte.py)
 TRAMA = 22  # opacidad de la trama de semitono sobre las fotos
@@ -143,6 +144,110 @@ def flechas_svg(color):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="884 1186 134 112">{cuerpo}</svg>'
 
 
+def es_luto(arte):
+    """El diseño a sangre en blanco y negro (velo negro, polvo, trama) es SOLO para asesinatos y luto (J, 2/12/2026).
+    Todo lo demás va con el diseño "poder": fotos en color y azul profundo."""
+    return arte.get("fondo") == "negro"
+
+
+# --- Caras: el texto nunca va encima de una cara (J, 2/12/2026: "jamás lo hubiera puesto un humano ahí") ----------
+_CARAS = {}
+
+
+def caras_imagen(ruta):
+    """Caras de la foto (OpenCV, gratis), en proporciones 0-1 de la imagen. [] si no hay OpenCV."""
+    ruta = str(ruta)
+    if ruta in _CARAS:
+        return _CARAS[ruta]
+    cajas = []
+    try:
+        import cv2
+        img = cv2.imread(ruta)
+        if img is not None:
+            ih, iw = img.shape[:2]
+            modelo = RAIZ / "plantillas" / "modelos" / "face_detection_yunet_2023mar.onnx"
+            if modelo.exists() and hasattr(cv2, "FaceDetectorYN"):
+                # YuNet (OpenCV Zoo, gratis): ve caras de frente, de perfil, chicas y en sombra
+                k = min(1.0, 1600 / max(iw, ih))
+                chica = cv2.resize(img, (int(iw * k), int(ih * k))) if k < 1 else img
+                det = cv2.FaceDetectorYN.create(str(modelo), "", (chica.shape[1], chica.shape[0]), 0.6, 0.3, 5000)
+                _, caras = det.detect(chica)
+                for c in (caras if caras is not None else []):
+                    x, y, w, h = c[:4] / k
+                    cajas.append((x / iw, y / ih, (x + w) / iw, (y + h) / ih))
+            else:
+                gris = cv2.equalizeHist(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY))
+                minimo = max(24, int(min(iw, ih) * 0.04))
+                for nombre in ("haarcascade_frontalface_default.xml", "haarcascade_profileface.xml"):
+                    cc = cv2.CascadeClassifier(cv2.data.haarcascades + nombre)
+                    for (x, y, w, h) in cc.detectMultiScale(gris, scaleFactor=1.1, minNeighbors=6, minSize=(minimo, minimo)):
+                        cajas.append((x / iw, y / ih, (x + w) / iw, (y + h) / ih))
+    except ImportError:
+        print("Sin OpenCV: no se pueden ubicar las caras")
+    _CARAS[ruta] = cajas
+    return cajas
+
+
+def caras_en_placa(fd, x, y, w, h, foco=None):
+    """Cajas de las caras (con margen) en coordenadas de la placa, para la foto fd puesta a sangre en (x, y, w, h)."""
+    ruta = RAIZ / fd["archivo"]
+    cajas = caras_imagen(ruta)
+    if not cajas:
+        return []
+    iw, ih = S.P.tam_imagen(ruta)
+    if fd.get("recorte"):
+        x0, y0, x1, y1 = fd["recorte"]
+        k = max(w / (x1 - x0), h / (y1 - y0))
+        ox = x - x0 * k + (w - (x1 - x0) * k) / 2
+        oy = y - y0 * k + (h - (y1 - y0) * k) / 2
+    else:
+        fx, fy = foco or fd.get("foco", [0.5, 0.5])
+        k = max(w / iw, h / ih)
+        dw, dh = iw * k, ih * k
+        ox = x + (0 if fx < 0.34 else (w - dw if fx > 0.66 else (w - dw) / 2))
+        oy = y + (0 if fy < 0.34 else (h - dh if fy > 0.66 else (h - dh) / 2))
+    out = []
+    for (a, b, c, d) in cajas:
+        cx0, cy0, cx1, cy1 = ox + a * iw * k, oy + b * ih * k, ox + c * iw * k, oy + d * ih * k
+        mx, my = (cx1 - cx0) * 0.25, (cy1 - cy0) * 0.35  # margen: frente, pelo y mentón
+        cx0, cy0, cx1, cy1 = max(x, cx0 - mx), max(y, cy0 - my), min(x + w, cx1 + mx), min(y + h, cy1 + my)
+        if cx1 > cx0 and cy1 > cy0:
+            out.append((cx0, cy0, cx1, cy1))
+    return out
+
+
+def libre(cajas, y0, y1, x0=60, x1=W - 60):
+    return not any(c[1] < y1 and c[3] > y0 and c[0] < x1 and c[2] > x0 for c in cajas)
+
+
+def ubicar(fd, zonas, x=0, y=0, w=W, h=H):
+    """Elige el encuadre (foco) y la zona del texto para que no tape ninguna cara. zonas: [(nombre, y0, y1), ...]
+    en orden de preferencia. Devuelve (foco, nombre) o (None, None) si no hay forma."""
+    if not fd:
+        return None, zonas[0][0]
+    fx, fy = fd.get("foco", [0.5, 0.5])
+    for foco in ([fx, fy], [fx, 0.0], [fx, 1.0]):
+        cajas = caras_en_placa(fd, x, y, w, h, foco)
+        for nombre, y0, y1 in zonas:
+            if libre(cajas, y0, y1):
+                return foco, nombre
+    return None, None
+
+
+def foto_v(fd, x, y, w, h, luto, s, foco=None):
+    f = foto(fd, x, y, w, h)
+    if foco:
+        f["foco"] = foco
+    f["bn"] = luto and not s.get("color")  # en "poder" las fotos van en color
+    return f
+
+
+def degrade_azul(hacia, desde, opacidad=92, lleno=100):
+    """Degradé del azul de poder: opaco del lado del texto ("abajo" o "arriba") y transparente hacia la foto.
+    desde y lleno van en % medidos desde el lado transparente: hasta "desde" no hay azul y desde "lleno" es pleno."""
+    return dict(tipo="degrade", color=V["poder"], hacia=hacia, desde=desde, lleno=lleno, opacidad=opacidad)
+
+
 def texturas(x, y, w, h, portada=False):
     """Las texturas del carrusel de Micaela tal como se publicó (sacadas del .ai de la redacción, 2/12/2026):
     polvo y rayones de película en Oscurecer y, encima, la trama en Superponer (tela en la portada, semitono
@@ -154,14 +259,22 @@ def texturas(x, y, w, h, portada=False):
             dict(tipo="textura", archivo="semitono.jpg", x=x, y=y, w=w, h=h, modo="overlay", opacidad=21)]
 
 
-def fondo_foto(out, fs, arte, s, opacidad=None, degrade=False):
-    """Foto a sangre en blanco y negro, con trama de semitono y velo oscuro (como se publicó Micaela, 2/12/2026)."""
-    crimen = arte.get("fondo") == "negro"
+def fondo_foto(out, fs, arte, s, opacidad=None, degrade=False, foco=None):
+    """Luto: foto a sangre en blanco y negro, con trama de semitono y velo oscuro (como se publicó Micaela, 2/12/2026).
+    Poder (todo lo demás): foto en color con velo azul profundo, sin texturas."""
+    crimen = es_luto(arte)
+    if not crimen:
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["poder"]))
+        if fs:
+            out.append(foto_v(fs[0], 0, 0, W, H, False, s, foco))
+        if degrade:
+            out.append(degrade_azul("abajo", 30, 90))
+        else:
+            out.append(dict(tipo="velo", color=V["poder"], opacidad=opacidad or 55))
+        return
     out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"]))
     if fs:
-        f = foto(fs[0], 0, 0, W, H)
-        f["bn"] = not s.get("color")
-        out.append(f)
+        out.append(foto_v(fs[0], 0, 0, W, H, True, s, foco))
     if degrade:
         out.append(dict(tipo="degrade", desde=30, opacidad=88))
     else:  # en el .ai la foto va al 46 % sobre negro: es un velo negro del 54 %
@@ -196,16 +309,22 @@ def elementos_v(s, fotos, arte):
     ids = s["foto"] if isinstance(s.get("foto"), list) else [s.get("foto")]
     fs = [fotos[k] for k in ids if isinstance(k, int) and k < len(fotos)]
     out = []
+    luto = es_luto(arte)
     if L == "portada":
-        alto_foto = s.get("foto_alto")  # foto arriba y el título sobre negro, para que no tape la cara
-        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"]))
+        alto_foto = s.get("foto_alto")  # foto arriba y el título sobre un fondo liso, para que no tape la cara
+        foco = None
+        if fs and not alto_foto:
+            alto_tit = (85 if arte.get("etiqueta") else 0) + 131 * 0.95 * max(2, renglones(s.get("titulo", ""), 131, 820)) + 60
+            foco, _ = ubicar(fs[0], [("abajo", H - 60 - alto_tit - 40, H)])
+            if foco is None:  # ningún encuadre deja libre el título: la foto arriba y el título abajo, sobre el fondo
+                alto_foto = int(H - alto_tit - 120)
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"] if luto else V["poder"]))
         if fs:
-            f = foto(fs[0], 0, 0, W, alto_foto or H)
-            f["bn"] = not s.get("color")
-            out.append(f)
-            out.extend(texturas(0, 0, W, alto_foto or H, portada=True))
+            out.append(foto_v(fs[0], 0, 0, W, alto_foto or H, luto, s, foco))
+            if luto:
+                out.extend(texturas(0, 0, W, alto_foto or H, portada=True))
         if not alto_foto:
-            out.append(dict(tipo="degrade", desde=35, opacidad=86))
+            out.append(dict(tipo="degrade", desde=35, opacidad=86) if luto else degrade_azul("abajo", 40, 94))
         out.append(dict(tipo="logo", archivo=LOGO_NEGRO if s.get("logo") == "negro" else LOGO_BLANCO, x=80, y=95, h=62))
         y_et = (alto_foto + 60) if alto_foto else 840
         if arte.get("etiqueta"):
@@ -215,25 +334,49 @@ def elementos_v(s, fotos, arte):
         out.append(txt(67, y_et, 820, H - y_et - 40, titulo, 131, V["blanco"], V["palido"], negra=True, mayus=True, inter=0.95))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "texto":
-        if s.get("foto_franja") and fs:  # la foto no da para ir a sangre: va en una franja abajo, a todo el ancho
-            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"]))
-            f = foto(fs[0], 0, H - FRANJA, W, FRANJA)
-            f["bn"] = not s.get("color")
-            out.append(f)
-            out.append(dict(tipo="velo", color="#000000", opacidad=25, x=0, y=H - FRANJA, w=W, h=FRANJA))
-            out.extend(texturas(0, H - FRANJA, W, FRANJA))
-        else:
-            fondo_foto(out, fs, arte, s)
         lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
-        y = 110
+        n_tit = sum(renglones(x, 96, 900) for x in lineas)
+        alto = (96 * n_tit + 45 if lineas else 0) + (alto_rotulo(s["rotulo"], 36) + 45 if s.get("rotulo") else 0) \
+            + int(40 * 1.3 * renglones(s.get("texto", ""), 40, 910, negra=False)) + 30
+        franja = bool(s.get("foto_franja") and fs)
+        foco, zona = None, "arriba"
+        if fs and not franja:
+            foco, zona = ubicar(fs[0], [("arriba", 80, 110 + alto + 20), ("abajo", 1170 - alto - 20, 1190)])
+            if zona is None:  # el texto taparía una cara en cualquier lado: la foto va en franja abajo
+                franja, zona = True, "arriba"
+        alto_franja = FRANJA
+        if franja:  # la foto va abajo, a todo el ancho, desde donde termina el texto (sin hueco), y el texto sobre el fondo liso
+            alto_franja = max(FRANJA, min(H - 300, H - (110 + alto + 30)))
+            yf = H - alto_franja
+            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"] if luto else V["poder"]))
+            out.append(foto_v(fs[0], 0, yf, W, alto_franja, luto, s))
+            if luto:
+                out.append(dict(tipo="velo", color="#000000", opacidad=25, x=0, y=yf, w=W, h=alto_franja))
+                out.extend(texturas(0, yf, W, alto_franja))
+            else:  # la foto se funde con el azul en su borde de arriba
+                out.append(dict(tipo="degrade", color=V["poder"], hacia="arriba", desde=0, opacidad=100, x=0, y=yf, w=W, h=140))
+        elif luto:
+            fondo_foto(out, fs, arte, s, foco=foco)
+        else:
+            out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["poder"]))
+            if fs:
+                out.append(foto_v(fs[0], 0, 0, W, H, False, s, foco))
+            # azul pleno detrás de todo el texto, que se abre hacia la foto (si no, sobre una foto clara no se lee)
+            if zona == "arriba":
+                fin_t = 110 + alto
+                out.append(degrade_azul("arriba", max(0, 100 * (H - fin_t - 280) / H), 95, 100 * (H - fin_t - 30) / H))
+                out.append(degrade_azul("abajo", 80, 75))  # base azul para que se lean el logo y las flechas
+            else:
+                ini_t = 1170 - alto
+                out.append(degrade_azul("abajo", max(0, 100 * (ini_t - 280) / H), 95, 100 * (ini_t - 30) / H))
+        y = 110 if zona == "arriba" else 1170 - alto
         if lineas:
-            n = sum(renglones(x, 96, 900) for x in lineas)
-            out.append(txt(85, y, 910, 96 * n + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.95))
-            y += 96 * n + 45
+            out.append(txt(85, y, 910, 96 * n_tit + 20, "\r".join(lineas), 96, V["palido"], V["palido"], negra=True, mayus=True, inter=0.95))
+            y += 96 * n_tit + 45
         if s.get("rotulo"):
             out.append(rotulo(85, y, s["rotulo"], 36, V["blanco"], V["celeste"], V["azul"]))
             y += alto_rotulo(s["rotulo"], 36) + 45
-        fin = (H - FRANJA - 40) if s.get("foto_franja") and fs else 1170
+        fin = (H - alto_franja - 20) if franja else 1170
         out.append(txt(85, y, 910, fin - y, s.get("texto", ""), 40, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
@@ -314,13 +457,15 @@ def elementos_v(s, fotos, arte):
                 out.append(txt(110, 760, 860, 250, s["texto"], 40, V["blanco"], V["palido"], alin="center", inter=1.3, resaltado_negrita=True))
             out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1110, h=150, centrado=True))
             return out
-        fondo_foto(out, fs, arte, s, opacidad=45)
-        out.append(dict(tipo="rect", capa="TEXTOS", x=134, y=534, w=840, h=290, color=V["celeste"], nombre="sombra pregunta"))
-        out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
-        out.append(txt(150, 555, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
+        foco, zona = ubicar(fs[0], [("520", 500, 830), ("200", 180, 510), ("830", 810, 1140)]) if fs else (None, "520")
+        dy = int(zona or 520) - 520  # la caja de la pregunta donde no tape caras (si no hay lugar, al medio)
+        fondo_foto(out, fs, arte, s, opacidad=45, foco=foco)
+        out.append(dict(tipo="rect", capa="TEXTOS", x=134, y=534 + dy, w=840, h=290, color=V["celeste"], nombre="sombra pregunta"))
+        out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520 + dy, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
+        out.append(txt(150, 555 + dy, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
                        50, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center", inter=1.05))
         if s.get("texto"):
-            out.append(txt(150, 715, 780, 70, "*" + S.sin_punto(s["texto"]).replace("*", "") + "*", 40, V["celeste"], V["celeste"],
+            out.append(txt(150, 715 + dy, 780, 70, "*" + S.sin_punto(s["texto"]).replace("*", "") + "*", 40, V["celeste"], V["celeste"],
                            v="center", alin="center", resaltado_negrita=True))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
     return out

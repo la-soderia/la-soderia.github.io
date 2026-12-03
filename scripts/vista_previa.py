@@ -124,8 +124,12 @@ def placa(elems, paq, tmp, cuadrado=True):
         elif t == "foto":
             capas["FOTOS"] += foto(e, paq, tmp, n)
         elif t == "degrade":
-            capas["FOTOS"] += (f'<linearGradient id="g{n}" x1="0" y1="0" x2="0" y2="1"><stop offset="{e.get("desde", 35) / 100}" stop-color="#000" stop-opacity="0"/>'
-                               f'<stop offset="1" stop-color="#000" stop-opacity="{e.get("opacidad", 82) / 100}"/></linearGradient><rect width="{W}" height="{H}" fill="url(#g{n})"/>')
+            c = e.get("color", "#000")  # "hacia": del lado opaco (abajo, por defecto, o arriba)
+            y1, y2 = ("1", "0") if e.get("hacia") == "arriba" else ("0", "1")
+            capas["FOTOS"] += (f'<linearGradient id="g{n}" x1="0" y1="{y1}" x2="0" y2="{y2}"><stop offset="{e.get("desde", 35) / 100}" stop-color="{c}" stop-opacity="0"/>'
+                               f'<stop offset="{e.get("lleno", 100) / 100}" stop-color="{c}" stop-opacity="{e.get("opacidad", 82) / 100}"/>'
+                               f'<stop offset="1" stop-color="{c}" stop-opacity="{e.get("opacidad", 82) / 100}"/></linearGradient>'
+                               f'<rect x="{e.get("x", 0)}" y="{e.get("y", 0)}" width="{e.get("w", W)}" height="{e.get("h", H)}" fill="url(#g{n})"/>')
         elif t == "velo":
             capas["FOTOS"] += f'<rect x="{e.get("x", 0)}" y="{e.get("y", 0)}" width="{e.get("w", W)}" height="{e.get("h", H)}" fill="{e.get("color", "#000")}" opacity="{e.get("opacidad", 40) / 100}"/>'
         elif t == "texto":

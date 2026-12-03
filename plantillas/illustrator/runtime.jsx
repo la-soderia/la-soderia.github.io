@@ -238,13 +238,16 @@ function degrade(layer, mesa, e) {
   var gr = app.activeDocument.gradients.add();
   gr.name = "Soda degradé portada"; gr.type = GradientType.LINEAR;
   var s0 = gr.gradientStops[0], s1 = gr.gradientStops[1];
-  s0.rampPoint = e.desde || 35; s0.color = rgb("#000000"); s0.opacity = 0;
-  s1.rampPoint = 100; s1.color = rgb("#000000"); s1.opacity = e.opacidad || 82;
-  var p = P(mesa, 0, 0);
-  var r = layer.pathItems.rectangle(p[1], p[0], 1080, 1350);
+  var c = e.color || "#000000";
+  s0.rampPoint = e.desde || 35; s0.color = rgb(c); s0.opacity = 0;
+  s1.rampPoint = e.lleno || 100; s1.color = rgb(c); s1.opacity = e.opacidad || 82;
+  if (e.lleno && e.lleno < 100) { var s2 = gr.gradientStops.add(); s2.rampPoint = 100; s2.color = rgb(c); s2.opacity = e.opacidad || 82; }
+  var p = P(mesa, e.x || 0, e.y || 0);
+  var r = layer.pathItems.rectangle(p[1], p[0], e.w || 1080, e.h || 1350);
   var gc = new GradientColor(); gc.gradient = gr;
   r.filled = true; r.fillColor = gc; r.stroked = false;
-  r.rotate(-90, false, false, true, false, Transformation.CENTER); // de arriba (transparente) hacia abajo (negro)
+  // de arriba (transparente) hacia abajo (opaco); con hacia "arriba", al revés
+  r.rotate(e.hacia === "arriba" ? 90 : -90, false, false, true, false, Transformation.CENTER);
   r.name = "degradé";
 }
 

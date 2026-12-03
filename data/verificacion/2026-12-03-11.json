@@ -1,0 +1,68 @@
+{
+ "edicion": "2026-12-03-11",
+ "hora": "2026-12-03T11:19:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "universidades-examenes-finales-paro": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos: la portada y la placa 3 muestran el 5.º ciclo de negociaciones de paz entre el ELN y el Gobierno de Colombia (Wikimedia, archivo); en el banco solo hay 2 fotos del tema (la marcha universitaria de Infobae y las estudiantes de Clarín), que alcanzan como mucho para 4 placas sin repetir de más",
+    "Dato erróneo en el cierre: Diputados no sumó $4 billones a $73 billones; aprobó unos $11 billones para las universidades frente a los $7,3 billones del proyecto oficial (Perfil, Forbes, 27-28/11). Si se rearma con fotos nuevas, corregir esa placa y desarrollar Conadu Histórica"
+   ],
+   "fuentes": [
+    "https://perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR (Diputados aprobó unos $11 billones para universidades)",
+    "https://www.forbesargentina.com/today/presupuesto-2027-gobierno-logro-media-sancion-cambios-financiamiento-universitario-n103422 (el proyecto oficial preveía $7,3 billones)"
+   ]
+  },
+  "megatone-cierre-sucursales": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de arte (la placa 5 no tiene foto) y el banco tiene solo 3 fotos distintas (01.webp es la misma que 01.jpg): no alcanzan para 5 placas con una sola repetición",
+    "Si se rearma, la placa 4 tiene que nombrar al gremio: el Centro de Empleados de Comercio de Neuquén, que logró el 80% en seis cuotas (cita de Ramón “Colo” Fernández, su titular, en Ámbito)"
+   ]
+  },
+  "vivienda-jovenes-caba-cesba": {
+   "estado": "frenar",
+   "motivos": [
+    "Error de dibujo: la portada sale cortada (“COMPRAR CUESTA 8,8 AÑOS DE”, sin “AHORRO”)",
+    "Fotos: las placas 2 y 3 muestran una sesión del Consejo Económico y Social de la Ciudad de México (Wikimedia); la portada y el cierre son una foto de banco de imágenes (llaves con marca turca KALE, crédito Mazko Vadim). En el banco queda una sola foto real (el cartel de RE/MAX, en dos archivos), que no alcanza para 5 placas",
+    "Dato a corregir si se rearma: los 8,8 años son de ingresos completos sin gastar en nada más (105 sueldos de $890.000 para una propiedad de US$65.000, Perfil), no “de ahorro”"
+   ]
+  },
+  "vacunacion-unicef-monitor": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de arte (la placa 5 no tiene foto) y el banco tiene solo 2 fotos distintas (01.webp es la misma que 01.jpg), ya usadas dos veces cada una",
+    "Falta la nota completa de Página/12 en data/notas; las cifras del informe de UNICEF solo están en el texto de Perfil y no se pudo leer el informe (en la web aparece 54,8% para la segunda dosis de triple viral, medida por el Ministerio de Salud)"
+   ]
+  },
+  "entre-rios-ficha-limpia": {
+   "estado": "ok",
+   "motivos": [
+    "Corregido: la portada salía cortada (“LIMPIA” no entraba); se reescribió más corta",
+    "Corregido: la frase de Frigerio va como cita textual con su cargo, y la placa 2 aclara que las fotos de Frigerio (votando y en un atril) son de archivo",
+    "Para la redacción: el arte salió con el diseño negro de luto (fondo negro) aunque no es un crimen; conviene pasarlo al diseño poder si lo retocan en Illustrator"
+   ],
+   "placas_nuevas": [
+    "*La Legislatura de Entre Ríos sancionó por unanimidad la ley de Ficha Limpia*, el miércoles 2 de diciembre, con la votación final de la Cámara de Diputados (de Entre Ríos). Se aplicará en las elecciones provinciales de 2027. Las fotos de Frigerio son de archivo.",
+    "Quien tenga una *condena confirmada en segunda instancia* no podrá ser candidato ni funcionario, ni seguir en el cargo, hasta que la cumpla. Alcanza a delitos contra la administración pública, como la corrupción, y a homicidio, femicidio y delitos contra la integridad sexual.",
+    "“Ocupar un cargo público no es un privilegio, es una enorme responsabilidad”, dijo *Rogelio Frigerio, gobernador de Entre Ríos*, después de la votación. La ley también crea la Oficina de Ética Pública, con titular elegido por concurso.",
+    "¿Tendría que haber Ficha Limpia en tu provincia?"
+   ],
+   "copy": "¿Alguien con una condena confirmada debería poder ser candidato? En Entre Ríos, desde ahora, no. La Legislatura sancionó por unanimidad la ley de Ficha Limpia, que se aplicará en las elecciones provinciales de 2027. Te contamos a quiénes alcanza y qué más cambia.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/02/entre-rios-sanciono-la-ley-de-ficha-limpia-es-un-dia-historico-afirmo-el-gobernador-rogelio-frigerio/ (sanción por unanimidad en ambas Cámaras, delitos alcanzados, cita de Frigerio)",
+    "https://www.cronista.com/economia-politica/entre-rios-sanciono-la-ley-de-ficha-limpia-y-frigerio-celebro-es-un-dia-historico/ (Diputados cerró el trámite; Oficina de Ética Pública por concurso; delitos vinculados con hechos de corrupción)",
+    "https://www.ambito.com/ambito-nacional/entre-rios-aprobaron-la-ley-ficha-limpia-unanimidad-n6351954 (rige en las elecciones provinciales del año próximo)",
+    "Sin transcripciones de video: el relevamiento audiovisual terminó con 0 videos (data/transcripciones/2026-12-03-11/LISTO.json)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "ENTRE RÍOS APROBÓ FICHA LIMPIA",
+     "despues": "EN ENTRE RÍOS,|*CONDENADOS AFUERA*"
+    }
+   ]
+  }
+ }
+}

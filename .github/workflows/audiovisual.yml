@@ -35,7 +35,13 @@ jobs:
           python-version: "3.12"
       - name: Herramientas (ffmpeg y yt-dlp, libres y gratis)
         run: |
-          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || echo "No se pudo instalar ffmpeg"
+          # en ubuntu-26.04 hace falta actualizar la lista de paquetes antes; si apt falla, ffmpeg estático por pip
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1 || {
+            echo "apt no instaló ffmpeg: uso el estático de imageio-ffmpeg"
+            python3 -m pip install --quiet imageio-ffmpeg
+            sudo ln -sf "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+          }
+          ffmpeg -version | head -1
           python3 -m pip install --quiet --upgrade "yt-dlp[default]"
           yt-dlp --version
       - name: Binario y modelos de whisper.cpp (cache)

@@ -203,3 +203,12 @@ Soda hace periodismo. Los escándalos y errores de los funcionarios se cuentan c
 - **El verbo justo para el Gobierno.** Cuando un funcionario descarta un dato, la portada dice "lo niega", no "lo rechazó".
 - **No dejar parado al Gobierno por falta de contexto.** Si un funcionario descalifica una medición, el carrusel explica cómo mide cada uno y qué críticas tiene la oficial (canasta del INDEC con consumos de 2004/05), y si el funcionario usó antes la misma fuente cuando le convenía (Capital Humano celebró a la UCA en diciembre de 2024).
 - **No repetir lo que Soda ya hizo.** Antes de proponer un tema, mirar los carruseles ya enviados (data/carruseles_enviados.json): las PASO salieron el 2/12 a la noche y volvieron a salir el 3/12 a las 15.
+- **Segunda vuelta (3/12, 17 h):**
+  - Las siglas plurales llevan artículo: "sin las PASO", no "sin PASO".
+  - "Destacó" es positivo. Para un funcionario que usa un dato cuando le conviene, decir lo que hizo: "usó los datos".
+  - La pregunta del cierre se entiende sola: "¿A vos te alcanza la plata a fin de mes?", no "¿A vos te alcanza?".
+  - Cada frase con su verbo bien conjugado: "con la reforma se suma Ficha Limpia", no "la misma ley suma Ficha Limpia".
+  - En redes se dice "tuiteó", no "lo dijo en X".
+  - Correlación de tiempos: "le pidió que no lo hiciera", no "que no lo haga".
+  - Una comparación tiene que decir con qué compara ("con los gastos de 2017 y 2018, que el INDEC todavía no usa, la pobreza daría…").
+  - En un juicio, explicar por qué se reclama ("el estatuto obligaba a ofrecer comprar las acciones; el Estado no lo hizo").

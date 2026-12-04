@@ -1,0 +1,131 @@
+{
+ "edicion": "2026-12-04-15",
+ "hora": "2026-12-04T15:50:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "libra-casacion-aparto-ledesma": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó la causa $LIBRA el 1/12 (rechazo de Martínez de Giorgi a reabrirla); para que vuelva tiene que pedirlo la redacción como edición especial",
+    "Los datos del borrador se confirman (La Nación, Clarín, Infobae y Ámbito); si la redacción lo pide, hay que bajar «otros nueve imputados» (Clarín dice nueve en total) y explicar qué fue $LIBRA desde el origen"
+   ]
+  },
+  "milei-video-ia-periodistas": {
+   "estado": "ok",
+   "motivos": [
+    "Milei retuiteó el video, no lo publicó él (Bullrich, La Nación, Perfil y la Academia Nacional de Periodismo); se corrigió «difundió» por «retuiteó»",
+    "La cita de Bullrich del borrador no figura igual en ninguna nota («con libertad de expresión» en Perfil y La Nación, «la libertad de expresión» en El Cronista); se reemplazó por dos frases que La Nación y Perfil citan igual",
+    "Se nombran los ocho periodistas (EFE en Infobae, Perfil y El Ciudadano coinciden)",
+    "Fotos: el banco solo tiene cuadros del video hecho con IA (no van: son imágenes de IA y vuelven a mostrar a los colegas golpeados), un montaje y fotos de Bullrich; por eso el carrusel se armó desde Bullrich. El cierre lleva a Bullrich con Mauricio Macri en otro acto, sin texto que la presente como del hecho; si la redacción prefiere, se puede cambiar por otra foto de Bullrich",
+    "La placa 4 lleva una imagen de Bullrich en la entrevista de TN publicada por La Nación; es el momento en que dijo las frases citadas",
+    "Sin transcripciones: el relevamiento audiovisual no encontró videos en las notas"
+   ],
+   "placas_nuevas": [
+    "*Javier Milei, presidente de la Nación, retuiteó un video hecho con inteligencia artificial en el que aparece golpeando a periodistas*, el jueves 3 de diciembre. Lo hizo la Juventud Nacional de La Libertad Avanza (LLA) para promocionar su congreso del sábado 5 de diciembre en Rosario.",
+    "En el video, Milei aparece vestido de superhéroe y deja en el piso a Nelson Castro, Luis Novaresio, Jorge Rial, Ernesto Tenembaum, Diego Iglesias, Julia Mengolini, Pedro Rosemblat y Manuel Jove. *El Foro de Periodismo Argentino (FOPEA) advirtió que el formato de parodia no atenúa el mensaje.*",
+    "*Patricia Bullrich, senadora nacional de La Libertad Avanza, dijo en TN que «es algo que no tiene que pasar»* y que va a hablar con Milei. «A mí no me gusta porque la violencia tapa las ideas y no te da un argumento sólido», agregó.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Dónde está el límite entre el humor y la violencia contra la prensa?",
+     "texto": "Contanos en comentarios"
+    }
+   ],
+   "copy": "Un presidente que comparte un video en el que les pega a periodistas. Lo hizo la Juventud Nacional de La Libertad Avanza con inteligencia artificial y Javier Milei lo retuiteó el jueves. El Foro de Periodismo Argentino (FOPEA), la Asociación de Entidades Periodísticas Argentinas (ADEPA) y la Academia Nacional de Periodismo lo repudiaron, y hasta Patricia Bullrich dijo que «es algo que no tiene que pasar». Te contamos qué muestra el video y qué dijeron. ¿A vos qué te parece?",
+   "fuentes": [
+    "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/ (EFE: lo difundió el jueves; los ocho periodistas; congreso de la juventud de LLA en Rosario)",
+    "https://www.perfil.com/politica/fopea-adepa-y-la-academia-nacional-de-periodismo-repudiaron-el-video-de-milei-contra-periodistas-a0MTI1x5z6LL (retuiteo; ocho periodistas; sábado 5 de diciembre en Rosario; FOPEA: el formato de parodia no atenúa el mensaje; frase final del video)",
+    "https://elciudadanoweb.com/adepa-y-la-academia-de-periodismo-repudiaron-el-video-con-ia-que-compartio-milei-golpeando-a-periodistas/ (ocho figuras de los medios, con nombre)",
+    "https://www.lanacion.com.ar/politica/bullrich-critico-el-video-hecho-con-inteligencia-artificial-en-el-que-milei-golpea-a-periodistas-es-nid03122026/ (Bullrich: «Es algo que no tiene que pasar»; «A mí no me gusta porque la violencia tapa las ideas y no te da un argumento sólido»; va a volver a sentarse a charlar con Milei)",
+    "https://www.perfil.com/politica/bullrich-cuestiono-el-video-hecho-con-ia-donde-milei-golpea-a-periodistas-la-violencia-tapa-las-ideas-y-no-te-da-un-argumento-aGHC52U6xYkP (las mismas frases de Bullrich en TN)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "El video de Milei|golpeando *periodistas*",
+     "despues": "Hasta *Bullrich* criticó|el video de Milei"
+    }
+   ]
+  },
+  "mercosur-milei-presidencia-lula": {
+   "estado": "ok",
+   "motivos": [
+    "Se sacaron las cifras del informe del Centro de Investigación y Formación de la República Argentina (CIFRA): solo las publica Perfil y no se confirmaron con otra fuente",
+    "Se confirmó con Ámbito que Milei ya recibió la presidencia pro tempore y que Lula habló después de su primer discurso",
+    "Se suma el contexto de la relación con Brasil (encargados de negocios, La Nación e Infobae; Milei había apoyado a Flávio Bolsonaro, El Cronista) y se reemplaza «pro tempore» por «por seis meses» (Infobae; Ámbito y Perfil: primer semestre de 2027)",
+    "Fotos: la placa 3 tenía a Milei delante de una bandera de la Unión Europea (otro acto), la placa 4 una foto sin fecha que puede ser de la cumbre de 2024 y la del cierre tapaba la cara de Lula. Van Milei delante del cartel de esta cumbre, la foto de los cancilleres, un retrato de Lula y, en el cierre, la foto oficial con Milei y Lula separados"
+   ],
+   "placas_nuevas": [
+    "*Javier Milei, presidente de la Nación, recibió la presidencia del Mercosur por seis meses*, el viernes 4 de diciembre en la cumbre de Montevideo. En la foto oficial posó con Luiz Inácio Lula da Silva, presidente de Brasil, y no se saludaron.",
+    "La Argentina quiere que cada país pueda *firmar acuerdos comerciales con otros países sin esperar al resto del bloque*, como el que firmó con Estados Unidos. Mauro Vieira, canciller de Brasil, advirtió que «nos veremos obligados a revisar los principios del comercio intrazona».",
+    "*La relación con Brasil quedó reducida a encargados de negocios, sin embajadores.* Fue el primer cara a cara desde que Lula le ganó en octubre a Flávio Bolsonaro, a quien Milei había apoyado.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Te parece bien que la Argentina negocie sola, aunque se pelee con Brasil?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 790
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-04-15/banco/mercosur-milei-presidencia-lula/07.jpg",
+    "3": "carruseles/fotos/2026-12-04-15/banco/mercosur-milei-presidencia-lula/08.jpg",
+    "4": "carruseles/fotos/2026-12-04-15/banco/mercosur-milei-presidencia-lula/05.jpg",
+    "5": "carruseles/fotos/2026-12-04-15/banco/mercosur-milei-presidencia-lula/06.jpg"
+   },
+   "copy": "¿Qué es el Mercosur y por qué se pelean la Argentina y Brasil? Javier Milei recibió la presidencia del bloque en Montevideo y posó con Lula da Silva en la foto oficial sin saludarlo. La Argentina quiere firmar acuerdos comerciales por su cuenta y Brasil avisa que, si sigue así, va a revisar las reglas del comercio entre los socios. Te contamos qué pasó en la cumbre.",
+   "fuentes": [
+    "https://www.ambito.com/mundo/mercosur-lula-da-silva-cuestiono-la-politica-acuerdos-comerciales-javier-milei-n6352647 (Milei recibió la presidencia pro tempore en la 69ª Cumbre, el viernes)",
+    "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/ (posaron para la foto oficial y no se saludaron; relación reducida a encargado de negocios; Vieira advirtió por los acuerdos extrazona)",
+    "https://www.cronista.com/economia-politica/cumbre-del-mercosur-milei-y-lula-evitaron-saludarse-durante-la-foto-oficial/ (evitaron saludarse; primer cara a cara desde que Lula le ganó a Flávio Bolsonaro en octubre)",
+    "https://www.perfil.com/politica/cumbre-del-mercosur-en-vivo-milei-y-lula-posaron-para-la-foto-pero-no-se-saludaron-ajRze8B3vWuy (cita de Mauro Vieira; primer semestre de 2027; no se saludaron)",
+    "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/ (las representaciones funcionan con encargados de negocios; balotaje del 25 de octubre; cita de Vieira)",
+    "https://www.ambito.com/politica/javier-milei-asume-la-presidencia-del-mercosur-una-agenda-apertura-comercial-y-medio-la-tension-brasil-n6352480 (la Argentina quiere negociar acuerdos con terceros sin el resto del bloque; primer semestre de 2027)",
+    "https://www.infobae.com/politica/2026/12/03/milei-asumira-la-presidencia-del-mercosur-con-una-agenda-de-flexibilizacion-y-en-plena-tension-con-brasil/ (presidencia por los próximos seis meses)"
+   ]
+  },
+  "corte-glifosato-misiones": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos: el banco tiene una sola foto y faltan las de las placas 2, 3 y 4",
+    "Infobae informa que en septiembre la Legislatura de Misiones derogó el artículo que prohibía el glifosato; el carrusel habla de la prohibición como vigente y no se pudo confirmar el estado de la ley"
+   ]
+  },
+  "cgt-paro-4-horas-21-diciembre": {
+   "estado": "ok",
+   "motivos": [
+    "El horario de 10 a 14 se confirma con La Capital y El Cronista",
+    "La cita de Jorge Sola va textual (El Ciudadano y La Capital) y se suman los reclamos concretos (paritarias sin homologar, obras sociales) y que es el primer paro desde febrero",
+    "Portada más gancho; placa 2 más corta",
+    "Fotos: la placa 3 llevaba a Cristian Jerónimo hablando con la cita de Sola; se cambió por la foto de Sola hablando y la otra pasó a la placa 4"
+   ],
+   "placas_nuevas": [
+    "*La Confederación General del Trabajo (CGT) convocó a un paro de cuatro horas*, para el lunes 21 de diciembre y sin movilización. Lo decidió su Consejo Directivo, el jueves 3 de diciembre en la sede de la calle Azopardo.",
+    "La central reclama por la pérdida del salario real, por las paritarias que el Gobierno no homologa y por la plata de las obras sociales. *Jorge Sola, cosecretario general de la CGT, dijo que «por ahora, lo que hay son solamente promesas y lo que la Argentina necesita son realidades».*",
+    "El paro sería de 10 a 14, con asambleas en los lugares de trabajo, para que nadie pierda el sueldo del día ni el presentismo. *Cada gremio define cómo se aplica* y todavía no se sabe qué pasará con el transporte. Es el primer paro de la CGT desde febrero.",
+    {
+     "layout": "cierre",
+     "titulo": "Si tu gremio adhiere al paro del 21 de diciembre, ¿vos parás?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "3": "carruseles/fotos/2026-12-04-15/banco/cgt-paro-4-horas-21-diciembre/02.jpg",
+    "4": "carruseles/fotos/2026-12-04-15/banco/cgt-paro-4-horas-21-diciembre/04.jpg"
+   },
+   "copy": "¿Trabajás el lunes 21 de diciembre? La CGT convocó a un paro de cuatro horas, de 10 a 14, con asambleas en los lugares de trabajo y sin movilización. Reclama por la pérdida del salario real, las paritarias y las obras sociales. Todavía falta saber qué pasa con el transporte. Te contamos lo que se sabe.",
+   "fuentes": [
+    "https://www.lacapital.com.ar/economia/la-cgt-convoco-un-cese-actividades-cuatro-horas-el-21-diciembre-n10295724.html (paro de cuatro horas el 21 de diciembre; de 10 a 14; cada sindicato define; evitar descuentos y pérdida del presentismo; obras sociales; transporte sin definir; cita de Sola)",
+    "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/ (franja de 10 a 14; asambleas; el último paro fue en febrero, contra la reforma laboral)",
+    "https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/ (Consejo Directivo del jueves en Azopardo; sin movilización; cita de Sola)",
+    "https://www.lanacion.com.ar/politica/la-cgt-activaria-un-paro-parcial-de-cuatro-horas-antes-de-la-navidad-nid03122026/ (falta de homologación de paritarias que superan la pauta del Ministerio de Economía)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "Paro de la *CGT* de cuatro horas",
+     "despues": "Cuatro horas de paro|*antes de Navidad*"
+    }
+   ]
+  }
+ }
+}

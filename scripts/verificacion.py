@@ -15,6 +15,7 @@ Este script, antes de dibujar el aviso:
     textos nuevos y conservan sus fotos) y "copy" nuevo para el posteo;
   - vuelve a correr control_arte y control_precision sobre el resultado: un carrusel que no pasa queda en
     "frenados_control" de la edición copiada (y el aviso no lo manda; entra el siguiente que esté ok);
+  - frena también los temas que Soda ya mandó en los últimos 7 días (scripts/repetidos.py);
   - imprime "VERIFICADA <ruta>" si existe la verificación, o "SIN_VERIFICACION" si todavía no está.
 `placa` es el número de placa del carrusel (1 = portada). El `antes` se busca primero en esa placa y, si no está
 ahí, en cualquier placa y en la idea_carrusel; tolera que el texto tenga asteriscos de negrita que el verificador no puso.
@@ -32,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import arte_auto  # noqa: E402
 import control_arte  # noqa: E402
 import control_precision  # noqa: E402
+import repetidos  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 CAMPOS_SLIDE = ("titulo", "texto", "rotulo", "cita", "cita_rotulo")
@@ -212,6 +214,9 @@ def aplicar(archivo):
             txt = f"En {donde}: {regla}"
             if txt not in frenados.setdefault(tid, []):
                 frenados[tid].append(txt)
+    # Un tema que Soda ya mandó en los últimos días no vuelve a salir (pedido de la redacción, 3/12/2026)
+    for tid, motivos in repetidos.frenos(ed2, eid).items():
+        frenados.setdefault(tid, []).extend(motivos)
     ed2["frenados_control"] = frenados
     destino.write_text(json.dumps(ed2, ensure_ascii=False, indent=1), encoding="utf-8")
     return destino

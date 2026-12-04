@@ -202,7 +202,7 @@ Soda hace periodismo. Los escándalos y errores de los funcionarios se cuentan c
 - **Portada y foto de portada con gancho.** Una pregunta o un dato que pique, y la cara de quien decide (Karina Milei en las PASO), no una sala de comisión.
 - **El verbo justo para el Gobierno.** Cuando un funcionario descarta un dato, la portada dice "lo niega", no "lo rechazó".
 - **No dejar parado al Gobierno por falta de contexto.** Si un funcionario descalifica una medición, el carrusel explica cómo mide cada uno y qué críticas tiene la oficial (canasta del INDEC con consumos de 2004/05), y si el funcionario usó antes la misma fuente cuando le convenía (Capital Humano celebró a la UCA en diciembre de 2024).
-- **No repetir lo que Soda ya hizo.** Antes de proponer un tema, mirar los carruseles ya enviados (data/carruseles_enviados.json): las PASO salieron el 2/12 a la noche y volvieron a salir el 3/12 a las 15.
+- **No repetir lo que Soda ya hizo.** Antes de proponer las 5 ideas, correr `python3 scripts/repetidos.py --lista` (temas que salieron por mail en los últimos 7 días) y no proponer ninguno de esos. Es ley en código: `scripts/repetidos.py` frena antes del mail el carrusel que repite tema y entra la idea siguiente. Solo la redacción puede pedir que un tema vuelva, con una edición especial. Las PASO salieron el 2/12 a la noche y volvieron a salir el 3/12 a las 15.
 - **Segunda vuelta (3/12, 17 h):**
   - Las siglas plurales llevan artículo: "sin las PASO", no "sin PASO".
   - "Destacó" es positivo. Para un funcionario que usa un dato cuando le conviene, decir lo que hizo: "usó los datos".

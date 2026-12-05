@@ -1,0 +1,39 @@
+{
+ "url": "https://www.infobae.com/tecno/2026/12/05/como-activar-en-chrome-la-proteccion-con-gemini-contra-estafas-en-internet/",
+ "url_final": "https://www.infobae.com/tecno/2026/12/05/como-activar-en-chrome-la-proteccion-con-gemini-contra-estafas-en-internet/",
+ "titulo": "Cómo activar en Chrome la protección con Gemini contra estafas en internet",
+ "bajada": "La función viene desactivada por defecto, solo la reciben quienes eligen el nivel más estricto de seguridad de Google",
+ "autor": "Pedro Noriega",
+ "fecha": "2026-12-05T15:28:08Z",
+ "enlaces_oficiales": [],
+ "texto": "Chrome puede usar Gemini, la inteligencia artificial de Google, para detectar si una página es una estafa, pero solo si el usuario activó la “Protección mejorada” de Navegación segura. El nivel estándar, que viene por defecto, no incluye esa revisión. Google detalló el 20 de octubre de 2026 cómo funciona esta capa de defensa. Gemini no reemplaza la lista de sitios peligrosos que Chrome ya consultaba: evalúa el contenido de la página para identificar la marca que imita, la intención y la probabilidad de que sea una estafa, según explicó Jasika Bawa, gerente de producto de Chrome, en el blog de Google. Con ese análisis, Navegación segura combina la lectura de Gemini con la reputación del dominio y otras señales para decidir si muestra una advertencia. Google indicó que el sistema ahora alcanza estafas como los falsos antivirus y las falsas actualizaciones del navegador, además de las de soporte técnico. Los pasos para activarla en la computadora La página de ayuda de Google Chrome indica que el cambio se hace desde la configuración del navegador. Los nombres de las opciones pueden variar levemente según la versión y el idioma. Para activarla: abrir Chrome, ir a Configuración > Privacidad y seguridad > Seguridad y marcar “Protección mejorada” dentro de “Navegación segura”. La misma ayuda describe las otras dos opciones: la protección estándar, activa por defecto, y la opción sin protección, que Google no recomienda porque deja al usuario sin avisos sobre sitios, descargas y extensiones peligrosos. Qué información recibe Google al activarla Con la protección mejorada, Chrome envía a Navegación segura la dirección del sitio, una pequeña muestra del contenido de la página, la actividad de las extensiones e información del sistema. Según la ayuda de Google, esos datos se usan solo con fines de seguridad. Para el análisis con Gemini, Google afirmó que Chrome envía el texto de una página solo cuando el sitio muestra indicios claros de estafa. Ese texto se procesa de forma efímera: según la empresa, nunca se registra, se conserva ni se usa para entrenar modelos. En la protección estándar, Chrome manda direcciones completas y fragmentos de contenido a Google únicamente cuando un sitio hace algo sospechoso. Si el usuario inicia sesión con su cuenta de Google, la protección mejorada también puede reforzar la seguridad de Gmail tras un incidente. Una alerta para el truco de copiar comandos Con la protección mejorada, Chrome también vigila una técnica llamada ClickFix. Una página muestra un falso error o una falsa verificación y pide al visitante copiar y ejecutar un comando para “arreglar” el problema. Ese comando instala programas maliciosos con herramientas que ya trae el sistema operativo. Si el usuario copia un posible comando de ese tipo, Chrome borra los datos personales del texto copiado y lo envía a Navegación segura. Si el veredicto es peligroso, el navegador muestra una advertencia. Google dijo que el sistema busca alta precisión para no molestar a los desarrolladores que usan comandos legítimos. La función de Gemini ya existía en una versión más limitada. En 2025, Chrome la estrenó dentro del propio dispositivo, con el modelo Gemini Nano, solo para estafas de soporte técnico y en equipos compatibles. Google pasó luego el análisis a un modelo más potente en sus servidores y lo abrió a todos los que tienen la protección mejorada. Google sostiene que los usuarios de ese nivel están diez veces más protegidos frente a phishing, estafas y abuso de notificaciones. Una nota al pie aclara que la cifra compara el promedio de advertencias mostradas con el nivel estándar, no las infecciones evitadas. En 2025, la compañía informó que más de 1.000 millones de usuarios de Chrome ya tenían activada la protección mejorada. Google también aclara en su blog que Chrome nunca pide reparar el navegador copiando y pegando comandos, el engaño que usan los ataques ClickFix.",
+ "foto_mayor": {
+  "url": "https://www.infobae.com/resizer/v2/ESTQEFE3GVDAVGIFDEZ5ZBFCDE.png?auth=e28bc11b83bf3381e21f56065a06c6c91ecf58f3b7650736527e9a4d49856883",
+  "epigrafe": "",
+  "tam": [
+   2752,
+   1536
+  ],
+  "portada_a_sangre": true,
+  "portada_con_foto_arriba": true
+ },
+ "fotos": [
+  {
+   "url": "https://www.infobae.com/resizer/v2/ESTQEFE3GVDAVGIFDEZ5ZBFCDE.png?auth=e28bc11b83bf3381e21f56065a06c6c91ecf58f3b7650736527e9a4d49856883",
+   "epigrafe": "",
+   "tam": [
+    2752,
+    1536
+   ]
+  },
+  {
+   "url": "https://www.infobae.com/resizer/v2/NCYGYV4JW5CQHKEULJMKQU6MZU.png?auth=31eb621d6ad5fda030d6c893a4efe3120a76cc8178216c9c9a07fd3dd89a360f",
+   "epigrafe": "",
+   "tam": [
+    255,
+    60
+   ]
+  }
+ ],
+ "bajada_el": "2026-12-05T16:10:01+00:00"
+}

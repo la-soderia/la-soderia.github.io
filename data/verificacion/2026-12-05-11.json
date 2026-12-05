@@ -1,0 +1,69 @@
+{
+ "edicion": "2026-12-05-11",
+ "hora": "2026-12-05T11:34:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "ocde-recorta-crecimiento-argentina": {
+   "estado": "frenar",
+   "motivos": [
+    "Los datos se confirman (La Nación, Perfil y Ámbito), pero el banco tiene solo 4 fotos reales y hacen falta 5. La quinta es un montaje (logo de la OCDE junto a una bandera argentina) y repetir una foto con el mismo encuadre no pasa el control de arte."
+   ]
+  },
+  "perpetua-policia-docente-chofer-la-matanza": {
+   "estado": "frenar",
+   "motivos": [
+    "El borrador llegó con 4 placas (frenado por control_arte) y el control de repetidos lo frena por parecido con el carrusel de Micaela García del 1/12; es un falso positivo (otro caso, otro tribunal), así que si la redacción lo quiere tiene que pedirlo como edición especial."
+   ]
+  },
+  "universidades-presupuesto-2027-negociacion": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó el conflicto por los fondos universitarios del Presupuesto 2027 el 1/12 (control de repetidos). Además, las ofertas de $9 y $9,5 billones y el texto aprobado en Diputados no están confirmados por una fuente primaria."
+   ]
+  },
+  "libra-hornos-reemplaza-ledesma": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó la causa $Libra el 1/12 (control de repetidos). Además, la foto de la placa 2 es de la Reserva Ecológica Costanera Sur, bajada de Wikimedia como si fuera Ledesma, y la de la placa 3 es un montaje."
+   ]
+  },
+  "uca-ficha-tecnica-milei-salvia": {
+   "estado": "ok",
+   "motivos": [
+    "El borrador contaba el error de la UCA y omitía que el Presidente llamó «delincuente» a Salvia y compartió un recorte editado de la entrevista sin la aclaración de que los datos no cambiaban (Perfil, Clarín, Ámbito y La Nación). Se reescribió con la cita textual entre comillas y con el antecedente de diciembre de 2024, cuando Milei usó los datos de la UCA (Ámbito y La Gaceta).",
+    "Las fotos de las placas 2 y 4 eran montajes (Salvia junto al logo de la UCA; Milei con círculos y marca de agua de Revista Códigos) y la del cierre era de la cumbre del Mercosur: se cambiaron por fotos del banco.",
+    "La muestra se cuenta sin cifra porque Salvia dijo 2.835 hogares y el Observatorio, 2.838. El video de Infobae (transcripción automática) repite lo que ya está en la nota y no suma una cita nueva."
+   ],
+   "placas_nuevas": [
+    "LA UCA CORRIGIÓ SU *FICHA TÉCNICA*",
+    "*Javier Milei tuiteó que Agustín Salvia, director del Observatorio de la Deuda Social de la Universidad Católica Argentina (UCA), es “un delincuente que se disfraza de serio para operar”*, el viernes 4 de diciembre. Salvia dirige el informe que midió 43,4% de pobreza.",
+    "*Salvia reconoció un error en la ficha técnica del informe*. Puso solo los 713 hogares del panel que volvió a encuestar a las familias de 2025 y no aclaró que la pobreza se calculó sobre una muestra más grande. “Errores de información, no de datos”, dijo. El Observatorio aclaró que la pobreza sigue en 43,4% y la indigencia en 9,8%.",
+    "*Milei acompañó sus posteos con un recorte editado de la entrevista, sin esa aclaración*. En diciembre de 2024, cuando celebraba la baja de la pobreza, el mismo Milei había dicho que los datos oficiales estaban “alineados con lo que calculó la UCA”.",
+    "¿Vos sentís que la pobreza bajó o subió este año?"
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-05-11/banco/uca-ficha-tecnica-milei-salvia/07.jpg",
+    "2": "carruseles/fotos/2026-12-05-11/banco/uca-ficha-tecnica-milei-salvia/06.jpg",
+    "3": "carruseles/fotos/2026-12-05-11/banco/uca-ficha-tecnica-milei-salvia/02.jpg",
+    "4": "carruseles/fotos/2026-12-05-11/banco/uca-ficha-tecnica-milei-salvia/12.jpg",
+    "5": "carruseles/fotos/2026-12-05-11/banco/uca-ficha-tecnica-milei-salvia/05.jpg"
+   },
+   "copy": "¿Vos sentís que la pobreza bajó o subió? Javier Milei tuiteó que Agustín Salvia, director del Observatorio de la Deuda Social de la UCA (Universidad Católica Argentina), es “un delincuente que se disfraza de serio para operar”. Salvia había reconocido un error en la ficha técnica del informe, y el Observatorio aclaró que los resultados no cambian y que la pobreza sigue en 43,4%. En diciembre de 2024, Milei usaba los datos de la UCA para celebrar la baja de la pobreza. Te contamos qué pasó 👇",
+   "fuentes": [
+    "https://www.perfil.com/economia/milei-fustigo-al-director-del-observatorio-de-la-uca-un-delincuente-que-se-disfraza-de-serio-amh7C3O3ARhL (posteo de Milei con la cita textual; error en la ficha técnica; 713 hogares del panel; “Errores de información, no de datos”; pobreza 43,4% e indigencia 9,8%)",
+    "https://www.clarin.com/politica/javier-milei-llamo-delincuente-jefe-observatorio-uca-medicion-pobreza-uso-frase-sacada-contexto_0_V22bUzRUC8.html (la frase de Salvia se usó recortada; el video omitió que no hubo errores en los datos)",
+    "https://www.lanacion.com.ar/politica/el-gobierno-activo-una-campana-para-relativizar-el-informe-de-pobreza-de-la-uca-por-un-error-que-no-nid04122026/ (Milei acompañó los posteos con un recorte editado de la entrevista de Radio Mitre; comunicado de la UCA: los resultados no cambian)",
+    "https://www.ambito.com/economia/milei-redoblo-las-criticas-contra-la-uca-la-medicion-pobreza-saco-contexto-una-frase-y-hablo-operetas-n6352823 (cita textual del posteo y recorte de la frase)",
+    "https://www.ambito.com/politica/sandra-pettovello-cuestiono-el-dato-pobreza-la-uca-y-revindico-las-estadisticas-del-indec-n6352091 (en diciembre de 2024 Milei usó las cifras de la UCA: “alineados con lo que calculó la UCA”)",
+    "https://www.lagaceta.com.ar/nota/1064503/economia/milei-mejor-plan-social-para-sacar-gente-pobreza-exterminar-inflacion.html (discurso de Milei en Tucumán de diciembre de 2024, datos “alineados con lo que calculó la UCA”)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LA UCA CORRIGIÓ SU *FICHA TÉCNICA*",
+     "despues": "PARA MILEI, SALVIA ES “UN *DELINCUENTE”*"
+    }
+   ]
+  }
+ }
+}

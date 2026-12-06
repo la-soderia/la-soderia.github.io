@@ -1,0 +1,80 @@
+{
+ "edicion": "2026-12-06-11",
+ "hora": "2026-12-06T11:23:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "milei-rosario-campana-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "No alcanzan las fotos del acto: el banco tiene tres fotos del congreso del 5 de diciembre; la de la portada (Monumento a la Bandera, de día) es de archivo de Perfil publicada antes del acto y se confunde con el hecho, y la de la placa 3 es un montaje de dos capturas de video",
+    "Con una sola repetición permitida quedan 4 fotos para 5 placas",
+    "Además, la placa 5 mezclaba el dato de homicidios con la pregunta del cierre y la placa 2 atribuía una frase a la Casa Rosada sin decir quién la dijo"
+   ]
+  },
+  "senadores-dietas-13-millones-2027": {
+   "estado": "ok",
+   "motivos": [
+    "Los diputados cobran entre $6,5 y $7 millones brutos según la nota (Perfil y El Cronista dan cifras distintas); se ponen las dos",
+    "El orden del cruce estaba al revés: Pichetto reclamó en la sesión preparatoria y Menem le contestó después en Radio Rivadavia; frase de Menem confirmada (“La gente no gana 6 millones y medio de pesos”)",
+    "Se suma quién decidió el mecanismo, los senadores, que lo votaron a mano alzada y sin debate el 18 de abril de 2024",
+    "La pregunta del cierre decía que las dietas siguen a la inflación; siguen a la paritaria del personal del Congreso",
+    "Sin transcripciones de video para el tema (el relevamiento audiovisual no encontró videos)"
+   ],
+   "placas_nuevas": [
+    "LOS SENADORES COBRARÁN *$13 MILLONES* POR MES",
+    "*Los senadores nacionales cobrarán $13.115.760 brutos por mes desde enero de 2027*, tras un aumento de 1,5%. Los diputados cobran entre $6,5 y $7 millones brutos.",
+    "El aumento es el último tramo de la paritaria de 6,98% del personal del Congreso. *Las dietas del Senado suben solas con cada aumento a los empleados legislativos*, un mecanismo que los senadores votaron a mano alzada y sin debate el 18 de abril de 2024.",
+    "En Diputados la suba depende de la presidencia de la Cámara. *Miguel Ángel Pichetto, diputado de Encuentro Federal, reclamó* “Nunca en la vida del Congreso hubo una diferencia tan abismal”. Martín Menem, presidente de la Cámara (de Diputados), le contestó en Radio Rivadavia “La gente no gana 6 millones y medio de pesos”.",
+    "¿Tu sueldo sube solo cada vez que se firma una paritaria?"
+   ],
+   "copy": "¿A vos te aumentan el sueldo sin tener que pedirlo? A los senadores sí. Desde enero cobrarán $13.115.760 brutos por mes, porque sus dietas suben solas con cada paritaria de los empleados del Congreso. Los diputados cobran entre $6,5 y $7 millones y la diferencia terminó en un cruce entre Miguel Ángel Pichetto y Martín Menem.",
+   "fuentes": [
+    "https://www.perfil.com/politica/los-senadores-cobraran-mas-de-13-millones-en-enero-y-se-amplia-la-brecha-salarial-con-los-diputados-ahqGU5X94DGS ($13.115.760 brutos, 1,5%, 6,98%, $7 millones brutos de los diputados, citas de Pichetto y Menem)",
+    "https://www.cronista.com/economia-politica/nuevo-aumento-para-los-senadores-cobraran-13-millones-por-mes-y-crece-la-tension-en-diputados/ (actualización automática desde abril de 2024, $6,5 millones brutos de los diputados)",
+    "https://www.lanacion.com.ar/politica/a-mano-alzada-y-sin-debate-los-senadores-aprobaron-un-aumento-de-sus-dietas-nid18042024/ (18 de abril de 2024, a mano alzada y sin debate, dietas atadas al módulo de los empleados legislativos)",
+    "https://www.perfil.com/politica/martin-menem-rechazo-subir-las-dietas-en-diputados-aNzVz3C0jha4 (Menem en Radio Rivadavia, “La gente no gana 6 millones y medio de pesos”)"
+   ]
+  },
+  "rem-bcra-noviembre-inflacion-2026": {
+   "estado": "frenar",
+   "motivos": [
+    "No hay fotos: el banco del tema está vacío y las 5 placas salen sin foto",
+    "Además, la placa 4 afirmaba sin fuente que con 0,6% de crecimiento hay pocos empleos para quien busca el primero y no nombraba a la consultora LCG"
+   ]
+  },
+  "san-juan-telegram-imagenes-intimas": {
+   "estado": "frenar",
+   "motivos": [
+    "No hay fotos utilizables: las dos de Elonce son de otras noticias (un choque en la Ruta 12 y un encuentro sobre consumos problemáticos) y la de Infobae es una captura de chats con nombres e identificadores de usuarios",
+    "Los datos se confirman en Infobae, Perfil y Clarín; con fotos propias el tema puede volver"
+   ]
+  },
+  "emergencia-ignea-parques-nacionales-patagonia": {
+   "estado": "ok",
+   "motivos": [
+    "El dato de Greenpeace estaba mal: 55.962 hectáreas es la cifra del verano de 2025; en la temporada 2025-2026 Greenpeace midió 60.845 hectáreas de bosques andino patagónicos quemados, los peores incendios en seis décadas",
+    "La fecha difiere entre Infobae (jueves 4) y Clarín (publicada el viernes 5); se deja la primera semana de diciembre",
+    "La foto de la placa 2 era un montaje (glaciar Perito Moreno con un retrato de Douglas Tompkins en un círculo); se cambia por un helicóptero sobre un incendio",
+    "Se suma el Parque Nacional Lihué Calel, las sanciones de la Ley 26.815 y el pronóstico de El Niño",
+    "Sin transcripciones de video para el tema"
+   ],
+   "placas_nuevas": [
+    "PROHIBIDO HACER FUEGO EN *LA PATAGONIA*",
+    "*La Administración de Parques Nacionales (APN) prohibió hacer fuego en todos los parques y reservas nacionales de la Patagonia* hasta el 30 de abril de 2027. Su Directorio declaró la emergencia ígnea en la primera semana de diciembre; también alcanza al Parque Nacional Lihué Calel, en La Pampa.",
+    "¿Por qué ahora?|El Servicio Meteorológico Nacional (SMN) prevé lluvias por debajo de lo normal y temperaturas por encima de las históricas, con El Niño. *El verano pasado el fuego quemó 60.845 hectáreas de bosques andino patagónicos*, los peores incendios en seis décadas según el informe de Greenpeace.",
+    "¿Y si vas a acampar?|*Solo se puede cocinar en las instalaciones habilitadas* de campamentos de prestadores autorizados, pobladores, propiedades privadas y emprendimientos turísticos. Quien haga fuego fuera de ahí enfrenta una denuncia penal y las sanciones máximas de la Ley 26.815 (de Manejo del Fuego), de multas a la pérdida de permisos.",
+    "¿Vas a la Patagonia este verano?"
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-06-11/banco/emergencia-ignea-parques-nacionales-patagonia/03.jpg"
+   },
+   "copy": "¿Te vas a la Patagonia este verano? Hasta el 30 de abril de 2027 está prohibido hacer fuego en todos los parques y reservas nacionales de la región. Solo se puede cocinar en las instalaciones habilitadas y quien no cumpla enfrenta una denuncia penal. Te contamos por qué lo decidió Parques Nacionales.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/05/declaran-la-emergencia-ignea-en-los-parques-nacionales-de-la-patagonia-y-prohiben-hacer-fuego-hasta-abril-de-2027/ (resolución del Directorio de la APN, 30 de abril de 2027, Lihué Calel, excepciones, El Niño, Ley 26.815)",
+    "https://www.clarin.com/sociedad/gobierno-declaro-emergencia-ignea-prohibio-fuego-parques-nacionales-patagonia_0_xZkvv3l0NX.html (prohibición hasta el 30 de abril de 2027, denuncia penal y sanciones máximas)",
+    "https://mercado.com.ar/economia-y-politica/greenpeace-estimo-60-845-hectareas-arrasadas-por-incendios-en-la-patagonia-2025-2026 (60.845 hectáreas en la temporada 2025-2026)",
+    "https://www.perfil.com/noticias/sociedad/un-informe-concluyo-que-los-incendios-patagonicos-del-verano-fueron-los-peores-en-seis-decadas.phtml (los peores incendios en seis décadas)"
+   ]
+  }
+ }
+}

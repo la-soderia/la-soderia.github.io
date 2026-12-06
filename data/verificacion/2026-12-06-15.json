@@ -1,0 +1,95 @@
+{
+ "edicion": "2026-12-06-15",
+ "hora": "2026-12-06T15:30:56-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "malvinas-iceland-supermercado-thatcher": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos insuficientes: de las 4 del banco, una es una captura borrosa de video (portada y placa 4, repetida) y otra es un montaje de dos frames de video (cierre); quedan 2 fotos reales para 5 placas",
+    "La placa 3 atribuye el adelanto del anuncio a declaraciones de Javier Milei que ninguna nota precisa"
+   ]
+  },
+  "afa-segunda-casaquinta-pilar-tasacion": {
+   "estado": "ok",
+   "motivos": [
+    "Portada reescrita con el dato de la sociedad (un monotributista y su madre jubilada, dueños de las dos quintas en los papeles) y placa nueva con la facturación de Real Central a la AFA y la conclusión de la ARCA, de la nota completa de La Nación",
+    "La placa 2 decía que la Justicia 'tasó' la quinta: la pericia empezó el viernes 4 de diciembre y no terminó",
+    "Fotos cambiadas: la portada tenía la marca de agua de La Nación, la placa 3 un montaje y la placa 4 a Rafecas sobre un texto de los camaristas; la placa 2 tenía los autos de Villa Rosa sobre un texto de La Lonja",
+    "El video de Infobae transcripto no tiene voces del caso (la transcripción es ruido), no se usó"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LA SEGUNDA QUINTA DE LA CAUSA *AFA*",
+     "despues": "UNA JUBILADA, *DOS QUINTAS*"
+    }
+   ],
+   "placas_nuevas": [
+    "*Peritos de la Corte Suprema empezaron a tasar la quinta de La Lonja, en Pilar*, el viernes 4 de diciembre. Es la segunda propiedad que la Justicia sospecha que pertenece a dirigentes de la Asociación del Fútbol Argentino (AFA) a través de testaferros.",
+    "*La quinta figura a nombre de Real Central SRL*, de Luciano Pantano y su madre, Ana Conte, que la compraron en mayo de 2025. Tiene 24.150 metros cuadrados, pileta y cancha de paddle. La misma sociedad tiene la quinta de Villa Rosa, valuada en US$ 17 millones.",
+    "*Entre 2022 y 2025, Real Central le facturó a la AFA $2198 millones* por “logística y traslados”, la mitad de lo que facturó en esos cuatro años. La Agencia de Recaudación y Control Aduanero (ARCA) concluyó que es una sociedad con “perfil apócrifo”.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Creés que la Justicia va a descubrir de quién son las quintas?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-06-15/banco/afa-segunda-casaquinta-pilar-tasacion/07.jpg",
+    "2": "carruseles/fotos/2026-12-06-15/banco/afa-segunda-casaquinta-pilar-tasacion/01.jpg",
+    "3": "carruseles/fotos/2026-12-06-15/banco/afa-segunda-casaquinta-pilar-tasacion/04.jpg",
+    "4": "carruseles/fotos/2026-12-06-15/banco/afa-segunda-casaquinta-pilar-tasacion/06.jpg",
+    "5": "carruseles/fotos/2026-12-06-15/banco/afa-segunda-casaquinta-pilar-tasacion/09.jpg"
+   },
+   "copy": "¿Seguís a la Selección? Una sociedad a nombre de un monotributista y su mamá jubilada tiene dos quintas en Pilar y le facturó $2198 millones a la AFA entre 2022 y 2025. Peritos de la Corte Suprema ya están tasando la segunda quinta y, a un año de la denuncia, Luciano Pantano y Ana Conte todavía no explicaron de dónde salió la plata. Te contamos qué se sabe.",
+   "fuentes": [
+    "https://www.infobae.com/judiciales/2026/12/06/de-una-casa-de-oracion-a-una-quinta-con-pileta-y-cancha-de-paddle-que-hay-dentro-de-la-segunda-propiedad-de-pilar-vinculada-a-la-afa/ (tasación del viernes 4 de diciembre por peritos de la Corte Suprema; La Lonja, 24.150 metros cuadrados, pileta y paddle; Real Central SRL de Luciano Pantano y Ana Conte, compra en mayo de 2025; Villa Rosa valuada en US$ 17 millones; a un año de la denuncia sin explicar el origen de los fondos)",
+    "https://www.lanacion.com.ar/politica/la-empresa-duena-de-las-mansiones-de-pilar-le-facturo-casi-2200-millones-a-la-afa-en-cuatro-anos-nid06122026/ (informe de ARCA: $2198 millones facturados a la AFA entre 2022 y 2025, 50,15% del total; 'perfil apócrifo'; Pantano monotributista y Conte jubilada; denuncia de Carrió, Yofe y Del Gaiso)",
+    "https://www.perfil.com/noticias/amp/politica/rafecas-ordeno-tasar-una-segunda-quinta-de-pilar-que-estaria-vinculada-a-la-dirigencia-de-la-afa-aSbe72p1xChx.phtml (Rafecas ordenó tasar la quinta de La Lonja, de 24.150 metros cuadrados, a nombre de Real Central SRL)"
+   ]
+  },
+  "ley-competitividad-financiera-reenviada-congreso": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos insuficientes: el banco tiene 4 fotos y una es de un operador de la Bolsa de Nueva York con la bandera de Estados Unidos (placa 3); con las otras 3 la portada y la placa 4 ya repiten la de Caputo y Milei",
+    "Falta el texto del proyecto en el sitio del Congreso para confirmar los cambios artículo por artículo"
+   ]
+  },
+  "came-ventas-pymes-noviembre-2026": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos insuficientes: la del cierre es una captura de video con la marca de agua de Elonce, la placa 3 lleva la marca de Elonce en el medio, la placa 4 es un taller genérico, y el resto del banco es SanCor, un aserradero y un afiche de otra noticia; quedan 2 fotos reales para 5 placas",
+    "Las cifras salen de una sola nota completa (Ámbito) que reproduce el informe de CAME; no se pudo leer el informe original"
+   ]
+  },
+  "muerte-roberto-salvarezza": {
+   "estado": "ok",
+   "motivos": [
+    "Error de dibujo en la portada: el apellido salía cortado al pie; se acortó el título",
+    "Se sumó su voz (la cita de julio en AM530 sobre el financiamiento de la ciencia, de la nota completa de La Nación) y la fecha de la muerte; placas reescritas para no repetir cargos",
+    "La pregunta del cierre preguntaba por otra cosa; ahora habla de hacer ciencia en la Argentina"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "MURIÓ ROBERTO *SALVAREZZA*",
+     "despues": "MURIÓ *SALVAREZZA*"
+    }
+   ],
+   "placas_nuevas": [
+    "*Roberto Salvarezza, exministro de Ciencia, Tecnología e Innovación de la Nación, murió a los 74 años*, el sábado 5 de diciembre. Era bioquímico, egresado de la Universidad de Buenos Aires (UBA), y publicó más de 350 trabajos en revistas internacionales.",
+    "*Presidió el Consejo Nacional de Investigaciones Científicas y Técnicas (Conicet) entre 2012 y 2015* y fue ministro de Ciencia de Alberto Fernández entre diciembre de 2019 y septiembre de 2021. Desde 2024 presidía la Comisión de Investigaciones Científicas (CIC) bonaerense.",
+    "*En sus últimos meses criticó al gobierno de Javier Milei por la falta de financiamiento a la ciencia.* “Perdimos más de 5000 investigadores”, dijo en julio, en una entrevista con AM530.",
+    "¿Te gustaría dedicarte a la ciencia en la Argentina?"
+   ],
+   "copy": "¿Sabés qué es el Conicet? Murió Roberto Salvarezza, el bioquímico que lo presidió entre 2012 y 2015 y que fue ministro de Ciencia de Alberto Fernández. En sus últimos meses defendió a la ciencia pública y en julio dijo “Perdimos más de 5000 investigadores”. Repasamos su trayectoria.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/murio-el-exministro-de-ciencia-y-tecnologia-roberto-salvarezza-a-los-74-anos-nid05122026/ (murió el sábado a los 74 años; Conicet 2012 a 2015; ministro del 10 de diciembre de 2019 al 20 de septiembre de 2021; CIC desde 2024; más de 350 publicaciones; cita en AM530 en julio)",
+    "https://www.clarin.com/politica/murio-roberto-salvarezza-exministro-ciencia-tecnologia-alberto-fernandez_0_tr73TC7P58.html (74 años; bioquímico UBA; Conicet 2012 a 2015; ministro hasta septiembre de 2021; CIC desde 2024)",
+    "https://www.ambito.com/politica/murio-roberto-salvarezza-exministro-ciencia-la-nacion-n6352981 (74 años; CIC desde 2024; Conicet 2012 a 2015)"
+   ]
+  }
+ }
+}

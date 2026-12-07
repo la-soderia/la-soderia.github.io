@@ -1,0 +1,57 @@
+{
+ "edicion": "2026-12-07-15",
+ "hora": "2026-12-07T15:22:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "comedores-alimentar-comunidad-900": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene 2 fotos para 5 placas (la placa 4 queda sin foto) y no hay reemplazo"
+   ]
+  },
+  "san-juan-telegram-imagenes-intimas": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables suficientes en el banco: solo hay 2 fotos reales del hecho (la conferencia de los fiscales y la fachada del Poder Judicial de San Juan) para 5 placas",
+    "La portada es una captura de chats con usuarios e identificadores de cuentas a la vista; la placa 2 es un montaje del grupo con «5.842 miembros», que contradice los 97 integrantes; la placa 3 es una captura pixelada; la otra foto del banco es un logo genérico de Telegram"
+   ]
+  },
+  "mercosur-cumbre-milei-lula": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó la cumbre del Mercosur y el cruce Milei-Lula el 4/12"
+   ]
+  },
+  "came-ventas-pymes-noviembre": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene 3 fotos para 5 placas y una está marcada como posible foto de banco de imágenes"
+   ]
+  },
+  "milei-karina-formula-oppenheimer": {
+   "estado": "ok",
+   "motivos": [
+    "Sin videos en las notas (transcripción vacía); las citas salen del texto de Perfil, El Ciudadano y La Nación, que coinciden",
+    "Ojo: scripts/repetidos.py lo marca como repetido del veto universitario del 1/12 (parecido 0,31 por «Milei no descartó»); son temas distintos, pero si el control lo frena solo puede volver como edición especial"
+   ],
+   "placas_nuevas": [
+    "“*PREGÚNTELE* A MI HERMANA”, DIJO MILEI",
+    "*Javier Milei (presidente de la Nación) no confirmó ni descartó que su hermana Karina integre una fórmula electoral*, en la segunda parte de la entrevista con Andrés Oppenheimer para CNN en Español que se emitió este fin de semana.",
+    "“No creo que por el momento mi hermana haya manifestado vocación de estar en una fórmula”, respondió Milei. *Cuando el periodista insistió, le dijo* “Si quiere vaya al despacho de mi hermana y pregúntele”.",
+    "*Karina Milei es la secretaria general de la Presidencia y arma la política de La Libertad Avanza (LLA)*. “Yo no me ocupo de la política. De eso se encarga mi hermana”, dijo el Presidente, que destacó que “participó de 24 elecciones y ganó 16 en 2025”.",
+    "¿Te imaginás a Karina Milei como candidata?"
+   ],
+   "fotos": {
+    "3": "carruseles/fotos/2026-12-07-15/banco/milei-karina-formula-oppenheimer/08.jpg",
+    "5": "carruseles/fotos/2026-12-07-15/banco/milei-karina-formula-oppenheimer/10.jpg"
+   },
+   "copy": "¿Karina Milei candidata? 👀 En la segunda parte de su entrevista con Andrés Oppenheimer para CNN en Español, Javier Milei dijo que no cree que su hermana haya manifestado “por el momento” vocación de estar en una fórmula, y cuando le insistieron le sugirió ir a su despacho y preguntarle a ella. Karina es la secretaria general de la Presidencia y la que define candidaturas y estrategia electoral en La Libertad Avanza. ¿Te la imaginás en una boleta? Te leemos en comentarios.",
+   "fuentes": [
+    "https://www.perfil.com/politica/preguntele-a-mi-hermana-milei-evito-definir-si-karina-sera-candidata-aTcpc0O5I8Id (citas textuales, segunda parte de la entrevista con Oppenheimer para CNN en Español, cargo de Karina Milei y su rol en candidaturas)",
+    "https://elciudadanoweb.com/karina-candidata-milei-evito-hablar-sobre-una-posible-formula-electoral-con-su-hermana/ (mismas citas textuales)",
+    "https://www.lanacion.com.ar/politica/milei-hablo-de-la-economia-en-un-ano-electoral-una-eventual-candidatura-de-karina-y-sus-criticas-a-nid07122026/ (“Yo no me ocupo de la política. De eso se encarga mi hermana”; participó de 24 elecciones y ganó 16 en 2025)",
+    "https://www.neuquenalinstante.com.ar/noticias/2026/12/07/149942-milei-evito-definir-si-karina-podria-integrar-una-formula-electoral (entrevista emitida el fin de semana)"
+   ]
+  }
+ }
+}

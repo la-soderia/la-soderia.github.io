@@ -1,7 +1,7 @@
 {
  "edicion": "2026-12-07-15",
  "tema_id": "san-juan-telegram-imagenes-intimas",
- "generado": "2026-12-07T18:12:30Z",
+ "generado": "2026-12-07T18:12:40Z",
  "aviso": "Texto automático (subtítulos de YouTube o whisper.cpp; ver fuente_texto de cada video): puede tener errores. Escuchar el video antes de usar una cita; se atribuye como una cita escrita, con medio y minuto.",
  "videos_en_notas": 2,
  "videos": [
@@ -115,7 +115,7 @@
    "url": "https://cdn.jwplayer.com/videos/L6DD2KQ8-kTExGaWf.mp4",
    "medio": "La Nación",
    "nota_url": "https://www.lanacion.com.ar/seguridad/escandalo-en-san-juan-por-un-grupo-de-telegram-que-difundia-imagenes-intimas-de-mujeres-hechas-con-nid07122026/",
-   "error": "no se procesó (tope por tema o por corrida)"
+   "error": "falló: 'utf-8' codec can't decode byte 0x90 in position 235: invalid start byte"
   }
  ]
 }

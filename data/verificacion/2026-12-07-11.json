@@ -1,0 +1,86 @@
+{
+ "edicion": "2026-12-07-11",
+ "hora": "2026-12-07T11:19:31-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "anmat-fentanilo-lote-prohibido": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene una sola foto (La Nación) para cinco placas y el código ya lo frenó por eso.",
+    "Los datos sí se confirman en Infobae, La Nación y Perfil (lote P-16618, VEINFAR I.C.S.A., Certificado N.° 53.660, hospital de La Pampa sin identificar); ojo con Infobae, que fecha mal el caso HLB Pharma y Ramallo en 2023 (fue en 2025), y con Clarín, que habla de fentanilo contaminado cuando la ANMAT solo informó un presunto desvío de calidad."
+   ],
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/07/la-anmat-prohibio-el-uso-de-un-lote-de-fentanilo-en-todo-el-pais-tras-una-denuncia-de-un-hospital-pampeano/",
+    "https://www.lanacion.com.ar/sociedad/la-anmat-prohibio-el-uso-de-un-lote-de-fentanilo-tras-una-denuncia-de-un-hospital-de-la-pampa-nid07122026/",
+    "https://www.perfil.com/sociedad/la-anmat-prohibio-un-lote-de-fentanilo-en-todo-el-pais-tras-una-denuncia-en-la-pampa-akLh83y96Uls"
+   ]
+  },
+  "textil-protejer-maquinas-paradas": {
+   "estado": "ok",
+   "motivos": [
+    "La portada salía con la última palabra (PARADAS) cortada al pie de la placa: se acorta el título para que entre en tres renglones.",
+    "La foto de la placa 4 (fábrica de jeans con operarios uniformados, marcada como posible foto de banco de imágenes) no parece de la Argentina: se cambia por la planta de Puma en el país (Elonce).",
+    "Placas reescritas: placa 2 más corta, el dato de 2020 explicado (es el más bajo de la serie salvo el año de la pandemia), el 32% del empleo industrial pasa a la placa del empleo, la placa de importaciones suma las causas que da el informe y el cierre pregunta por la ropa del lector.",
+    "Todas las cifras salen del informe de coyuntura de la Fundación ProTejer, que publicaron Ámbito, Perfil y Rosario3; se atribuyen al informe. No hubo videos para transcribir (data/transcripciones: 0 videos)."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "6 DE CADA 10 MÁQUINAS TEXTILES, *PARADAS*",
+     "despues": "6 DE CADA 10 MÁQUINAS, *PARADAS*"
+    }
+   ],
+   "placas_nuevas": [
+    "*La industria textil cayó 18,6% entre enero y septiembre de 2026*, según el informe de coyuntura de la Fundación ProTejer. Las fábricas trabajaron al 41% de su capacidad, el nivel más bajo de la serie salvo 2020, el año de la pandemia.",
+    "*La cadena textil, de indumentaria y calzado perdió 29.690 empleos registrados* entre diciembre de 2023 y agosto de 2026, una caída del 24,6%. Es el 32% del empleo industrial que se perdió en ese período, y dejaron de operar 1.122 empresas.",
+    "Mientras tanto, *las importaciones de ropa subieron 39% en toneladas* entre enero y octubre y llegaron a un máximo histórico. El informe de ProTejer lo vincula con la caída del consumo, la apertura comercial y el dólar más barato.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Sabés dónde se hizo la ropa que tenés puesta?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-07-11/banco/textil-protejer-maquinas-paradas/08.jpg"
+   },
+   "copy": "¿Sabés dónde se hizo la ropa que tenés puesta? ¿Trabajaste en un taller o conocés a alguien que sí? 🧵\n\nLa Fundación ProTejer publicó su informe de coyuntura y los números de la industria textil son duros: la actividad cayó 18,6% entre enero y septiembre de 2026 y las fábricas trabajaron al 41% de su capacidad. En términos concretos, 6 de cada 10 máquinas están paradas.\n\nLa cadena textil, de indumentaria y calzado perdió 29.690 empleos registrados entre diciembre de 2023 y agosto de 2026 y dejaron de operar 1.122 empresas. Mientras tanto, las importaciones de ropa subieron 39% en toneladas y marcaron un récord histórico.\n\nContanos en comentarios 👇",
+   "fuentes": [
+    "https://www.ambito.com/economia/la-industria-textil-cayo-186-el-ano-y-las-importaciones-indumentaria-alcanzaron-un-record-historico-n6353112 (informe de ProTejer: 18,6%, 41%, 6 de cada 10 máquinas, 29.690 empleos, 24,6%, 32%, 1.122 empresas, 39% en toneladas)",
+    "https://www.perfil.com/economia/la-produccion-textil-cae-186-y-la-importacion-de-ropa-llega-a-su-nivel-mas-alto-aQT544R0BOlW (mismo informe: 18,6% y récord de importación de ropa)",
+    "https://www.rosario3.com/-economia-negocios-agro-/crisis-de-la-industria-textil-seis-de-cada-diez-maquinas-paradas-y-casi-30.000-empleos-perdidos-con-record-de-importaciones-20261206-0021.html (6 de cada 10 máquinas paradas, casi 30.000 empleos)"
+   ]
+  },
+  "chaco-denisse-aguero-bullying-imputados": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene dos fotos del caso y una de otra noticia (la detención de adolescentes que planeaban secuestrar a Kylian Mbappé), que no puede ir; el código ya lo había frenado.",
+    "La placa 5 tenía un dato en discusión: Infobae cita a la directora y a la vicedirectora el miércoles 9 de diciembre, y Perfil (con Diario Chaco) habla de la exdirectora y la exvicedirectora, que podrían ser imputadas la semana próxima; Educación de Chaco ya había apartado a la directora. Si vuelve, hay que contarlo así y sumar la línea de ayuda 0800 345 1435 (Centro de Asistencia al Suicida, todo el país)."
+   ],
+   "fuentes": [
+    "https://www.infobae.com/sociedad/policiales/2026/12/06/chaco-imputaron-por-instigacion-al-suicidio-a-dos-companeros-de-la-joven-que-se-quito-la-vida-tras-sufrir-dos-anos-de-bullying/",
+    "https://www.perfil.com/nea/caso-denisse-imputaron-por-instigacion-al-suicidio-a-los-dos-companeros-detenidos-akyZu5g4YRFv"
+   ]
+  },
+  "salarios-30-meses-milei-iae": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables en el banco: las cinco son dos montajes con caras de presidentes y fotos de otros hechos (Cristina Fernández de Kirchner con Mark Zuckerberg y con el presidente del Líbano, una recorrida de funcionarios porteños); ninguna muestra salarios, trabajo ni el informe.",
+    "Si vuelve, la nota de Infobae trae 11,8% y 11,4% para el mismo dato (vale el 11,4% de la cita textual del informe) y falta el contexto que da el propio autor: con noviembre de 2023 como base el saldo es de menos 0,8%, y el salario público nacional perdió cerca de 26%."
+   ],
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/06/cual-fue-la-evolucion-de-los-ingresos-en-los-primeros-30-meses-de-gestion-de-milei-y-como-se-compara-con-gobiernos-anteriores/"
+   ]
+  },
+  "cordoba-pierde-alumnos-natalidad": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene una sola foto (Perfil) para cinco placas y el código ya lo frenó por eso.",
+    "Las cifras (39.425 estudiantes, 9.700 en nivel inicial, 43,33% menos nacimientos) salen solo de lo que difundió el legislador Gerardo Grosso (Perfil y Cadena 3); no aparecen en una fuente oficial del Ministerio de Educación de Córdoba."
+   ],
+   "fuentes": [
+    "https://www.perfil.com/cordoba/cordoba-perdio-casi-40.000-alumnos-en-cuatro-anos-y-proyectan-una-caida-del-40-hacia-2030-aC3wH0u2EYBi"
+   ]
+  }
+ }
+}

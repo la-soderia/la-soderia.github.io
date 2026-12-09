@@ -1,0 +1,279 @@
+{
+ "edicion": "2026-12-09-11",
+ "hora": "2026-12-09T11:25:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "bcra-carta-organica-promulgada": {
+   "estado": "ok",
+   "motivos": [
+    "Error de dibujo en la portada: la última línea del título («ESTADO») salía cortada al pie. Se acortó el título («EL BANCO CENTRAL NO PRESTA MÁS AL ESTADO») para que entre en tres renglones.",
+    "Las placas 3 y 4 tenían montajes (Javier Milei pegado a la fachada del Banco Central; un militante con remera de «Fuerzas del Cielo» pegado a Milei) que no son del hecho: se cambiaron por fotos reales del edificio del Banco Central (Perfil y Ámbito).",
+    "Placa 2: se explica qué es la Carta Orgánica (la ley que fija qué puede hacer el Banco y con qué límites).",
+    "Placa 4: se explica qué cambia, el fin de los adelantos transitorios al Tesoro; la compra de bonos en el mercado primario pasó al copy.",
+    "El cierre preguntaba por la emisión, que el carrusel no trata: se cambió por una pregunta del tema.",
+    "No se pudo leer el Boletín Oficial desde este entorno; el decreto, la ley y la fecha de sanción coinciden en El Cronista, Ámbito y Clarín. No se pone la fecha de publicación (Clarín dice martes y Ámbito miércoles). Sin transcripciones: el relevamiento audiovisual no encontró videos."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "EL BANCO CENTRAL NO PUEDE *PRESTARLE AL ESTADO*",
+     "despues": "EL BANCO CENTRAL NO PRESTA MÁS *AL ESTADO*"
+    }
+   ],
+   "placas_nuevas": [
+    "*El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central de la República Argentina (BCRA)*, la ley que fija qué puede hacer y con qué límites. Fue con el Decreto 1446/2026, que puso en vigencia la Ley 27.833, sancionada por el Congreso el 26 de noviembre.",
+    "Qué cambia en la misión|*La misión del Banco Central pasa a ser una sola, preservar el valor de la moneda.* Desde 2012 también tenía entre sus objetivos el empleo y el desarrollo económico con equidad social; la reforma vuelve a la definición original de 1992.",
+    "Qué no puede hacer|*El Banco Central ya no puede prestarle plata al Gobierno nacional, a las provincias, a la Ciudad de Buenos Aires ni a los municipios.* Se terminan los adelantos transitorios, una de las vías por las que el Tesoro se financiaba con fondos del Banco.",
+    "¿Sabías que el Banco Central le prestaba plata al Estado?"
+   ],
+   "fotos": {
+    "3": "carruseles/fotos/2026-12-09-11/banco/bcra-carta-organica-promulgada/09.jpg",
+    "4": "carruseles/fotos/2026-12-09-11/banco/bcra-carta-organica-promulgada/04.jpg"
+   },
+   "copy": "¿Sabés para qué sirve el Banco Central? 🏦 El Gobierno promulgó la reforma de su Carta Orgánica con el Decreto 1446/2026 y puso en vigencia la Ley 27.833, que el Congreso sancionó el 26 de noviembre. Su misión pasa a ser una sola, preservar el valor de la moneda, y ya no puede prestarle plata al Gobierno nacional, a las provincias, a la Ciudad de Buenos Aires ni a los municipios. Tampoco puede comprar bonos del Estado cuando se emiten, aunque sí puede seguir operando con títulos públicos a precios de mercado. Además, para nombrar o remover a sus autoridades va a hacer falta el acuerdo del Senado. Te contamos qué cambia.",
+   "fuentes": [
+    "https://www.cronista.com/finanzas-mercados/el-gobierno-promulgo-la-reforma-del-bcra-que-cambia-y-los-nuevos-limites-al-financiamiento-del-tesoro/ (Decreto 1446/2026; Ley 27.833 sancionada el 26 de noviembre; misión primaria preservar el valor de la moneda; desde 2012 empleo y desarrollo económico con equidad social; definición original de 1992; fin de los adelantos transitorios; prohibición de préstamos al Gobierno nacional, provincias, Ciudad y municipios; títulos en el mercado primario)",
+    "https://www.ambito.com/economia/el-gobierno-promulgo-la-reforma-la-carta-organica-del-bcra-que-cambia-las-reservas-y-el-financiamiento-al-tesoro-n6353833 (Ley 27.833 por el Decreto 1446/2026; una sola meta, preservar el valor de la moneda; sanción definitiva el 26 de noviembre; prohibición de prestar al Estado nacional, provincias, Ciudad y municipios; operaciones con bonos a precios de mercado; aval del Senado para nombrar y remover autoridades)",
+    "https://www.clarin.com/economia/gobierno-promulgo-reforma-banco-central-principales-cambios-introduce-ley_0_tZKYDoYzxK.html (Decreto 1446/2026; Ley 27.833 sancionada el 26 de noviembre; sustitución del artículo 19; no podrá conceder préstamos al Gobierno nacional, provincias, Ciudad y municipios)",
+    "https://www.perfil.com (foto de la fachada del Banco Central, placa 3) y https://www.ambito.com (foto del edificio del Banco Central, placa 4), del banco de fotos del tema"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-promulgo-reforma-banco-central-principales-cambios-introduce-ley_0_tZKYDoYzxK.html",
+      "cita": "La medida oficializada mediante el Decreto 1446/2026 publicado este martes en el Boletín Oficial pone en vigencia la Ley 27.833 sancionada por el Congreso el pasado 26 de noviembre."
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/el-gobierno-promulgo-la-reforma-la-carta-organica-del-bcra-que-cambia-las-reservas-y-el-financiamiento-al-tesoro-n6353833",
+      "cita": "El Gobierno promulgó hoy la Ley 27.833 que reforma la Carta Orgánica del Banco Central de la República Argentina (BCRA) y redefinir qué puede hacer la entidad, con qué límites y bajo qué reglas."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/economia/el-gobierno-promulgo-la-reforma-la-carta-organica-del-bcra-que-cambia-las-reservas-y-el-financiamiento-al-tesoro-n6353833",
+      "cita": "El cambio más visible está en el nuevo artículo 3, que reemplaza el mandato amplio vigente hasta ahora por una sola meta: \"es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda\"."
+     },
+     {
+      "fuente": "https://www.cronista.com/finanzas-mercados/el-gobierno-promulgo-la-reforma-del-bcra-que-cambia-y-los-nuevos-limites-al-financiamiento-del-tesoro/",
+      "cita": "Así, se recupera la definición que establecía la Carta Orgánica original de 1992 y se revierte uno de los principales cambios introducidos en 2012, durante la gestión de Cristina Kirchner, cuando se amplió el mandato de la entidad. Es que, desde entonces, entre los objetivos del Banco Central también figuraban la estabilidad financiera, el empleo y el desarrollo económico con equidad social, en el marco de las políticas establecidas por el Gobierno nacional."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.cronista.com/finanzas-mercados/el-gobierno-promulgo-la-reforma-del-bcra-que-cambia-y-los-nuevos-limites-al-financiamiento-del-tesoro/",
+      "cita": "Con la derogación del artículo 20 de la Carta Orgánica, se elimina esta facultad y se establece expresamente la prohibición de “conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades”."
+     },
+     {
+      "fuente": "https://www.cronista.com/finanzas-mercados/el-gobierno-promulgo-la-reforma-del-bcra-que-cambia-y-los-nuevos-limites-al-financiamiento-del-tesoro/",
+      "cita": "Uno de los puntos más relevantes de la reforma es que se elimina la posibilidad de que el Banco Central otorgue nuevos adelantos transitorios al Tesoro nacional, uno de los mecanismos a través de los cuales el Estado podía financiar sus necesidades fiscales con recursos de la autoridad monetaria."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Fecha de publicación del Decreto 1446/2026 en el Boletín Oficial (Clarín dice martes; Ámbito y El Cronista, miércoles)",
+     "resuelta": true,
+     "como": "No se pone la fecha de publicación; la placa dice solo el decreto, la ley y la fecha de sanción, en las que coinciden las tres notas."
+    },
+    {
+     "placa": 4,
+     "dato": "Si el Banco Central deja de operar con bonos del Estado",
+     "resuelta": true,
+     "como": "No deja de operar: las tres notas dicen que puede seguir comprando y vendiendo títulos a precios de mercado. La placa habla solo de los préstamos y los adelantos; el copy aclara lo de los bonos."
+    }
+   ]
+  },
+  "ate-aeropuertos-paro-15-31-diciembre": {
+   "estado": "ok",
+   "motivos": [
+    "Placa 3: decía que ATE pide «extintores»; la nota de La Nación habla de «falta de agentes extintores», que puede ser personal o material. Se sacó ese ítem y quedan los equipos de protección personal y las ambulancias.",
+    "Placa 3: «conceptos extra paritarios» se cambió por palabras simples (parte del sueldo congelada).",
+    "Placa 4: se suma qué tipo de medidas habrá (paros parciales de tareas operativas y asambleas) y que ATE avisó que podría haber demoras; la lista de aeropuertos pasó al copy.",
+    "El copy suma la voz de Rodolfo Aguiar, secretario general de ATE, y el contexto de que el impacto de estas medidas en los vuelos suele ser limitado.",
+    "Fotos reales de Ezeiza y Aeroparque y de una conferencia de ATE; se dejan como están. Sin transcripciones: el relevamiento audiovisual no encontró videos."
+   ],
+   "placas_nuevas": [
+    "*La Asociación Trabajadores del Estado (ATE) anunció medidas de fuerza en 24 aeropuertos del país* entre el 15 y el 31 de diciembre, en reclamo por la reapertura de la paritaria de la Administración Nacional de Aviación Civil (ANAC).",
+    "Qué reclaman|*Parte del sueldo congelada desde diciembre de 2025 y una paritaria sin convocatoria desde noviembre de 2023.* También denuncian que faltan equipos de protección personal y que hay problemas con las ambulancias en la mayoría de los aeropuertos.",
+    "¿Y tu vuelo?|*Habrá paros parciales de las tareas operativas y asambleas, y ATE avisó que podría haber demoras en las fiestas.* Quedan afuera los vuelos sanitarios, de emergencia y humanitarios, y los destinos con una sola frecuencia diaria.",
+    "¿Tenés que viajar en avión para las fiestas?"
+   ],
+   "copy": "¿Tenés un vuelo para Navidad o Año Nuevo? ✈️ La Asociación Trabajadores del Estado (ATE) anunció medidas de fuerza en 24 aeropuertos del país entre el 15 y el 31 de diciembre, entre ellos Ezeiza, Aeroparque, Córdoba, Salta y Rosario. Reclama la reapertura de la paritaria de la Administración Nacional de Aviación Civil (ANAC), sin convocatoria desde noviembre de 2023, y el pago de aumentos congelados desde diciembre de 2025. “Si en Navidad no hay vuelos, es responsabilidad del gobierno de Milei”, escribió en redes Rodolfo Aguiar, secretario general de ATE. Los trabajadores que nuclea ATE en la ANAC hacen tareas de control, fiscalización y extinción de incendios, y su impacto en los vuelos durante una medida de fuerza suele ser limitado. Quedan afuera los vuelos sanitarios, de emergencia y humanitarios. Te contamos qué reclaman.",
+   "fuentes": [
+    "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/ (24 aeródromos; del 15 al 31 de diciembre; reapertura de las negociaciones salariales en la ANAC; componentes salariales congelados desde diciembre de 2025; paritaria sin convocatorias desde noviembre de 2023; ceses parciales de tareas operativas y asambleas; posibles afectaciones en las fiestas; excepciones; Ezeiza, Aeroparque, Córdoba, Salta y Rosario)",
+    "https://www.lanacion.com.ar/sociedad/ate-anuncio-un-paro-en-24-aeropuertos-del-pais-por-15-dias-nid09122026/ (24 aeropuertos del 15 al 31 de diciembre; cita de Rodolfo Aguiar en redes; equipos de protección personal y deficiencias en ambulancias; tareas de extinción de incendios, control y fiscalización; impacto limitado en los vuelos)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "La Asociación Trabajadores del Estado (ATE) anunció medidas de fuerza en aeropuertos de todo el país entre el 15 y el 31 de diciembre en reclamo por la reapertura de las negociaciones salariales en la Administración Nacional de Aviación Civil (ANAC)"
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "ATE indicó que la medida fue notificada a la Secretaría de Trabajo y que podría impactar en el funcionamiento de 24 aeródromos del país"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "La organización sindical sostuvo que el reclamo responde al congelamiento de determinados componentes salariales desde diciembre de 2025 y a la falta de convocatoria a la paritaria sectorial."
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "la reapertura de la negociación salarial sectorial, sin convocatorias desde noviembre de 2023"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/ate-anuncio-un-paro-en-24-aeropuertos-del-pais-por-15-dias-nid09122026/",
+      "cita": "El sindicato reclama, además de aumento de los salarios, la necesidad de reparar la falta de agentes extintores y equipos de protección personal, y las deficiencias en ambulancias e insumos sanitarios para atender emergencias en la gran mayoría de los aeropuertos."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "Según informó el sindicato, las protestas incluirán ceses parciales de tareas operativas, suspensión total de actividades administrativas y de instrucción, además de asambleas informativas en los lugares de trabajo."
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "El gremio advirtió que podrían registrarse demoras en los vuelos durante las fiestas"
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/",
+      "cita": "la medida no alcanzará a las aeronaves públicas y sanitarias, los vuelos de emergencia, búsqueda y salvamento o humanitarios. Tampoco afectará a las operaciones que ya se encuentren en curso al momento de iniciarse las medidas, los vuelos hacia o desde destinos con una única frecuencia diaria"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "«Extintores»: la nota dice «falta de agentes extintores», que puede referirse a personal o a material de extinción",
+     "resuelta": true,
+     "como": "Se sacó el ítem; quedan los equipos de protección personal y las ambulancias, que la nota dice textual."
+    },
+    {
+     "placa": 4,
+     "dato": "Cuánto afecta a los vuelos",
+     "resuelta": true,
+     "como": "La placa dice solo lo que avisó ATE (que podría haber demoras) y el copy suma que el impacto de estas medidas suele ser limitado, como dice La Nación."
+    }
+   ]
+  },
+  "universidades-presupuesto-2027-oferta-cin": {
+   "estado": "ok",
+   "motivos": [
+    "La placa 3 decía que el Presupuesto prevé $7,3 billones: era la propuesta original del Gobierno; la Cámara de Diputados votó $11 billones (La Nación, La Capital e Infobae). Se reescribió con los tres números y quién propuso cada uno.",
+    "Portada: «casi $10 millones de millones» no era exacto (los rectores piden un piso de $10 billones). Se cambió por quien define el número, el ministro de Economía, Luis Caputo, con su foto.",
+    "La placa 2 llevaba la foto de Luis Caputo con un texto que nombraba a Diego Santilli: se movió la foto de Caputo a la portada y la placa 2 lleva una clase pública en defensa de la universidad.",
+    "Se suma lo nuevo, que Caputo evalúa subir los fondos a $9,3 billones, y la amenaza de veto de Javier Milei sobre los $11 billones. El fallo del juez Martín Cormick pasó al copy.",
+    "El cierre tenía la foto de un funcionario sin identificar: se cambió por Patricia Bullrich, jefa del bloque de La Libertad Avanza en el Senado, que abrió el diálogo con los rectores.",
+    "El tema venía 🟡 con una sola nota: las cifras se confirmaron en dos notas de La Nación y una de La Capital. Sin transcripciones: el relevamiento audiovisual no encontró videos."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LAS UNIVERSIDADES PIDEN *CASI $10 MILLONES DE MILLONES*",
+     "despues": "CAPUTO DECIDE LA PLATA DE *LAS UNIVERSIDADES*"
+    }
+   ],
+   "placas_nuevas": [
+    "*El ministro de Economía, Luis Caputo, evalúa subir los fondos de las universidades nacionales a $9,3 billones* para destrabar el Presupuesto 2027. El jefe de Gabinete, Diego Santilli, tenía prevista una reunión con Economía y Educación el miércoles 9 de diciembre para cerrar la oferta.",
+    "Los números|*El Gobierno había propuesto $7,3 billones y la oposición votó $11 billones en Diputados.* Los rectores del Consejo Interuniversitario Nacional (CIN) piden un piso de $10 billones para sueldos, funcionamiento y hospitales universitarios.",
+    "La amenaza de veto|*Javier Milei ya anticipó que vetará los $11 billones si quedan en la ley.* La Comisión de Presupuesto y Hacienda del Senado se reúne el jueves 10 de diciembre y el oficialismo quiere llevar el Presupuesto al recinto el 17.",
+    "¿Qué pasa en tu facultad cuando falta plata?"
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-09-11/banco/universidades-presupuesto-2027-oferta-cin/08.jpg",
+    "2": "carruseles/fotos/2026-12-09-11/banco/universidades-presupuesto-2027-oferta-cin/03.jpg",
+    "3": "carruseles/fotos/2026-12-09-11/banco/universidades-presupuesto-2027-oferta-cin/06.jpg",
+    "4": "carruseles/fotos/2026-12-09-11/banco/universidades-presupuesto-2027-oferta-cin/04.jpg",
+    "5": "carruseles/fotos/2026-12-09-11/banco/universidades-presupuesto-2027-oferta-cin/09.jpg"
+   },
+   "copy": "¿Estudiás en una universidad pública? 🎓 El Gobierno define cuánta plata les da a las universidades nacionales en el Presupuesto 2027. Había propuesto $7,3 billones, la oposición votó $11 billones en Diputados y los rectores del Consejo Interuniversitario Nacional (CIN) piden un piso de $10 billones. El ministro de Economía, Luis Caputo, evalúa llegar a $9,3 billones, y Javier Milei ya anticipó que vetará los $11 billones si quedan en la ley. Mientras, el juez federal Martín Cormick ordenó aplicar la Ley de Financiamiento Universitario; el Gobierno apeló y la causa está en la Cámara en lo Contencioso Administrativo Federal. Te contamos qué se negocia.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/09/el-gobierno-define-la-oferta-de-fondos-para-las-universidades-y-busca-destrabar-el-presupuesto-2027/ (jefe de Gabinete Diego Santilli; reunión del miércoles con Economía y Educación; $7,3 billones previstos inicialmente por el Gobierno; piso de $10 billones del CIN para salarios, funcionamiento y hospitales universitarios; $11 billones votados en Diputados; Comisión de Presupuesto y Hacienda del Senado el jueves; recinto el 17 de diciembre; fallo de Martín Cormick y apelación)",
+    "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/ (Luis Caputo evalúa ampliar las partidas hasta los $9,3 billones; mínimo de $10 billones de los rectores; $11 billones aprobados por la oposición en Diputados)",
+    "https://www.lanacion.com.ar/sociedad/santilli-negocia-el-pago-a-las-universidades-del-presupuesto-conmocion-en-belgica-por-una-huida-de-nid08122026/ (jefe de Gabinete Diego Santilli; posible veto de Javier Milei a los $11 billones aprobados por la oposición en Diputados; cifra original de $7,3 billones)",
+    "https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html (la partida pasó de $7,3 billones a $11 billones; Javier Milei ya anticipó que vetará)",
+    "https://chequeado.com/nota/tras-la-renuncia-de-manuel-adorni-diego-santilli-fue-designado-como-el-nuevo-jefe-de-gabinete (Diego Santilli, jefe de Gabinete desde junio de 2026)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/",
+      "cita": "La definición quedó en manos del ministro de Economía, Luis “Toto” Caputo, quien por estas horas evalúa ampliar las partidas presupuestarias hasta los 9,3 billones de pesos, según pudo saber LA NACION de altas fuentes involucradas en las negociaciones."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/09/el-gobierno-define-la-oferta-de-fondos-para-las-universidades-y-busca-destrabar-el-presupuesto-2027/",
+      "cita": "Este miércoles está previsto que el jefe de Gabinete, Diego Santilli, mantenga una reunión con funcionarios del Ministerio de Economía y de la Secretaría de Educación para terminar de estudiar las alternativas que están sobre la mesa y definir la oferta final."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/09/el-gobierno-define-la-oferta-de-fondos-para-las-universidades-y-busca-destrabar-el-presupuesto-2027/",
+      "cita": "Las negociaciones giran en torno a un financiamiento de entre $9 y $11 billones, por encima de los $7,3 billones previstos inicialmente por el Gobierno en el proyecto que envió al Congreso."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/",
+      "cita": "Se trata de una cifra más cercana al mínimo de $10 billones que reclaman los rectores, pero inferior a los 11 billones que aprobó la oposición en la Cámara de Diputados y que dejaron al Gobierno contra las cuerdas."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/09/el-gobierno-define-la-oferta-de-fondos-para-las-universidades-y-busca-destrabar-el-presupuesto-2027/",
+      "cita": "La propuesta de los rectores contempla poco más de $9 billones para los gastos que se asignan directamente a cada universidad, vinculados principalmente con salarios docentes, no docentes y funcionamiento, y otro billón destinado a hospitales universitarios."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html",
+      "cita": "La partida pasó de 7,3 billones a 11 billones de pesos, una modificación que el presidente Javier Milei ya anticipó que vetará si llega a convertirse en ley, por considerar que compromete la meta de equilibrio fiscal."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/09/el-gobierno-define-la-oferta-de-fondos-para-las-universidades-y-busca-destrabar-el-presupuesto-2027/",
+      "cita": "el jueves, a las 10:00, se reunirá la Comisión de Presupuesto y Hacienda del Senado para retomar el tratamiento del proyecto. El oficialismo espera contar con dictamen ese mismo día o, a más tardar, durante los siguientes, para poder llevar la iniciativa al recinto el 17 de diciembre."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Cargo de Diego Santilli (El Cronista, en la nota del Banco Central, lo llama ministro del Interior)",
+     "resuelta": true,
+     "como": "Infobae, La Nación y Chequeado lo dan como jefe de Gabinete desde junio de 2026; la placa dice jefe de Gabinete."
+    },
+    {
+     "placa": 3,
+     "dato": "La placa original decía que el Presupuesto prevé $7,3 billones",
+     "resuelta": true,
+     "como": "Era el monto del proyecto original del Gobierno; Diputados votó $11 billones. La placa dice quién propuso cada monto."
+    },
+    {
+     "placa": 3,
+     "dato": "Piso de los rectores (Infobae dice «cerca de los $10 billones»)",
+     "resuelta": true,
+     "como": "Infobae dice también que los recursos básicos «no pueden quedar por debajo de los $10 billones» y La Nación habla del «mínimo de $10 billones que reclaman los rectores»; la placa dice piso de $10 billones."
+    },
+    {
+     "placa": 4,
+     "dato": "Hora de la reunión de la Comisión de Presupuesto (Infobae dice 10)",
+     "resuelta": true,
+     "como": "No se pone la hora; solo el día, jueves 10 de diciembre."
+    }
+   ]
+  },
+  "motin-instituto-menores-lomas-de-zamora": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos: todo el banco son capturas de los videos que grabaron los internos (frames verticales, collages y fotos borrosas) y en varias se ven las caras de adolescentes; no hay ninguna foto real en alta del operativo o del edificio para reemplazarlas.",
+    "La portada es un collage de capturas con caras de adolescentes a la vista, que no se pueden publicar.",
+    "Faltan el parte oficial y la versión del organismo a cargo del centro; Clarín y Perfil difieren en el nombre del centro (Centro de Recepción de Villa Centenario, de Lomas de Zamora, ex CREU) y en cuántos participaron."
+   ]
+  },
+  "santa-fe-emergencia-violencia-genero-extraordinarias": {
+   "estado": "frenar",
+   "motivos": [
+    "Ya lo frenó el control de fotos: solo hay 3 fotos distintas para 5 placas y desde este entorno no se pueden abrir los sitios de los medios para sumar otras.",
+    "Los datos del temario (Decreto 2785/26, Presupuesto y Ley Tributaria 2027, áreas protegidas, endeudamiento con el Fondo OPEP, sesiones del 9, 10 y 17) están en la nota completa de El Ciudadano; la de Página/12 no está en las notas."
+   ]
+  }
+ }
+}

@@ -248,6 +248,38 @@
      1200,
      672
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/tasa-aeroportuaria-dolarizada-cabotaje/10.jpg",
+    "medio": "Los Andes",
+    "fecha": "2026-12-09",
+    "nota_url": "https://www.losandes.com.ar/economia/el-gobierno-aumento-la-tasa-aeroportuaria-y-volar-avion-argentina-sera-mas-caro-n6017239",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/tasa-aeroportuaria-dolarizada-cabotaje/09.jpg",
+    "medio": "El Economista",
+    "fecha": "2026-12-09",
+    "nota_url": "https://eleconomista.com.ar/economia/vacaciones-mas-caras-gobierno-dolarizo-una-tasa-aeroportuaria-aumento-143-hay-una-excepcion-n100296",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
+    ]
    }
   ],
   "banco": [
@@ -387,35 +419,36 @@
    {
     "layout": "portada",
     "foto": 1,
-    "titulo": "LA TASA AEROPORTUARIA PASÓ A *DÓLARES*",
+    "titulo": "LA TASA PARA VOLAR, EN *DÓLARES*",
     "foto_alto": 900
    },
    {
     "layout": "texto",
     "foto": 2,
     "titulo": "",
-    "texto": "*El Organismo Regulador del Sistema Nacional de Aeropuertos (ORSNA) dolarizó la tasa de los vuelos de cabotaje* con las resoluciones 69/2026 y 87/2026. Pasó de $5.685 a un máximo de US$ 9 por pasajero embarcado.",
+    "texto": "*El Organismo Regulador del Sistema Nacional de Aeropuertos (ORSNA) pasó a dólares la tasa de los vuelos de cabotaje.* Desde el miércoles 9 de diciembre cuesta US$ 9 por pasajero embarcado; antes eran $5.685.",
     "foto_franja": true
    },
    {
     "layout": "texto",
     "foto": 3,
-    "titulo": "Cuánto sería",
-    "texto": "*Con un dólar hipotético de $1.600, la tasa llegaría a $14.400 por pasajero, un 153,3% más que antes.* Las resoluciones no precisan qué cotización se usa.",
+    "titulo": "Cuánto pega",
+    "texto": "*La tasa por tramo pasó de $6.878,85 a $17.914,10 con el impuesto al valor agregado (IVA)* el miércoles 9 de diciembre. Un pasaje de ida y vuelta a Bariloche subió de $211.704,60 a $233.775,10 sin que cambiara la tarifa aérea.",
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "foto": 4,
-    "titulo": "Para la familia",
-    "texto": "*Una familia de cuatro integrantes que viaje ida y vuelta pagaría US$ 72 solo de tasa, unos $115.200 con ese dólar hipotético.* No incluye pasajes ni otros cargos.",
+    "foto": 5,
+    "titulo": "Quién gana",
+    "texto": "*La tasa en dólares sale de la renegociación del contrato con la concesionaria Aeropuertos Argentina*, que puede extender su concesión hasta 2056 si cumple las inversiones. Alcanza a Aeroparque, Ezeiza, Córdoba, Mendoza y Bariloche, entre otros.",
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "foto": 0,
-    "titulo": "¿Cuánto más vas a pagar por volar estas vacaciones?",
-    "texto": "Contanos en comentarios"
+    "titulo": "¿Te cambia los planes de viajar en avión este verano?",
+    "texto": "Contanos en comentarios",
+    "foto_alto": 720,
+    "foto": 6
    }
   ]
  },
@@ -582,34 +615,34 @@
    {
     "layout": "portada",
     "foto": 1,
-    "titulo": "RETIRO SE LICITA CON *CAPITAL PRIVADO*",
+    "titulo": "Retiro se licita por *30 años*",
     "foto_alto": 900
    },
    {
     "layout": "texto",
     "foto": 2,
     "titulo": "",
-    "texto": "*El Ministerio de Economía llamó a licitación para renovar la Terminal de Ómnibus de Retiro* con una concesión por 30 años, mediante la Resolución 2122/2026 publicada en el Boletín Oficial el 9 de diciembre.",
+    "texto": "*El Ministerio de Economía llamó a licitación para renovar y operar la Terminal de Ómnibus de Retiro por 30 años.* Lo oficializó con la Resolución 2122/2026, publicada en el Boletín Oficial el miércoles 9 de diciembre.",
     "foto_franja": true
    },
    {
     "layout": "texto",
     "foto": 3,
     "titulo": "Qué incluye",
-    "texto": "*Inversión 100% privada, un hotel, un centro de convenciones, oficinas y más de 34.000 metros cuadrados para nuevos usos.* La terminal tiene más de 40.000 metros cuadrados cubiertos.",
+    "texto": "*Un hotel, un centro de convenciones, oficinas y más de 34.000 metros cuadrados para nuevos usos.* El Ministerio de Economía asegura que la obra la pagan los privados, sin desembolsos adicionales del Tesoro.",
     "foto_franja": true
    },
    {
     "layout": "texto",
     "foto": 4,
-    "titulo": "Cómo sigue",
-    "texto": "*Las empresas pueden presentar ofertas* hasta el 10 de febrero de 2027. Se evalúan por el canon que ofrezcan al Estado nacional y por su proyecto.",
+    "titulo": "Quién la maneja hoy",
+    "texto": "*TEBA S.A. administra la terminal de forma precaria y provisoria desde agosto de 2020*, cuando el entonces Ministerio de Transporte dejó sin efecto otra licitación. Las ofertas nuevas se reciben hasta el 10 de febrero de 2027.",
     "foto_franja": true
    },
    {
     "layout": "cierre",
     "foto": 0,
-    "titulo": "¿Cómo querés que sea la terminal que usás para viajar?",
+    "titulo": "¿Qué le cambiarías primero a la terminal de Retiro?",
     "texto": "Contanos en comentarios"
    }
   ]
@@ -703,6 +736,38 @@
     "tam": [
      1200,
      675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/onu-correa-dictamen-cristina-cautelar/08.jpg",
+    "medio": "Uno Entre Ríos",
+    "fecha": "2026-12-09",
+    "nota_url": "https://www.unoentrerios.com.ar/el-mundo/onu-exigio-ecuador-que-revise-la-condena-rafael-correa-n10296536.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/onu-correa-dictamen-cristina-cautelar/02.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-09",
+    "nota_url": "https://www.infobae.com/politica/2026/12/09/la-defensa-de-cristina-kirchner-invoca-el-caso-de-rafael-correa-y-reclama-una-cautelar-de-la-onu-que-le-permita-ser-candidata-en-2027/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     800
     ]
    }
   ],
@@ -921,27 +986,28 @@
     "layout": "texto",
     "foto": 2,
     "titulo": "",
-    "texto": "*El Comité de Derechos Humanos de la ONU concluyó que Ecuador vulneró derechos del expresidente Rafael Correa* en el juicio por sobornos, en un dictamen adoptado el 2 de noviembre de 2026."
+    "texto": "*El Comité de Derechos Humanos de la ONU concluyó que Ecuador vulneró derechos del expresidente Rafael Correa* en el juicio por sobornos que lo condenó a ocho años de prisión en 2020. El dictamen es de noviembre de 2026."
    },
    {
     "layout": "texto",
-    "foto": 3,
+    "foto": 5,
     "titulo": "Qué ordenó",
-    "texto": "*Revisar el proceso, restablecer los derechos políticos de Correa y reanudar su pensión vitalicia*, con 180 días para informar. El dictamen no anuló la condena ni lo declaró inocente.",
+    "texto": "*Revisar el proceso, devolverle a Correa sus derechos políticos y reanudar su pensión vitalicia*, con 180 días para informar. El Comité dijo que los jueces no dieron garantías de independencia e imparcialidad. No anuló la condena ni lo declaró inocente.",
     "foto_franja": true
    },
    {
     "layout": "texto",
     "foto": 4,
     "titulo": "Y en la Argentina",
-    "texto": "*La defensa de Cristina Kirchner invoca el caso Correa* ante el mismo Comité, donde presentó su reclamo por la causa Vialidad y pidió una cautelar para competir en 2027.",
+    "texto": "*La defensa de Cristina Kirchner usa el caso Correa en su reclamo ante el mismo Comité por la causa Vialidad*, donde pidió suspender su inhabilitación para ser candidata. El Comité todavía no resolvió si admite el reclamo.",
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "foto": 0,
-    "titulo": "¿Qué decidirá el Comité sobre el reclamo de Cristina Kirchner?",
-    "texto": "Contanos en comentarios"
+    "titulo": "¿Un comité de la ONU tendría que poder cambiar quién es candidato en la Argentina?",
+    "texto": "Contanos en comentarios",
+    "foto_alto": 720,
+    "foto": 6
    }
   ]
  },
@@ -1031,6 +1097,86 @@
     ],
     "es_archivo": true,
     "anio": null
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/10.jpg",
+    "medio": "Wikimedia Commons",
+    "fecha": "",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Meeting_With_Argentine_Minister_of_National_Security_(55255391243).jpg",
+    "que_muestra": "Secretary of Homeland Security Markwayne Mullin meets with Alejandra Monteoliva, Argentine Minister of National Security, at Department of Homeland Security headquarters in Washington, D.C., May 6, 2026. (DHS photo by Mikaela McGee) (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2968,
+     3710
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/01.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-09",
+    "nota_url": "https://www.perfil.com/politica/por-un-mensaje-racista-en-redes-monteoliva-desplazo-a-un-funcionario-de-seguridad-nacional-a2iBk0f5NVDJ",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1293,
+     727
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/03.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-09",
+    "nota_url": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     800
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/04.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-09",
+    "nota_url": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+    "que_muestra": "Patricia Bullrich y Walter Klix (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/11.jpg",
+    "medio": "Wikimedia Commons",
+    "fecha": "",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Meeting_With_Argentine_Minister_of_National_Security_(55255391228).jpg",
+    "que_muestra": "Secretary of Homeland Security Markwayne Mullin meets with Alejandra Monteoliva, Argentine Minister of National Security, at Department of Homeland Security headquarters in Washington, D.C., May 6, 2026. (DHS photo by Mikaela McGee) (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2803,
+     3504
+    ]
    }
   ],
   "banco": [
@@ -1193,32 +1339,35 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 1,
-    "titulo": "SEGURIDAD DESVINCULÓ A *WALTER KLIX*"
+    "foto": 5,
+    "titulo": "MONTEOLIVA ECHÓ A *WALTER KLIX*"
    },
    {
     "layout": "texto",
-    "foto": 2,
+    "foto": 6,
     "titulo": "",
-    "texto": "*La ministra de Seguridad Nacional, Alejandra Monteoliva, desvinculó a Walter Federico Klix*, director nacional de Precursores Químicos desde enero de 2024, el miércoles 9 de diciembre."
+    "texto": "*La ministra de Seguridad Nacional, Alejandra Monteoliva, le pidió la renuncia a Walter Klix*, director nacional de Precursores Químicos, el miércoles 9 de diciembre. Fue por un mensaje que Klix publicó en X.",
+    "foto_franja": true
    },
    {
     "layout": "texto",
-    "foto": 3,
-    "titulo": "Por qué",
-    "texto": "*Klix publicó en X un mensaje discriminatorio hacia los votantes de la fórmula Alberto Fernández–Cristina Kirchner de 2019.* Respondía al periodista Diego Iglesias."
+    "foto": 7,
+    "titulo": "Qué publicó",
+    "texto": "*Klix escribió en X un mensaje discriminatorio contra quienes votaron a Alberto Fernández y Cristina Kirchner en 2019.* Lo borró y después defendió lo que había dicho. “Los contenidos racistas no tienen lugar en el Ministerio de Seguridad Nacional”, dijeron desde la cartera.",
+    "foto_franja": true
    },
    {
     "layout": "texto",
-    "foto": 4,
-    "titulo": "Qué dijo el Ministerio",
-    "texto": "*“Los contenidos racistas no tienen lugar en el Ministerio de Seguridad Nacional”*, informaron fuentes de la cartera. Klix fue candidato a intendente de Escobar por Juntos por el Cambio en 2023."
+    "foto": 8,
+    "titulo": "Quién es",
+    "texto": "*Klix ocupaba el cargo desde enero de 2024 y llegó con Patricia Bullrich como ministra.* En 2023 fue candidato a intendente de Escobar por Juntos por el Cambio, y en el gobierno de Mauricio Macri trabajó en el Ministerio de Seguridad.",
+    "foto_franja": true
    },
    {
     "layout": "cierre",
-    "foto": 0,
-    "titulo": "¿Qué corresponde cuando quien ocupa un cargo público discrimina desde sus redes?",
-    "texto": "Contanos en comentarios"
+    "titulo": "¿Qué tendría que pasar si alguien con cargo público discrimina en redes?",
+    "texto": "Contanos en comentarios",
+    "foto": 9
    }
   ]
  }

@@ -220,3 +220,17 @@ En el carrusel de senadores se escribió que la votación de 2024 fue "sin regis
 - **Frases absolutas.** "Sin registro", "no hay pruebas", "nadie puede probar", "nunca", "jamás", "ningún", "el único" solo van si una fuente lo dice con esas palabras. Lo frena la regla 15 de `control_precision.py`.
 - **Ante un dato de una votación, una sesión o un expediente, primero la fuente primaria** (versión taquigráfica, acta, Boletín Oficial), después la prensa.
 - El respaldo de cada frase es una herramienta interna para chequear. **Las placas siguen en el estilo de Soda**, simples y directas, sin tecnicismos.
+
+## Cómo narrar (9/12/2026, lecturas de Narrativas III: Hebe Uhart, Masterplots y géneros periodísticos)
+Es una guía de redacción y no está en el código. Las citas son de *Las clases de Hebe Uhart* (Liliana Villanueva) y de las presentaciones de Andrea Basconi, que están en `~/Desktop/JM/0_SODA/Claude/Referencias/NARRATIVAS III 2025/` (con el texto en `_texto/`).
+- **Elegir el género antes de escribir.** Un hecho del día se cuenta como noticia, seco, con el hecho en la placa 2. Un caso con historia (un juicio, una causa larga) va como crónica, con cronología, escena y voces. Alguien que entra en escena (un funcionario nuevo, un acusado) va como perfil, con quién es, de dónde viene y qué hizo, todo con hechos. La postura de Soda no se mezcla con el dato. Va en su lugar, en el "por qué importa" o en el cierre, y solo cuando los hechos la sostienen (ver el apunte de Ética de TEA sobre no editorializar la noticia).
+- **Nombrar el patrón de la historia** (de *Masterplots*). Puede ser ascenso y caída, alguien chico contra un poder grande, búsqueda de justicia o promesa contra resultado. El arco de placas sigue esa forma. Si los hechos no entran en el patrón, se cambia el patrón y nunca se fuerzan los hechos.
+- **Una placa, una sola cosa.** Lo que no sirve a esa cosa se va, aunque sea correcto. "Jerarquizar es elegir, elegir es descartar".
+- **Lo particular antes que la categoría.** El nombre, la cifra, el lugar o el objeto exacto. "Un jubilado de Quilmes que cobra $380.000" mejor que "los jubilados". "La pobreza no es un tema abstracto, la pobreza tiene detalles".
+- **El hecho importa por su consecuencia.** Después de la noticia, una placa muestra a quién le cambia la vida y cómo. "El hecho en sí no importa sino la consecuencia".
+- **El gancho con un "pero".** En la portada o en la placa 2 se juntan dos datos que chocan, y al final va el que tiene que pesar más. "No es lo mismo decir 'es chorro pero simpático' que 'es simpático pero chorro'".
+- **Hechos, no adjetivos.** "Polémico", "escandaloso" o "insólito" no informan; el hecho que los justifica sí. "Los juicios de valor obturan".
+- **Desconfiar del lenguaje oficial.** Si el Gobierno dice "reordenamiento" o "un confuso episodio", el carrusel dice con el verbo concreto qué pasó. "Confuso episodio" "sirve para decir y a la vez ocultar".
+- **El dato final golpea solo.** La última placa antes del cierre termina en un hecho fuerte, sin dramatizar ni sacar moraleja. La pregunta del cierre plantea el problema y no lo resuelve.
+- **Hilo entre placas.** Cada placa es corta, pero el carrusel se lee como una sola voz que va hilando y no como frases sueltas.
+- **Lo que no se usa.** No se usan la primera persona, la metáfora ni la digresión. Soda habla como medio, una metáfora no tiene frase de fuente que la respalde (regla 16) y en 5 placas no hay lugar para desvíos. La ironía de una palabra ("solo") sigue valiendo.

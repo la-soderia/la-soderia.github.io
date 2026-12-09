@@ -212,3 +212,11 @@ Soda hace periodismo. Los escándalos y errores de los funcionarios se cuentan c
   - Correlación de tiempos: "le pidió que no lo hiciera", no "que no lo haga".
   - Una comparación tiene que decir con qué compara ("con los gastos de 2017 y 2018, que el INDEC todavía no usa, la pobreza daría…").
   - En un juicio, explicar por qué se reclama ("el estatuto obligaba a ofrecer comprar las acciones; el Estado no lo hizo").
+
+## Lo que no se sabe, no se afirma (8/12/2026, error del carrusel de senadores)
+En el carrusel de senadores se escribió que la votación de 2024 fue "sin registro" y que lo que dijo Milei "nadie lo puede probar". Era falso. Hubo video, versión taquigráfica y periodistas en el recinto, y los dos verificadores lo habían marcado. La redacción lo sacó antes de publicar.
+- **Si los hechos no dan para el ángulo elegido, se cambia el ángulo.** Nunca se acomodan ni se inventan datos para que cierre. Si no aparece otro ángulo, se avisa a la redacción antes de escribir.
+- **Lo que no se sabe se dice que no se sabe, o no va.** Nada de "tiene que haber sido así".
+- **Frases absolutas.** "Sin registro", "no hay pruebas", "nadie puede probar", "nunca", "jamás", "ningún", "el único" solo van si una fuente lo dice con esas palabras. Lo frena la regla 15 de `control_precision.py`.
+- **Ante un dato de una votación, una sesión o un expediente, primero la fuente primaria** (versión taquigráfica, acta, Boletín Oficial), después la prensa.
+- El respaldo de cada frase es una herramienta interna para chequear. **Las placas siguen en el estilo de Soda**, simples y directas, sin tecnicismos.

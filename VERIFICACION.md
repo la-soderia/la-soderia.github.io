@@ -82,7 +82,9 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
       "placas_nuevas": ["...", "..."],
       "fotos": {"1": "carruseles/fotos/2026-12-03-11/banco/<tema_id>/3.jpg"},
       "copy": "Texto del posteo listo para pegar",
-      "fuentes": ["https://... (dato que confirma)"]
+      "fuentes": ["https://... (dato que confirma)"],
+      "respaldo": {"2": [{"fuente": "https://...", "cita": "la frase textual de la fuente que sostiene la placa 2"}]},
+      "dudas": [{"placa": 3, "dato": "lo que no cerró", "resuelta": true, "como": "se cambió por lo que dice la versión taquigráfica"}]
     },
     "<otro_tema_id>": {
       "estado": "frenar",
@@ -121,3 +123,11 @@ No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.
 
 ## Devolución de la redacción del 3/12/2026
 Además de los datos, el verificador corrige estilo con lo que marcó la redacción (sección "Lo que marcó la redacción el 3/12/2026" de `CURADURIA.md`): placa 2 corta, palabras simples sin jerga judicial, casos con historia explicados desde el origen, portada y foto con gancho, "lo niega" cuando un funcionario descarta un dato, contexto que no deje parado al Gobierno por omisión, y frenar un tema que Soda ya mandó. Esto último lo hace también el código (`scripts/repetidos.py`, últimos 7 días): no hace falta repetirlo en los motivos.
+
+## Respaldo frase por frase y dudas (8/12/2026)
+Viene del error de senadores ("sin registro", "nadie lo puede probar") y del manual de periodismo de investigación de la UNESCO: cada dato se chequea preguntando "¿cómo sabés esto?".
+- **`respaldo`.** Para cada placa de texto (la placa 1 es la portada; la pregunta del cierre no hace falta) va al menos una fuente con la frase textual que la sostiene, copiada tal cual. Sin respaldo, la placa no sale (regla 16 de `control_precision.py`).
+- **`dudas`.** Todo lo que te deje con dudas (lo que antes era un "amarillo") se anota acá. Se resuelve corrigiendo la placa, confirmando con la fuente textual o sacando el dato, y recién ahí va `"resuelta": true`. **Una duda sin resolver frena el carrusel.** No se publica un amarillo.
+- **Frases absolutas o de inexistencia** ("sin registro", "nadie puede probar", "nunca", "el único"): o una fuente lo dice con esas palabras (y va en el respaldo) o se reescribe. La regla 15 lo frena.
+- **Si un dato contradice el ángulo del carrusel, se cambia el ángulo.** Jamás se fuerza ni se tapa un dato para que cierre.
+- El respaldo es para chequear. Las correcciones a las placas siguen el estilo de Soda, simples y directas.

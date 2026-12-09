@@ -33,6 +33,14 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
      funcionario nacional (scripts/insultos.py). No mira las citas textuales entre comillas.
  11. La fecha va dentro de la oración, en texto normal: ninguna placa empieza con una fecha ("El martes 1 de
      diciembre", "Desde el 1 de enero", "Hoy", "Ayer"...) ni lleva una fecha entre *asteriscos* (negrita).
+ 15. Afirmación absoluta sin respaldo (8/12/2026, error de senadores: "sin registro", "nadie lo puede probar").
+     Las frases de inexistencia ("sin registro", "no hay pruebas", "nadie puede probar") y las absolutas ("nunca",
+     "jamás", "nadie", "ningún", "único") solo pasan si una fuente del tema lo dice con esas mismas palabras: notas
+     completas, primarias, "fuentes" o "respaldo" de la verificación. No mira las citas textuales entre comillas.
+ 16. Respaldo frase por frase y dudas resueltas (8/12/2026, manual UNESCO de periodismo de investigación: "¿cómo
+     sabés esto?"). Solo corre cuando ya hay verificación del tema en "ok": cada placa de texto (salvo la portada y la
+     pregunta del cierre) tiene que tener en "respaldo" al menos una fuente con la frase textual que la sostiene, y
+     ninguna "duda" del verificador puede quedar sin resolver. Un amarillo no se publica.
 Las excepciones legítimas se agregan en data/control_excepciones.json.
 """
 import json
@@ -303,7 +311,80 @@ def textos_fuente_tema(tema, ed_id, cache):
     v = (cache["verif"].get("carruseles") or {}).get(tema.get("id"), {}) if isinstance(cache["verif"], dict) else {}
     for fu in (v.get("fuentes") or []) if isinstance(v, dict) else []:
         partes.append(str(fu))
+    for lista in ((v.get("respaldo") or {}).values() if isinstance(v, dict) and isinstance(v.get("respaldo"), dict) else []):
+        for r in lista if isinstance(lista, list) else []:
+            if isinstance(r, dict):
+                partes.append(str(r.get("cita") or ""))
     return "\n".join(partes), notas
+
+
+# ---------------------------------------------------------------- Reglas 15 y 16: lo que no se sabe, no se afirma
+RE_INEXISTENCIA = re.compile(
+    r"\b(?:sin\s+(?:dejar\s+)?(?:ningún\s+)?registro|no\s+(?:hay|hubo|quedó|queda|existe|existen|existió)\s+(?:ningún\s+|ninguna\s+)?"
+    r"(?:registro|registros|prueba|pruebas|constancia|acta|documento)|nadie\s+(?:lo\s+|la\s+)?(?:puede|pudo|podrá|podría)\s+"
+    r"(?:probar|demostrar|confirmar|saber|desmentir|verificar)|no\s+se\s+(?:puede|pudo|podrá|podría)\s+(?:probar|demostrar|"
+    r"confirmar|saber|verificar)|imposible\s+de\s+(?:probar|demostrar|confirmar|saber|verificar))\b", re.I)
+RE_ABSOLUTA = re.compile(r"\b(?:nunca|jamás|nadie|ningún|ninguna|ninguno|únic[oa]s?)\b(?:\s+[\wáéíóúñü]+){0,2}", re.I)
+RE_ENTRE_COMILLAS = re.compile(r"[\"“”«][^\"“”«»]*[\"“”»]")
+
+
+def _sin_tildes(t):
+    t = unicodedata.normalize("NFD", str(t).lower())
+    return re.sub(r"\s+", " ", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+
+
+def falla_absolutas(tema, ed_id, cache):
+    """Regla 15. Frases de inexistencia o absolutas que ninguna fuente del tema dice con esas palabras."""
+    ic = tema.get("idea_carrusel") or {}
+    piezas = [("portada", str(ic.get("portada") or "")), ("copy", str(ic.get("copy") or ""))]
+    piezas += [(f"placa{j}", texto_placa(pl)) for j, pl in enumerate(ic.get("placas") or [], 1)]
+    hallazgos = []
+    for ruta, txt in piezas:
+        plano = RE_ENTRE_COMILLAS.sub(" ", txt.replace("*", ""))
+        for m in list(RE_INEXISTENCIA.finditer(plano)) + list(RE_ABSOLUTA.finditer(plano)):
+            hallazgos.append((ruta, m.group(0).strip()))
+    if not hallazgos:
+        return []
+    base, _ = textos_fuente_tema(tema, ed_id, cache)
+    fuente = _sin_tildes(base)
+    fallas, vistas = [], set()
+    for ruta, frase in hallazgos:
+        clave = _sin_tildes(frase)
+        if clave in fuente or any(clave in x for x in vistas):
+            continue
+        vistas.add(clave)
+        fallas.append((f"{tema.get('id')}.carrusel.{ruta}", "afirmación absoluta sin respaldo",
+                       f"«{frase}»: ninguna fuente lo dice con esas palabras. Si se sabe, poner la frase textual de la "
+                       f"fuente en el respaldo; si no se sabe, se saca"))
+    return fallas
+
+
+def falla_respaldo(tema, ed_id, cache):
+    """Regla 16. Con la verificación del tema en "ok": respaldo en cada placa de texto y ninguna duda sin resolver."""
+    if "verif" not in cache:
+        textos_fuente_tema(tema, ed_id, cache)
+    v = (cache["verif"].get("carruseles") or {}).get(tema.get("id")) if isinstance(cache["verif"], dict) else None
+    if not isinstance(v, dict) or v.get("estado") != "ok":
+        return []
+    fallas = []
+    for d in v.get("dudas") or []:
+        if isinstance(d, dict) and d.get("resuelta") is not True:
+            n = d.get("placa")
+            donde = f"placa{n - 1}" if isinstance(n, int) and n > 1 else "portada"  # la verificación cuenta la portada como 1
+            fallas.append((f"{tema.get('id')}.carrusel.{donde}", "duda del verificador sin resolver",
+                           f"«{str(d.get('dato', ''))[:80]}»: se corrige, se confirma con la fuente textual o se saca"))
+    resp = v.get("respaldo") if isinstance(v.get("respaldo"), dict) else {}
+    placas = v.get("placas_nuevas") or (tema.get("idea_carrusel") or {}).get("placas") or []
+    for j, pl in enumerate(placas, 1):
+        txt = texto_placa(pl).replace("*", "").strip()
+        if not txt or (txt.endswith("?") and not re.search(r"\d", txt) and j == len(placas)):
+            continue  # la pregunta del cierre no afirma nada
+        slide = str(j + 1)  # en la verificación la placa 1 es la portada
+        ok = [r for r in (resp.get(slide) or []) if isinstance(r, dict) and r.get("fuente") and str(r.get("cita") or "").strip()]
+        if not ok:
+            fallas.append((f"{tema.get('id')}.carrusel.placa{j}", "placa sin respaldo",
+                           f"falta en la verificación la fuente y la frase textual que sostienen la placa {slide}"))
+    return fallas
 
 
 def falla_cifras(tema, ed_id, exc, cache):
@@ -438,6 +519,8 @@ def controlar(ed, exc):
             continue
         f13, sin = falla_cifras(t, str(ed.get("id", "")), exc, cache)
         fallas += f13
+        fallas += falla_absolutas(t, str(ed.get("id", "")), cache)  # Regla 15
+        fallas += falla_respaldo(t, str(ed.get("id", "")), cache)  # Regla 16
         if sin:
             SIN_NOTAS.append((str(ed.get("id", "")), t.get("id")))
     arte = cargar_json(DATA / "fotos" / f"{ed.get('id', '')}.json", {})

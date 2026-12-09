@@ -1,0 +1,397 @@
+{
+ "edicion": "2026-12-09-15",
+ "hora": "2026-12-09T15:28:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "jubilados-bono-70000-diciembre": {
+   "estado": "frenar",
+   "motivos": [
+    "El banco tiene solo 3 fotos distintas para 5 placas (lo frenó control_arte) y no hay reemplazo en el banco; los datos de la ANSES y la marcha se confirmaron, pero sin fotos no sale"
+   ]
+  },
+  "retiro-licitacion-terminal-30-anios": {
+   "estado": "ok",
+   "motivos": [
+    "La portada salía cortada (cuatro renglones, «PRIVADO» tapado por el borde): se acortó a tres renglones",
+    "«Inversión 100% privada» se afirmaba como hecho; es lo que dice el Ministerio de Economía y se atribuye, con el «sin desembolsos adicionales» textual",
+    "Se suma quién maneja hoy la terminal (TEBA S.A., de forma precaria desde 2020), que da el contexto de la licitación",
+    "No hubo videos en las notas (transcripciones vacías)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "RETIRO SE LICITA CON *CAPITAL PRIVADO*",
+     "despues": "Retiro se licita por *30 años*"
+    }
+   ],
+   "placas_nuevas": [
+    "*El Ministerio de Economía llamó a licitación para renovar y operar la Terminal de Ómnibus de Retiro por 30 años.* Lo oficializó con la Resolución 2122/2026, publicada en el Boletín Oficial el miércoles 9 de diciembre.",
+    "Qué incluye|*Un hotel, un centro de convenciones, oficinas y más de 34.000 metros cuadrados para nuevos usos.* El Ministerio de Economía asegura que la obra la pagan los privados, sin desembolsos adicionales del Tesoro.",
+    "Quién la maneja hoy|*TEBA S.A. administra la terminal de forma precaria y provisoria desde agosto de 2020*, cuando el entonces Ministerio de Transporte dejó sin efecto otra licitación. Las ofertas nuevas se reciben hasta el 10 de febrero de 2027.",
+    "¿Qué le cambiarías primero a la terminal de Retiro?"
+   ],
+   "copy": "¿Viajás en micro desde Retiro? El Ministerio de Economía licitó la Terminal de Ómnibus por 30 años. Quien gane la tiene que renovar y el proyecto suma un hotel, un centro de convenciones y oficinas. Hoy la maneja TEBA S.A. de forma provisoria desde 2020 y las ofertas se reciben hasta el 10 de febrero de 2027. Te contamos qué cambia.",
+   "fuentes": [
+    "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD (Resolución 2122/2026, publicada el 9 de diciembre; 30 años; 34.000 metros cuadrados; TEBA S.A. desde agosto de 2020; ofertas hasta el 10 de febrero de 2027)",
+    "https://www.ambito.com/economia/privatizaciones-el-gobierno-licita-la-obra-la-transformacion-la-terminal-omnibus-retiro-despues-33-anos-n6353847 (Resolución 2122/2026; concesión por 30 años; hotel, centro de convenciones y oficinas)",
+    "https://www.eleco.com.ar/nacionales/lanzaron-la-licitacion-para-renovar-la-terminal-de-omnibus-de-retiro-con-concesion-por-30-anos (búsqueda propia: licitación por 30 años y ofertas hasta el 10 de febrero de 2027)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD",
+      "cita": "La medida se oficializó mediante la Resolución 2122/2026 del Ministerio de Economía, dictada el 4 de diciembre y publicada este miércoles 9 de diciembre en el Boletín Oficial"
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/privatizaciones-el-gobierno-licita-la-obra-la-transformacion-la-terminal-omnibus-retiro-despues-33-anos-n6353847",
+      "cita": "implica una renovación integral, ampliación, operación y mantenimiento de la Estación Terminal de Ómnibus de Retiro (ETOR), con una concesión por 30 años"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD",
+      "cita": "la construcción de un hotel, un centro de convenciones, oficinas y nuevos espacios comerciales"
+     },
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD",
+      "cita": "A esto se sumará la incorporación de más de 34.000 metros cuadrados destinados a nuevos usos"
+     },
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD",
+      "cita": "Desde la cartera que conduce Caputo destacaron que la totalidad de las obras será financiada con inversión privada , sin requerir desembolsos adicionales del Tesoro Nacional"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD",
+      "cita": "Actualmente, la administración de la Terminal de Ómnibus de Retiro está a cargo de TEBA S.A. , cuya continuidad en la prestación del servicio fue autorizada en agosto de 2020 con carácter precario y provisorio, luego de que el entonces Ministerio de Transporte dejara sin efecto un llamado a licitación anterior"
+     },
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-licito-la-renovacion-de-la-terminal-de-retiro-a40-amZVR4P4BYJD",
+      "cita": "Las empresas interesadas tendrán hasta el 10 de febrero de 2027 para presentar sus ofertas"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "«Inversión 100% privada» es una afirmación del Gobierno, no un dato del pliego",
+     "resuelta": true,
+     "como": "se atribuye al Ministerio de Economía con sus palabras («sin desembolsos adicionales del Tesoro»)"
+    },
+    {
+     "placa": 1,
+     "dato": "No se pudo abrir el Boletín Oficial desde esta sesión",
+     "resuelta": true,
+     "como": "la Resolución 2122/2026, la fecha y los plazos coinciden en Perfil, Ámbito y otros medios (búsqueda propia)"
+    }
+   ]
+  },
+  "onu-correa-dictamen-cristina-cautelar": {
+   "estado": "ok",
+   "motivos": [
+    "La foto del cierre era una captura de video y la caja de la pregunta tapaba la cara de Correa: el cierre pasa a la foto de Cristina Kirchner y Correa arriba y la pregunta abajo",
+    "La foto de la placa 3 era un fotograma de una entrevista de TV: se cambia por Correa votando (derechos políticos)",
+    "Los medios dan dos fechas del dictamen (2 y 6 de noviembre): queda «de noviembre»",
+    "Se suma qué pidió la defensa de Cristina Kirchner (suspender la inhabilitación) y que el Comité todavía no admitió su reclamo, para no adelantar nada",
+    "No hubo videos en las notas (transcripciones vacías)"
+   ],
+   "placas_nuevas": [
+    "*El Comité de Derechos Humanos de la ONU concluyó que Ecuador vulneró derechos del expresidente Rafael Correa* en el juicio por sobornos que lo condenó a ocho años de prisión en 2020. El dictamen es de noviembre de 2026.",
+    "Qué ordenó|*Revisar el proceso, devolverle a Correa sus derechos políticos y reanudar su pensión vitalicia*, con 180 días para informar. El Comité dijo que los jueces no dieron garantías de independencia e imparcialidad. No anuló la condena ni lo declaró inocente.",
+    "Y en la Argentina|*La defensa de Cristina Kirchner usa el caso Correa en su reclamo ante el mismo Comité por la causa Vialidad*, donde pidió suspender su inhabilitación para ser candidata. El Comité todavía no resolvió si admite el reclamo.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Un comité de la ONU tendría que poder cambiar quién es candidato en la Argentina?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 720
+    }
+   ],
+   "fotos": {
+    "3": "carruseles/fotos/2026-12-09-15/banco/onu-correa-dictamen-cristina-cautelar/08.jpg",
+    "5": "carruseles/fotos/2026-12-09-15/banco/onu-correa-dictamen-cristina-cautelar/02.jpg"
+   },
+   "copy": "¿Seguís la discusión sobre quién puede ser candidato en 2027? El Comité de Derechos Humanos de la ONU concluyó que Ecuador vulneró derechos de Rafael Correa en el juicio que lo condenó y pidió devolverle sus derechos políticos. La defensa de Cristina Kirchner usa ese caso en su propio reclamo, que el Comité todavía no admitió. Te contamos qué decidió y qué no.",
+   "fuentes": [
+    "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG (dictamen del Comité de Derechos Humanos; pena de ocho años de prisión en abril de 2020; 180 días para informar; artículos 14.1, 15 y 25)",
+    "https://www.infobae.com/politica/2026/12/09/la-defensa-de-cristina-kirchner-invoca-el-caso-de-rafael-correa-y-reclama-una-cautelar-de-la-onu-que-le-permita-ser-candidata-en-2027/ (la defensa de Cristina Kirchner invoca el caso Correa y pide una cautelar)",
+    "https://www.ambito.com/mundo/un-comite-la-onu-pidio-revisar-la-condena-rafael-correa-y-restituir-sus-derechos-politicos-n6353766 (búsqueda propia: el Comité pidió revisar la condena y restituir los derechos políticos)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "El Comité de Derechos Humanos de las Naciones Unidas concluyó que Ecuador vulneró derechos fundamentales del expresidente Rafael Correa durante el proceso judicial conocido como \"Sobornos 2012-2016\""
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "Correa recibió una pena de ocho años de prisión e inhabilitación política por 25 años"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "El dictamen, adoptado el 2 de noviembre de 2026 y distribuido el 6 de noviembre"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "el Comité estableció que el Estado debe revisar el proceso contra Correa con todas las garantías del debido proceso, restablecer sus derechos políticos, reanudar el pago de su pensión vitalicia"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "le dio un plazo de 180 días para informar qué medidas adoptó para cumplir con el dictamen"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "los tribunales que intervinieron no ofrecieron garantías suficientes de independencia e imparcialidad"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "La resolución no anuló directamente la condena ni declaró inocente al exmandatario"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "Cristina Kirchner presentó el 29 de julio de 2026 una comunicación individual ante el Comité de Derechos Humanos de la ONU para cuestionar la sentencia de la causa Vialidad"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "Entre las medidas cautelares solicitadas incluyó la suspensión de esa restricción"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "mientras que todavía no resolvió si admitirá a trámite la presentación de la expresidenta argentina"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/internacional/la-onu-le-dio-la-razon-a-correa-un-antecedente-para-el-reclamo-de-cristina-kirchner-ac4k68L9ZSjG",
+      "cita": "Sí constituye un antecedente sobre los criterios que el organismo puede aplicar al evaluar denuncias relacionadas con la independencia judicial, el debido proceso y las restricciones al ejercicio de los derechos políticos"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Fecha del dictamen: unos medios dicen 2 de noviembre y otros 6 de noviembre",
+     "resuelta": true,
+     "como": "Perfil explica que se adoptó el 2 y se distribuyó el 6; la placa dice «de noviembre de 2026»"
+    },
+    {
+     "placa": 4,
+     "dato": "«Pidió una cautelar para competir en 2027» sale del título de Infobae",
+     "resuelta": true,
+     "como": "se reescribió con lo textual de Perfil (suspender la inhabilitación) y se agregó que el Comité todavía no admitió el reclamo"
+    }
+   ]
+  },
+  "monteoliva-klix-precursores-quimicos": {
+   "estado": "ok",
+   "motivos": [
+    "La portada era una foto personal de Klix en una pileta sacando la lengua, que no informa: pasa a la foto de la ministra Alejandra Monteoliva, que tomó la decisión",
+    "La foto de la placa 3 estaba pixelada y el cierre mostraba a Jorge Macri en otro acto: se cambiaron por fotos de Klix y de Monteoliva del banco",
+    "«Desvinculó» se cambia por lo que confirmó el Ministerio («le pidió la renuncia») y se suma quién es Klix (llegó con Patricia Bullrich, cargo en el gobierno de Mauricio Macri)",
+    "El insulto de Klix no se reproduce en las placas",
+    "No hubo videos en las notas (transcripciones vacías)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "SEGURIDAD DESVINCULÓ A *WALTER KLIX*",
+     "despues": "MONTEOLIVA ECHÓ A *WALTER KLIX*"
+    }
+   ],
+   "placas_nuevas": [
+    "*La ministra de Seguridad Nacional, Alejandra Monteoliva, le pidió la renuncia a Walter Klix*, director nacional de Precursores Químicos, el miércoles 9 de diciembre. Fue por un mensaje que Klix publicó en X.",
+    "Qué publicó|*Klix escribió en X un mensaje discriminatorio contra quienes votaron a Alberto Fernández y Cristina Kirchner en 2019.* Lo borró y después defendió lo que había dicho. “Los contenidos racistas no tienen lugar en el Ministerio de Seguridad Nacional”, dijeron desde la cartera.",
+    "Quién es|*Klix ocupaba el cargo desde enero de 2024 y llegó con Patricia Bullrich como ministra.* En 2023 fue candidato a intendente de Escobar por Juntos por el Cambio, y en el gobierno de Mauricio Macri trabajó en el Ministerio de Seguridad.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Qué tendría que pasar si alguien con cargo público discrimina en redes?",
+     "texto": "Contanos en comentarios"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/10.jpg",
+    "2": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/01.jpg",
+    "3": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/03.jpg",
+    "4": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/04.jpg",
+    "5": "carruseles/fotos/2026-12-09-15/banco/monteoliva-klix-precursores-quimicos/11.jpg"
+   },
+   "copy": "¿Seguís a funcionarios en redes? La ministra de Seguridad Nacional, Alejandra Monteoliva, le pidió la renuncia a Walter Klix, director nacional de Precursores Químicos, por un mensaje discriminatorio en X contra quienes votaron a la fórmula Alberto Fernández–Cristina Kirchner en 2019. Te contamos qué publicó, qué dijo el Ministerio y quién es Klix.",
+   "fuentes": [
+    "https://www.perfil.com/politica/por-un-mensaje-racista-en-redes-monteoliva-desplazo-a-un-funcionario-de-seguridad-nacional-a2iBk0f5NVDJ (desvinculación de Walter Federico Klix, en el cargo desde enero de 2024; candidato en Escobar)",
+    "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/ (Monteoliva le pidió la renuncia; borró el mensaje; cargo en el gobierno de Macri)",
+    "https://www.lapoliticaonline.com/politica/monteoliva-echo-a-un-funcionario-de-patricia-por-racista/ (llegó con la gestión de Patricia Bullrich)",
+    "https://www.lagaceta.com.ar/nota/1166330/politica/marrones-olor-chivo-echaron-funcionario-ministerio-seguridad-publicar-comentarios-racistas-redes.html (búsqueda propia: lo echaron por el comentario en redes)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+      "cita": "Monteoliva tomó la decisión de pedirle la renuncia, se hace efectivamente entre hoy y mañana."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/por-un-mensaje-racista-en-redes-monteoliva-desplazo-a-un-funcionario-de-seguridad-nacional-a2iBk0f5NVDJ",
+      "cita": "La ministra de Seguridad Nacional, Alejandra Monteoliva, dispuso este miércoles la desvinculación de Walter Federico Klix de su cargo al frente de la Dirección Nacional de Precursores Químicos"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/politica/por-un-mensaje-racista-en-redes-monteoliva-desplazo-a-un-funcionario-de-seguridad-nacional-a2iBk0f5NVDJ",
+      "cita": "La medida responde a una publicación de contenido discriminatorio realizada por el ahora exfuncionario en la red social X, dirigida hacia los votantes de la fórmula Alberto Fernández–Cristina Kirchner en los comicios presidenciales de 2019"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+      "cita": "Luego la borró."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+      "cita": "Luego, redobló la apuesta y publicó"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+      "cita": "Los contenidos racistas no tienen lugar en el ministerio de seguridad nacional"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/politica/por-un-mensaje-racista-en-redes-monteoliva-desplazo-a-un-funcionario-de-seguridad-nacional-a2iBk0f5NVDJ",
+      "cita": "ocupaba ese puesto desde enero de 2024 y en el pasado compitió por la intendencia de Escobar bajo el sello de Juntos por el Cambio"
+     },
+     {
+      "fuente": "https://www.lapoliticaonline.com/politica/monteoliva-echo-a-un-funcionario-de-patricia-por-racista/",
+      "cita": "cargo al que había llegado durante la gestión de Bullrich"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+      "cita": "durante la gestión macrista trabajó en el ministerio de Seguridad como director nacional en el área de Lucha contra el Narcotráfico"
+     },
+     {
+      "fuente": "https://www.lapoliticaonline.com/politica/monteoliva-echo-a-un-funcionario-de-patricia-por-racista/",
+      "cita": "donde fue candidato a intendente de Juntos por el Cambio en 2023"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/politica/por-un-mensaje-racista-en-redes-monteoliva-desplazo-a-un-funcionario-de-seguridad-nacional-a2iBk0f5NVDJ",
+      "cita": "Los contenidos racistas no tienen lugar en el Ministerio de Seguridad Nacional"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Perfil dice «desvinculación» y La Nación «le pidió la renuncia, se hace efectiva entre hoy y mañana»",
+     "resuelta": true,
+     "como": "la placa dice «le pidió la renuncia», que es lo textual de la cartera"
+    },
+    {
+     "placa": 3,
+     "dato": "La frase del Ministerio viene de fuentes de la cartera sin nombre",
+     "resuelta": true,
+     "como": "la dan igual Perfil y La Nación por separado; va atribuida a la cartera"
+    }
+   ]
+  },
+  "tasa-aeroportuaria-dolarizada-cabotaje": {
+   "estado": "ok",
+   "motivos": [
+    "La portada salía cortada (cuatro renglones, «AEROPORTUARIA» y «DÓLARES» tapados): se acortó a tres renglones",
+    "Se saca la cuenta con un dólar inventado de $1.600 (los medios dan aumentos de 143%, 153% y 159%) y se usan los valores reales del 9 de diciembre de La Nación",
+    "La foto de la placa 4 era de banco de imágenes (pasajes a Budapest) y la del cierre era la casa de gobierno vieja de Chos Malal: se cambiaron por los mostradores de Aerolíneas Argentinas y Aeroparque",
+    "Se suma quién gana con el cambio (la renegociación del contrato con Aeropuertos Argentina 2000)",
+    "No hubo videos en las notas (transcripciones vacías)"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LA TASA AEROPORTUARIA PASÓ A *DÓLARES*",
+     "despues": "LA TASA PARA VOLAR, EN *DÓLARES*"
+    }
+   ],
+   "placas_nuevas": [
+    "*El Organismo Regulador del Sistema Nacional de Aeropuertos (ORSNA) pasó a dólares la tasa de los vuelos de cabotaje.* Desde el miércoles 9 de diciembre cuesta US$ 9 por pasajero embarcado; antes eran $5.685.",
+    "Cuánto pega|*La tasa por tramo pasó de $6.878,85 a $17.914,10 con el impuesto al valor agregado (IVA)* el miércoles 9 de diciembre. Un pasaje de ida y vuelta a Bariloche subió de $211.704,60 a $233.775,10 sin que cambiara la tarifa aérea.",
+    "Quién gana|*La tasa en dólares sale de la renegociación del contrato con la concesionaria Aeropuertos Argentina*, que puede extender su concesión hasta 2056 si cumple las inversiones. Alcanza a Aeroparque, Ezeiza, Córdoba, Mendoza y Bariloche, entre otros.",
+    {
+     "layout": "cierre",
+     "titulo": "¿Te cambia los planes de viajar en avión este verano?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 720
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-09-15/banco/tasa-aeroportuaria-dolarizada-cabotaje/10.jpg",
+    "5": "carruseles/fotos/2026-12-09-15/banco/tasa-aeroportuaria-dolarizada-cabotaje/09.jpg"
+   },
+   "copy": "¿Pensás viajar en avión por el país este verano? Desde el miércoles 9 de diciembre la tasa aeroportuaria de los vuelos de cabotaje se cobra en dólares, US$ 9 por pasajero, y ya se nota en el precio del pasaje. Si ya lo tenías comprado, Aerolíneas Argentinas confirmó que no pagás la diferencia. Te contamos cuánto subió y quién gana con el cambio.",
+   "fuentes": [
+    "https://www.perfil.com/economia/el-gobierno-dolarizo-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-desde-cuando-rige-y-cuanto-cuesta-axrST4H2Qkgm (Resolución 87/2026; US$ 9 por pasajero; $5.685 antes; extensión de la concesión hasta 2056)",
+    "https://www.lanacion.com.ar/economia/desde-hoy-aumenta-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-cuanto-mas-costara-viajar-en-avion-nid09122026/ (tasa por tramo de $6.878,85 a $17.914,10; ida y vuelta a Bariloche de $211.704,60 a $233.775,10; 35 aeropuertos; quien ya compró no paga la diferencia)",
+    "https://www.ambito.com/economia/el-gobierno-fijo-dolares-la-tasa-aeroportuaria-vuelos-cabotaje-cuanto-aumenta-y-que-pasa-los-pasajes-n6353967 (desde el 9 de diciembre, US$ 9 por pasajero; Aeroparque, Ezeiza, Córdoba, Mendoza, Bariloche)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/desde-hoy-aumenta-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-cuanto-mas-costara-viajar-en-avion-nid09122026/",
+      "cita": "que pasa de $5685 a US$9 por pasajero embarcado"
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/el-gobierno-fijo-dolares-la-tasa-aeroportuaria-vuelos-cabotaje-cuanto-aumenta-y-que-pasa-los-pasajes-n6353967",
+      "cita": "Desde este miércoles 9 de diciembre, el cargo será de u$s9 por pasajero embarcado, frente a los $5.685 que se cobraban hasta ahora"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/desde-hoy-aumenta-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-cuanto-mas-costara-viajar-en-avion-nid09122026/",
+      "cita": "la tasa aeroportuaria que se cobraba por tramo era de $6878,85, IVA incluido, mientras que desde hoy asciende a $17.914,10"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/desde-hoy-aumenta-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-cuanto-mas-costara-viajar-en-avion-nid09122026/",
+      "cita": "un pasaje de ida y vuelta entre Buenos Aires y Bariloche, para viajar entre el 20 y el 25 de mayo de 2027, que el lunes pasado costaba $211.704,60, hoy sale $233.775,10"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/desde-hoy-aumenta-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-cuanto-mas-costara-viajar-en-avion-nid09122026/",
+      "cita": "sin que se haya modificado la tarifa aérea"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-dolarizo-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-desde-cuando-rige-y-cuanto-cuesta-axrST4H2Qkgm",
+      "cita": "La decisión de modificar la moneda en la que se expresa l a tarifa responde a la renegociación del contrato entre el Estado nacional y Aeropuertos Argentina 2000."
+     },
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-dolarizo-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-desde-cuando-rige-y-cuanto-cuesta-axrST4H2Qkgm",
+      "cita": "El acuerdo contempla la posibilidad de extender la concesión hasta el 13 de febrero de 2056, aunque una parte de esa ampliación está sujeta al cumplimiento de compromisos de inversión."
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/el-gobierno-fijo-dolares-la-tasa-aeroportuaria-vuelos-cabotaje-cuanto-aumenta-y-que-pasa-los-pasajes-n6353967",
+      "cita": "alcanza a los principales aeropuertos del país, entre ellos Aeroparque, Ezeiza, Mar del Plata, Córdoba, Mendoza, Bariloche"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/desde-hoy-aumenta-la-tasa-aeroportuaria-de-los-vuelos-de-cabotaje-cuanto-mas-costara-viajar-en-avion-nid09122026/",
+      "cita": "En vísperas de las vacaciones de verano, viajar en avión dentro de la Argentina será más caro."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "El aumento en pesos cambia según la cotización (143%, 153%, 159% en distintos medios)",
+     "resuelta": true,
+     "como": "se sacó el dólar hipotético y el porcentaje; quedan los valores en pesos del 9 de diciembre que publicó La Nación"
+    },
+    {
+     "placa": 4,
+     "dato": "No se pudo abrir el Boletín Oficial desde esta sesión",
+     "resuelta": true,
+     "como": "la Resolución 87/2026 y los US$ 9 coinciden en Perfil, La Nación y Ámbito"
+    }
+   ]
+  }
+ }
+}

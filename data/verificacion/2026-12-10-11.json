@@ -1,0 +1,50 @@
+{
+ "edicion": "2026-12-10-11",
+ "hora": "2026-12-10T11:24:28-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "aprender-dnu-resultados-por-escuela": {
+   "estado": "frenar",
+   "motivos": [
+    "Faltan fotos reales: en el banco hay solo 3 fotos de escuelas argentinas (05.jpg y 06.jpg de Ámbito, 07.jpg de Perfil) y el carrusel necesita 4 distintas",
+    "La foto de portada (banco 01.jpg, La Nación) es de banco de imágenes y no es de la Argentina: la hoja de respuestas dice «General Assessment Test» y «Answer sheet» en inglés",
+    "La foto de la placa 2 (banco 02.jpg, El Cronista) es de banco de imágenes: estudiantes con uniforme blanco en un aula de otro país",
+    "La foto del cierre (banco 03.jpg, Infobae, 2752x1536) parece hecha con IA: el pizarrón tiene letras que no forman palabras («Quicdora ecnas guardepolvos»)",
+    "Con una foto real más del hecho (una escuela argentina, Pettovello o el Ministerio de Capital Humano) el carrusel se puede rearmar"
+   ]
+  },
+  "motin-lomas-de-zamora-segundo-dia": {
+   "estado": "frenar",
+   "motivos": [
+    "Todas las fotos del banco son capturas de video borrosas: la portada (01.jpg, Infobae) es un cuadro de video pixelado; la placa 3 (04.jpg, Perfil) es una pantalla partida de dos videos; las placas 2 y 4 (03.jpg, La Nación, la misma toma dos veces) y el cierre (02.jpg, La Nación) son cuadros de video de teléfono",
+    "No hay en el banco ninguna foto en alta del centro de menores ni del operativo para reemplazarlas"
+   ]
+  },
+  "sarampion-neuquen-416-contactos": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de fotos: el banco tiene 2 fotos para 5 placas y la placa 4 no tiene foto"
+   ]
+  },
+  "industria-indec-octubre-cuarta-caida": {
+   "estado": "frenar",
+   "motivos": [
+    "Faltan fotos reales: en el banco hay solo 3 fotos de fábricas argentinas (04.jpg de Perfil, 06.jpg de El Ancasti, 10.jpg de El Territorio) y el carrusel necesita 4 distintas",
+    "La portada (banco 11.jpg, El Argentino Diario) es una placa gráfica de otro medio, recortada y con el logo de Soda encima del texto: error de dibujo",
+    "La foto del cierre (banco 08.jpg) es un local cerrado de Megatone, de otra noticia (cierre de sucursales de una cadena de electrodomésticos), presentada como si fuera de la caída industrial",
+    "Las otras fotos del banco no sirven: 07.jpg (Elonce, fábrica de tractores) parece hecha con IA o de banco de imágenes, y 13.jpg (El Zonda) es de banco de imágenes, con bolsas de cemento de una marca colombiana",
+    "Los datos de las placas están confirmados (2,7% interanual, cuarta baja seguida, 0,7% contra septiembre, maquinaria y equipo 31,6%, maquinaria agropecuaria 58,4%, electrónica 40%, complejo automotor 10,3%, exportaciones automotrices 6,2% y envíos a Brasil 29,8%) en El Cronista y Diario El Argentino; con una foto real más el carrusel puede salir, aclarando en la placa 3 que el 40% es la caída de la rama de equipos de televisión y comunicaciones, explicada sobre todo por televisores y celulares"
+   ],
+   "fuentes": [
+    "https://www.cronista.com/economia-politica/freno-en-octubre-la-construccion-corto-su-recuperacion-y-la-industria-acumulo-otra-caida-interanual/ (2,7% interanual, cuarta baja, 0,7% mensual, 31,6%, 58,4%, 40%, 10,3%, 6,2%, 29,8%)",
+    "https://diarioelargentino.com/pais/la-industria-cayo-2-7-en-octubre-y-acumulo-una-baja-de-2-6-en-el-ano.htm (2,7% interanual en octubre)"
+   ]
+  },
+  "anmat-prohibe-quemadores-de-grasa": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de fotos: el banco tiene 2 fotos para 5 placas y la placa 4 no tiene foto"
+   ]
+  }
+ }
+}

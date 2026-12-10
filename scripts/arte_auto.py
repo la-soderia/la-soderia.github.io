@@ -281,13 +281,18 @@ def normal(t):
     return re.sub(r"[^a-z0-9áéíóúñü]+", "", limpiar(t).replace("*", "").lower())
 
 
-DISENOS = ("texto", "cronologia", "preguntas", "cifra", "titular", "cierre")
+DISENOS = ("texto", "cronologia", "preguntas", "cifra", "titular", "cierre", "promesa", "chequeo", "cita", "servicio")
 
 
 def texto_placa(p):
     """Todo el texto de una placa, sea un string o una placa con diseño (dict)."""
     if isinstance(p, dict):
-        partes = [p.get(c, "") for c in ("titulo", "rotulo", "texto", "cita", "cita_rotulo")]
+        partes = [p.get(c, "") for c in ("titulo", "rotulo", "texto", "cita", "cita_rotulo", "circulo", "veredicto", "paso",
+                                          "nombre", "cargo")]
+        for f in p.get("filas") or []:  # promesa
+            partes += [f.get("que", ""), f.get("prometido", ""), f.get("real", "")]
+        for it in p.get("items") or []:  # servicio
+            partes += [it.get("rotulo", ""), it.get("texto", "")]
         for h in p.get("hitos") or []:
             partes += [h.get("fecha", ""), h.get("texto", ""), h.get("nombre", "")]
         for sec in p.get("secciones") or []:
@@ -311,7 +316,7 @@ def slides_de(ic, n_fotos=0):
     sl = [{"layout": "portada", "foto": None, "titulo": portada}]
     ultima = placas[-1] if placas else None
     cierre = None
-    if isinstance(ultima, dict) and ultima.get("layout") == "cierre":
+    if isinstance(ultima, dict) and ultima.get("layout") in ("cierre", "servicio"):  # servicio: cierre con lo que el lector puede hacer
         cierre = dict(placas.pop(), foto=None)
     elif isinstance(ultima, str) and "?" in ultima:
         preg, _, resto = placas.pop().replace("*", "").partition("?")

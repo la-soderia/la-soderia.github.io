@@ -96,7 +96,7 @@ def limite_de(slide):
     L = slide.get("layout", "texto")
     if L == "texto" and slide.get("foto_franja"):
         return ESCALA_MAX
-    return ESCALA_FONDO if L in ("texto", "preguntas", "cronologia") or (L == "cierre" and slide.get("cita")) else ESCALA_MAX
+    return ESCALA_FONDO if L in ("texto", "preguntas", "cronologia", "promesa", "chequeo", "servicio") or (L == "cierre" and slide.get("cita")) else ESCALA_MAX
 
 
 FRANJA = 620             # foto en franja de las placas de texto que no pueden ir a sangre

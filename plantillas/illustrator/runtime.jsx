@@ -150,6 +150,7 @@ function texto(layer, mesa, e) {
   if (e.v === "end") tf.translate(0, -((b[3] - abajoCaja)));
   if (e.v === "center") tf.translate(0, -((b[3] - abajoCaja) - (e.h - usado) / 2) + 0);
   tf.name = e.nombre || "texto";
+  if (e.rotar) tf.rotate(-e.rotar, true, false, false, false, Transformation.CENTER); // fuente vertical (10/12/2026); en Illustrator el giro positivo es antihorario
   // zócalo: barra detrás del texto + sombra dura
   if (e.barra) {
     var bb = contornoAlto(tf), pad = t * 0.22;
@@ -331,8 +332,11 @@ function armar() {
   F_ETQ = fuente(["RightGrotesk-WideMedium", "Right Grotesk Wide Medium", "RightGrotesk-Medium", "Arial-BoldMT"]);
   var n = DATOS.placas.length, sep = 0; // mesas pegadas: las fotos que cruzan siguen de una placa a la otra
   var doc = app.documents.add(DocumentColorSpace.RGB, 1080, 1350);
-  doc.artboards[0].artboardRect = [0, 0, 1080, -1350];
-  for (var i = 1; i < n; i++) doc.artboards.add([i * (1080 + sep), 0, i * (1080 + sep) + 1080, -1350]);
+  // El lienzo de Illustrator mide 16383 pt y está centrado en la primera mesa: con 9 placas o más, en fila desde x=0,
+  // se salía del lienzo (error 'CoOA', carrusel La Perla, 4/12/2026). La fila va centrada en el lienzo.
+  var x0 = -Math.floor((n - 1) / 2) * (1080 + sep);
+  doc.artboards[0].artboardRect = [x0, 0, x0 + 1080, -1350];
+  for (var i = 1; i < n; i++) doc.artboards.add([x0 + i * (1080 + sep), 0, x0 + i * (1080 + sep) + 1080, -1350]);
   var cRef = capa(doc, "REFERENCIA (PNG del motor)");
   var cFondos = capa(doc, "FONDOS"), cFotos = capa(doc, "FOTOS"), cTextos = capa(doc, "TEXTOS"), cLogo = capa(doc, "LOGO");
   cLogo.zOrder(ZOrderMethod.BRINGTOFRONT); cTextos.zOrder(ZOrderMethod.SENDBACKWARD);

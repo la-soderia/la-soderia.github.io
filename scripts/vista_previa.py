@@ -133,7 +133,11 @@ def placa(elems, paq, tmp, cuadrado=True):
         elif t == "velo":
             capas["FOTOS"] += f'<rect x="{e.get("x", 0)}" y="{e.get("y", 0)}" width="{e.get("w", W)}" height="{e.get("h", H)}" fill="{e.get("color", "#000")}" opacity="{e.get("opacidad", 40) / 100}"/>'
         elif t == "texto":
-            capas["TEXTOS"] += texto(e)
+            if e.get("rotar"):  # la fuente vertical (10/12/2026): la caja se gira sobre su centro
+                cx, cy = e["x"] + e["w"] / 2, e["y"] + e["h"] / 2
+                capas["TEXTOS"] += f'<g transform="rotate({e["rotar"]} {cx} {cy})">{texto(e)}</g>'
+            else:
+                capas["TEXTOS"] += texto(e)
         elif t == "pastilla":
             tam = e.get("tam", 30)
             w = len(e["texto"]) * tam * 0.68 + tam * 1.2

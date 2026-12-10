@@ -37,6 +37,12 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
      Las frases de inexistencia ("sin registro", "no hay pruebas", "nadie puede probar") y las absolutas ("nunca",
      "jamás", "nadie", "ningún", "único") solo pasan si una fuente del tema lo dice con esas mismas palabras: notas
      completas, primarias, "fuentes" o "respaldo" de la verificación. No mira las citas textuales entre comillas.
+ 17. Oraciones de hasta 25 palabras en las placas (10/12/2026, referencia Corta: que no quede un choclo de texto).
+     Las citas textuales entre comillas no cuentan.
+ 18. Cada placa interior de texto arranca con una entrada de hasta 6 palabras: "Título|texto" o "titulo" en la placa
+     con diseño. Sin entrada solo pasan las placas de menos de 12 palabras.
+ 19. Una placa con cifras lleva "fuente" (placa con diseño, {"layout": "texto", "titulo", "texto", "fuente"}), que se
+     dibuja en vertical sobre el borde derecho. La fuente es el organismo, el informe o el documento, nunca un medio solo.
  16. Respaldo frase por frase y dudas resueltas (8/12/2026, manual UNESCO de periodismo de investigación: "¿cómo
      sabés esto?"). Solo corre cuando ya hay verificación del tema en "ok": cada placa de texto (salvo la portada y la
      pregunta del cierre) tiene que tener en "respaldo" al menos una fuente con la frase textual que la sostiene, y
@@ -112,6 +118,17 @@ def cargar_json(p, defecto):
         return defecto
 
 
+def solo_medios():
+    """Los medios periodísticos (sin los organismos oficiales ni las organizaciones de data/fuentes.json): la regla 19
+    no deja poner un medio como fuente de una placa, pero sí el INDEC o el Boletín Oficial (verificador, 10/12/2026)."""
+    nombres = set(MEDIOS_BASE)
+    f = cargar_json(DATA / "fuentes.json", {})
+    for item in (f.get("medios", []) if isinstance(f, dict) else f) or []:
+        if isinstance(item, dict) and item.get("nombre") and item.get("tipo", "medio") == "medio":
+            nombres.add(item["nombre"])
+    return nombres
+
+
 def medios():
     nombres = set(MEDIOS_BASE)
     f = cargar_json(DATA / "fuentes.json", {})
@@ -124,7 +141,12 @@ def medios():
 def texto_placa(p):
     """Todo el texto de una placa, sea un string o una placa con diseño (dict)."""
     if isinstance(p, dict):
-        partes = [p.get(c, "") for c in ("titulo", "rotulo", "texto", "cita", "cita_rotulo")]
+        partes = [p.get(c, "") for c in ("titulo", "rotulo", "texto", "cita", "cita_rotulo", "circulo", "veredicto", "paso",
+                                          "nombre", "cargo")]
+        for f in p.get("filas") or []:  # promesa
+            partes += [f.get("que", ""), f.get("prometido", ""), f.get("real", "")]
+        for it in p.get("items") or []:  # servicio
+            partes += [it.get("rotulo", ""), it.get("texto", "")]
         for h in p.get("hitos") or []:
             partes += [h.get("fecha", ""), h.get("texto", ""), h.get("nombre", "")]
         for sec in p.get("secciones") or []:
@@ -424,6 +446,75 @@ def norm_cifra(t):
     return re.sub(r"\s+", " ", str(t).lower().replace("*", "")).strip()
 
 
+# ---------------------------------------------------------------- Reglas 17 a 19: placas livianas (10/12/2026)
+# Medido sobre 15 carruseles de Corta (criterio/2026-12-referencia-corta/CORTA.md): en total de palabras estamos parecidos,
+# pero ellos escriben oraciones de 11 palabras (nosotros 17), casi nunca pasan las 25 y cada placa arranca con una entrada
+# que se lee de un vistazo (cifra o título corto). Eso es lo que evita el "choclo de texto" (J, 10/12/2026).
+MAX_PALABRAS_ORACION = 25
+MAX_PALABRAS_ENTRADA = 6
+MIN_PALABRAS_SIN_ENTRADA = 12
+RE_CITA_TEXTUAL = re.compile(r"[“\"«][^”\"»]{3,}[”\"»]")
+
+
+def cuerpos_placa(p):
+    """Los textos corridos de una placa (lo que se lee como párrafo), sin títulos ni rótulos."""
+    if isinstance(p, dict):
+        partes = [p.get("texto", ""), p.get("circulo", ""), p.get("paso", "")]
+        partes += [h.get("texto", "") for h in p.get("hitos") or []]
+        partes += [x.get("texto", "") for x in p.get("secciones") or []]
+        partes += [x.get("texto", "") for x in p.get("items") or []]
+        return [str(x) for x in partes if x]
+    tit, _, tx = str(p).partition("|") if "|" in str(p) else ("", "", str(p))
+    return [tx]
+
+
+def falla_livianas(t, medios_lista):
+    """Regla 17: ninguna oración de más de 25 palabras (las citas textuales no cuentan).
+    Regla 18: cada placa interior de texto arranca con una entrada de hasta 6 palabras ("Título|texto" o "titulo").
+    Regla 19: la placa con una cifra lleva "fuente" (placa con diseño), y la fuente no es un medio."""
+    ic = t.get("idea_carrusel") or {}
+    placas = ic.get("placas") or []
+    port = re.sub(r"\W+", " ", str(ic.get("portada") or "").replace("*", "").lower()).strip()
+    tid = t.get("id")
+    out = []
+    for j, pl in enumerate(placas):
+        ruta = f"{tid}.carrusel.placa{j + 1}"
+        plano = texto_placa(pl).replace("*", "")
+        if j == 0 and isinstance(pl, str) and port and re.sub(r"\W+", " ", plano.lower()).strip().startswith(port[:30]):
+            continue  # la primera placa repite la portada
+        ultima = j == len(placas) - 1
+        L = pl.get("layout", "texto") if isinstance(pl, dict) else "texto"
+        if ultima and (L in ("cierre", "servicio") or (isinstance(pl, str) and "?" in pl and len(plano.split()) <= 20)):
+            continue  # la pregunta del cierre y la tarjeta de servicio tienen su propio formato
+        for cuerpo in cuerpos_placa(pl):
+            for o in re.split(r"(?<=[.!?])\s+", RE_CITA_TEXTUAL.sub(" ", cuerpo.replace("*", ""))):
+                n = len(o.split())
+                if n > MAX_PALABRAS_ORACION:
+                    out.append((ruta, f"oración de {n} palabras (hasta {MAX_PALABRAS_ORACION}): partirla en dos o sacar lo secundario",
+                                o.strip()[:90]))
+        if L == "texto":
+            if isinstance(pl, dict):
+                entrada = str(pl.get("titulo") or "")
+            else:
+                entrada = str(pl).partition("|")[0] if "|" in str(pl) else ""
+            entrada = entrada.replace("*", "").replace("|", " ").strip()
+            cuerpo_n = sum(len(c.split()) for c in cuerpos_placa(pl))
+            if not entrada and cuerpo_n >= MIN_PALABRAS_SIN_ENTRADA:
+                out.append((ruta, "placa sin entrada: arrancar con una cifra o un título corto (\"Título|texto\")", plano[:80]))
+            elif len(entrada.split()) > MAX_PALABRAS_ENTRADA:
+                out.append((ruta, f"entrada de {len(entrada.split())} palabras (hasta {MAX_PALABRAS_ENTRADA})", entrada[:80]))
+        if L != "cita":
+            sin_citas = RE_CITA_TEXTUAL.sub(" ", plano)
+            numeros = [c for c, _ in cifras_de(sin_citas) if re.search(r"\d", c)]
+            fuente = str(pl.get("fuente") or "").strip() if isinstance(pl, dict) else ""
+            if numeros and not fuente:
+                out.append((ruta, "cifra sin fuente en la placa: pasarla a placa con diseño y sumar \"fuente\" (organismo o documento)",
+                            ", ".join(numeros[:3])))
+            elif fuente and fuente.rstrip(".").lower() in {m.lower() for m in medios_lista}:
+                out.append((ruta, "la fuente de la placa es un medio: poner el organismo, el informe o el documento", fuente))
+    return out
+
+
 def controlar(ed, exc):
     fallas = []
     lista_medios = medios()
@@ -512,6 +603,10 @@ def controlar(ed, exc):
         if n > tope:
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
+    # Reglas 17 a 19: placas livianas, cifras con fuente en la placa (Corta, 10/12/2026)
+    for t in ed.get("temas", []) or []:
+        if (t.get("idea_carrusel") or {}).get("placas"):
+            fallas += falla_livianas(t, sorted(solo_medios()))
     # Regla 13: cada cifra de las placas tiene que estar en una fuente del tema (notas completas, primarias, verificación)
     cache = {}
     for t in ed.get("temas", []) or []:

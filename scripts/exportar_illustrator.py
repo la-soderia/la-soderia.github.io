@@ -283,6 +283,24 @@ def fondo_foto(out, fs, arte, s, opacidad=None, degrade=False, foco=None):
         out.extend(texturas(0, 0, W, H))
 
 
+def fondo_sin_caras(out, fs, arte, s, y_fin, opacidad=70):
+    """Para las placas con mucho texto (promesa, chequeo): la foto a sangre con un encuadre que deje libres las caras
+    entre y=80 y y_fin; si no hay forma, la foto va en franja debajo del texto (el texto nunca va sobre una cara)."""
+    if not fs:
+        return fondo_foto(out, fs, arte, s, opacidad=opacidad)
+    foco, zona = ubicar(fs[0], [("texto", 80, y_fin + 20)])
+    if zona:
+        return fondo_foto(out, fs, arte, s, opacidad=opacidad, foco=foco)
+    luto = es_luto(arte)
+    yf = min(int(y_fin) + 50, H - 300)
+    out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"] if luto else V["poder"]))
+    out.append(foto_v(fs[0], 0, yf, W, H - yf, luto, s, [fs[0].get("foco", [0.5, 0.5])[0], 0.0]))  # encuadre desde arriba: que se vea la cabeza
+    if luto:
+        out.extend(texturas(0, yf, W, H - yf))
+    out.append(dict(tipo="degrade", color=V["negro"] if luto else V["poder"], hacia="arriba", desde=0, opacidad=100, x=0, y=yf, w=W, h=90))
+    out.append(degrade_azul("abajo", 80, 75) if not luto else dict(tipo="degrade", desde=80, opacidad=75))
+
+
 def rotulo(x, y, texto, tam, color, fondo, sombra, negra=False, w=None, alin="left", nombre="rótulo"):
     """Rótulo rectangular con sombra desplazada (volantas, fechas de cronología, títulos en caja).
     Los renglones se separan con |. Si no se da w, el ancho sigue al texto."""
@@ -297,7 +315,7 @@ def alto_rotulo(texto, tam):
 def renglones(t, tam, ancho, negra=True):
     """Renglones estimados de un texto en un ancho (para apilar bloques)."""
     por = max(1, int(ancho / (tam * (0.47 if negra else 0.5))))
-    return sum(max(1, -(-len(par.replace("*", "")) // por)) for par in str(t).split("|"))
+    return sum(max(1, -(-len(par.replace("*", "")) // por)) for par in str(t).replace("\r", "|").replace("\n", "|").split("|"))  # cada salto de línea es un renglón más
 
 
 def elementos_v(s, fotos, arte):
@@ -451,6 +469,111 @@ def elementos_v(s, fotos, arte):
         out.append(txt(40, 520, 1000, 300, s.get("titulo", ""), 250, V["blanco"], V["blanco"], v="end", negra=True, alin="center", inter=0.9))
         out.append(txt(90, 850, 900, 180, s.get("texto", ""), 44, V["blanco"], V["blanco"], alin="center", inter=1.2, resaltado_negrita=True))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1232, h=48, centrado=True))
+    elif L == "promesa":
+        # Lo prometido contra lo que pasó (aprendido de Corta, resuelto con la marca de Soda, 10/12/2026): la cifra
+        # prometida chica y tachada con una barra celeste, y la real enorme debajo. "filas": 1 a 3 [{que, prometido, real}].
+        # Los textos se apilan primero y el fondo se elige después, sabiendo dónde termina el texto (sin caras debajo).
+        filas = (s.get("filas") or [])[:3]
+        sola = len(filas) == 1
+        tp, tr = (90, 260) if sola else ((58, 130) if len(filas) == 2 else (50, 108))  # con 3 filas, más chicas: que quede lugar para la foto
+        cuerpo = []
+        y = 100
+        if s.get("titulo"):
+            cuerpo.append(rotulo(85, y, s["titulo"], 54, V["azul"], V["blanco"], V["celeste"], negra=True, nombre="título"))
+            y += alto_rotulo(s["titulo"], 54) + (90 if sola else 50)
+        for fi in filas:
+            if fi.get("que"):
+                tq = 32 if sola else 28
+                cuerpo.append(rotulo(85, y, fi["que"], tq, V["blanco"], V["celeste"], V["azul"], nombre="qué"))
+                y += alto_rotulo(fi["que"], tq) + 18
+            prom = str(fi.get("prometido", "")).replace("*", "")
+            cuerpo.append(txt(85, y, 910, tp * 1.05, prom, tp, V["palido"], V["palido"], negra=True, mayus=True, inter=1.0, nombre="prometido"))
+            cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=77, y=int(y + tp * 0.5), w=min(910, int(len(prom) * tp * 0.34) + 16),
+                               h=max(6, tp // 12), color=V["celeste"], nombre="tachado"))
+            y += int(tp * 1.05) + 6
+            cuerpo.append(txt(80, y, 920, tr * 0.95, str(fi.get("real", "")), tr, V["blanco"], V["blanco"], negra=True, mayus=True, inter=0.9, nombre="real"))
+            y += int(tr * 0.95) + (50 if sola else (40 if len(filas) == 2 else 26))
+        if s.get("texto"):
+            r = renglones(s["texto"], 38, 860, negra=False)
+            cuerpo.append(txt(85, y, 860, int(38 * 1.3 * r) + 20, s["texto"], 38, V["blanco"], V["palido"], inter=1.3, resaltado_negrita=True))
+            y += int(38 * 1.3 * r) + 20
+        fondo_sin_caras(out, fs, arte, s, y, opacidad=72)
+        out += cuerpo
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
+    elif L == "chequeo":
+        # Desmentida: lo que circuló, el veredicto en un sello y lo que pasó. Sin rojo: todo en la paleta de Soda.
+        r1 = renglones(s.get("circulo", ""), 44, 900, negra=False)
+        r2 = renglones(s.get("paso", ""), 40, 900, negra=False)
+        fin = 100 + alto_rotulo("x", 32) + 28 + int(44 * 1.25 * r1) + 50 + 230 + alto_rotulo("x", 32) + 28 + int(40 * 1.3 * r2) + 20
+        fondo_sin_caras(out, fs, arte, s, fin, opacidad=74)
+        y = 100
+        out.append(rotulo(85, y, s.get("rotulo_circulo") or "Lo que circuló", 32, V["azul"], V["palido"], V["celeste"], negra=True))
+        y += alto_rotulo("x", 32) + 28
+        r = renglones(s.get("circulo", ""), 44, 900, negra=False)
+        out.append(txt(85, y, 910, int(44 * 1.25 * r) + 20, s.get("circulo", ""), 44, V["blanco"], V["palido"], inter=1.25, resaltado_negrita=True))
+        y += int(44 * 1.25 * r) + 50
+        ver = str(s.get("veredicto") or "Falso")
+        out.append(dict(tipo="rect", capa="TEXTOS", x=85 + 14, y=y + 14, w=int(len(ver) * 120 * 0.46) + 80, h=170, color=V["celeste"], nombre="sombra sello"))
+        out.append(dict(tipo="rect", capa="TEXTOS", x=85, y=y, w=int(len(ver) * 120 * 0.46) + 80, h=170, color=V["blanco"], nombre="sello"))
+        out.append(txt(125, y + 18, int(len(ver) * 120 * 0.46) + 20, 140, ver, 120, V["poder"], V["poder"], v="center", negra=True, mayus=True, inter=0.95, nombre="veredicto"))
+        y += 170 + 60
+        out.append(rotulo(85, y, s.get("rotulo_paso") or "Lo que pasó", 32, V["azul"], V["palido"], V["celeste"], negra=True))
+        y += alto_rotulo("x", 32) + 28
+        out.append(txt(85, y, 910, int(40 * 1.3 * r2) + 20, s.get("paso", ""), 40, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
+    elif L == "cita":
+        # Cita textual en una placa interior: raya celeste vertical en lugar de comillas, la frase en grande y una
+        # pastilla con nombre y cargo completos. El bloque va arriba o abajo, donde no tape una cara.
+        cita = str(s.get("titulo", "")).strip()
+        if cita and cita[0] not in "“\"«":
+            cita = "“" + cita + "”"
+        r = renglones(cita, 74, 860)
+        alto = int(74 * 1.0 * r) + 40 + 110
+        foco, zona = ubicar(fs[0], [("abajo", 1170 - alto - 20, 1190), ("arriba", 80, 110 + alto + 20)]) if fs else (None, "abajo")
+        zona = zona or "abajo"
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"] if luto else V["poder"]))
+        if fs:
+            out.append(foto_v(fs[0], 0, 0, W, H, luto, s, foco))
+            if luto:
+                out.extend(texturas(0, 0, W, H))
+        out.append(degrade_azul("abajo" if zona == "abajo" else "arriba", 25, 95, 70) if not luto else
+                   dict(tipo="degrade", desde=25, opacidad=92, hacia="abajo" if zona == "abajo" else "arriba"))
+        y = 1170 - alto if zona == "abajo" else 110
+        out.append(dict(tipo="rect", capa="TEXTOS", x=80, y=y, w=14, h=int(74 * 1.0 * r) + 10, color=V["celeste"], nombre="raya cita"))
+        out.append(txt(122, y, 880, int(74 * 1.0 * r) + 20, cita, 74, V["blanco"], V["palido"], negra=True, mayus=True, inter=1.0, nombre="cita"))
+        y += int(74 * 1.0 * r) + 40
+        if s.get("nombre"):
+            out.append(rotulo(122, y, s["nombre"], 34, V["blanco"], V["celeste"], V["azul"], negra=True, nombre="quién"))
+        if s.get("cargo"):
+            out.append(txt(122, y + 66, 880, 44, s["cargo"], 28, V["blanco"], V["blanco"], nombre="cargo"))
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
+    elif L == "servicio":
+        # Cierre de servicio: una tarjeta hueso con lo que el lector puede hacer (dónde, cuándo, contacto chequeado).
+        items = (s.get("items") or [])[:4]
+        tit = s.get("titulo") or "Qué podés hacer"
+        alto = 120 + sum(52 + int(36 * 1.25 * renglones(i.get("texto", ""), 36, 760, negra=False)) + 34 for i in items)
+        y0 = max(90, 1190 - alto)  # la tarjeta abajo y la foto arriba, limpia: la tarjeta no tapa ninguna cara
+        out.append(dict(tipo="rect", x=0, y=0, w=W, h=H, color=V["negro"] if luto else V["poder"]))
+        if fs:
+            out.append(foto_v(fs[0], 0, 0, W, y0 + 80, luto, s))
+            if luto:
+                out.extend(texturas(0, 0, W, y0 + 80))
+            out.append(dict(tipo="degrade", color=V["negro"] if luto else V["poder"], hacia="abajo", desde=0, opacidad=100,
+                            x=0, y=y0 - 120, w=W, h=200))
+        out.append(dict(tipo="rect", capa="TEXTOS", x=80 + 16, y=y0 + 16, w=920, h=alto, color=V["celeste"], nombre="sombra tarjeta"))
+        out.append(dict(tipo="rect", capa="TEXTOS", x=80, y=y0, w=920, h=alto, color=V["hueso"], nombre="tarjeta"))
+        out.append(txt(130, y0 + 40, 820, 70, tit, 56, V["tinta"], V["tinta"], negra=True, mayus=True, inter=1.0, nombre="título servicio"))
+        y = y0 + 130
+        for it in items:
+            out.append(txt(130, y, 820, 46, it.get("rotulo", ""), 30, V["celeste"], V["celeste"], negra=True, mayus=True, nombre="rótulo servicio"))
+            y += 52
+            hh = int(36 * 1.25 * renglones(it.get("texto", ""), 36, 760, negra=False))
+            out.append(txt(130, y, 820, hh + 10, it.get("texto", ""), 36, V["tinta"], V["poder"], inter=1.25, resaltado_negrita=True))
+            y += hh + 34
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1220, h=70, centrado=True))
     elif L == "cierre":
         if s.get("cita"):  # la frase textual en grande sobre la foto
             fondo_foto(out, fs, arte, s, opacidad=55)
@@ -483,6 +606,17 @@ def elementos_v(s, fotos, arte):
                            v="center", alin="center", resaltado_negrita=True))
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1160, h=80, centrado=True))
     return out
+
+
+def fuente_v(s):
+    """La fuente del dato, escrita en vertical sobre el borde derecho y en celeste pálido (Soda, 10/12/2026; la idea de
+    poner la fuente en cada placa con datos viene de Corta, que la pone al pie). Se lee de abajo hacia arriba."""
+    f = str(s.get("fuente") or "").replace("*", "").strip()
+    if not f or s.get("layout") in ("portada", "cierre", "servicio"):
+        return []
+    largo, alto = 920, 34  # caja horizontal que se gira -90° alrededor de su centro (x 1047, y 640)
+    return [txt(1047 - largo // 2, 640 - alto // 2, largo, alto, "*Fuente* " + f, 21, V["palido"], V["blanco"],
+                v="center", alin="center", inter=1.0, rotar=-90, nombre="fuente")]
 
 
 def trama_png(destino, paso=7, radio=1.6):
@@ -550,7 +684,9 @@ def main(a):
         if ref:
             shutil.copy(ref, salida / "referencia" / f"placa-{i}.png")
         entra = i > 1 and bool(s.get("foto") is not None)
-        els = elementos_v(s, fotos, arte) if vertigo else elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)
+        els = elementos_v(s, fotos, arte) + fuente_v(s) if vertigo else elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)
+        if i == len(arte["slides"]):  # la última placa no lleva flechas de "seguí deslizando" (J, 4/12/2026)
+            els = [e for e in els if e.get("tipo") != "flechas"]
         placas.append(dict(referencia=f"placa-{i}.png", elementos=els))
     tema = next((t for t in ed.get("temas") or [] if t.get("id") == tema_id), None)
     base = S.sin_punto(arte["slides"][0].get("titulo", "")).replace("*", "").replace("|", " ") if vertigo else (tema or {}).get("titulo", tema_id)

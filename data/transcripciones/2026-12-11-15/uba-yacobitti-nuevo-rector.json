@@ -1,7 +1,7 @@
 {
  "edicion": "2026-12-11-15",
  "tema_id": "uba-yacobitti-nuevo-rector",
- "generado": "2026-12-11T18:12:46Z",
+ "generado": "2026-12-11T18:12:58Z",
  "aviso": "Texto automático (subtítulos de YouTube o whisper.cpp; ver fuente_texto de cada video): puede tener errores. Escuchar el video antes de usar una cita; se atribuye como una cita escrita, con medio y minuto.",
  "videos_en_notas": 2,
  "videos": [
@@ -144,14 +144,147 @@
      "verificar": true
     }
    ]
-  }
- ],
- "no_procesados": [
+  },
   {
    "url": "https://cdn.jwplayer.com/videos/jTNIfexq-HeIT2Id1.mp4",
    "medio": "Infobae",
    "nota_url": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
-   "error": "no se procesó (tope por tema o por corrida)"
+   "tipo": "archivo",
+   "titulo": "3KQ6NpxB-34105382",
+   "canal": "",
+   "duracion_s": null,
+   "fecha_video": "20261211",
+   "es_vivo": false,
+   "segundos_descarga": 1,
+   "modelo": "base",
+   "fuente_texto": "transcripción propia (whisper.cpp, modelo base)",
+   "segundos_transcripcion": 8,
+   "duracion_transcripta_s": 83,
+   "texto": [
+    {
+     "t": 0,
+     "hasta": 9,
+     "texto": "Incluso tampoco, este es un deber que tendrían que hacer muchos, esta universidad, la conducción",
+     "minuto": "0:00"
+    },
+    {
+     "t": 9,
+     "hasta": 16,
+     "texto": "de esta universidad, sobre todo la facultad de derecho, tomó la decisión de pelear",
+     "minuto": "0:09"
+    },
+    {
+     "t": 16,
+     "hasta": 27,
+     "texto": "por cambiar el reglamento del Consejo Universitario Nacional para elegir los representantes",
+     "minuto": "0:16"
+    },
+    {
+     "t": 27,
+     "hasta": 32,
+     "texto": "sacadémicos de las universidades en el próximo consejo",
+     "minuto": "0:27"
+    },
+    {
+     "t": 32,
+     "hasta": 36,
+     "texto": "de la magistratura, porque saben que esa es otra pelea difícil,",
+     "minuto": "0:32"
+    },
+    {
+     "t": 37,
+     "hasta": 41,
+     "texto": "porque si hay alguna pelea difícil, es una pelea con la justicia,",
+     "minuto": "0:37"
+    },
+    {
+     "t": 41,
+     "hasta": 45,
+     "texto": "porque esta universidad tampoco se bancó y se quedó callada",
+     "minuto": "0:41"
+    },
+    {
+     "t": 45,
+     "hasta": 49,
+     "texto": "cuando vio que una parte del Poder Judicial miraba para otro lado",
+     "minuto": "0:45"
+    },
+    {
+     "t": 49,
+     "hasta": 53,
+     "texto": "siendo cómplice del gobierno nacional para no cumplir la ley",
+     "minuto": "0:49"
+    },
+    {
+     "t": 53,
+     "hasta": 56,
+     "texto": "que es financiamiento universitario.",
+     "minuto": "0:53"
+    },
+    {
+     "t": 56,
+     "hasta": 58,
+     "texto": "Y esa pelea sí que hay que darla,",
+     "minuto": "0:56"
+    },
+    {
+     "t": 58,
+     "hasta": 65,
+     "texto": "porque es difícil, no es una pelea de micrófono nada más.",
+     "minuto": "0:58"
+    },
+    {
+     "t": 65,
+     "hasta": 69,
+     "texto": "Y seguramente, esta universidad en el próximo consejo",
+     "minuto": "1:05"
+    },
+    {
+     "t": 69,
+     "hasta": 72,
+     "texto": "de la Magitratura de la Nación va a tener una representación",
+     "minuto": "1:09"
+    },
+    {
+     "t": 72,
+     "hasta": 76,
+     "texto": "también que todos saben que cualquier juez que se le ocurra,",
+     "minuto": "1:12"
+    },
+    {
+     "t": 76,
+     "hasta": 80,
+     "texto": "cajoñar un expediente que tenga que ver con la universidad pública,",
+     "minuto": "1:16"
+    },
+    {
+     "t": 80,
+     "hasta": 83,
+     "texto": "va a ser citado a dar explicaciones al consejo de la Magitratura.",
+     "minuto": "1:20"
+    },
+    {
+     "t": 83,
+     "hasta": 83,
+     "texto": "(Aplausos)",
+     "minuto": "1:23"
+    }
+   ],
+   "citas": [
+    {
+     "segundo": 56,
+     "minuto": "0:56",
+     "texto": "Y esa pelea sí que hay que darla, porque es difícil, no es una pelea de micrófono nada más.",
+     "verificar": true
+    },
+    {
+     "segundo": 65,
+     "minuto": "1:05",
+     "texto": "Y seguramente, esta universidad en el próximo consejo de la Magitratura de la Nación va a tener una representación también que todos saben que cualquier juez que se le ocurra, cajoñar un expediente que tenga que ver con la universidad pública, va a ser citado a dar explicaciones al consejo de la Magitratura.",
+     "verificar": true
+    }
+   ]
   }
- ]
+ ],
+ "no_procesados": []
 }

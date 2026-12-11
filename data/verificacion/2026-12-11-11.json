@@ -1,0 +1,154 @@
+{
+ "edicion": "2026-12-11-11",
+ "hora": "2026-12-11T11:30:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "santiago-diputado-espanol-rechazado-ezeiza": {
+   "estado": "ok",
+   "motivos": [
+    "Portada reescrita: «Santiago» solo se confundía con la ciudad; ahora dice quién es.",
+    "Se reescribieron las placas en oraciones cortas, se sumó quién es Santiago (secretario de Estado de Pedro Sánchez y abogado de familiares de desaparecidos en el juicio a Scilingo, confirmado con la sentencia de la Audiencia Nacional) y se cambió la pregunta del cierre.",
+    "La cita de Santiago se confirmó con el video de la nota de La Nación (transcripción) y con el texto de Clarín y elDiarioAR.",
+    "Placa 4: la foto de Clarín estaba borrosa y con compresión; se cambió por la de Infobae. Cierre: la caja tapaba la cara; se cambió por el retrato de Wikimedia Commons (Enrique Santiago, 1 de mayo de 2018, CC BY 2.0)."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "SANTIAGO, RECHAZADO EN *EZEIZA*",
+     "despues": "DIPUTADO ESPAÑOL, RECHAZADO EN *EZEIZA*"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pasó?",
+     "texto": "*Enrique Santiago, diputado español y líder del Partido Comunista de España, no pudo entrar al país.* Llegó a Ezeiza el jueves 10 de diciembre y lo mandaron de vuelta a Madrid en un vuelo de Iberia. Iba a La Rioja, al encuentro del Grupo de Puebla, un foro de izquierda.",
+     "fuente": "Video de Enrique Santiago en X y Ministerio de Seguridad de la Nación, 10 de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dice cada uno?",
+     "texto": "*Santiago dice que no le dieron explicaciones* y que se había acreditado como diputado. El Ministerio de Seguridad de la Nación (a cargo de Alejandra Monteoliva) habló de un «procedimiento de rechazo por falso turismo».",
+     "fuente": "Video de Enrique Santiago y Ministerio de Seguridad de la Nación"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Falso turista?",
+     "texto": "*Fue secretario de Estado para la Agenda 2030 del gobierno de Pedro Sánchez.* Como abogado, representó a familiares de desaparecidos argentinos en el juicio contra el marino Adolfo Scilingo en España. El Gobierno no dio más detalles del rechazo.",
+     "fuente": "Audiencia Nacional de España, sentencia del caso Scilingo"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Te parece que Migraciones tiene que explicar por qué rechaza a alguien en Ezeiza?",
+     "texto": "Contanos en comentarios",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-11-11/banco/santiago-diputado-espanol-rechazado-ezeiza/07.jpg",
+    "5": "carruseles/fotos/2026-12-11-11/banco/santiago-diputado-espanol-rechazado-ezeiza/12.jpg"
+   },
+   "copy": "Enrique Santiago, diputado español y líder del Partido Comunista de España, llegó a Ezeiza el jueves 10 de diciembre y lo mandaron de vuelta a Madrid. Iba a La Rioja, al encuentro del Grupo de Puebla.\n\nÉl dice que no le dieron explicaciones y que se había acreditado como diputado. El Ministerio de Seguridad de la Nación habló de «falso turismo» y no dio más detalles.\n\nTe contamos las dos versiones y quién es el «falso turista». 👇",
+   "fuentes": [
+    "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html (Ministerio de Seguridad: «procedimiento de rechazo por falso turismo»; Monteoliva conduce la cartera; cita de Santiago; exsecretario de Estado para la Agenda 2030)",
+    "https://www.lanacion.com.ar/el-mundo/un-integrante-del-partido-comunista-de-espana-denuncio-que-el-gobierno-no-lo-dejo-entrar-al-pais-nid11122026/ (vuelo de Iberia de regreso a Madrid; el Gobierno no quiso brindar más detalles; video de Santiago)",
+    "https://www.eldiarioar.com/politica/lider-partido-comunista-espana-denuncio-gobierno-milei-deporto-argentina_1_13729809.html (deportado este jueves; XI Encuentro del Grupo de Puebla en La Rioja del 11 al 13 de diciembre; secretario de Estado para la Agenda 2030 con Pedro Sánchez)",
+    "data/transcripciones/2026-12-11-11/santiago-diputado-espanol-rechazado-ezeiza.json (video de La Nación: «no me han permitido la entrada sin dar ninguna explicación»)",
+    "https://www.asser.nl/upload/documents/20130115T040501-Scilingo_sentencia_19-4-2005.pdf (sentencia de la Audiencia Nacional: Enrique Santiago Romero, letrado de la acusación particular de familiares de desaparecidos)",
+    "https://derechos.org/nizkor/espana/juicioral/doc/actascilingo3.html (actas del juicio: acusación particular de Graciela Palacios de Lois y otros, defendida por Enrique Santiago Romero)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/el-mundo/un-integrante-del-partido-comunista-de-espana-denuncio-que-el-gobierno-no-lo-dejo-entrar-al-pais-nid11122026/",
+      "cita": "Santiago, también diputado, publicó un video en su cuenta de X desde el avión que lo llevaba de regreso a Madrid en el que dijo que el gobierno de Javier Milei no lo dejó entrar. “En estos momentos me encuentro en el vuelo de Iberia en el que me está deportando el señor Milei de la Argentina”"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/lider-partido-comunista-espana-denuncio-gobierno-milei-deporto-argentina_1_13729809.html",
+      "cita": "El secretario general del Partido Comunista de España (PCE) y exsecretario de Estado para la Agenda 2030, el actual diputado Enrique Santiago, fue deportado este jueves a España por las autoridades argentinas al llegar al país"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/el-mundo/un-integrante-del-partido-comunista-de-espana-denuncio-que-el-gobierno-no-lo-dejo-entrar-al-pais-nid11122026/",
+      "cita": "El Grupo de Puebla es un foro de la izquierda latinoamericana y española."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html",
+      "cita": "\"No me han permitido la entrada sin dar ninguna explicación. Únicamente me han parado en la frontera y me han dicho que no reúno los requisitos para entrar en el país a pesar de haberme acreditado como diputado\" relató Santiago."
+     },
+     {
+      "fuente": "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html",
+      "cita": "Desde el Ministerio de Seguridad de la Nación precisaron a Clarín que \"se trató de un procedimiento de rechazo por falso turismo\". La cartera que conduce Alejandra Monteoliva tiene bajo su órbita el control de la Dirección Nacional de Migraciones"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html",
+      "cita": "exsecretario de Estado para la Agenda 2030 durante el gobierno de Pedro Sánchez"
+     },
+     {
+      "fuente": "https://www.asser.nl/upload/documents/20130115T040501-Scilingo_sentencia_19-4-2005.pdf",
+      "cita": "Maria Cristina Araoz, representados por el Procurador Sr. Martínez de Fresneda Gambra y defendido por el letrado Don Enrique Santiago Romero"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/el-mundo/un-integrante-del-partido-comunista-de-espana-denuncio-que-el-gobierno-no-lo-dejo-entrar-al-pais-nid11122026/",
+      "cita": "Por el momento la administración libertaria no quiso brindar más detalles del episodio."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html",
+      "cita": "La cartera que conduce Alejandra Monteoliva tiene bajo su órbita el control de la Dirección Nacional de Migraciones organismo encargado de las tareas de control migratorio."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "Que Santiago representó a familiares de desaparecidos en el juicio a Scilingo venía de un tuit de Alberto Fernández",
+     "resuelta": true,
+     "como": "Se confirmó con la sentencia de la Audiencia Nacional y las actas del juicio (Equipo Nizkor): Enrique Santiago Romero fue letrado de la acusación particular de familiares de desaparecidos."
+    },
+    {
+     "placa": 3,
+     "dato": "La versión del Ministerio de Seguridad no es un comunicado sino una respuesta a Clarín y a La Nación",
+     "resuelta": true,
+     "como": "La placa dice «habló de», con la frase textual que dieron las dos redacciones por separado («falso turismo» y «falso turista»)."
+    },
+    {
+     "placa": 2,
+     "dato": "Fecha de llegada",
+     "resuelta": true,
+     "como": "Las notas del viernes 11 dicen «este jueves» y el Grupo de Puebla dice que llegó a las 17:30; es el jueves 10 de diciembre."
+    }
+   ]
+  },
+  "bonaerense-detenidos-horas-extras-bts": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene 3 fotos para 5 placas y no hay más fotos reales del hecho.",
+    "El 100% para los jefes sale solo de Perfil y otro medio habla de 50%; si sale más tarde, va sin porcentajes («parte, y en algunos casos todo, el dinero»)."
+   ]
+  },
+  "ia-empleo-cippec-accenture-2036": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene una sola foto (ilustración de Infobae) y las placas 2, 3 y 4 quedan sin foto."
+   ]
+  },
+  "plus-ultra-suspension-ezeiza-madrid": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos que no son del hecho: la portada es el monumento a los aviadores del Plus Ultra de 1926, en Madrid, y la placa 4 es un puesto de migraciones de la frontera con Brasil.",
+    "En el banco solo hay dos fotos reales de aviones de Plus Ultra (una de 992 px); el resto es de otras noticias (INTA, un colectivo, un camión). No alcanzan para 5 placas."
+   ]
+  },
+  "fmi-tercera-revision-900-millones": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene 2 fotos para 5 placas."
+   ]
+  }
+ }
+}

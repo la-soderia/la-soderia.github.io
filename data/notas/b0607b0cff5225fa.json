@@ -1,0 +1,39 @@
+{
+ "url": "https://www.infobae.com/tecno/2026/12/12/el-mit-desarrollo-un-sistema-de-navegacion-para-robots-que-no-depende-del-gps/",
+ "url_final": "https://www.infobae.com/tecno/2026/12/12/el-mit-desarrollo-un-sistema-de-navegacion-para-robots-que-no-depende-del-gps/",
+ "titulo": "El MIT desarrolló un sistema de navegación para robots que no depende del GPS",
+ "bajada": "El algoritmo, bautizado Meridian, cruza vistas aéreas con lo captado a ras del suelo y abre la puerta a la exploración lunar y marciana",
+ "autor": "Marco Roberti",
+ "fecha": "2026-12-12T13:42:32Z",
+ "enlaces_oficiales": [],
+ "texto": "Reconocer el paisaje puede ayudar a un robot a ubicarse cuando el GPS no está disponible. Esa es la base de Meridian, un sistema desarrollado por ingenieros aeroespaciales del Instituto Tecnológico de Massachusetts (MIT), que compara las observaciones de sus cámaras a ras del suelo con imágenes aéreas de referencia, según MIT News, el portal de noticias de la institución. En una demostración, un rover —un pequeño vehículo robotizado— equipado con el sistema recorrió el campus del MIT una mañana de otoño: avanzó por una vereda, retrocedió y volvió a recorrer parte del trayecto mientras su cámara registraba el entorno. Con una imagen aérea del campus como única referencia externa, supo identificar correctamente su posición. El trabajo fue publicado en IEEE Robotics and Automation Letters y describe una alternativa de localización cuando las señales de GPS no están disponibles o resultan poco fiables. En el posicionamiento satelital convencional, el receptor calcula su ubicación a partir del tiempo que tardan en llegar las señales emitidas por varios satélites. Meridian utiliza referencias visuales del terreno para estimar dónde se encuentra el robot. Exploración visual en un solo mapa Meridian, cuyo nombre remite a las líneas de coordenadas geográficas, fue desarrollado como un método de geolocalización de vistas cruzadas: una técnica de visión por computadora que vincula perspectivas tomadas desde el suelo con imágenes obtenidas desde arriba. Meridian no necesita entrenamiento ni ajustes con datos específicos de la zona donde va a operar, aunque utiliza modelos visuales previamente entrenados. Fue diseñado para funcionar también en terrenos poco urbanizados, como parques, bosques y campamentos, donde las formas repetidas y la escasez de referencias distintivas dificultan la localización. “Normalmente, lo que veo frente a mí luce muy diferente de una vista superior del mismo entorno”, explicó Mason Peterson, estudiante de posgrado del Departamento de Aeronáutica y Astronáutica del MIT y responsable del desarrollo del sistema. “Meridian ayuda a un robot a relacionar lo que ve en el suelo con su vista aérea, para que pueda averiguar dónde está”. El proceso se divide en dos etapas. Primero, el programa transforma una imagen aérea —por ejemplo, una vista de Google Earth de una reserva natural— en un mapa compuesto por líneas y puntos: los bordes continuos de un campo o sendero se representan como líneas, mientras que objetos diferenciables, como un banco o un árbol, pasan a ser puntos. Luego aplica la misma representación a las imágenes captadas por las cámaras del robot. Mientras el vehículo registra la distancia recorrida y cada giro, el sistema ubica puntos y líneas sobre su trayectoria y busca configuraciones aéreas compatibles con ese desplazamiento. Si el robot avanzó 20 metros, una coincidencia válida debe situarlo 20 metros más adelante en el mapa aéreo. Cuando los patrones de ambos planos coinciden, Meridian puede determinar su ubicación. Jonathan How, profesor Ford de Aeronáutica y Astronáutica e investigador principal del Laboratorio de Sistemas de Información y Decisión y del Laboratorio de Control Aeroespacial del MIT, señaló: “Que podamos conectar lo que ven los vehículos terrestres con lo que puede observar un satélite es realmente singular. Amplía la capacidad de navegación en lugares donde el GPS no es accesible”. Las pruebas registraron un error medio de 2,5 metros El equipo evaluó Meridian con datos de conducción urbana y recorridos de robots de ruedas y cuadrúpedos en parques, un campus, campamentos y zonas boscosas. Las referencias visuales incluyeron imágenes tomadas con drones y material de Vexcel, un proveedor de imágenes aéreas. En evaluaciones que abarcaron 20 kilómetros de recorridos, Meridian obtuvo un error medio de 2,5 metros en la estimación final de las trayectorias, con diferencias entre los entornos. También logró localizarse con imágenes aéreas de un año y medio de antigüedad, pese a los cambios estacionales y la modificación de algunos elementos del paisaje, aunque el error aumentó en promedio respecto de las referencias actualizadas. Andy Li, estudiante de grado del MIT y coautor del estudio, señaló que las imágenes aéreas son abundantes y pueden servir para orientar a un robot en un ambiente desconocido. Una vez identificada su posición en la imagen, un operador podría indicarle el destino sin recurrir a GPS. Los investigadores consideran que Meridian podría emplearse en regiones remotas o con restricciones para los sistemas de posicionamiento. También plantean aprovechar imágenes orbitales de la Luna y Marte para apoyar futuras misiones fuera de la Tierra. “Tenemos imágenes satelitales de alta resolución de Marte. Esto podría utilizarse para ayudar a un robot a navegar con precisión de metros en un área que ninguna persona ni vehículo terrestre haya visitado”, sostuvo Peterson.",
+ "foto_mayor": {
+  "url": "https://www.infobae.com/resizer/v2/NYBVCRBGUJGMNOHTWSEIS5UKII.png?auth=3e03a1e984265f90e38a0a4ac5a31eed17a12ac5e9ca8d1cf72adbfaa176a8c8",
+  "epigrafe": "",
+  "tam": [
+   2752,
+   1536
+  ],
+  "portada_a_sangre": true,
+  "portada_con_foto_arriba": true
+ },
+ "fotos": [
+  {
+   "url": "https://www.infobae.com/resizer/v2/NYBVCRBGUJGMNOHTWSEIS5UKII.png?auth=3e03a1e984265f90e38a0a4ac5a31eed17a12ac5e9ca8d1cf72adbfaa176a8c8",
+   "epigrafe": "",
+   "tam": [
+    2752,
+    1536
+   ]
+  },
+  {
+   "url": "https://www.infobae.com/resizer/v2/NCYGYV4JW5CQHKEULJMKQU6MZU.png?auth=31eb621d6ad5fda030d6c893a4efe3120a76cc8178216c9c9a07fd3dd89a360f",
+   "epigrafe": "",
+   "tam": [
+    255,
+    60
+   ]
+  }
+ ],
+ "bajada_el": "2026-12-12T13:48:10+00:00"
+}

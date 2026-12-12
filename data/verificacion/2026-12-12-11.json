@@ -1,0 +1,306 @@
+{
+  "edicion": "2026-12-12-11",
+  "hora": "2026-12-12T11:30:00-03:00",
+  "verificador": "Claude Opus, verificación independiente",
+  "carruseles": {
+    "trambus-t1-lunes-14-diciembre": {
+      "estado": "ok",
+      "motivos": [
+        "Datos confirmados en las notas completas de La Nación y Perfil (redacciones distintas): lunes 14 de diciembre desde las 8.30, 20 kilómetros, ocho barrios, paradas cada 500 metros, combinación con cinco líneas de subte y cuatro trenes, y tarifa integrada con el mismo medio de pago.",
+        "Las cinco placas están bien dibujadas, con fotos reales del TramBus en la Ciudad y sin texto tapado.",
+        "No hubo transcripciones de video: el relevamiento audiovisual encontró 5 videos y no transcribió ninguno.",
+        "Se mejoró el copy; la flota (45 o 55 unidades) sigue afuera porque La Nación y Perfil no coinciden."
+      ],
+      "correcciones": [],
+      "copy": "¿Te movés entre Pompeya, Boedo, Caballito, Villa Crespo o Palermo? El lunes 14 de diciembre, desde las 8.30, empieza a circular el TramBus T1, una línea eléctrica de 20 kilómetros que llega hasta el Aeroparque. Si venís del subte, no pagás el segundo tramo. Te contamos por dónde va y cómo se paga.",
+      "fuentes": [
+        "https://www.lanacion.com.ar/sociedad/con-tarifa-integrada-al-subte-comienza-a-funcionar-el-trambus-que-promete-reducir-un-40-el-tiempo-de-nid11122026/ (lunes desde las 8.30, 20 kilómetros, ocho barrios, cinco líneas de subte y cuatro líneas ferroviarias, paradas cada 500 metros, tarifa integrada)",
+        "https://www.perfil.com/sociedad/comienza-a-funcionar-el-trambus-en-buenos-aires-recorrido-paradas-y-como-sera-el-nuevo-transporte-aitAP5Q5hkFh (lunes 14 de diciembre, Nueva Pompeya hasta el Aeroparque Jorge Newbery, 20 kilómetros, líneas A, B, D, E y H y trenes Belgrano Sur, Sarmiento, San Martín y Mitre)",
+        "https://www.perfil.com/ciudad-de-buenos-aires/trambus-funcionara-con-tarifa-integrada-al-subte-a50-y-promete-reducir-un-40-el-tiempo-de-viaje-auzEV7g6hVDE (quien inicia en subte no abona el TramBus; descuento proporcional en sentido inverso con el mismo medio de pago)"
+      ],
+      "respaldo": {
+        "2": [
+          {
+            "fuente": "https://www.lanacion.com.ar/sociedad/con-tarifa-integrada-al-subte-comienza-a-funcionar-el-trambus-que-promete-reducir-un-40-el-tiempo-de-nid11122026/",
+            "cita": "La primera línea del TramBus (T1) de la Ciudad de Buenos Aires comenzará a funcionar el próximo lunes desde las 8.30."
+          },
+          {
+            "fuente": "https://www.perfil.com/sociedad/comienza-a-funcionar-el-trambus-en-buenos-aires-recorrido-paradas-y-como-sera-el-nuevo-transporte-aitAP5Q5hkFh",
+            "cita": "Este lunes 14 de diciembre comenzará a circular en la Ciudad de Buenos Aires la primera línea del TramBus (T1) , un nuevo sistema de transporte público 100% eléctrico que conectará ocho barrios desde Nueva Pompeya hasta el Aeroparque Jorge Newbery a lo largo de 20 kilómetros ."
+          }
+        ],
+        "3": [
+          {
+            "fuente": "https://www.perfil.com/sociedad/comienza-a-funcionar-el-trambus-en-buenos-aires-recorrido-paradas-y-como-sera-el-nuevo-transporte-aitAP5Q5hkFh",
+            "cita": "Con paradas ubicadas aproximadamente cada 500 metros, la traza conecta los barrios de Nueva Pompeya, Parque de los Patricios, Boedo, Parque Chacabuco, Almagro, Caballito, Villa Crespo y Palermo ."
+          },
+          {
+            "fuente": "https://www.lanacion.com.ar/sociedad/con-tarifa-integrada-al-subte-comienza-a-funcionar-el-trambus-que-promete-reducir-un-40-el-tiempo-de-nid11122026/",
+            "cita": "a través de un recorrido de 20 kilómetros que conectará ocho barrios y permitirá combinar con cinco líneas de subte y cuatro líneas ferroviarias metropolitanas."
+          },
+          {
+            "fuente": "https://www.lanacion.com.ar/sociedad/con-tarifa-integrada-al-subte-comienza-a-funcionar-el-trambus-que-promete-reducir-un-40-el-tiempo-de-nid11122026/",
+            "cita": "Las unidades circularán por carriles exclusivos y preferenciales"
+          }
+        ],
+        "4": [
+          {
+            "fuente": "https://www.lanacion.com.ar/sociedad/con-tarifa-integrada-al-subte-comienza-a-funcionar-el-trambus-que-promete-reducir-un-40-el-tiempo-de-nid11122026/",
+            "cita": "los pasajeros que comiencen su viaje en una formación subterránea y continúen en el TramBus no deberán pagar un segundo tramo. En el sentido inverso, quienes viajen primero en el TramBus y luego combinen con el subte tendrán un descuento proporcional sobre el valor del primer pasaje. El beneficio estará disponible siempre que se utilice el mismo medio de pago"
+          }
+        ]
+      },
+      "dudas": [
+        {
+          "placa": 2,
+          "dato": "Desde qué cabecera sale el primer servicio (La Nación dice Aeroparque y Perfil la cabecera norte de Costanera)",
+          "resuelta": true,
+          "como": "Las dos describen la misma cabecera norte; la placa solo dice que une Nueva Pompeya con el Aeroparque."
+        },
+        {
+          "placa": 0,
+          "dato": "Flota inicial (45 o 55 unidades)",
+          "resuelta": true,
+          "como": "Queda afuera de las placas y del copy."
+        }
+      ]
+    },
+    "mar-del-plata-motosierra-protesta-milei": {
+      "estado": "ok",
+      "motivos": [
+        "Se cambiaron las fotos: la portada traía a Milei y Pettovello con máscaras de soldar en el acto (otro momento) y las placas 2, 3 y 4 eran capturas de video borrosas y un collage. Ahora la portada es la toma nítida del militante con la motosierra al hombro frente a la marcha; siguen la foto de Página/12 del hombre con la motosierra frente a una manifestante, el detenido (con la cara pixelada) y la motosierra en la Comisaría Primera de Mar del Plata, y el cierre lleva a Milei con Pettovello en la inauguración de ese día.",
+        "Se reescribieron las placas: la fuente de la placa 3 era inventada ('Centro de Formación Capital Humano–Unzué, marcha'), faltaban quién lo frenó, la denuncia de la herida sobre la demora policial y que Milei entró por un acceso trasero.",
+        "El nombre del detenido queda afuera de placas y copy: La Nación escribe 'Pablo Scocolla' y La Política Online 'Pablo Osvaldo Scoccola', y no hay fuente policial ni judicial que lo confirme. El copy original lo nombraba.",
+        "No hubo transcripciones de video para este tema."
+      ],
+      "placas_nuevas": [
+        "MOTOSIERRA EN LA MARCHA CONTRA *MILEI*",
+        {
+          "layout": "texto",
+          "titulo": "¿Qué pasó?",
+          "texto": "*Un militante libertario amenazó con una motosierra a quienes marchaban contra Javier Milei*, el viernes 11 de diciembre en Mar del Plata. Lanzó consignas a favor del Presidente e intentó encenderla."
+        },
+        {
+          "layout": "texto",
+          "titulo": "¿Hubo heridos?",
+          "texto": "*Una joven que intentó frenarlo sufrió un corte leve en una mano*. Después lo detuvo la Policía Bonaerense (Comisaría Primera de Mar del Plata). La joven denunció que la policía tardó en intervenir."
+        },
+        {
+          "layout": "texto",
+          "titulo": "¿Dónde estaba Milei?",
+          "texto": "*Milei entró por un acceso trasero del ex Instituto Unzué* durante los incidentes. Iba a inaugurar el Centro de Formación Capital Humano con la ministra Sandra Pettovello. Afuera marchaban organizaciones sociales, sindicales, estudiantiles y de jubilados."
+        },
+        "¿Qué tiene que garantizar el Estado en una marcha?"
+      ],
+      "fotos": {
+        "1": "carruseles/fotos/2026-12-12-11/banco/mar-del-plata-motosierra-protesta-milei/06.jpg",
+        "2": "carruseles/fotos/2026-12-12-11/banco/mar-del-plata-motosierra-protesta-milei/05.jpg",
+        "3": "carruseles/fotos/2026-12-12-11/banco/mar-del-plata-motosierra-protesta-milei/11.jpg",
+        "4": "carruseles/fotos/2026-12-12-11/banco/mar-del-plata-motosierra-protesta-milei/10.jpg",
+        "5": "carruseles/fotos/2026-12-12-11/banco/mar-del-plata-motosierra-protesta-milei/02.jpg"
+      },
+      "copy": "¿Vas a las marchas? El viernes 11 de diciembre, en Mar del Plata, un militante libertario amenazó con una motosierra a quienes protestaban contra la visita de Javier Milei. Una joven que intentó frenarlo terminó con un corte en la mano y la Policía Bonaerense lo detuvo. Te contamos qué pasó.",
+      "fuentes": [
+        "https://www.lanacion.com.ar/seguridad/detuvieron-a-un-libertario-que-amenazo-con-atacar-con-una-motosierra-a-quienes-protestaban-contra-nid11122026/ (amenazó con una motosierra e intentó ponerla en funcionamiento; una joven sufrió una lesión en la mano; la Policía lo detuvo)",
+        "https://www.eldiarioar.com/politica/detuvieron-militante-libertario-amenazo-motosierra-manifestantes-mar-plata_1_13731295.html (expresó su respaldo al Presidente; Policía Bonaerense de la Comisaría Primera de Mar del Plata; la mujer cuestionó la demora de los efectivos; organizaciones sociales, políticas, estudiantiles y sindicales con agrupaciones de jubilados)",
+        "https://www.infobae.com/sociedad/policiales/2026/12/11/un-hombre-irrumpio-con-una-motosierra-en-una-marcha-contra-milei-y-fue-detenido/ (corte en una mano al intentar frenarlo, lesión leve; Milei ingresó por un acceso trasero; inauguró el Centro de Formación Capital Humano con Sandra Pettovello)",
+        "https://www.perfil.com/politica/un-militante-libertario-amenazo-con-una-motosierra-a-manifestantes-en-la-previa-del-acto-de-javier-milei-aQQbS2x0n4Wo (intentó encender la motosierra; acceso en la parte posterior; viajó con la ministra Sandra Pettovello)",
+        "https://www.lapoliticaonline.com/politica/desencajado-un-libertario-se-abalanzo-con-una-motosierra-contra-manifestantes-que-repudiaban-a-milei/ (militante libertario; protesta de la CGT, las dos CTA y organizaciones sociales)"
+      ],
+      "respaldo": {
+        "2": [
+          {
+            "fuente": "https://www.eldiarioar.com/politica/detuvieron-militante-libertario-amenazo-motosierra-manifestantes-mar-plata_1_13731295.html",
+            "cita": "Un hombre fue detenido este viernes en Mar del Plata luego de amenazar con una motosierra a manifestantes que repudiaban la presencia del presidente Javier Milei en la ciudad."
+          },
+          {
+            "fuente": "https://www.lapoliticaonline.com/politica/desencajado-un-libertario-se-abalanzo-con-una-motosierra-contra-manifestantes-que-repudiaban-a-milei/",
+            "cita": "Un militante libertario se filtró tras el vallado de Gendarmería y, agitando una motosierra, fue en dirección a la zona donde gremios y movimientos sociales protestaban contra el presidente."
+          },
+          {
+            "fuente": "https://www.infobae.com/sociedad/policiales/2026/12/11/un-hombre-irrumpio-con-una-motosierra-en-una-marcha-contra-milei-y-fue-detenido/",
+            "cita": "el hombre llegó hasta la movilización con una motosierra y lanzó consignas favorables a Milei."
+          },
+          {
+            "fuente": "https://www.perfil.com/politica/un-militante-libertario-amenazo-con-una-motosierra-a-manifestantes-en-la-previa-del-acto-de-javier-milei-aQQbS2x0n4Wo",
+            "cita": "se agachó para intentar encender la motosierra"
+          }
+        ],
+        "3": [
+          {
+            "fuente": "https://www.infobae.com/sociedad/policiales/2026/12/11/un-hombre-irrumpio-con-una-motosierra-en-una-marcha-contra-milei-y-fue-detenido/",
+            "cita": "Una joven sufrió un corte en una mano cuando, junto con otros manifestantes, intentó impedir que el agresor avanzara hacia las personas concentradas en el lugar."
+          },
+          {
+            "fuente": "https://www.infobae.com/sociedad/policiales/2026/12/11/un-hombre-irrumpio-con-una-motosierra-en-una-marcha-contra-milei-y-fue-detenido/",
+            "cita": "en principio, la lesión fue considerada leve"
+          },
+          {
+            "fuente": "https://www.eldiarioar.com/politica/detuvieron-militante-libertario-amenazo-motosierra-manifestantes-mar-plata_1_13731295.html",
+            "cita": "Finalmente, agentes de la Policía Bonaerense pertenecientes a la Comisaría Primera de Mar del Plata intervinieron para poner fin a los enfrentamientos y detuvieron al simpatizante del oficialismo."
+          },
+          {
+            "fuente": "https://www.eldiarioar.com/politica/detuvieron-militante-libertario-amenazo-motosierra-manifestantes-mar-plata_1_13731295.html",
+            "cita": "\"La policía estaba ahí y no hizo absolutamente nada\", denunció posteriormente la mujer, quien cuestionó la demora de los efectivos en intervenir."
+          }
+        ],
+        "4": [
+          {
+            "fuente": "https://www.perfil.com/politica/un-militante-libertario-amenazo-con-una-motosierra-a-manifestantes-en-la-previa-del-acto-de-javier-milei-aQQbS2x0n4Wo",
+            "cita": "Mientras se desarrollaban los incidentes frente al edificio, Javier Milei ingresó al predio del Instituto Unzué por un acceso ubicado en la parte posterior"
+          },
+          {
+            "fuente": "https://www.perfil.com/politica/un-militante-libertario-amenazo-con-una-motosierra-a-manifestantes-en-la-previa-del-acto-de-javier-milei-aQQbS2x0n4Wo",
+            "cita": "El Presidente viajó a la ciudad balnearia junto a la ministra de Capital Humano, Sandra Pettovello , y la secretaria general de la Presidencia, Karina Milei , para inaugurar el Centro de Formación Capital Humano ."
+          },
+          {
+            "fuente": "https://www.eldiarioar.com/politica/detuvieron-militante-libertario-amenazo-motosierra-manifestantes-mar-plata_1_13731295.html",
+            "cita": "organizaciones sociales, políticas, estudiantiles y sindicales, junto con agrupaciones de jubilados, se movilizaban en rechazo a su visita."
+          }
+        ]
+      },
+      "dudas": [
+        {
+          "placa": 0,
+          "dato": "Nombre del detenido (Scocolla en La Nación, Scoccola en La Política Online)",
+          "resuelta": true,
+          "como": "Se sacó del copy; no figura en ninguna placa."
+        },
+        {
+          "placa": 3,
+          "dato": "Si la herida fue por la cadena de la motosierra o en los forcejeos",
+          "resuelta": true,
+          "como": "La placa dice solo que sufrió un corte leve en una mano al intentar frenarlo, como dice Infobae."
+        },
+        {
+          "placa": 2,
+          "dato": "La foto de portada de Página/12 es real y del hecho",
+          "resuelta": true,
+          "como": "Muestra la avenida con la columna de la marcha y el edificio del Unzué al fondo, como en las otras tomas del banco; la motosierra naranja coincide con la secuestrada en la Comisaría Primera."
+        }
+      ]
+    },
+    "faurie-valverde-chile-estrecho-magallanes": {
+      "estado": "frenar",
+      "motivos": [
+        "Fotos insuficientes: de las 5 fotos del banco, dos son montajes (Milei y Kast partidos al medio; Valverde y Cappabianca lado a lado) y la de Faurie sale cortada a la altura de los ojos; no alcanzan para 5 placas.",
+        "El nombre del jefe de la Fuerza Aérea relevado no coincide: Infobae dice Gustavo Valverde y La Nación, Javier Valverde.",
+        "La placa 3 cita como fuente un 'comunicado de la Cancillería de Chile' que no está en las notas."
+      ]
+    },
+    "centro-formacion-capital-humano-mar-del-plata-vouchers": {
+      "estado": "frenar",
+      "motivos": [
+        "Error de dibujo: en la portada el título se corta y 'OFICIOS' queda tapado por el borde.",
+        "Fotos de otro hecho: cuatro de las cinco placas llevan capturas del incidente de la motosierra; en el banco hay una sola foto del acto de inauguración.",
+        "El programa de vouchers con el Banco Mundial figura en una sola nota (Ámbito), sin comunicado oficial."
+      ]
+    },
+    "inflacion-caba-noviembre-1-6": {
+      "estado": "ok",
+      "motivos": [
+        "Se cambiaron las fotos: la portada era una feria que no se puede confirmar que sea de la Argentina (marcada como posible foto de banco) y la placa 3 traía una foto de archivo de Milei que no tiene que ver con el dato. Ahora van la verdulería porteña con precios en pesos (Infobae), un supermercado porteño y los taxis de la Ciudad, que explican la suba de los regulados (La Nación, del banco del mismo tema de la edición del 10/12, que no salió), la fachada del Banco Central en la placa que nombra su relevamiento y, en el cierre, el retrato de Luis Caputo, ministro de Economía, con Kristalina Georgieva en el FMI.",
+        "Se reescribieron las placas con los datos de las notas de La Nación, elDiarioAR y El Cronista: suba interanual de 31,5%, alimentos 0,1% y qué empujó a los regulados (taxis, prepagas y colegios). Se sumó la fecha del dato del INDEC.",
+        "Se dejó afuera la suba de Salud, en la que La Nación, elDiarioAR y El Cronista no coinciden."
+      ],
+      "placas_nuevas": [
+        "LA INFLACIÓN PORTEÑA BAJÓ A *1,6%*",
+        {
+          "layout": "texto",
+          "titulo": "1,6% en noviembre",
+          "texto": "*La inflación de la Ciudad de Buenos Aires fue de 1,6%, la más baja en 15 meses*. En un año, los precios subieron 31,5%.",
+          "fuente": "Instituto de Estadística y Censos de la Ciudad de Buenos Aires (Idecba), IPCBA de noviembre de 2026"
+        },
+        {
+          "layout": "texto",
+          "titulo": "¿Qué subió y qué no?",
+          "texto": "*Los alimentos subieron apenas 0,1%* y las verduras bajaron. Los precios regulados treparon 2,9%, empujados por los taxis, las prepagas y las cuotas de los colegios.",
+          "fuente": "Instituto de Estadística y Censos de la Ciudad de Buenos Aires (Idecba), IPCBA de noviembre de 2026"
+        },
+        {
+          "layout": "texto",
+          "titulo": "¿Y el dato nacional?",
+          "texto": "*El Instituto Nacional de Estadística y Censos (INDEC) publica el dato nacional el martes 15 de diciembre*. Las consultoras Equilibra y LCG estiman 1,7%. El relevamiento de expectativas del Banco Central esperaba 1,8%.",
+          "fuente": "Equilibra y LCG, estimaciones de noviembre de 2026; Banco Central, Relevamiento de Expectativas de Mercado"
+        },
+        "¿A vos te alcanza la plata a fin de mes?"
+      ],
+      "fotos": {
+        "1": "carruseles/fotos/2026-12-12-11/banco/inflacion-caba-noviembre-1-6/13.jpg",
+        "2": "carruseles/fotos/2026-12-10-15/banco/inflacion-caba-noviembre-1-6/01.jpg",
+        "3": "carruseles/fotos/2026-12-10-15/banco/inflacion-caba-noviembre-1-6/02.jpg",
+        "4": "carruseles/fotos/2026-12-12-11/banco/inflacion-caba-noviembre-1-6/10.jpg",
+        "5": "carruseles/fotos/2026-12-12-11/banco/inflacion-caba-noviembre-1-6/07.jpg"
+      },
+      "copy": "¿Sentís que los precios bajan? La inflación de la Ciudad de Buenos Aires fue de 1,6% en noviembre, la más baja en 15 meses, pero en un año los precios subieron 31,5%. Los alimentos casi no se movieron y los taxis, las prepagas y los colegios empujaron para arriba. El martes 15 de diciembre el INDEC publica el dato nacional.",
+      "fuentes": [
+        "https://www.ambito.com/economia/la-inflacion-caba-desacelero-al-16-noviembre-el-nivel-mas-15-meses-n6354385 (1,6% en noviembre, el nivel más bajo en 15 meses)",
+        "https://www.forbesargentina.com/money/la-inflacion-caba-fue-16-marco-su-nivel-mas-15-meses-n104353 (1,6%, nivel más bajo en 15 meses)",
+        "https://www.lanacion.com.ar/economia/la-inflacion-en-la-ciudad-desacelero-al-16-en-noviembre-nid10122026/ (interanual 31,5%; alimentos 0,1%; verduras bajaron; regulados de 1,8% a 2,9% por taxis, prepagas y colegios)",
+        "https://www.eldiarioar.com/economia/inflacion-ciudad-buenos-aires-1-6-noviembre-acumula-28-1-once-meses_1_13727772.html (interanual 31,5%; alimentos 0,1%; regulados 2,9%)",
+        "https://www.cronista.com/economia-politica/la-inflacion-en-caba-fue-de-16-en-noviembre-y-acumula-315-en-los-ultimos-12-meses/ (interanual 31,5%; índice nacional el martes 15; REM del Banco Central 1,8%)",
+        "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053 (Equilibra y LCG estiman 1,7%; REM 1,8%; INDEC el martes 15 de diciembre)"
+      ],
+      "respaldo": {
+        "2": [
+          {
+            "fuente": "https://www.ambito.com/economia/la-inflacion-caba-desacelero-al-16-noviembre-el-nivel-mas-15-meses-n6354385",
+            "cita": "La inflación en CABA desaceleró al 1,6% en noviembre, el nivel más bajo en 15 meses"
+          },
+          {
+            "fuente": "https://www.lanacion.com.ar/economia/la-inflacion-en-la-ciudad-desacelero-al-16-en-noviembre-nid10122026/",
+            "cita": "Según el Instituto de Estadística y Censos de la Ciudad (Idecba), el IPC porteño acumula una suba interanual del 31,5%."
+          }
+        ],
+        "3": [
+          {
+            "fuente": "https://www.lanacion.com.ar/economia/la-inflacion-en-la-ciudad-desacelero-al-16-en-noviembre-nid10122026/",
+            "cita": "Alimentos y bebidas no alcohólicas subió 0,1%, frente al 2,2% de octubre."
+          },
+          {
+            "fuente": "https://www.lanacion.com.ar/economia/la-inflacion-en-la-ciudad-desacelero-al-16-en-noviembre-nid10122026/",
+            "cita": "Las verduras, que habían sido uno de los principales motores del alza de octubre, bajaron en noviembre."
+          },
+          {
+            "fuente": "https://www.lanacion.com.ar/economia/la-inflacion-en-la-ciudad-desacelero-al-16-en-noviembre-nid10122026/",
+            "cita": "Los regulados, en cambio, se aceleraron de 1,8% a 2,9%, por los aumentos en la tarifa de los taxis y en las cuotas de la medicina prepaga y de los colegios."
+          }
+        ],
+        "4": [
+          {
+            "fuente": "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053",
+            "cita": "El dato nacional del INDEC se conocerá el próximo martes 15 de diciembre a las 16."
+          },
+          {
+            "fuente": "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053",
+            "cita": "se espera que se ubique en el 1,7%, por debajo de lo previsto por el mercado y las mediciones privadas, según las consultoras Equilibra y LCG."
+          },
+          {
+            "fuente": "https://www.cronista.com/economia-politica/la-inflacion-en-caba-fue-de-16-en-noviembre-y-acumula-315-en-los-ultimos-12-meses/",
+            "cita": "Según el último Relevamiento de Expectativas de Mercado del Banco Central (BCRA), la mediana de las proyecciones ubicó la inflación del mes pasado en 1,8% mensual"
+          }
+        ]
+      },
+      "dudas": [
+        {
+          "placa": 2,
+          "dato": "'La más baja en 15 meses' solo estaba en Ámbito",
+          "resuelta": true,
+          "como": "Lo confirma también Forbes Argentina con una búsqueda propia."
+        },
+        {
+          "placa": 3,
+          "dato": "La suba de Salud (2,3% en La Nación, 2% en elDiarioAR, 1,9% en El Cronista)",
+          "resuelta": true,
+          "como": "No va la cifra; la placa solo nombra a las prepagas entre los regulados, como dice La Nación."
+        },
+        {
+          "placa": 1,
+          "dato": "La foto de la feria de la portada original podía no ser de la Argentina",
+          "resuelta": true,
+          "como": "Se cambió por la verdulería con carteles en pesos (acelga, papa) de Infobae."
+        }
+      ]
+    }
+  }
+}

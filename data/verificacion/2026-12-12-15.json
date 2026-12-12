@@ -1,0 +1,183 @@
+{
+ "edicion": "2026-12-12-15",
+ "hora": "2026-12-12T15:25:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "yacobitti-rector-uba": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin foto para la portada: ninguna foto de Emiliano Yacobitti (ni en el banco de hoy ni en el de la edición del 11/12) cubre la portada sin agrandarse más de 1,1 veces; la más grande mide 1800x1200.",
+    "El borrador usaba fotos ajenas al tema en la portada, la placa 4 y el cierre (el Regimiento de Patricios frente a Casa Rosada y una recorrida de Karina Milei), y el banco de hoy solo tiene dos fotos de Yacobitti, chicas (1200x675 y 1366x765)."
+   ]
+  },
+  "andis-lijo-rechazo-nulidad-audios-spagnuolo": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó la causa ANDIS el 8/12 (indagatoria de Miguel Calvete) y el control de repetidos lo frena; solo vuelve si la redacción lo pide como edición especial."
+   ]
+  },
+  "ice-argentinos-deportados-guayaquil": {
+   "estado": "ok",
+   "motivos": [
+    "Se sacó la cifra de 18 argentinos de la portada y de las placas: La Nación y Clarín dicen 18, pero elDiarioAR dice que a las familias les informaron que son 12 y Perfil (11/12) hablaba de 12; sin dato oficial, el número no va.",
+    "Portada nueva: el título de cuatro renglones salía cortado («VARADOS» tapado por el borde).",
+    "Se cambiaron las fotos de las placas 3 y 5: eran una lancha de la Policía de Neuquén (búsqueda en el río Limay) y un retrato de archivo de Jorge Faurie. La de la placa 2 era una mujer sin identificar. Ahora van Victorio Merli (portada y cierre, La Nación), las familias con carteles «Vuelo ICE varado» (TN, vía La Gaceta), un vuelo de deportación de ICE (La Nación), agentes de ICE (Diario UNO) y, en el cierre, un agente de ICE en un aeropuerto (Río Negro). La portada y el cierre ya no repiten foto.",
+    "Placas reescritas: quiénes viajan (Camila Ferro y Victorio Merli, el de la foto de portada), las dos versiones del vuelo del 27 de noviembre y un cierre con la cita de Valeria Mottard, la mamá de Ferro, y el dato de que al mediodía del sábado no se conocía un comunicado del Gobierno argentino (elDiarioAR, con sus palabras)."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "18 ARGENTINOS DEPORTADOS QUEDARON *VARADOS*",
+     "despues": "DEPORTADOS Y *VARADOS* EN ECUADOR"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pasó?",
+     "texto": "*Un vuelo de deportación del Servicio de Inmigración y Control de Aduanas (ICE) de Estados Unidos quedó varado en Guayaquil, Ecuador.* Llevaba a un grupo de argentinos, que estuvieron ahí más de 18 horas. Había salido el viernes 11 de diciembre de Alexandria, Luisiana. El sábado siguieron en otro avión hacia Santiago de Chile, rumbo a Ezeiza.",
+     "fuente": "ICE Flight Monitor (Human Rights First) y familias de los deportados"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Quiénes viajan?",
+     "texto": "*Camila Ferro, azafata de 32 años de La Matanza, está en el grupo.* ICE la detuvo el 20 de agosto por tener vencido el permiso de turista. *También viaja Victorio Merli, de 48 años y de Pergamino.* Vivía en Dallas con su esposa y sus tres hijos.",
+     "fuente": "Familias de Camila Ferro y de Victorio Merli"
+    },
+    {
+     "layout": "texto",
+     "titulo": "Dos versiones",
+     "texto": "*Ferro, Merli y Mayra Nicolini Álvarez ya habían viajado en otro vuelo de ICE que quedó varado en Bogotá*, el 27 de noviembre. Contaron a sus familias que pasaron más de 30 horas encadenados. ICE calificó de “falsas” las denuncias y dijo que recibieron alimentos y agua.",
+     "fuente": "Familias de los deportados y vocero de ICE"
+    },
+    {
+     "layout": "cierre",
+     "cita": true,
+     "titulo": "“Los están *torturando psicológicamente*”",
+     "texto": "Lo dijo Valeria Mottard, la mamá de Camila Ferro, el sábado. Hasta el mediodía no se conocía un comunicado del Gobierno argentino."
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-12-15/banco/ice-argentinos-deportados-guayaquil/02.jpg",
+    "2": "carruseles/fotos/2026-12-12-15/banco/ice-argentinos-deportados-guayaquil/12.jpg",
+    "3": "carruseles/fotos/2026-12-12-15/banco/ice-argentinos-deportados-guayaquil/03.jpg",
+    "4": "carruseles/fotos/2026-12-12-15/banco/ice-argentinos-deportados-guayaquil/04.jpg",
+    "5": "carruseles/fotos/2026-12-12-15/banco/ice-argentinos-deportados-guayaquil/09.jpg"
+   },
+   "copy": "¿Tenés familia o amigos viviendo en Estados Unidos? Un vuelo de deportación de ICE con argentinos quedó más de 18 horas varado en Guayaquil, Ecuador, antes de seguir hacia Santiago de Chile y Ezeiza. Adentro viajaban Camila Ferro, azafata de La Matanza, y Victorio Merli, de Pergamino, que ya habían pasado por el vuelo fallido del 27 de noviembre en Bogotá. Sus familias denuncian maltratos y cadenas; ICE dice que es falso. Y hasta el mediodía del sábado no se conocía un comunicado del Gobierno argentino.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/ (varados más de 18 horas en Guayaquil; salida el viernes desde Alexandria, Luisiana; otro avión hacia Santiago de Chile; Ferro, 32 años, detenida el 20 de agosto; Merli, 48 años, de Pergamino; más de 30 horas encadenados en Bogotá el 27 de noviembre; vocero de ICE: denuncias “falsas”, alimentos y agua)",
+    "https://www.eldiarioar.com/sociedad/vuelo-ice-argentinos-deportados-quedo-varado-ecuador-familias-temen-devuelvan-ee-uu_1_13732309.html (Ferro de La Matanza; Merli vivía en Dallas con su esposa y sus tres hijos; los tres viajaban en el vuelo varado en Bogotá; sin comunicado del Gobierno argentino al mediodía; a las familias les dijeron que 12 son argentinos)",
+    "https://www.clarin.com/sociedad/grupo-argentinos-deportados-ice-quedo-varado-ecuador-paso-vuelo_0_rV9n6ZG56m.html (18 argentinos y unos 100 chilenos; llegada prevista a Ezeiza cerca de las 21; Cancillería no respondió)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "que fueron deportados en un vuelo que partió el viernes desde el aeropuerto de Alexandria, en el estado de Luisiana, estuvieron varados más de 18 horas en Guayaquil, Ecuador"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "Pasadas las 13 hora argentina, ya están en vuelo en otra aeronave hacia Santiago de Chile. Se espera que luego lleguen a Buenos Aires."
+     },
+     {
+      "fuente": "https://www.clarin.com/sociedad/grupo-argentinos-deportados-ice-quedo-varado-ecuador-paso-vuelo_0_rV9n6ZG56m.html",
+      "cita": "En principio el vuelo aterrizaría en Ezeiza alrededor de las 21."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "La azafata de 32 años, que estuvo cuadripléjica durante mucho tiempo tras fracturarse la columna en un accidente, había sido detenida el 20 de agosto pasado por tener vencido el permiso de permanencia de turista."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/vuelo-ice-argentinos-deportados-quedo-varado-ecuador-familias-temen-devuelvan-ee-uu_1_13732309.html",
+      "cita": "Ferro, azafata de 32 años, es de La Matanza."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "En el grupo también se encuentra Victorio Merli, de 48 años y oriundo de Pergamino"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/vuelo-ice-argentinos-deportados-quedo-varado-ecuador-familias-temen-devuelvan-ee-uu_1_13732309.html",
+      "cita": "Merli, de 48 y oriundo de Pergamino, vivía en Dallas con su esposa y sus tres hijos."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/vuelo-ice-argentinos-deportados-quedo-varado-ecuador-familias-temen-devuelvan-ee-uu_1_13732309.html",
+      "cita": "Los tres viajaban en el vuelo de ICE que el 27 de noviembre quedó varado en Bogotá por una falla mecánica."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "en el fallido operativo de deportación del 27 de noviembre estuvieron encadenados durante más de 30 horas a bordo de un avión en el aeropuerto de Bogotá"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "calificó como “falsas” las denuncias de que los detenidos eran mantenidos “en condiciones de calor extremo o inhumanas”"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "las personas recibieron alimentos y agua"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+      "cita": "“Los están torturando psicológicamente”, denunció este sábado por la mañana en diálogo con LA NACION la madre de Ferro, Valeria Mottard."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/vuelo-ice-argentinos-deportados-quedo-varado-ecuador-familias-temen-devuelvan-ee-uu_1_13732309.html",
+      "cita": "Hasta el mediodía no se conocía un comunicado del Gobierno argentino sobre la situación."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Cuántos argentinos viajan: 18 (La Nación, Clarín) o 12 (lo que les dijeron a las familias, elDiarioAR; Perfil el 11/12)",
+     "resuelta": true,
+     "como": "se sacó el número de la portada, las placas y el copy"
+    },
+    {
+     "placa": 2,
+     "dato": "Por qué el avión se quedó en Guayaquil: La Nación habla de problemas con el traslado y Clarín de incidentes con los deportados y del horario vencido de la tripulación",
+     "resuelta": true,
+     "como": "la placa no explica la causa; solo dice que quedó varado"
+    },
+    {
+     "placa": 3,
+     "dato": "Clarín dice que Ferro «se supone» que estaba en el grupo",
+     "resuelta": true,
+     "como": "La Nación y elDiarioAR la ubican en el grupo con nombre y apellido; se deja"
+    },
+    {
+     "placa": 2,
+     "dato": "La foto de las familias con carteles lleva banderas de Chile y de la Argentina y no dice dónde se tomó",
+     "resuelta": true,
+     "como": "la placa no dice dónde es; los carteles («Vuelo ICE varado», «Varados en Ecuador y Bogotá») son de este vuelo"
+    },
+    {
+     "placa": 3,
+     "dato": "La foto de Canal 26 de una mujer (banco 05) no tiene epígrafe que diga quién es",
+     "resuelta": true,
+     "como": "no se usa"
+    }
+   ]
+  },
+  "lomas-zamora-instituto-menores-celadores": {
+   "estado": "frenar",
+   "motivos": [
+    "No alcanzan las fotos: del banco solo sirve la fachada del Centro de Recepción de Lomas de Zamora. Las otras son capturas de video borrosas del motín (placas 3 y 5) y selfies de adolescentes detenidos con la cara a la vista o apenas tapada (portada y placa 4), que no se pueden publicar.",
+    "Error de dibujo: el título de la portada sale cortado («ZAMORA» queda tapado por el borde)."
+   ]
+  },
+  "uatre-voytenco-normalizacion-judicial": {
+   "estado": "frenar",
+   "motivos": [
+    "Faltan fotos: el banco tiene una sola foto y las placas 2, 3 y 4 salen sin foto.",
+    "Soda ya mandó el apartamiento de Voytenco de la UATRE el 8/12."
+   ]
+  }
+ }
+}

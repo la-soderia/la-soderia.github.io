@@ -83,6 +83,86 @@
      1200,
      675
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pobreza-uca-milei-43-4/01.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-13",
+    "nota_url": "https://www.clarin.com/politica/javier-milei-volvio-carga-uca-respaldo-salvia-mide-pobreza-analiza-situacion-pobres_0_ECIkXz1Hwo.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pobreza-uca-milei-43-4/05.jpg",
+    "medio": "Rosario3",
+    "fecha": "2026-12-11",
+    "nota_url": "https://www.rosario3.com/informaciongeneral/la-uca-respaldo-a-agustin-salvia-tras-los-cuestionamientos-al-informe-de-pobreza-20261211-0021.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1250,
+     703
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pobreza-uca-milei-43-4/03.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-10",
+    "nota_url": "https://www.lanacion.com.ar/politica/javier-milei-volvio-a-cuestionar-a-salvia-y-a-la-iglesia-por-el-informe-de-la-medicion-de-la-pobreza-nid10122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1333
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pobreza-uca-milei-43-4/06.jpg",
+    "medio": "Ámbito",
+    "fecha": "2026-12-10",
+    "nota_url": "https://www.ambito.com/politica/la-uca-respaldo-institucionalmente-agustin-salvia-medio-la-polemica-el-informe-pobreza-n6354668",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pobreza-uca-milei-43-4/02.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-13",
+    "nota_url": "https://www.infobae.com/politica/2026/12/13/milei-adelanta-el-modo-campana-tras-el-reves-en-la-pelea-por-la-pobreza/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     5000,
+     3333
+    ]
    }
   ],
   "banco": [
@@ -168,35 +248,36 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 1,
+    "foto": 5,
     "titulo": "MILEI CRUZÓ A LA UCA POR LA *POBREZA*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué midió la UCA?",
-    "texto": "*El Observatorio de la Deuda Social Argentina (ODSA) de la UCA midió que la pobreza por ingresos subió en el tercer trimestre de 2026.* Es más que un año antes. La pobreza multidimensional también subió, hasta el valor más alto de la serie.",
+    "texto": "*La Universidad Católica Argentina (UCA) midió 43,4% de pobreza por ingresos en el tercer trimestre de 2026.* Un año antes era 36,3%. Lo calcula su Observatorio de la Deuda Social Argentina (ODSA), que dirige Agustín Salvia.",
     "fuente": "UCA, Observatorio de la Deuda Social Argentina, tercer trimestre de 2026",
-    "foto": 2
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Y el INDEC?",
-    "texto": "*El INDEC midió la pobreza del primer semestre de 2026.* Es el último dato oficial, publicado el 24 de septiembre, y corresponde a otro período que el de la UCA.",
-    "fuente": "INDEC, primer semestre de 2026",
-    "foto": 3
+    "texto": "*El Instituto Nacional de Estadística y Censos (INDEC) midió 32,3% en el primer semestre de 2026.* Usa una canasta con los consumos de 2004 y 2005. La consultora Equilibra la recalculó con los consumos de 2017 y 2018 y le dio 45,4%.",
+    "fuente": "INDEC, primer semestre de 2026; Equilibra, serie alternativa de pobreza",
+    "foto": 7
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué respondió el Gobierno?",
-    "texto": "*Javier Milei tuiteó que la UCA “no mide la pobreza, analiza la situación de los pobres”.* Federico Sturzenegger, ministro de Transformación y Desregulación del Estado, preguntó dónde están los datos. El Consejo Superior de la UCA respaldó al Observatorio.",
-    "foto": 4,
+    "titulo": "¿Y Milei?",
+    "texto": "*Javier Milei llamó “mentiroso” y “delincuente” a Salvia.* Este domingo tuiteó que la UCA “no mide la pobreza, analiza la situación de los pobres”. El Consejo Superior de la UCA respaldó al Observatorio y Salvia respondió “De ninguna manera voy a renunciar”.",
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿A vos te alcanza la plata a fin de mes?",
-    "texto": "Dos mediciones, dos períodos y una pregunta que cada pibe y cada piba se hace en la caja del súper.",
-    "foto": 0
+    "titulo": "¿Qué número se parece más a lo que ves en tu barrio?",
+    "texto": "La UCA, el INDEC y Equilibra miden distinto, y el Gobierno solo acepta el dato oficial.",
+    "foto": 9
    }
   ]
  },
@@ -283,6 +364,86 @@
     "tam": [
      1200,
      672
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pami-santa-cruz-velazquez-kruger/02.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-12",
+    "nota_url": "https://www.clarin.com/politica/coimas-allanamiento-muerte-dudosa-escandalo-santa-cruz-sacude-gobierno-milei_0_SIwxIgHDds.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pami-santa-cruz-velazquez-kruger/05.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-11",
+    "nota_url": "https://www.lanacion.com.ar/politica/duro-comunicado-de-la-libertad-avanza-de-santa-cruz-por-la-muerte-de-maximiliano-kruger-nid11122026/",
+    "que_muestra": "Diputado nacional Jairo Guzman. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1440,
+     959
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pami-santa-cruz-velazquez-kruger/03.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-11",
+    "nota_url": "https://www.clarin.com/politica/feroz-interna-libertaria-diputado-jairo-guzman-apunto-santiago-caputo-muerte-funcionario-pami-santa-cruz_0_INrV0Lxnww.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pami-santa-cruz-velazquez-kruger/06.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-11",
+    "nota_url": "https://www.lanacion.com.ar/politica/duro-comunicado-de-la-libertad-avanza-de-santa-cruz-por-la-muerte-de-maximiliano-kruger-nid11122026/",
+    "que_muestra": "La senadora nacional Natalia Gadano (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/pami-santa-cruz-velazquez-kruger/07.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-11",
+    "nota_url": "https://www.lanacion.com.ar/politica/duro-comunicado-de-la-libertad-avanza-de-santa-cruz-por-la-muerte-de-maximiliano-kruger-nid11122026/",
+    "que_muestra": "Santiago Caputo saluda desde la Casa Rosada previo al acto en el BCRA (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1334
     ]
    }
   ],
@@ -397,35 +558,34 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 1,
-    "titulo": "MURIÓ EL JEFE ADMINISTRATIVO DEL PAMI SANTA CRUZ"
-   },
-   {
-    "layout": "texto",
-    "titulo": "¿Qué pasó?",
-    "texto": "*Maximiliano Velázquez Kruger, jefe de Administración del PAMI de Santa Cruz, murió en Río Gallegos.* Tenía 30 años. La Justicia Federal había allanado las oficinas del organismo y se incautó su celular y documentación de contrataciones.",
-    "fuente": "Justicia Federal, allanamiento en el PAMI de Río Gallegos",
-    "foto": 2
+    "foto": 5,
+    "titulo": "LA JUSTICIA INVESTIGA COIMAS EN EL *PAMI*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué se investiga?",
-    "texto": "*La causa investiga pedidos de coimas a proveedores del PAMI.* Parte de la denuncia de Adriana Pernochi, ex trabajadora del área de compras, que aportó una grabación. Es una denuncia y la Justicia investiga.",
-    "fuente": "Denuncia de Adriana Pernochi ante la Justicia Federal",
-    "foto": 3
+    "texto": "*La Fiscalía Federal de Río Gallegos investiga pedidos de coimas a proveedores del Programa de Atención Médica Integral (PAMI) de Santa Cruz.* La denuncia es de Adriana Pernochi, ex jefa de Compras, y apunta contra el exdirector Jairo Guzmán, hoy diputado nacional. Está a cargo del fiscal federal Julio Zárate.",
+    "foto": 6
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué dijo el diputado?",
-    "texto": "*El diputado nacional Jairo Guzmán dijo que “Santiago Caputo debe dar explicaciones”.* Caputo es asesor presidencial. Guzmán lo acusó en una conferencia de prensa y la Justicia no lo confirmó.",
-    "foto": 4,
+    "titulo": "¿Qué pasó esta semana?",
+    "texto": "*La Justicia allanó el PAMI de Río Gallegos y se llevó el celular de Maximiliano Velázquez Kruger.* Era el jefe de Administración, tenía 30 años y murió después del allanamiento; su muerte se investiga. El PAMI nacional intervino la delegación.",
+    "fuente": "Fiscalía Federal de Río Gallegos; comunicado del PAMI",
+    "foto": 7
+   },
+   {
+    "layout": "texto",
+    "titulo": "¿Y la interna?",
+    "texto": "*Jairo Guzmán, diputado nacional de La Libertad Avanza que responde a Karina Milei, dijo que “Santiago Caputo debe dar explicaciones”.* Según Guzmán, Caputo pidió por Pernochi, que hoy trabaja en el despacho de la senadora nacional Natalia Gadano. Guzmán habla de “operación política”.",
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Quién responde por la plata del PAMI?",
-    "texto": "Hay una investigación abierta y una muerte sin explicar. Los jubilados esperan atención.",
-    "foto": 0
+    "titulo": "¿Quién controla la plata del PAMI de tus abuelos?",
+    "texto": "Santiago Caputo, asesor presidencial, maneja la conducción nacional del PAMI. La causa sigue bajo reserva en la Justicia Federal de Río Gallegos.",
+    "foto": 9
    }
   ]
  },
@@ -945,6 +1105,86 @@
      1300,
      730
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/bornoroni-candidato-cordoba-karina-milei/01.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-12",
+    "nota_url": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-la-libertad-nid12122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     852
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/bornoroni-candidato-cordoba-karina-milei/08.jpg",
+    "medio": "Telefe Córdoba",
+    "fecha": "2026-12-12",
+    "nota_url": "https://cordoba.mitelefe.com/politica-y-economia/karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-cordoba-y-desplazo-a-juez-pid2574490",
+    "que_muestra": "Política y economía: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de Córdoba y desplazó a Juez (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/bornoroni-candidato-cordoba-karina-milei/04.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-12",
+    "nota_url": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-la-libertad-nid12122026/",
+    "que_muestra": "De Loredo en el acto del jueves con la UCR. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     854
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/bornoroni-candidato-cordoba-karina-milei/03.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-12",
+    "nota_url": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-la-libertad-nid12122026/",
+    "que_muestra": "Karina Milei encabezó un acto de LLA en Córdoba y lanzó a Bornoroni como candidato (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     852
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-13-15/banco/bornoroni-candidato-cordoba-karina-milei/05.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-12",
+    "nota_url": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-la-libertad-nid12122026/",
+    "que_muestra": "Martín Menem saludando a la gente en el aeropuerto Córdoba. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     4160,
+     2770
+    ]
    }
   ],
   "banco": [
@@ -1088,37 +1328,37 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 1,
+    "foto": 5,
     "titulo": "KARINA MILEI LANZÓ A *BORNORONI* EN CÓRDOBA",
     "foto_alto": 900
    },
    {
     "layout": "texto",
     "titulo": "¿Qué pasó?",
-    "texto": "*Karina Milei levantó el brazo de Gabriel Bornoroni y dijo “Vamos por la candidatura de nuestro gobernador Gabriel Bornoroni”.* Fue en un acto de La Libertad Avanza en el estadio Atenas, con el lema “Córdoba se rebela”.",
-    "foto": 2,
+    "texto": "*Karina Milei, secretaria general de la Presidencia, lanzó a Gabriel Bornoroni como candidato a gobernador de Córdoba.* Bornoroni es el jefe del bloque de diputados de La Libertad Avanza. Le levantó el brazo al final del acto en el estadio Atenas, bajo el lema “Córdoba se rebela”.",
+    "foto": 6,
     "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Por qué Córdoba?",
-    "texto": "*Córdoba tiene el 9% del padrón nacional.* Votará en el primer semestre de 2027; la fecha todavía no está definida.",
-    "fuente": "Padrón electoral nacional",
-    "foto": 3,
+    "texto": "*Córdoba es el segundo distrito más poblado del país* y vota gobernador en el primer semestre de 2027. Rodrigo de Loredo, de la Unión Cívica Radical (UCR), también quiere ser candidato. Pidió que las encuestas definan entre él, Bornoroni y el senador Luis Juez.",
+    "fuente": "Ley electoral de la provincia de Córdoba; La Libertad Avanza",
+    "foto": 7,
     "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Y Neuquén?",
-    "texto": "*La Libertad Avanza no competirá por la gobernación de Neuquén contra Rolando Figueroa.* Lo anunció Karina Milei un día antes.",
-    "foto": 4,
+    "texto": "*La Libertad Avanza no presentará candidato a gobernador en Neuquén.* Lo anunció Karina Milei un día antes del acto de Córdoba. Así no compite contra Rolando Figueroa, gobernador aliado, que busca su segundo mandato.",
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
     "titulo": "¿Quién te gustaría que gobierne tu provincia?",
-    "texto": "En 2027 se vota y la oferta de candidatos se define ahora.",
-    "foto": 0
+    "texto": "En Córdoba La Libertad Avanza va con candidato propio; en Neuquén, no.",
+    "foto": 9
    }
   ]
  }

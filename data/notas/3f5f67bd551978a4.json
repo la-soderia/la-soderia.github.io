@@ -1,0 +1,39 @@
+{
+ "url": "https://www.infobae.com/tecno/2026/12/13/como-actualizar-chrome-google-corrigio-273-fallas-de-seguridad-seis-de-ellas-criticas/",
+ "url_final": "https://www.infobae.com/tecno/2026/12/13/como-actualizar-chrome-google-corrigio-273-fallas-de-seguridad-seis-de-ellas-criticas/",
+ "titulo": "Cómo actualizar Chrome: Google corrigió 273 fallas de seguridad, seis de ellas críticas",
+ "bajada": "La versión 159 llegó a computadoras y teléfonos Android de forma gradual, por lo que algunos equipos aún no la tienen aunque el navegador esté abierto",
+ "autor": "Santiago Neira",
+ "fecha": "2026-12-13T18:08:42Z",
+ "enlaces_oficiales": [],
+ "texto": "Google corrigió 273 fallas de seguridad en Chrome, seis de ellas críticas, con la versión 159 del navegador, que la empresa empezó a distribuir en diciembre para Windows, Mac y Linux. Hay que comprobar que la computadora ya la tenga instalada, porque la actualización se reparte de forma gradual y puede tardar días en llegar. Las versiones son la 159.0.8154.58 para Linux y la 159.0.8154.58/.59 para Windows y Mac, según el aviso oficial del equipo de Chrome. La firma de seguridad Malwarebytes informó que el mismo día salió la 159.0.8154.58 para Android, que llega a través de Google Play. Cuáles fueron las fallas corregidas Una falla crítica es la categoría más alta en la escala de Google. Las seis corregidas son errores de manejo de memoria, un tipo de defecto que puede permitir que una página web maliciosa ejecute instrucciones en el equipo de la víctima. Según expertos en ciberseguridad, en Android una página maliciosa podría aprovechar algunas de ellas. Google mantiene restringidos los detalles técnicos de cada falla hasta que la mayoría de los usuarios haya actualizado, una práctica que el propio aviso explica. Por eso conviene instalar la versión nueva cuanto antes. Cómo comprobar la versión de Chrome en computadora La forma más simple es dejar que el navegador se actualice solo. Pero Chrome puede quedar atrasado si nunca se cierra la ventana o si algo falla durante la descarga, por eso conviene revisarlo a mano. En Windows y Mac, el procedimiento es el mismo: se abre el menú de tres puntos de la esquina superior derecha y se elige Ayuda y luego Información de Google Chrome. Según la ayuda oficial de Google, el navegador busca de inmediato las actualizaciones y descarga la que esté disponible. Al terminar aparece un botón para reiniciar el navegador, que hay que pulsar para aplicar los cambios. Según la ayuda de Google, si el botón no aparece, el navegador ya tiene la versión más reciente. En Linux, Chrome se actualiza con el gestor de paquetes o la herramienta de actualización de software de cada distribución. Qué hacer en un teléfono Android En los teléfonos y tabletas con Android, Chrome se actualiza desde Google Play, la tienda de aplicaciones del sistema. Malwarebytes indica que la versión 159 se distribuye por ese canal, así que basta con buscar Chrome en la tienda y tocar el botón de actualizar si aparece. Si la tienda no lo ofrece, es posible que la versión todavía no haya llegado al dispositivo: el propio aviso de Google señala que el despliegue se hace en los días y semanas siguientes. Quiénes encontraron las fallas El aviso de Google atribuye las fallas críticas a distintos investigadores. Una de las seis, un error de uso de memoria liberada en el componente de audio WebAudio, fue reportada por Xinyang Ge, de Anthropic, la empresa de inteligencia artificial creadora del asistente Claude. Otra, en el componente gráfico ANGLE, fue encontrada por la propia Google, y otra por Leo, de la firma depthfirst. Google pagó 10.000 dólares por cada una de las dos primeras fallas críticas de la lista: un desbordamiento de memoria en ANGLE y otro en Dawn. ANGLE es la capa que traduce las instrucciones gráficas de las páginas web para la tarjeta de video. Dawn es la implementación de código abierto de WebGPU, la tecnología que permite a los sitios usar esa tarjeta para juegos, efectos de video o programas de inteligencia artificial dentro del navegador. Dawn funciona sobre todo en el proceso gráfico de Chrome, que recibe instrucciones directas del contenido web. Por eso sus errores de memoria preocupan en seguridad, según los expertos en seguridad digital. El aviso de Google no informa que ninguna de las fallas se esté explotando en ataques reales. La empresa adelantó que publicará entradas sobre las novedades de Chrome 159. Aunque Google no informó que estas vulnerabilidades estén siendo utilizadas en ataques reales, el volumen y la gravedad de las correcciones refuerzan la necesidad de mantener Chrome actualizado. Revisar la versión instalada, reiniciar el navegador cuando lo solicite y consultar Google Play en Android son medidas sencillas que reducen la exposición a páginas maliciosas y a fallas que podrían comprometer datos o el control del dispositivo.",
+ "foto_mayor": {
+  "url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/PRH2MEV7J5AFVCV7LDB47CHVME.jpg",
+  "epigrafe": "",
+  "tam": [
+   2833,
+   1725
+  ],
+  "portada_a_sangre": true,
+  "portada_con_foto_arriba": true
+ },
+ "fotos": [
+  {
+   "url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/PRH2MEV7J5AFVCV7LDB47CHVME.jpg",
+   "epigrafe": "",
+   "tam": [
+    2833,
+    1725
+   ]
+  },
+  {
+   "url": "https://www.infobae.com/resizer/v2/NCYGYV4JW5CQHKEULJMKQU6MZU.png?auth=31eb621d6ad5fda030d6c893a4efe3120a76cc8178216c9c9a07fd3dd89a360f",
+   "epigrafe": "",
+   "tam": [
+    255,
+    60
+   ]
+  }
+ ],
+ "bajada_el": "2026-12-13T18:26:07+00:00"
+}

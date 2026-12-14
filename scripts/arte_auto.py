@@ -233,11 +233,19 @@ def asignar_fotos(slides, banco):
     primero las placas a sangre (cierre y portada, que piden las más grandes) y después los recuadros chicos, cada vez con la
     foto más chica que alcance. Prefiere las de las notas a las de archivo. Si la portada no puede ir a sangre, se pone
     "foto_alto" (la foto arriba y el título sobre el fondo). Si faltan fotos, una puede repetirse UNA vez con otro foco.
+    La portada elige primero y prefiere una foto con cara y sin el funcionario en el atril; ninguna placa repite un plano
+    ya usado mientras haya otro (clasificar_fotos.planos, estudio de Corta del 14/12/2026).
     Modifica slides[i]["foto"] y devuelve la lista `fotos` que va en data/fotos/<id>.json."""
     usadas, fotos, donde = {}, [], {}
+    planos_usados = set()
 
     def servir(i, caja, foco):
-        cands = [(b.get("stock", 0) >= clasificar_fotos.SOSPECHA, b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
+        portada = slides[i]["layout"] == "portada"
+        # Estudio de Corta (14/12/2026): la portada con una cara rinde 1,31 contra 0,82 sin cara, y el funcionario en el atril
+        # hunde el carrusel. La portada prefiere una foto con cara y sin atril; todas las placas, un plano que no se haya usado.
+        cands = [(b.get("plano") in planos_usados,
+                  portada and b.get("atril", 0) >= clasificar_fotos.ATRIL, portada and not b.get("cara", True),
+                  b.get("stock", 0) >= clasificar_fotos.SOSPECHA, b["es_archivo"], b["tam"][0] * b["tam"][1], k) for k, b in enumerate(banco)
                  if escala(b["tam"], caja) <= limite_de(slides[i]) and usadas.get(k, 0) == (0 if foco == FOCO_1 else 1)
                  and not any(abs(j - i) == 1 for j in donde.get(k, []))]  # nunca la misma foto en placas seguidas
         if not cands:
@@ -245,13 +253,15 @@ def asignar_fotos(slides, banco):
         k = min(cands)[-1]
         usadas[k] = usadas.get(k, 0) + 1
         donde.setdefault(k, []).append(i)
+        if banco[k].get("plano") is not None:
+            planos_usados.add(banco[k]["plano"])
         b = banco[k]
         dest = RAIZ / b["archivo"]
         fotos.append({"banco": k, "foco": foco, "tam": b["tam"]})
         slides[i]["foto"] = len(fotos) - 1
         return True
 
-    orden = sorted(range(len(slides)), key=lambda i: {"cierre": 0, "portada": 1}.get(slides[i]["layout"], 2))
+    orden = sorted(range(len(slides)), key=lambda i: {"portada": 0, "cierre": 1}.get(slides[i]["layout"], 2))  # la portada elige primero
     for pasada in (FOCO_1, FOCO_2):
         for i in orden:
             if slides[i].get("foto") is not None:
@@ -273,6 +283,19 @@ def asignar_fotos(slides, banco):
     return fotos
 
 
+CARA_MIN = 0.004  # una cara de al menos 0,4% de la foto (en las portadas de Corta hasta una cara chica sube el rendimiento)
+
+
+def cara_visible(ruta):
+    """True si la foto tiene al menos una cara que se ve (YuNet, como el exportador); True si no hay OpenCV, para no castigar."""
+    try:
+        from exportar_illustrator import caras_imagen
+        import cv2  # noqa: F401
+    except Exception:
+        return True
+    return any((x1 - x0) * (y1 - y0) >= CARA_MIN for x0, y0, x1, y1 in caras_imagen(ruta))
+
+
 def limpiar(t):
     return re.sub(r"\s+", " ", str(t or "")).strip()
 
@@ -281,7 +304,7 @@ def normal(t):
     return re.sub(r"[^a-z0-9áéíóúñü]+", "", limpiar(t).replace("*", "").lower())
 
 
-DISENOS = ("texto", "cronologia", "preguntas", "cifra", "titular", "cierre", "promesa", "chequeo", "cita", "servicio")
+DISENOS = ("texto", "cronologia", "preguntas", "cifra", "titular", "cierre", "promesa", "chequeo", "cita", "servicio", "item")
 
 
 def texto_placa(p):
@@ -453,6 +476,16 @@ def main(a):
                 vistas_esc.add(e)
                 unico.append(b)
         banco[:] = unico
+        # Cara, atril y plano de cada foto del banco, para elegir la portada y no repetir el mismo plano (sin CLIP, solo la cara)
+        rutas_banco = [RAIZ / b["archivo"] for b in banco]
+        planos = clasificar_fotos.planos(rutas_banco)
+        for k, b in enumerate(banco):
+            atr = clasificar_fotos.puntaje_atril(rutas_banco[k]) if planos is not None else None
+            if atr is not None:
+                b["atril"] = atr
+            if planos is not None:
+                b["plano"] = planos[k]
+            b["cara"] = cara_visible(rutas_banco[k])
         # Reparto por tamaño: las más grandes a las placas a sangre, las medianas a los recuadros; sin agrandar ninguna
         slides = slides_de(ic)
         usadas = asignar_fotos(slides, banco)
@@ -468,6 +501,11 @@ def main(a):
                 que = f"Foto de archivo{anio} ({b['medio']}{lic}; {b['tam'][0]}x{b['tam'][1]} px). No va donde se pueda confundir con el hecho nuevo (una votación vieja junto a una votación de hoy); las placas nunca aclaran las fotos en el texto"
             if b["epigrafe"]:
                 que = f"{b['epigrafe'][:160]}. " + que
+            if len(fotos) == slides[0].get("foto"):  # la de la portada
+                if b.get("atril", 0) >= clasificar_fotos.ATRIL:
+                    que = "PORTADA CON EL FUNCIONARIO EN EL ATRIL: cambiarla por una foto con la cara de la persona afectada o de quien protagoniza el hecho, si hay. " + que
+                elif not b.get("cara", True):
+                    que = "PORTADA SIN CARA: cambiarla por una foto con una cara reconocible del hecho, si hay. " + que
             if b.get("stock", 0) >= clasificar_fotos.SOSPECHA:
                 que = f"POSIBLE FOTO DE BANCO DE IMÁGENES ({b['stock']}): revisar que sea del hecho y cambiarla si no lo es. " + que
             fotos.append({"archivo": str(dest.relative_to(RAIZ)), "medio": b["medio"], "fecha": b["fecha"], "que_muestra": que,

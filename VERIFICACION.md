@@ -121,6 +121,11 @@ No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.
 - Mirá cada foto marcada. Si no muestra el hecho, la persona o el lugar de la noticia (un negocio genérico, una jeringa, unas llaves, una persona posando), cambiala por otra del banco. Si no queda ninguna real para esa placa, frená el carrusel con ese motivo.
 - Tampoco van capturas de tuits o documentos, montajes ni fotos de otra noticia (el control frena las capturas; los montajes y las fotos ajenas los ves vos).
 
+## Portada sin cara, atril y mismo plano (14/12/2026, estudio de Corta)
+- arte_auto.py elige para la portada una foto con cara y sin el funcionario en el atril. Si el banco no tiene, la foto llega con "PORTADA SIN CARA" o "PORTADA CON EL FUNCIONARIO EN EL ATRIL" en "que_muestra". Buscá en el banco una con la cara de la persona afectada o de quien protagoniza el hecho y cambiala; si no hay, dejala.
+- Más de la mitad de las placas con el mismo plano (el mismo acto en otro segundo, la misma persona en el atril) lo frena control_arte.py. Si podés, cambiá fotos del banco por otras escenas (la gente afectada, el lugar, el documento) antes de que se frene.
+- Las reglas 20 a 22 de control_precision.py frenan las placas de más de 70 palabras, el carrusel sobre el Gobierno con otra voz y sin la del Gobierno, y el dato mensual del INDEC sin contraste. Si lo corregís vos, sumá la voz oficial con nombre, cargo y el dato que la contradice, nunca como flor.
+
 ## Devolución de la redacción del 3/12/2026
 Además de los datos, el verificador corrige estilo con lo que marcó la redacción (sección "Lo que marcó la redacción el 3/12/2026" de `CURADURIA.md`): placa 2 corta, palabras simples sin jerga judicial, casos con historia explicados desde el origen, portada y foto con gancho, "lo niega" cuando un funcionario descarta un dato, contexto que no deje parado al Gobierno por omisión, y frenar un tema que Soda ya mandó. Esto último lo hace también el código (`scripts/repetidos.py`, últimos 7 días): no hace falta repetirlo en los motivos.
 

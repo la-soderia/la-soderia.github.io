@@ -38,6 +38,12 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
      "jamás", "nadie", "ningún", "único") solo pasan si una fuente del tema lo dice con esas mismas palabras: notas
      completas, primarias, "fuentes" o "respaldo" de la verificación. No mira las citas textuales entre comillas.
  17. Oraciones de hasta 25 palabras en las placas (10/12/2026, referencia Corta: que no quede un choclo de texto).
+ 20. Ninguna placa interior pasa de 70 palabras (estudio de Corta, 14/12/2026: con más, el carrusel rinde 0,69).
+ 21. Si el carrusel cuenta algo del Gobierno nacional con la voz de otra persona, una placa dice qué dijo o respondió el
+     Gobierno ("¿Qué dijo el Gobierno?", "lo niega", "no respondió"), con el dato que lo contradice.
+ 22. El dato mensual del INDEC no va solo: va contra lo que prometió o dijo el Gobierno (promesa, chequeo o su voz) o con
+     la voz de a quién le pasa. Solo, rinde 0,15 veces la mediana en Corta. Las ediciones anteriores a estas reglas van en
+     "corta_ediciones" de data/control_excepciones.json.
      Las citas textuales entre comillas no cuentan.
  18. Cada placa interior de texto arranca con una entrada de hasta 6 palabras: "Título|texto" o "titulo" en la placa
      con diseño. Sin entrada solo pasan las placas de menos de 12 palabras.
@@ -515,6 +521,62 @@ def falla_livianas(t, medios_lista):
     return out
 
 
+# ---------------------------------------------------------------- Reglas 20 a 22: estudio de Corta (14/12/2026)
+# Sobre los 2.285 carruseles de Corta (criterio/2026-12-referencia-corta/estudio-likes/ESTUDIO.md), medido contra la
+# mediana de su mes: con más de 70 palabras por placa rinden 0,69; el dato mensual del INDEC sin ángulo, 0,15 (ninguno de 23
+# duplicó su mes) y la economía explicada, 1; el explicador sobre el Gobierno que muestra todas las voces, 1,09.
+MAX_PALABRAS_PLACA = 70
+RE_GOBIERNO = re.compile(r"\b(Gobierno nacional|el Gobierno|del Gobierno|al Gobierno|Casa Rosada|Milei|Adorni|Caputo|Bullrich|"
+                         r"Pettovello|Sturzenegger|Francos|Santilli|Cúneo Libarona|Petri|Ministerio de|Presidencia)\b")  # el partido votando en el Congreso no cuenta
+RE_VOZ_OFICIAL = re.compile(
+    r"(?:¿?\s*qu[eé] (?:dice|dijo|respondi[oó]|contest[oó])\s+(?:el|la)\s+(?:Gobierno|Casa Rosada|Ministerio|ministr[oa]|oficialismo))|"
+    r"(?:\b(?:Gobierno|Casa Rosada|Ministerio|ministr[oa]|vocer[oa]|Presidente|presidente|Presidencia|jefe de Estado|Milei|Adorni|Caputo|Bullrich|Pettovello|"
+    r"Sturzenegger|Francos|Santilli|Cúneo Libarona|Petri|jefe de Gabinete|secretari[oa]|oficialismo|Libertad Avanza|LLA)\b"
+    r"[^.]{0,90}?\b(?:dijo|dice|respondi[oó]|sostuvo|sostiene|argument[oó]|argumenta|defendi[oó]|defiende|asegur[oó]|asegura|neg[oó]|niega|"
+    r"lo niega|explic[oó]|justific[oó]|justifica|afirm[oó]|afirma|plante[oó]|consider[oó]|anunci[oó]|declar[oó]|prometi[oó]|"
+    r"no respondi[oó]|no contest[oó]|no hizo comentarios|no brind[oó]|habl[oó] de|calific[oó]|celebr[oó]|atribuy[oó]|atribuye|aleg[oó]|"
+    r"defini[oó]|define|destac[oó]|escribi[oó]|public[oó]|reconoci[oó]|admiti[oó]))", re.I)
+RE_INDEC_RUTINA = re.compile(r"\b(inflaci[oó]n|IPC|[ií]ndice de precios|EMAE|actividad econ[oó]mica|canasta b[aá]sica|desocupaci[oó]n|"
+                             r"desempleo|pobreza|indigencia|actividad industrial|producci[oó]n industrial|industria manufacturera|"
+                             r"construcci[oó]n|ISAC|IPI|balanza comercial)\b", re.I)
+
+
+RE_ESTADISTICA = re.compile(r"\b(INDEC|IPCBA|Estad[ií]stica y Censos|REM|Relevamiento de Expectativas de Mercado)\b")  # el dato mensual de un organismo
+
+
+def falla_corta(t):
+    """Regla 20: ninguna placa interior pasa de 70 palabras.
+    Regla 21: si el carrusel cuenta algo del Gobierno nacional con la voz de otra persona (una cita), una placa dice qué
+    dijo o respondió el Gobierno ("¿Qué dijo el Gobierno?", "lo niega", "no respondió"), con el dato que lo contradice.
+    Regla 22: el dato mensual del INDEC (inflación, actividad, industria, desempleo, pobreza) no va solo: va contra lo que
+    prometió o dijo el Gobierno (diseño promesa o chequeo, o su voz en una placa) o con la voz de la gente a la que le pasa."""
+    ic = t.get("idea_carrusel") or {}
+    placas = ic.get("placas") or []
+    tid = t.get("id")
+    out = []
+    for j, pl in enumerate(placas):
+        L = pl.get("layout", "texto") if isinstance(pl, dict) else "texto"
+        if j == len(placas) - 1 and L in ("cierre", "servicio"):
+            continue
+        n = len(texto_placa(pl).replace("*", "").replace("|", " ").split())
+        if n > MAX_PALABRAS_PLACA:
+            out.append((f"{tid}.carrusel.placa{j + 1}", f"placa de {n} palabras (hasta {MAX_PALABRAS_PLACA}): sacar lo secundario o partir en dos placas",
+                        texto_placa(pl)[:80]))
+    todo = " ".join([str(ic.get("portada") or "")] + [texto_placa(p) for p in placas]).replace("*", "")
+    layouts = {p.get("layout") for p in placas if isinstance(p, dict)}
+    voz_oficial = bool(RE_VOZ_OFICIAL.search(todo)) or bool(layouts & {"promesa", "chequeo"})
+    cita = "cita" in layouts or any(isinstance(p, dict) and p.get("cita") for p in placas) or bool(RE_CITA_TEXTUAL.search(todo))
+    if RE_GOBIERNO.search(todo) and cita and not voz_oficial:
+        out.append((f"{tid}.carrusel", "falta la voz del Gobierno: sumar qué dijo o respondió (\"¿Qué dijo el Gobierno?\", \"lo niega\", \"no respondió\") y el dato que lo contradice",
+                    RE_GOBIERNO.search(todo).group(0)))
+    base = " ".join([str(ic.get("portada") or "")] + [texto_placa(p) for p in placas[:2]]) + " " + \
+        " ".join(str(p.get("fuente") or "") for p in placas if isinstance(p, dict))
+    if RE_ESTADISTICA.search(base) and RE_INDEC_RUTINA.search(base) and not voz_oficial and not cita:
+        out.append((f"{tid}.carrusel", "dato de rutina del INDEC sin contraste: ponerlo contra lo que prometió o dijo el Gobierno (diseño promesa o su voz en una placa) o con la voz de a quién le pasa",
+                    RE_INDEC_RUTINA.search(base).group(0)))
+    return out
+
+
 def controlar(ed, exc):
     fallas = []
     lista_medios = medios()
@@ -607,6 +669,10 @@ def controlar(ed, exc):
     for t in ed.get("temas", []) or []:
         if (t.get("idea_carrusel") or {}).get("placas"):
             fallas += falla_livianas(t, sorted(solo_medios()))
+    # Reglas 20 a 22: palabras por placa, la voz del Gobierno y el dato de rutina (estudio de Corta, 14/12/2026)
+    for t in ([] if str(ed.get("id", "")) in exc.get("corta_ediciones", []) else ed.get("temas", []) or []):
+        if (t.get("idea_carrusel") or {}).get("placas"):
+            fallas += falla_corta(t)
     # Regla 13: cada cifra de las placas tiene que estar en una fuente del tema (notas completas, primarias, verificación)
     cache = {}
     for t in ed.get("temas", []) or []:

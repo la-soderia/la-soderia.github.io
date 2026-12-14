@@ -13,7 +13,12 @@ Por cada carrusel en estilo "vertigo" lo FRENA si:
      cinco placas). "Misma foto" = misma escena aunque cambie el archivo, el tamaño o el recorte (huella_foto.py);
   6. el texto final de una placa (después del verificador) tiene notas internas o aclaraciones sobre las fotos
      ("Las fotos de Frigerio son de archivo", 3/12/2026) o un insulto (insultos.py, línea editorial de Soda);
-  5. el carrusel tiene menos de 5 placas (portada, 3 interiores y cierre).
+  5. el carrusel tiene menos de 5 placas (portada, 3 interiores y cierre);
+  7. más de la mitad de las placas muestran el mismo plano aunque sean fotos distintas (el mismo acto en otro segundo, o el
+     funcionario en el atril en varias placas). Lo mide clasificar_fotos.planos con CLIP; sin CLIP esta regla no corre.
+     Estudio de Corta del 14/12/2026: esos carruseles rinden 0,2 veces la mediana.
+La portada sin cara o con el funcionario en el atril no frena: arte_auto.py ya elige otra si hay y, si no, la marca en
+"que_muestra" ("PORTADA SIN CARA", "PORTADA CON EL FUNCIONARIO EN EL ATRIL") para que el verificador la cambie del banco.
 Un carrusel frenado queda marcado en el json con "frenado": [motivos legibles para un periodista];
 placas.py no lo dibuja y el aviso lo nombra con su motivo. Si en una corrida posterior pasa, se saca la marca.
 
@@ -96,7 +101,7 @@ def limite_de(slide):
     L = slide.get("layout", "texto")
     if L == "texto" and slide.get("foto_franja"):
         return ESCALA_MAX
-    return ESCALA_FONDO if L in ("texto", "preguntas", "cronologia", "promesa", "chequeo", "servicio") or (L == "cierre" and slide.get("cita")) else ESCALA_MAX
+    return ESCALA_FONDO if L in ("texto", "preguntas", "cronologia", "promesa", "chequeo", "servicio", "item") or (L == "cierre" and slide.get("cita")) else ESCALA_MAX
 
 
 FRANJA = 620             # foto en franja de las placas de texto que no pueden ir a sangre
@@ -250,6 +255,23 @@ def revisar(arte, raiz=RAIZ):
         distintas = len({escena[k] for s_ in slides for k, f, _, _ in usos(s_) if 0 <= k < len(fotos) and not f})
         motivos.append(f"El carrusel tiene {distintas} fotos distintas para {len(slides)} placas: "
                        "se admite repetir una sola vez (la misma toma de otro medio o con otro recorte cuenta como repetida)")
+    # 7. Más de la mitad de las placas con el mismo plano, aunque sean fotos distintas (estudio de Corta, 14/12/2026: el mismo
+    #    plano de Milei o de Adorni en el atril en todas las placas rinde 0,2 veces la mediana; nadie pasa de la segunda).
+    usadas_k = [k for s_ in slides for k, f, _, _ in usos(s_)[:1] if 0 <= k < len(fotos) and not f]
+    if len(usadas_k) >= 3:
+        try:
+            import clasificar_fotos
+            pl = clasificar_fotos.planos([raiz / fotos[k].get("archivo", "") for k in usadas_k])
+        except Exception:
+            pl = None
+        if pl:
+            from collections import Counter
+            plano, n_mismo = Counter(pl).most_common(1)[0]
+            if n_mismo * 2 > len(slides):
+                atril = any((clasificar_fotos.puntaje_atril(raiz / fotos[usadas_k[i]].get("archivo", "")) or 0) >= clasificar_fotos.ATRIL
+                            for i, x in enumerate(pl) if x == plano)
+                motivos.append(f"{n_mismo} de {len(slides)} placas muestran el mismo plano" + (" (la misma persona en el atril)" if atril else "")
+                               + ": hacen falta fotos de otras escenas (la gente afectada, el lugar, el documento)")
     if sin_foto:
         lista = ", ".join(map(str, sin_foto[:-1])) + (" y " if len(sin_foto) > 1 else "") + str(sin_foto[-1])
         plural = "las placas" if len(sin_foto) > 1 else "la placa"

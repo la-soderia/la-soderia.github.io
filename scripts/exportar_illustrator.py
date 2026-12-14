@@ -501,6 +501,32 @@ def elementos_v(s, fotos, arte):
         out += cuerpo
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
+    elif L == "item":
+        # Lista numerada, un ítem por placa (estudio de Corta del 14/12/2026: la lista numerada rinde 2 veces la mediana y es
+        # el formato que mejor le funciona a un tema de Gobierno). Resuelto con la marca de Soda: el número en un sello
+        # blanco con sombra celeste (como el veredicto del chequeo), el título en celeste pálido y el texto en blanco.
+        num = str(s.get("numero", "")).strip()
+        tit = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
+        n_tit = sum(renglones(x, 84, 900) for x in tit)
+        r = renglones(s.get("texto", ""), 40, 900, negra=False)
+        lado = 230 if len(num) <= 1 else 120 * len(num) + 60
+        y = 100
+        cuerpo = []
+        if num:
+            cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=85 + 16, y=y + 16, w=lado, h=230, color=V["celeste"], nombre="sombra número"))
+            cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=85, y=y, w=lado, h=230, color=V["blanco"], nombre="sello número"))
+            cuerpo.append(txt(85, y + 10, lado, 210, num, 200, V["poder"], V["poder"], v="center", negra=True, alin="center", inter=0.9, nombre="número"))
+            y += 230 + 60
+        if tit:
+            cuerpo.append(txt(85, y, 910, 84 * n_tit + 20, "\r".join(tit), 84, V["palido"], V["palido"], negra=True, mayus=True, inter=0.95, nombre="título ítem"))
+            y += int(84 * 0.95 * n_tit) + 50
+        if s.get("texto"):
+            cuerpo.append(txt(85, y, 910, int(40 * 1.3 * r) + 20, s["texto"], 40, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
+            y += int(40 * 1.3 * r) + 20
+        fondo_sin_caras(out, fs, arte, s, y, opacidad=72)
+        out += cuerpo
+        out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
+        out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "chequeo":
         # Desmentida: lo que circuló, el veredicto en un sello y lo que pasó. Sin rojo: todo en la paleta de Soda.
         r1 = renglones(s.get("circulo", ""), 44, 900, negra=False)

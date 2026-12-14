@@ -83,6 +83,80 @@
      1300,
      730
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/ley-27831-propiedad-privada-desalojos/03.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-14",
+    "nota_url": "https://www.clarin.com/politica/gobierno-promulgo-ley-inviolabilidad-propiedad-privada-principales-cambios_0_essTtkKN7P.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/15.jpg",
+    "medio": "",
+    "fecha": "",
+    "nota_url": "",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": null
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/ley-27831-propiedad-privada-desalojos/08.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-14",
+    "nota_url": "https://www.perfil.com/politica/desalojos-que-cambia-con-la-nueva-ley-de-propiedad-privada-para-duenos-inquilinos-y-ocupantes-aDyyj0l68vtx",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/ley-27831-propiedad-privada-desalojos/06.jpg",
+    "medio": "Ámbito",
+    "fecha": "2026-12-14",
+    "nota_url": "https://www.ambito.com/politica/el-gobierno-promulgo-la-ley-inviolabilidad-la-propiedad-privada-cuales-son-los-cambios-n6355517",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/17.jpg",
+    "medio": "",
+    "fecha": "",
+    "nota_url": "",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": null
    }
   ],
   "banco": [
@@ -155,37 +229,38 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 1,
+    "foto": 5,
     "titulo": "DESALOJOS MÁS RÁPIDOS, *YA ES LEY*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué cambió?",
-    "texto": "*El Gobierno promulgó la Ley 27.831, de Inviolabilidad de la Propiedad Privada.* El Senado la sancionó el 19 de noviembre por 42 votos contra 26. Rige desde el día siguiente a su publicación en el Boletín Oficial.",
+    "texto": "*El Gobierno promulgó la Ley 27.831, de Inviolabilidad de la Propiedad Privada*, el lunes 14 de diciembre. Los desalojos pasan a tramitarse por juicio sumarísimo, un trámite más corto. Rige desde el día siguiente a su publicación.",
     "fuente": "Ley 27.831, Boletín Oficial",
-    "foto": 2
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "Si alquilás",
-    "texto": "*Antes de demandarte por falta de pago, el propietario tiene que intimarte.* Tiene que darte un plazo de al menos diez días corridos desde que recibís la intimación. Después puede iniciar un juicio sumarísimo, un trámite pensado para ir más rápido.",
-    "fuente": "Ley 27.831, reforma del Código Procesal Civil y Comercial de la Nación",
-    "foto": 3,
+    "texto": "*Antes de demandarte por falta de pago, el propietario tiene que intimarte.* Te tiene que dar al menos diez días corridos para pagar. Si la deuda sigue, puede ir a juicio y pedir la desocupación inmediata.",
+    "fuente": "Ley 27.831, Código Civil y Comercial y Código Procesal Civil y Comercial de la Nación",
+    "foto": 7,
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "¿Y si hay menores?",
-    "texto": "*Con menores, personas con discapacidad o adultos mayores en situación de desamparo, el juez da intervención a los organismos de protección.* Fija un plazo que no excede diez días para una alternativa habitacional transitoria.",
-    "fuente": "Ley 27.831, reforma del Código Procesal Civil y Comercial de la Nación",
-    "foto": 4,
+    "titulo": "¿Y si viven menores?",
+    "texto": "*Si en la casa viven menores, personas con discapacidad o adultos mayores desamparados, el juez tiene que llamar a los organismos de protección.* Tienen hasta diez días para buscar una vivienda transitoria. El juicio sigue mientras tanto.",
+    "fuente": "Ley 27.831, Código Procesal Civil y Comercial de la Nación",
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Qué hacés si te llega una intimación?",
-    "texto": "El plazo mínimo para ponerte al día es de diez días corridos desde que la recibís.",
-    "foto": 0
+    "titulo": "¿Sabías que antes de demandarte te tienen que intimar?",
+    "texto": "Guardá este posteo y compartilo con quien alquila con vos.",
+    "foto": 9
    }
   ]
  },
@@ -456,6 +531,86 @@
     "tam": [
      1800,
      1200
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/02.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-13",
+    "nota_url": "https://www.clarin.com/politica/acuerdo-universidades-senado-va-presupuesto-2027-proyectos-clave-gobierno_0_3Z0aj2wZ67.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/16.jpg",
+    "medio": "Todo Noticias",
+    "fecha": "2026-12-13",
+    "nota_url": "https://tn.com.ar/politica/2026/12/13/el-gobierno-afronta-una-semana-clave-en-el-congreso-pone-a-prueba-sus-alianzas-para-aprobar-la-reforma-electoral-y-el-presupuesto/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1600,
+     900
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/06.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-14",
+    "nota_url": "https://www.cronista.com/economia-politica/semana-clave-en-el-congreso-el-gobierno-busca-suspender-las-paso-y-avanzar-con-el-presupuesto-2027/",
+    "que_muestra": "Mayans y Bullrich (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2560,
+     1707
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/14.jpg",
+    "medio": "Diario Río Negro",
+    "fecha": "2026-12-14",
+    "nota_url": "https://www.rionegro.com.ar/politica/extraordinarias-en-el-congreso-el-gobierno-busca-aprobar-la-reforma-electoral-y-el-presupuesto-2027-en-una-semana-clave-4836135/",
+    "que_muestra": "Imagen de «Puño de hierro»: el pacto con gobernadores y el rol de Karina Milei durante el viaje del presidente al G20 (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1800,
+     1013
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-14-11/banco/congreso-semana-paso-presupuesto-2027/04.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-14",
+    "nota_url": "https://www.cronista.com/economia-politica/semana-clave-en-el-congreso-el-gobierno-busca-suspender-las-paso-y-avanzar-con-el-presupuesto-2027/",
+    "que_muestra": "Diputados - Presupuesto 2027 (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2423,
+     1363
     ]
    }
   ],
@@ -731,34 +886,34 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 1,
+    "foto": 5,
     "titulo": "SEMANA CLAVE PARA LAS *PASO* Y EL PRESUPUESTO"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué pasa el miércoles?",
-    "texto": "*Diputados sesiona para tratar la reforma electoral, que elimina las PASO.* Es el miércoles 16 de diciembre, a las 12. La Libertad Avanza (LLA) también busca aprobar la Ley Malvinas y el régimen de biocombustibles.",
-    "fuente": "Convocatoria a sesión de la Cámara de Diputados",
-    "foto": 2
+    "texto": "*Diputados sesiona para tratar la reforma electoral, que suspende las Primarias Abiertas, Simultáneas y Obligatorias (PASO) para 2027.* Es el miércoles 16 de diciembre, a las 12. También están la Ley Malvinas y los biocombustibles.",
+    "fuente": "Cámara de Diputados, pedido de sesión especial de La Libertad Avanza",
+    "foto": 6
    },
    {
     "layout": "texto",
     "titulo": "¿Y el jueves?",
-    "texto": "*El Senado busca aprobar el Presupuesto 2027.* La sesión es el jueves 17 de diciembre. Patricia Bullrich, jefa del bloque de LLA, estima entre 40 y 44 votos.",
-    "fuente": "Senado de la Nación, sesión prevista para el 17 de diciembre",
-    "foto": 3
+    "texto": "*El Senado busca aprobar el Presupuesto 2027*, el jueves 17 de diciembre. Patricia Bullrich, jefa del bloque de La Libertad Avanza (LLA), estima entre 40 y 44 votos. Si el Senado cambia el texto, vuelve a Diputados.",
+    "fuente": "Senado de la Nación, dictamen del Presupuesto 2027",
+    "foto": 7
    },
    {
     "layout": "texto",
     "titulo": "¿Quién arma los votos?",
-    "texto": "*Karina Milei, secretaria general de la Presidencia, no viajó a Miami y encabeza la mesa política.* Javier Milei está en la cumbre del G20.",
-    "foto": 4
+    "texto": "*Karina Milei, secretaria general de la Presidencia, se quedó en Buenos Aires para encabezar la mesa política.* Javier Milei viajó a Miami para la cumbre del G20. En la mesa están, entre otros, Diego Santilli, Luis Caputo, Martín Menem y Patricia Bullrich.",
+    "foto": 8
    },
    {
     "layout": "cierre",
     "titulo": "¿Querés que sigan las PASO?",
-    "texto": "Son las Primarias Abiertas, Simultáneas y Obligatorias, donde se eligen los candidatos de cada espacio antes de las elecciones generales.",
-    "foto": 0
+    "texto": "Diputados vota el miércoles 16 la suspensión de las PASO para 2027.",
+    "foto": 9
    }
   ]
  },

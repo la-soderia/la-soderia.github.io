@@ -1,0 +1,169 @@
+{
+ "edicion": "2026-12-14-15",
+ "hora": "2026-12-14T15:27:43-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "sarampion-neuquen-segundo-caso-centenario": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos reales suficientes: el banco tiene solo tres fotos y una es de banco de imágenes (una espalda con erupción, que no es del hecho y va en la portada y en la placa 3); con la foto del ministro Martín Regueiro y la del hospital no alcanza para cinco placas sin repetir más de una",
+    "Los datos están confirmados en La Nación e Infobae (segundo caso en Centenario, bloqueo en nueve manzanas, más de 400 contactos); sirve como tema si aparecen fotos del operativo"
+   ]
+  },
+  "milei-g20-miami-agenda-seis-dias": {
+   "estado": "ok",
+   "motivos": [
+    "Placa 2: la sesión de la mañana del 14 ya pasó y no hay confirmación de que haya expuesto; se cuenta como lo que fija el cronograma oficial y se aclara que la cena es la de líderes que organiza Trump",
+    "Foto de la placa 2: el apretón de manos con Trump era de otro encuentro; se cambia por el complejo Trump National Doral, sede de la cumbre",
+    "Sin transcripciones: el relevamiento audiovisual encontró 3 videos y no transcribió ninguno"
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "el lunes 14 y el martes 15 de diciembre. Tiene previsto exponer en las tres sesiones de trabajo y cenar con Donald Trump en Mar-a-Lago.",
+     "despues": "que se hace el lunes 14 y el martes 15 de diciembre. El cronograma oficial lo anota para exponer en las tres sesiones de trabajo y para la cena de líderes que organiza Donald Trump en Mar-a-Lago."
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-14-15/banco/milei-g20-miami-agenda-seis-dias/05.jpg"
+   },
+   "copy": "¿Sabías que Javier Milei pasa seis días en Florida? Viajó el domingo a Miami para la cumbre del G20 y se queda hasta el viernes 18, con la cena de líderes que organiza Donald Trump, un premio del Centro Simon Wiesenthal y las llaves de la ciudad de Doral. Además, Estados Unidos achicó la cumbre de 16 a cuatro grupos de trabajo y dejó sin espacio propio a clima, desarrollo y género. Te contamos la agenda completa.",
+   "fuentes": [
+    "https://elciudadanoweb.com/un-nuevo-viaje-a-estados-unidos-milei-partio-a-miami-para-participar-de-la-cumbre-del-g20-y-buscar-otra-foto-con-donald-trump/ (cronograma oficial: tres sesiones, cena de líderes, 16 a cuatro grupos de trabajo, regreso el viernes 18 a las 23)",
+    "https://www.lacapital.com.ar/politica/javier-milei-partio-miami-participar-la-cumbre-del-g20-y-reencontrarse-donald-trump-n10297338.html (mismo cronograma de Presidencia)",
+    "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/ (agenda de seis días)",
+    "https://www.infobae.com/politica/2026/12/14/javier-milei-poso-cerca-de-donald-trump-en-la-foto-del-g20-en-un-nuevo-gesto-politico-de-la-relacion-entre-eeuu-y-argentina/ (Milei llegó y participó de la foto de familia del 14 de diciembre)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/",
+      "cita": "el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump"
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://www.lacapital.com.ar/politica/javier-milei-partio-miami-participar-la-cumbre-del-g20-y-reencontrarse-donald-trump-n10297338.html",
+      "cita": "El presidente Javier Milei partió este domingo rumbo a Estados Unidos para participar de la cumbre de líderes del G20, que se desarrollará entre este lunes y martes en la ciudad de Miami. Durante el encuentro, el mandatario expondrá en las tres sesiones de trabajo previstas"
+     },
+     {
+      "fuente": "https://www.lacapital.com.ar/politica/javier-milei-partio-miami-participar-la-cumbre-del-g20-y-reencontrarse-donald-trump-n10297338.html",
+      "cita": "para asistir a una recepción ofrecida por Donald Trump y la primera dama, Melania Trump, y participar luego de la cena de líderes organizada por el mandatario norteamericano"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lacapital.com.ar/politica/javier-milei-partio-miami-participar-la-cumbre-del-g20-y-reencontrarse-donald-trump-n10297338.html",
+      "cita": "El miércoles a las 21 recibirá el Premio Humanitario Internacional otorgado por el Centro Simon Wiesenthal durante una ceremonia en Boca Ratón. En tanto, el jueves a las 18.30 participará del America Business Forum, que se llevará a cabo en el Kaseya Center de Miami, y a las 21 recibirá las llaves de la ciudad de Doral de manos de su alcaldesa, Christi Fraga, en la sede municipal."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lacapital.com.ar/politica/javier-milei-partio-miami-participar-la-cumbre-del-g20-y-reencontrarse-donald-trump-n10297338.html",
+      "cita": "Para esta edición, la presidencia estadounidense redujo de 16 a cuatro los grupos de trabajo del foro, dejando sin espacio propio ejes como clima, desarrollo y género. Asimismo, no fueron invitados Sudáfrica —miembro fundador del G20 y anfitriona de la cumbre de 2025— ni los titulares de organismos multilaterales como la ONU, el FMI y el Banco Mundial."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://elciudadanoweb.com/un-nuevo-viaje-a-estados-unidos-milei-partio-a-miami-para-participar-de-la-cumbre-del-g20-y-buscar-otra-foto-con-donald-trump/",
+      "cita": "El regreso de la delegación a Buenos Aires está programado para el viernes 18 de diciembre, con arribo estimado a las 23"
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://elciudadanoweb.com/un-nuevo-viaje-a-estados-unidos-milei-partio-a-miami-para-participar-de-la-cumbre-del-g20-y-buscar-otra-foto-con-donald-trump/",
+      "cita": "El regreso de la delegación a Buenos Aires está programado para el viernes 18 de diciembre, con arribo estimado a las 23"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Si Milei expuso en la primera sesión y si se reunió a solas con Trump",
+     "resuelta": true,
+     "como": "Se escribe como lo que fija el cronograma oficial y se saca la cena con Trump como reunión propia; es la cena de líderes. La bilateral no se menciona porque no está confirmada"
+    }
+   ]
+  },
+  "trambus-t1-estreno-caba": {
+   "estado": "ok",
+   "motivos": [
+    "Datos confirmados en Infobae y La Nación; las cifras de tiempo, frecuencia y pasajeros figuran como proyecciones de la Ciudad",
+    "Fotos del TramBus T1 y del recorrido, sin fotos de otro hecho"
+   ],
+   "copy": "¿Viajás entre el sur y el norte de la Ciudad? Desde este lunes 14 de diciembre funciona el TramBus T1, 100% eléctrico, entre Nueva Pompeya y Aeroparque. Son 20 kilómetros, 45 unidades y paradas cada 500 metros. Si venís del subte, no pagás un segundo pasaje. Mirá cómo combina con el subte y los trenes.",
+   "fuentes": [
+    "https://www.infobae.com/sociedad/2026/12/14/comienza-a-funcionar-hoy-el-trambus-que-conectara-aeroparque-con-nueva-pompeya/ (primer corredor 100% eléctrico, 20 kilómetros, un servicio cada cuatro minutos en hora pico, trayectos de más de 90 minutos en menos de una hora)",
+    "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/ (ocho barrios, entre 50.000 y 60.000 pasajeros por día, 45 unidades, cinco de las seis líneas de subte, recorrido completo de alrededor de una hora)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/14/comienza-a-funcionar-hoy-el-trambus-que-conectara-aeroparque-con-nueva-pompeya/",
+      "cita": "La Ciudad de Buenos Aires estrenará este lunes su primer corredor de transporte público 100% eléctrico, el TramBus T1, que conecta el barrio de Nueva Pompeya con el Aeroparque Jorge Newbery a lo largo de 20 kilómetros de recorrido transversal."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "atraviesa ocho barrios porteños y cuya primera línea tiene una extensión de 20 kilómetros"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/14/comienza-a-funcionar-hoy-el-trambus-que-conectara-aeroparque-con-nueva-pompeya/",
+      "cita": "En horas pico, la frecuencia prevista es de un servicio cada cuatro minutos, y las proyecciones oficiales indican que trayectos que hoy superan los 90 minutos podrán realizarse en menos de una hora."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "Según las estimaciones del gobierno porteño, el servicio permitirá reducir un 40% los tiempos de traslado y movilizar entre 50.000 y 60.000 pasajeros por día."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "Quienes comiencen su viaje en una formación subterránea y luego continúen el trayecto a bordo del trambús no deberán pagar un segundo pasaje."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "los pasajeros tendrán la posibilidad de combinar con cinco de las seis líneas de subte y cuatro líneas ferroviarias metropolitanas"
+     },
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/14/comienza-a-funcionar-hoy-el-trambus-que-conectara-aeroparque-con-nueva-pompeya/",
+      "cita": "cuatro líneas de trenes metropolitanos —Sarmiento, San Martín, Mitre y Belgrano Sur—"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "De acuerdo con las proyecciones oficiales, el viaje de punta a punta demandará alrededor de una hora."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "De acuerdo con las proyecciones oficiales, el viaje de punta a punta demandará alrededor de una hora."
+     }
+    ],
+    "1": [
+     {
+      "fuente": "https://www.lanacion.com.ar/sociedad/que-es-el-trambus-el-nuevo-medio-de-transporte-que-se-estrena-hoy-en-caba-recorrido-mapa-y-paradas-nid14122026/",
+      "cita": "este lunes 14 de diciembre comienza a funcionar el trambús, un nuevo medio de transporte público 100% eléctrico"
+     }
+    ]
+   },
+   "dudas": []
+  },
+  "cgt-paro-cuatro-horas-21-diciembre": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos insuficientes: el banco tiene cuatro fotos distintas, todas de archivo y sin epígrafe (ninguna de la conducción de la CGT), y ninguna da para la placa de cita a sangre; con cinco placas hay que repetir una y el control la frena por mismo encuadre",
+    "Los datos están chequeados (paro de cuatro horas sin movilización el 21 de diciembre; cita completa de Rodolfo Aguiar en El Cronista; ATE evalúa 24 horas y lo define el martes 15; CONADU Histórica para 24 horas el 17) y sirve si llegan fotos de la CGT"
+   ]
+  },
+  "andis-lijo-rechazo-nulidad-audios-spagnuolo": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó la causa ANDIS el 8/12; el control de repetidos lo frena y solo vuelve si la redacción lo pide como edición especial"
+   ]
+  }
+ }
+}

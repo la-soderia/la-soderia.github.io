@@ -251,10 +251,10 @@ def revisar(arte, raiz=RAIZ):
         m = insulto(txt)
         if m:
             motivos.append(f"La placa {n} tiene un insulto («{m}»): se informa y se deja mal parado con hechos, nunca se insulta")
-    if repetidas > 1:
+    if repetidas > max(1, len(slides) // 5):  # una repetición cada 5 placas (la lista numerada larga, 14/12/2026)
         distintas = len({escena[k] for s_ in slides for k, f, _, _ in usos(s_) if 0 <= k < len(fotos) and not f})
         motivos.append(f"El carrusel tiene {distintas} fotos distintas para {len(slides)} placas: "
-                       "se admite repetir una sola vez (la misma toma de otro medio o con otro recorte cuenta como repetida)")
+                       f"se admite repetir {'una sola vez' if len(slides) < 10 else f'{len(slides) // 5} veces'} (la misma toma de otro medio o con otro recorte cuenta como repetida)")
     # 7. Más de la mitad de las placas con el mismo plano, aunque sean fotos distintas (estudio de Corta, 14/12/2026: el mismo
     #    plano de Milei o de Adorni en el atril en todas las placas rinde 0,2 veces la mediana; nadie pasa de la segunda).
     usadas_k = [k for s_ in slides for k, f, _, _ in usos(s_)[:1] if 0 <= k < len(fotos) and not f]

@@ -44,6 +44,7 @@ MAX_POR_NOTA = 6     # fotos que se toman de cada nota, para repartir entre medi
 MAX_POR_NOMBRE_WIKI = 6
 MAX_ARCHIVO = 12     # fotos de archivo del caso que pueden sumarse por encima del tope del banco
 MAX_POR_NOTA_ARCHIVO = 3
+MAX_ITEMS = 10       # placas interiores de una lista numerada (diseño "item")
 FOCO_1, FOCO_2 = [0.5, 0.4], [0.2, 0.3]  # encuadre normal y encuadre distinto para repetir una foto una vez
 
 
@@ -325,7 +326,7 @@ def texto_placa(p):
 
 
 def slides_de(ic, n_fotos=0):
-    """Las 5 placas del arte a partir de la idea. Cada placa de `idea_carrusel.placas` puede ser un texto
+    """Las placas del arte a partir de la idea (5, o hasta 12 si es una lista numerada de "item"). Cada placa de `idea_carrusel.placas` puede ser un texto
     ("Título|texto con *negrita*") o una placa con diseño, un objeto con "layout" (cronologia, preguntas, cifra,
     titular, cierre con "cita": true...) y sus campos, como en data/fotos. Las fotos se reparten después."""
     portada = limpiar(ic.get("portada"))
@@ -344,7 +345,10 @@ def slides_de(ic, n_fotos=0):
     elif isinstance(ultima, str) and "?" in ultima:
         preg, _, resto = placas.pop().replace("*", "").partition("?")
         cierre = {"layout": "cierre", "foto": None, "titulo": limpiar(preg) + "?", "texto": limpiar(resto) or "Contanos en comentarios"}
-    for p in placas[:3]:
+    # Lista numerada: hasta 10 ítems, uno por placa (J, 14/12/2026; en Corta los carruseles de 11 a 20 placas de un ítem
+    # por placa rinden 1,9 veces la mediana). El resto sigue con 3 placas interiores, la regla de la redacción.
+    tope = MAX_ITEMS if placas and all(isinstance(p, dict) and p.get("layout") == "item" for p in placas) else 3
+    for p in placas[:tope]:
         if isinstance(p, dict):
             sl.append(dict(p, foto=None))
             continue

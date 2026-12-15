@@ -193,6 +193,54 @@
      5000,
      2915
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-15-15/banco/belgrano-cargas-subasta-material-rodante/01.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-15",
+    "nota_url": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-15-15/banco/belgrano-cargas-subasta-material-rodante/05.jpg",
+    "medio": "Ahora",
+    "fecha": "2026-12-15",
+    "nota_url": "https://ahora.com.ar/sociedad/nacion-convoco-a-subastas-para-vender-el-material-rodante-del-belgrano-cargas",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1212,
+     781
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-15-15/banco/belgrano-cargas-subasta-material-rodante/03.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-15",
+    "nota_url": "https://www.infobae.com/economia/2026/12/15/avanza-la-privatizacion-de-belgrano-cargas-el-gobierno-habilito-la-venta-de-material-rodante-y-fijo-las-subastas/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     5000,
+     2915
+    ]
    }
   ],
   "banco": [
@@ -431,13 +479,13 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "EL GOBIERNO LLAMÓ A *REMATAR* EL BELGRANO CARGAS"
+    "foto": 5,
+    "titulo": "LOS TRENES DEL BELGRANO CARGAS, *A REMATE*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué se subasta?",
-    "texto": "*El Ministerio de Economía llamó a subasta las locomotoras y los vagones de Belgrano Cargas.* Son tres lotes, uno por cada línea (General Belgrano, General San Martín y General Urquiza). Las resoluciones las firmó Luis Caputo, ministro de Economía de la Nación. Las ofertas se abren el 18 de febrero de 2027.",
+    "texto": "*El Ministerio de Economía llamó a subasta las locomotoras y los vagones de Belgrano Cargas.* Son tres lotes, uno por cada línea (General Belgrano, General San Martín y General Urquiza). Las resoluciones las firmó Luis Caputo, ministro de Economía de la Nación, y salieron el martes 15 de diciembre en el Boletín Oficial. Las ofertas se abren el 18 de febrero de 2027.",
     "fuente": "Resoluciones 2174/2026, 2175/2026 y 2176/2026 del Ministerio de Economía",
     "foto": 2
    },
@@ -451,15 +499,16 @@
    {
     "layout": "texto",
     "titulo": "¿Adónde va la plata?",
-    "texto": "El Decreto 282/2026 manda el dinero a un fideicomiso con “destino único al financiamiento y pago de las obras a cargo de los concesionarios”. *Las resoluciones no dicen cuántas locomotoras y vagones tiene cada lote ni el precio base.*",
+    "texto": "El Decreto 282/2026 manda el dinero a un fideicomiso con “destino único al financiamiento y pago de las obras a cargo de los concesionarios”. *Las resoluciones no dicen cuántas locomotoras y vagones tiene cada lote ni el precio base.* Eso figura en los pliegos, que no se publicaron junto con las resoluciones.",
     "fuente": "Decreto 282/2026 y resoluciones del Ministerio de Economía",
-    "foto": 4
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
     "titulo": "¿Para qué te parece que debería usarse la plata de vender trenes del Estado?",
     "texto": "Las ofertas se abren el 18 de febrero de 2027 en la plataforma SUBAST.AR.",
-    "foto": 1
+    "foto": 7
    }
   ]
  },
@@ -631,29 +680,29 @@
    {
     "layout": "texto",
     "titulo": "¿Qué dictaminó?",
-    "texto": "*El procurador general interino, Eduardo Casal, dictaminó que la cláusula que habilitaría a Gildo Insfrán a competir por otro mandato es inconstitucional.* Lo firmó el martes 15 de diciembre y no es vinculante.",
+    "texto": "*El procurador general interino, Eduardo Casal, dictaminó que la cláusula que habilitaría a Gildo Insfrán a competir por otro mandato es inconstitucional.* Lo firmó el martes 15 de diciembre y no es vinculante. La demanda la presentó la Confederación Frente Amplio Formoseño, una alianza opositora.",
     "fuente": "Dictamen de la Procuración General de la Nación",
     "foto": 2
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dice la cláusula?",
-    "texto": "La reforma de 2025 de la Constitución de Formosa establece que el mandato en curso del gobernador y del vicegobernador *“deberá ser considerado como primer período”*. Así, Insfrán y Eber Solís, su vicegobernador, quedarían habilitados hasta diciembre de 2031.",
+    "texto": "La Corte Suprema declaró inconstitucional la reelección indefinida en Formosa en diciembre de 2024. La reforma de 2025 fijó una sola reelección, pero estableció que el mandato en curso del gobernador y del vicegobernador *“deberá ser considerado como primer período”*. Así, Insfrán y Eber Solís, su vicegobernador, quedarían habilitados hasta diciembre de 2031.",
     "fuente": "Constitución de Formosa, cláusula transitoria cuarta",
-    "foto": 3,
-    "foto_franja": true
+    "foto": 4
    },
    {
     "layout": "texto",
     "titulo": "¿Qué responde Formosa?",
     "texto": "La provincia sostiene que repite la técnica de 1994, cuando el mandato del entonces presidente Carlos Menem se contó como el primero. *Casal respondió que el contexto es “sustancialmente diverso”*, porque en Formosa regía la reelección sin límites.",
     "fuente": "Dictamen de la Procuración General de la Nación",
-    "foto": 4
+    "foto": 3,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
     "titulo": "¿Cuántos años puede gobernar una misma persona una provincia?",
-    "texto": "La Corte Suprema de Justicia de la Nación tiene la última palabra.",
+    "texto": "La Corte Suprema de Justicia de la Nación tiene la última palabra y busca resolver antes de fin de año.",
     "foto": 1,
     "foto_alto": 820
    }
@@ -742,6 +791,22 @@
     "tam": [
      1070,
      699
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-15-15/banco/ate-cgt-paros-21-diciembre/03.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-15",
+    "nota_url": "https://www.perfil.com/politica/ate-anuncio-un-paro-de-24-horas-con-movilizacion-aF4vr9m7DFpy",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
     ]
    }
   ],
@@ -876,23 +941,23 @@
    {
     "layout": "texto",
     "titulo": "¿Quién para y cuánto?",
-    "texto": "*La Asociación Trabajadores del Estado (ATE) convocó un paro nacional de 24 horas con movilización.* Será el lunes 21 de diciembre. La Confederación General del Trabajo (CGT) convocó para el mismo día un paro de cuatro horas. Habrá asambleas en los puestos de trabajo, sin marcha central.",
+    "texto": "*La Asociación Trabajadores del Estado (ATE) convocó un paro nacional de 24 horas con movilización.* Será el lunes 21 de diciembre. La Confederación General del Trabajo (CGT) convocó para ese día un paro de cuatro horas. Lo hará con asambleas en los puestos de trabajo y sin marcha central.",
     "fuente": "Comunicado de ATE",
     "foto": 2
    },
    {
     "layout": "texto",
     "titulo": "¿Qué servicios se afectan?",
-    "texto": "Los hospitales atenderán con guardias mínimas. *El Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI) y la Administración Nacional de la Seguridad Social (ANSES) atenderán solo emergencias.* La Administración Nacional de Aviación Civil (ANAC) garantizará solo vuelos sanitarios y de Estado.",
+    "texto": "Según el comunicado de ATE, los hospitales atenderán con guardias mínimas. *El Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI) y la Administración Nacional de la Seguridad Social (ANSES) atenderán solo emergencias.* La Administración Nacional de Aviación Civil (ANAC) garantizará solo vuelos sanitarios y de Estado.",
     "fuente": "Comunicado de ATE",
     "foto": 3
    },
    {
     "layout": "texto",
     "titulo": "¿Qué reclama ATE?",
-    "texto": "*El gremio pide recomposición de salarios y jubilaciones.* En su comunicado enumera 410.000 puestos de trabajo perdidos en tres años, 32.300 empresas cerradas, 43,4 % de pobreza y 7,9 % de desocupación.",
+    "texto": "*El gremio pide recomposición de salarios y jubilaciones.* También pide el pase a planta permanente de los trabajadores precarizados y la anulación de la reforma laboral. Rechaza las privatizaciones y el vaciamiento de organismos públicos.",
     "fuente": "Comunicado de ATE",
-    "foto": 4,
+    "foto": 5,
     "foto_franja": true
    },
    {

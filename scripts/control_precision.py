@@ -577,6 +577,47 @@ def falla_corta(t):
     return out
 
 
+DESDE_CANDIDATAS = "2026-12-16"
+MIN_CANDIDATAS = 15
+
+
+def _norm_portada(x):
+    return re.sub(r"\s+", " ", str(x or "").replace("*", "").replace("|", " ")).strip().lower()
+
+
+def falla_candidatas(t):
+    """Regla 23: al menos 15 portadas candidatas con puntaje, y la elegida es la de mejor puntaje."""
+    ic = t.get("idea_carrusel") or {}
+    ruta = f"{t.get('id')}.carrusel.portadas_candidatas"
+    cand = ic.get("portadas_candidatas") or []
+    validas = []
+    for c in cand:
+        if not isinstance(c, dict) or not str(c.get("texto") or "").strip():
+            continue
+        try:
+            pts = float(c.get("puntaje"))
+        except (TypeError, ValueError):
+            return [(ruta, "candidata sin puntaje", str(c.get("texto"))[:60])]
+        if not 1 <= pts <= 10:
+            return [(ruta, "puntaje fuera de 1 a 10", f"{pts} en «{str(c.get('texto'))[:50]}»")]
+        validas.append((pts, _norm_portada(c["texto"])))
+    if len(validas) < MIN_CANDIDATAS:
+        return [(ruta, "faltan portadas candidatas",
+                 f"hay {len(validas)}; van al menos {MIN_CANDIDATAS} con texto y puntaje, y se elige la mejor")]
+    if len({v[1] for v in validas}) < MIN_CANDIDATAS:
+        return [(ruta, "portadas candidatas repetidas", f"tienen que ser {MIN_CANDIDATAS} distintas")]
+    elegida = _norm_portada(ic.get("portada"))
+    mejor = max(v[0] for v in validas)
+    pts_elegida = [v[0] for v in validas if v[1] == elegida]
+    if not pts_elegida:
+        return [(f"{t.get('id')}.carrusel.portada", "portada fuera de las candidatas",
+                 "la portada tiene que ser una de las portadas_candidatas, tal cual")]
+    if max(pts_elegida) < mejor:
+        return [(f"{t.get('id')}.carrusel.portada", "no va la portada de mejor puntaje",
+                 f"la elegida tiene {max(pts_elegida):g} y hay una con {mejor:g}")]
+    return []
+
+
 def controlar(ed, exc):
     fallas = []
     lista_medios = medios()
@@ -665,6 +706,13 @@ def controlar(ed, exc):
         if n > tope:
             fallas.append((f"{t.get('id')}.carrusel.portada", "portada que explica de más",
                            f"{n} palabras (hasta {tope}); la portada engancha y la noticia va en la placa 2: \"{plano.strip()[:80]}\""))
+    # Regla 23: portadas candidatas con juez (idea de un hilo de r/ClaudeAI, OK de J el 15/12/2026).
+    # Para cada idea se escriben al menos 15 portadas posibles con puntaje del 1 al 10, y va la de mejor puntaje.
+    # Corre desde la edición del 16/12; no aplica a las especiales hechas a mano ni a lo que ya tocó el verificador.
+    if eid[:10] >= DESDE_CANDIDATAS and ed.get("tipo") != "especial" and not ed.get("verificada"):
+        ideas = [t for t in ed.get("temas") or [] if str((t.get("idea_carrusel") or {}).get("portada") or "").strip()]
+        for t in ideas[:5]:
+            fallas += falla_candidatas(t)
     # Reglas 17 a 19: placas livianas, cifras con fuente en la placa (Corta, 10/12/2026)
     for t in ed.get("temas", []) or []:
         if (t.get("idea_carrusel") or {}).get("placas"):

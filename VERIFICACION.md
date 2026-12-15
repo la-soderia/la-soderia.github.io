@@ -47,6 +47,7 @@ En `data/fotos/<id>.json`, cada tema trae un `"banco"` con todas las fotos utili
 
 ### 4. Las reglas de la redacción
 - **Portada gancho**, hasta 8 palabras (14 con cifras), sin punto final, que dé ganas de entrar sin contar todo.
+- **Segunda opinión sobre la portada.** Cada idea trae `portadas_candidatas` con el puntaje que les puso la curaduría. Leé las 5 mejores sin mirar esos puntajes, ponéles el tuyo con los criterios de "Portadas candidatas con juez" en `CURADURIA.md` y, si otra te da al menos 2 puntos más que la elegida, cambiala con una corrección en la placa 1 (`antes` la portada elegida, `despues` la otra tal cual). Si ninguna sirve, escribí una mejor en la corrección y decilo en los motivos.
 - **La fecha** va dentro de la oración, en texto normal, nunca en negrita ni abriendo la placa.
 - Nunca "según [medio]"; nunca "una fiscalía", "un juez" o "un funcionario" sin decir cuál; siglas desarrolladas la primera vez; cargos completos.
 - Sin "no es X sino Y", sin cierres de resumen.

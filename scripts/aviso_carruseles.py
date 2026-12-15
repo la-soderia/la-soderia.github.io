@@ -131,6 +131,13 @@ def main(args):
             shutil.copy(paq, destino / znombre)
             md.append(f"**[⬇ Paquete para Illustrator (.zip)]({RAW}/{eid}/{znombre}?v={int(time.time())})**\n")
         md.append(f"**Enfoque.** {limpiar(ic.get('enfoque', ''))}\n")
+        cand = sorted((c for c in ic.get("portadas_candidatas") or [] if isinstance(c, dict) and c.get("texto")),
+                      key=lambda c: -float(c.get("puntaje") or 0))
+        elegida = re.sub(r"\s+", " ", str(ic.get("portada", "")).replace("*", "").replace("|", " ")).strip().lower()
+        otras = [c for c in cand if re.sub(r"\s+", " ", str(c["texto"]).replace("*", "").replace("|", " ")).strip().lower() != elegida][:3]
+        if otras:  # las que siguieron en el puntaje, por si la redacción prefiere otra
+            md.append("**Otras portadas que quedaron cerca**\n\n" + "\n".join(
+                f"- {limpiar(str(c['texto']).replace('*', '').replace('|', ' '))} ({str(round(float(c.get('puntaje') or 0), 1)).replace('.0', '').replace('.', ',')}/10)" for c in otras) + "\n")
         md.append(f"**Copy para el posteo (listo para pegar)**\n\n```\n{limpiar(ic.get('copy', ''))}\n```\n")
         chq = ic.get("a_chequear") or []
         if chq:

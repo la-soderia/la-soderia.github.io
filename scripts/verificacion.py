@@ -196,6 +196,7 @@ def aplicar(archivo):
         for x in no_aplicadas:
             print("AVISO corrección no aplicada: " + x, file=sys.stderr)
     ed2["correcciones_no_aplicadas"] = no_aplicadas
+    ed2["verificada"] = True  # el verificador puede cambiar la portada (regla 23 solo mira a la curaduría)
     if arte:
         fj.write_text(json.dumps(arte, ensure_ascii=False, indent=1), encoding="utf-8")
     salida = RAIZ / "salida"

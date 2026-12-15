@@ -1,0 +1,456 @@
+{
+ "edicion": "2026-12-15-15",
+ "hora": "2026-12-15T15:30:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "anmat-prohibe-inyectables-adelgazar": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene una sola foto (Todo Noticias, 1366x768, sin cara) y las placas 2, 3 y 4 quedaron sin foto; no hay reemplazo en el banco",
+    "Para la redacción, si se rearma a mano: los datos se confirman en Infobae, Perfil y El Ciudadano (Disposición 7873/2026, publicada el martes 15 de diciembre en el Boletín Oficial y firmada por el administrador nacional de la ANMAT, Luis Eduardo Fontana); Perfil suma ampicilina e hidrocortisona, que no figuran en el texto de la disposición que reproducen Infobae y El Ciudadano, así que no van"
+   ],
+   "fuentes": [
+    "https://www.infobae.com/sociedad/2026/12/15/la-anmat-prohibio-el-uso-de-algunos-medicamentos-inyectables-para-bajar-de-peso/ (Disposición 7873/2026)",
+    "https://elciudadanoweb.com/anmat-prohibio-el-uso-de-medicacion-para-adelgazar/ (texto de la disposición y firma de Fontana)"
+   ]
+  },
+  "belgrano-cargas-subasta-material-rodante": {
+   "estado": "ok",
+   "motivos": [
+    "Foto de portada cambiada: era una foto de 'Talleres de verano en Neuquén para egresados' (chicos en un aula), ajena al tema; va una locomotora de Trenes Argentinos Cargas con vagones tolva (Clarín, 2000x1500)",
+    "Portada reescrita: 'rematar el Belgrano Cargas' exageraba; se rematan las locomotoras y los vagones, y las vías van a concesión",
+    "Placa 2: se suma la fecha de publicación en el Boletín Oficial (martes 15 de diciembre, Clarín)",
+    "Placa 4: se aclara que la cantidad de locomotoras y vagones y los precios base están en los pliegos, que no se publicaron con las resoluciones (Clarín y Perfil); foto de la placa 4 y del cierre reordenadas para no tapar el golpe final",
+    "Datos confirmados en Clarín y Perfil, que coinciden en resoluciones, horarios y fechas; el Boletín Oficial no abre desde este entorno",
+    "Sin transcripciones: el relevamiento audiovisual terminó con 1 video y 0 transcriptos"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "EL GOBIERNO LLAMÓ A *REMATAR* EL BELGRANO CARGAS",
+     "despues": "LOS TRENES DEL BELGRANO CARGAS, *A REMATE*"
+    },
+    {
+     "placa": 2,
+     "antes": "Las resoluciones las firmó Luis Caputo, ministro de Economía de la Nación.",
+     "despues": "Las resoluciones las firmó Luis Caputo, ministro de Economía de la Nación, y salieron el martes 15 de diciembre en el Boletín Oficial."
+    },
+    {
+     "placa": 4,
+     "antes": "ni el precio base.*",
+     "despues": "ni el precio base.* Eso figura en los pliegos, que no se publicaron junto con las resoluciones."
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-15-15/banco/belgrano-cargas-subasta-material-rodante/01.jpg",
+    "4": "carruseles/fotos/2026-12-15-15/banco/belgrano-cargas-subasta-material-rodante/05.jpg",
+    "5": "carruseles/fotos/2026-12-15-15/banco/belgrano-cargas-subasta-material-rodante/03.jpg"
+   },
+   "copy": "¿Qué va a pasar con los trenes de carga del Estado? 🚂 El Ministerio de Economía llamó a remate las locomotoras y los vagones de Belgrano Cargas, en tres lotes, uno por cada línea (Belgrano, San Martín y Urquiza). Las ofertas se abren el 18 de febrero de 2027. La plata va a un fideicomiso para pagar las obras de los concesionarios. Todavía no se sabe cuántas máquinas se venden ni a qué precio base, porque eso está en los pliegos y no se publicaron. Deslizá y enterate.",
+   "fuentes": [
+    "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html (Resoluciones 2174/2026, 2175/2026 y 2176/2026; 18 de febrero de 2027; Ley 27.742; Decreto 67/2025; Decreto 282/2026; publicadas el martes 15 de diciembre)",
+    "https://www.perfil.com/economia/el-gobierno-convoco-a-subastas-para-vender-el-material-rodante-del-belgrano-cargas-a7fIZ9T78h5h (tres resoluciones, 18 de febrero de 2027, SUBAST.AR)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "El Gobierno autorizó la venta por subasta pública de material rodante (locomotoras y vagones) del Belgrano Cargas"
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "El Gobierno autorizó la venta por subasta pública de material rodante (locomotoras y vagones) del Belgrano Cargas correspondiente a las líneas General Belgrano General San Martín y General Urquiza."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "La medida quedó establecida a través de tres resoluciones del Ministerio de Economía publicadas este martes en el Boletín Oficial y firmadas por Luis Caputo."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "La apertura de ofertas fue fijada para el 18 de febrero de 2027 a las 10"
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "El Gobierno autorizó la venta por subasta pública de material rodante (locomotoras y vagones) del Belgrano Cargas"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "En los fundamentos el Ministerio recordó que la Ley 27.742 declaró a Belgrano Cargas y Logística S.A. \"sujeta a privatización\""
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "la privatización se realizaría \"bajo la modalidad de remate público para la venta del material rodante\" y mediante \"contratos de concesión de obra pública para las vías y sus inmuebles aledaños y de uso de los talleres ferroviarios\""
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "El Decreto 67/2025 establece además que una vez adjudicados y perfeccionados los contratos previstos en el proceso de privatización procederá la disolución y posterior liquidación de Belgrano Cargas y Logística S.A."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "El Gobierno autorizó la venta por subasta pública de material rodante (locomotoras y vagones) del Belgrano Cargas correspondiente a las líneas General Belgrano General San Martín y General Urquiza."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "La medida quedó establecida a través de tres resoluciones del Ministerio de Economía publicadas este martes en el Boletín Oficial y firmadas por Luis Caputo."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "La apertura de ofertas fue fijada para el 18 de febrero de 2027 a las 10"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "el Decreto 282/2026 estableció que el dinero obtenido por las ventas será asignado a un fideicomiso con \"destino único al financiamiento y pago de las obras a cargo de los concesionarios\"."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "Sin embargo las resoluciones no detallan la cantidad de locomotoras y vagones incluidos en cada lote ni los precios base establecidos para las subastas. Esa información figura en los pliegos aprobados que no fueron publicados junto con las disposiciones en el Boletín Oficial."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "En los fundamentos el Ministerio recordó que la Ley 27.742 declaró a Belgrano Cargas y Logística S.A. \"sujeta a privatización\""
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "la privatización se realizaría \"bajo la modalidad de remate público para la venta del material rodante\" y mediante \"contratos de concesión de obra pública para las vías y sus inmuebles aledaños y de uso de los talleres ferroviarios\""
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "El Decreto 67/2025 establece además que una vez adjudicados y perfeccionados los contratos previstos en el proceso de privatización procederá la disolución y posterior liquidación de Belgrano Cargas y Logística S.A."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-convoco-a-subastas-para-vender-el-material-rodante-del-belgrano-cargas-a7fIZ9T78h5h",
+      "cita": "fijan la apertura de ofertas para el 18 de febrero de 2027 a través de la plataforma electrónica SUBAST.AR"
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "el Decreto 282/2026 estableció que el dinero obtenido por las ventas será asignado a un fideicomiso con \"destino único al financiamiento y pago de las obras a cargo de los concesionarios\"."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
+      "cita": "Sin embargo las resoluciones no detallan la cantidad de locomotoras y vagones incluidos en cada lote ni los precios base establecidos para las subastas. Esa información figura en los pliegos aprobados que no fueron publicados junto con las disposiciones en el Boletín Oficial."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.perfil.com/economia/el-gobierno-convoco-a-subastas-para-vender-el-material-rodante-del-belgrano-cargas-a7fIZ9T78h5h",
+      "cita": "fijan la apertura de ofertas para el 18 de febrero de 2027 a través de la plataforma electrónica SUBAST.AR"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 1,
+     "dato": "'Rematar el Belgrano Cargas' daba a entender que se vende toda la empresa",
+     "resuelta": true,
+     "como": "se reescribió la portada: se rematan las locomotoras y los vagones; las vías y los talleres van a concesión (Clarín)"
+    }
+   ]
+  },
+  "insfran-procuracion-inconstitucional-reeleccion": {
+   "estado": "ok",
+   "motivos": [
+    "Placa 3: se suma el origen del caso (en diciembre de 2024 la Corte Suprema declaró inconstitucional la reelección indefinida en Formosa; la reforma de 2025 fijó una sola reelección pero agregó la cláusula transitoria), para que se entienda desde el principio",
+    "Placa 2: se suma quién demandó (la Confederación Frente Amplio Formoseño, alianza opositora)",
+    "Fotos: la placa 4 repetía la foto de la portada y la placa 4 habla de Casal; va la foto del procurador Eduardo Casal (Contexto Tucumán) en la placa 4 y la de Insfrán en la placa 3",
+    "Discrepancia de fechas resuelta: no se dice desde qué año gobierna (La Nación y elDiarioAR dicen 1995; Infobae, 2003); se usa '39 años', que figura textual en el dictamen citado por La Nación e Infobae",
+    "El dictamen no se pudo leer (el sitio del Ministerio Público Fiscal no abre desde este entorno); el contenido coincide en Infobae, La Nación, Ámbito, Perfil y elDiarioAR",
+    "Sin transcripciones: 0 videos transcriptos"
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "Lo firmó el martes 15 de diciembre y no es vinculante.",
+     "despues": "Lo firmó el martes 15 de diciembre y no es vinculante. La demanda la presentó la Confederación Frente Amplio Formoseño, una alianza opositora."
+    },
+    {
+     "placa": 3,
+     "antes": "La reforma de 2025 de la Constitución de Formosa establece que el mandato en curso",
+     "despues": "La Corte Suprema declaró inconstitucional la reelección indefinida en Formosa en diciembre de 2024. La reforma de 2025 fijó una sola reelección, pero estableció que el mandato en curso"
+    },
+    {
+     "placa": 5,
+     "antes": "La Corte Suprema de Justicia de la Nación tiene la última palabra.",
+     "despues": "La Corte Suprema (de Justicia de la Nación) tiene la última palabra y busca resolver antes de fin de año."
+    }
+   ],
+   "fotos": {
+    "3": "carruseles/fotos/2026-12-15-15/insfran-procuracion-inconstitucional-reeleccion-5.jpg",
+    "4": "carruseles/fotos/2026-12-15-15/insfran-procuracion-inconstitucional-reeleccion-4.jpg"
+   },
+   "copy": "¿Cuántos años puede gobernar una misma persona una provincia? 🗳️ Gildo Insfrán lleva 39 años en los máximos cargos del Ejecutivo de Formosa y quiere ir por otro mandato en 2027. El procurador general interino, Eduardo Casal, dictaminó que la cláusula que lo habilitaría es inconstitucional. No es vinculante y ahora decide la Corte Suprema. Deslizá y te contamos de dónde viene el caso.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/ (dictamen de 28 páginas; 39 años; diciembre de 2031; 1994; 19 de diciembre de 2024)",
+    "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/ (firmado este martes 15 de diciembre; cláusula transitoria cuarta; 39 años; reforma de 2025)",
+    "https://www.eldiarioar.com/politica/procuracion-dictamino-nueva-reeleccion-gildo-insfran-ahora-debera-resolver-corte-suprema_1_13738979.html (coalición opositora Confederación Frente Amplio Formoseño; 2031)",
+    "https://www.ambito.com/ambito-nacional/la-procuracion-dictamino-que-la-reeleccion-gildo-insfran-formosa-es-inconstitucional-n6356086 (no es vinculante; decide la Corte Suprema)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "la cláusula beneficia a un gobernador que ocupa los máximos cargos “desde hace 39 años de manera ininterrumpida”"
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "El procurador general interino, Eduardo Casal, dictaminó hoy que es inconstitucional la cláusula de la Constitución de Formosa que permitiría a Gildo Insfrán competir en 2027 por un noveno mandato consecutivo como gobernador"
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+      "cita": "El dictamen fue firmado este martes."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "Con esa opinión, que no es vinculante, la Corte Suprema quedó en condiciones de decidir"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/procuracion-dictamino-nueva-reeleccion-gildo-insfran-ahora-debera-resolver-corte-suprema_1_13738979.html",
+      "cita": "La causa se originó a partir de una demanda presentada por la coalición opositora Confederación Frente Amplio Formoseño"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "la cláusula beneficia a un gobernador que ocupa los máximos cargos “desde hace 39 años de manera ininterrumpida”"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+      "cita": "El 19 de diciembre de 2024, el máximo tribunal declaró inconstitucional el entonces artículo 132 de la Constitución provincial, que permitía reelegirse sin ningún límite"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "La Convención Constituyente aprobó entonces el actual artículo 156, que autoriza una sola reelección consecutiva y exige dejar pasar un período antes de volver a competir. Pero sumó la cláusula transitoria que pone el contador en cero para quienes están en el poder."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "Esa norma establece que el mandato en curso del gobernador y del vicegobernador “deberá ser considerado como primer período”. Así, Insfrán y su vice, Eber Solís, quedarían habilitados para una nueva reelección, hasta diciembre de 2031."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "El procurador general interino, Eduardo Casal, dictaminó hoy que es inconstitucional la cláusula de la Constitución de Formosa que permitiría a Gildo Insfrán competir en 2027 por un noveno mandato consecutivo como gobernador"
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+      "cita": "El dictamen fue firmado este martes."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "Con esa opinión, que no es vinculante, la Corte Suprema quedó en condiciones de decidir"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/procuracion-dictamino-nueva-reeleccion-gildo-insfran-ahora-debera-resolver-corte-suprema_1_13738979.html",
+      "cita": "La causa se originó a partir de una demanda presentada por la coalición opositora Confederación Frente Amplio Formoseño"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+      "cita": "Sobre la cláusula transitoria, la provincia argumenta que reproduce exactamente la técnica que usó el constituyente nacional en 1994."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "Casal señaló que el contexto es “sustancialmente diverso” a 1994 con la reelección de Carlos Menem."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "En Formosa, en cambio, regía la reelección sin límites"
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+      "cita": "El 19 de diciembre de 2024, el máximo tribunal declaró inconstitucional el entonces artículo 132 de la Constitución provincial, que permitía reelegirse sin ningún límite"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "La Convención Constituyente aprobó entonces el actual artículo 156, que autoriza una sola reelección consecutiva y exige dejar pasar un período antes de volver a competir. Pero sumó la cláusula transitoria que pone el contador en cero para quienes están en el poder."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "Esa norma establece que el mandato en curso del gobernador y del vicegobernador “deberá ser considerado como primer período”. Así, Insfrán y su vice, Eber Solís, quedarían habilitados para una nueva reelección, hasta diciembre de 2031."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "En los tribunales señalan que la intención es resolver antes de fin de año, probablemente el martes próximo."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/15/la-procuracion-dictamino-que-es-inconstitucional-la-clausula-que-permite-a-insfran-buscar-otra-reeleccion-en-formosa/",
+      "cita": "Sobre la cláusula transitoria, la provincia argumenta que reproduce exactamente la técnica que usó el constituyente nacional en 1994."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "Casal señaló que el contexto es “sustancialmente diverso” a 1994 con la reelección de Carlos Menem."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "En Formosa, en cambio, regía la reelección sin límites"
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-procurador-sostiene-que-gildo-insfran-no-pude-ir-por-la-novena-reeleccion-en-formosa-y-define-la-nid15122026/",
+      "cita": "En los tribunales señalan que la intención es resolver antes de fin de año, probablemente el martes próximo."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 1,
+     "dato": "Desde cuándo gobierna Insfrán (1995 según La Nación y elDiarioAR, 2003 según Infobae)",
+     "resuelta": true,
+     "como": "no se pone el año; la portada usa los 39 años que cita textual el dictamen (La Nación e Infobae)"
+    },
+    {
+     "placa": 5,
+     "dato": "Cuándo resuelve la Corte",
+     "resuelta": true,
+     "como": "se dice que busca resolver antes de fin de año, como intención, con La Nación e Infobae; no se da fecha"
+    }
+   ]
+  },
+  "ate-cgt-paros-21-diciembre": {
+   "estado": "ok",
+   "motivos": [
+    "Placa 4: se sacaron las cifras del comunicado de ATE (410.000 puestos, 32.300 empresas, 43,4 % de pobreza, 7,9 % de desocupación), que nadie contrastó con el INDEC ni con otra fuente; van los reclamos del gremio, que están en el comunicado",
+    "Placa 4: la foto era de Franco Bartolacci, presidente del Consejo Interuniversitario Nacional, en el Senado (otra noticia); va una foto de una protesta de ATE (Perfil)",
+    "Placa 2: 'Habrá asambleas en los puestos de trabajo, sin marcha central' parecía de ATE y es la modalidad de la CGT (Ámbito); se reescribió",
+    "Placa 3: los servicios afectados son lo que anunció ATE; se atribuye al comunicado",
+    "No se encontró una respuesta pública del Gobierno nacional a estos paros en las notas ni en búsquedas propias; el carrusel no lleva citas de los gremios contra el Gobierno, cuenta el servicio (quién para, qué se afecta, qué piden). Si la redacción suma una voz gremial, tiene que sumar la del Gobierno",
+    "Sin transcripciones: 0 videos transcriptos"
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "La Confederación General del Trabajo (CGT) convocó para el mismo día un paro de cuatro horas. Habrá asambleas en los puestos de trabajo, sin marcha central.",
+     "despues": "La Confederación General del Trabajo (CGT) convocó para ese día un paro de cuatro horas. Lo hará con asambleas en los puestos de trabajo y sin marcha central."
+    },
+    {
+     "placa": 3,
+     "antes": "Los hospitales atenderán con guardias mínimas.",
+     "despues": "Según el comunicado de ATE, los hospitales atenderán con guardias mínimas."
+    },
+    {
+     "placa": 4,
+     "antes": "En su comunicado enumera 410.000 puestos de trabajo perdidos en tres años, 32.300 empresas cerradas, 43,4 % de pobreza y 7,9 % de desocupación.",
+     "despues": "También pide el pase a planta permanente de los trabajadores precarizados y la anulación de la reforma laboral. Rechaza las privatizaciones y el vaciamiento de organismos públicos."
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-15-15/banco/ate-cgt-paros-21-diciembre/03.jpg"
+   },
+   "copy": "¿Tenés que hacer un trámite en ANSES o en PAMI el lunes 21 de diciembre? 📌 La Asociación Trabajadores del Estado (ATE) convocó un paro nacional de 24 horas con movilización, y la CGT, un paro de cuatro horas el mismo día, con asambleas y sin marcha. Según el comunicado de ATE, PAMI y ANSES atenderán solo emergencias y los hospitales, con guardias mínimas. Deslizá y enterate quién para, qué se afecta y qué reclama ATE.",
+   "fuentes": [
+    "https://www.cronista.com/informacion-gral/anuncian-un-paro-nacional-con-movilizaciones-en-todo-el-pais-el-lunes-21-de-diciembre-quienes-se-adhieren-y-que-pasara-con-los-servicios/ (paro nacional de 24 horas el lunes 21 de diciembre; servicios; reclamos de ATE)",
+    "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079 (CGT: paro de cuatro horas con asambleas y sin marcha centralizada; PAMI y ANSES solo emergencias)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "La protesta estatal coincidirá con la jornada de reclamo definida por la Confederación General del Trabajo (CGT) para ese mismo día, aunque con una modalidad diferente."
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "La Asociación Trabajadores del Estado (ATE) confirmó un paro nacional de 24 horas con movilización para el próximo lunes 21 de diciembre."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "Mientras la central obrera dispuso un cese de tareas de cuatro horas con asambleas en los puestos de trabajo y sin marcha centralizada, el gremio estatal optó por paralizar actividades durante todo el día y movilizarse."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "La protesta estatal coincidirá con la jornada de reclamo definida por la Confederación General del Trabajo (CGT) para ese mismo día, aunque con una modalidad diferente."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "se garantizarán únicamente guardias mínimas en hospitales y atención de urgencias en centros asistenciales de niños, adolescentes y adultos mayores. En PAMI y ANSES solo se atenderán emergencias."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "en la Administración Nacional de Aviación Civil (ANAC) solo estarán garantizados los vuelos sanitarios y de Estado"
+     },
+     {
+      "fuente": "https://www.cronista.com/informacion-gral/anuncian-un-paro-nacional-con-movilizaciones-en-todo-el-pais-el-lunes-21-de-diciembre-quienes-se-adhieren-y-que-pasara-con-los-servicios/",
+      "cita": "De acuerdo con el comunicado de ATE, tanto el Programa de Atención Médica Integral (PAMI) como la Administración Nacional de la Seguridad Social (ANSES) limitarán su atención a situaciones de emergencia durante el lunes 21 de diciembre."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "La Asociación Trabajadores del Estado (ATE) confirmó un paro nacional de 24 horas con movilización para el próximo lunes 21 de diciembre."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "Mientras la central obrera dispuso un cese de tareas de cuatro horas con asambleas en los puestos de trabajo y sin marcha centralizada, el gremio estatal optó por paralizar actividades durante todo el día y movilizarse."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.cronista.com/informacion-gral/anuncian-un-paro-nacional-con-movilizaciones-en-todo-el-pais-el-lunes-21-de-diciembre-quienes-se-adhieren-y-que-pasara-con-los-servicios/",
+      "cita": "Entre los principales reclamos de la organización se encuentran la recomposición inmediata de salarios y jubilaciones, el pase a planta permanente de los trabajadores precarizados y el rechazo a las privatizaciones y al vaciamiento de organismos públicos. También exige la anulación de la reforma laboral"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "se garantizarán únicamente guardias mínimas en hospitales y atención de urgencias en centros asistenciales de niños, adolescentes y adultos mayores. En PAMI y ANSES solo se atenderán emergencias."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "en la Administración Nacional de Aviación Civil (ANAC) solo estarán garantizados los vuelos sanitarios y de Estado"
+     },
+     {
+      "fuente": "https://www.cronista.com/informacion-gral/anuncian-un-paro-nacional-con-movilizaciones-en-todo-el-pais-el-lunes-21-de-diciembre-quienes-se-adhieren-y-que-pasara-con-los-servicios/",
+      "cita": "De acuerdo con el comunicado de ATE, tanto el Programa de Atención Médica Integral (PAMI) como la Administración Nacional de la Seguridad Social (ANSES) limitarán su atención a situaciones de emergencia durante el lunes 21 de diciembre."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "La Asociación Trabajadores del Estado (ATE) confirmó un paro nacional de 24 horas con movilización para el próximo lunes 21 de diciembre."
+     },
+     {
+      "fuente": "https://www.cronista.com/informacion-gral/anuncian-un-paro-nacional-con-movilizaciones-en-todo-el-pais-el-lunes-21-de-diciembre-quienes-se-adhieren-y-que-pasara-con-los-servicios/",
+      "cita": "Entre los principales reclamos de la organización se encuentran la recomposición inmediata de salarios y jubilaciones, el pase a planta permanente de los trabajadores precarizados y el rechazo a las privatizaciones y al vaciamiento de organismos públicos. También exige la anulación de la reforma laboral"
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.ambito.com/politica/paro-nacional-ate-cuales-son-los-servicios-afectados-y-como-funcionaran-el-21-diciembre-n6356079",
+      "cita": "La Asociación Trabajadores del Estado (ATE) confirmó un paro nacional de 24 horas con movilización para el próximo lunes 21 de diciembre."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "Cifras de puestos perdidos, empresas cerradas, pobreza y desocupación del comunicado de ATE, sin contraste con el INDEC",
+     "resuelta": true,
+     "como": "se sacaron de la placa"
+    },
+    {
+     "placa": 3,
+     "dato": "Alcance real de la atención en PAMI, ANSES y ANAC",
+     "resuelta": true,
+     "como": "se atribuye al comunicado de ATE, que es lo que anunció el gremio"
+    }
+   ]
+  },
+  "ailen-oggero-recompensa-video": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables: la portada es una foto de Casa Rosada de un convenio por una ruta nacional con Santa Fe (ajena al caso), otra del banco es de la absolución de una fiscal en otra causa, y el cierre no tiene foto; solo queda una foto real del caso (La Capital, 1200x675)",
+    "Para la redacción, si se rearma a mano: los datos se confirman en La Capital y El Ciudadano (recompensa de $25 millones por la resolución 4.699/26 del Ministerio de Justicia y Seguridad de Santa Fe; video del Ministerio Público de la Acusación; 38 minutos en la escena); falta saber quién suspendió a la fiscal María Verónica Ballari y cuándo"
+   ]
+  }
+ }
+}

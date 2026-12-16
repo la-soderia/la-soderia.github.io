@@ -1,0 +1,338 @@
+{
+ "edicion": "2026-12-16-15",
+ "hora": "2026-12-16T15:24:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "uba-ingresantes-informe-cbc-56-no-preparados": {
+   "estado": "frenar",
+   "motivos": [
+    "La foto de la placa 3 (Perfil) es de banco de imágenes: una chica con el celular en una escalinata que no es de la UBA ni del CBC.",
+    "El banco tiene 3 fotos reales distintas (la de la placa 2 y la de la placa 4 son la misma toma de la Facultad de Medicina), y 5 placas necesitan al menos 4 distintas.",
+    "Además, la fecha de difusión del informe (miércoles 16 de diciembre) no cierra: La Nación lo publicó el 15."
+   ]
+  },
+  "ley-defensa-soberania-diputados-cels-amnistia": {
+   "estado": "ok",
+   "motivos": [
+    "La cita de Paula Litvachky estaba cambiada (“la vuelve muy peligrosa”); se copió como la publicó elDiarioAR (“lo vuelve muy peligroso”).",
+    "Se sumó la voz del Gobierno: el posteo de Juan Pablo Carreira, director de Comunicación Digital, que recordó Amnistía (elDiarioAR).",
+    "“La sesión empezó” se cambió por la sesión convocada para el miércoles 16; al cerrar la verificación no había resultado de la votación confirmado.",
+    "La portada sigue con la foto de Diego Santilli (jefe de Gabinete) porque es la única del banco que da para portada a sangre; la de Santiago Caputo, que impulsa la ley, queda en el cierre. La redacción puede preferir otra foto de Caputo.",
+    "Sin transcripciones de video para este tema."
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "*Diputados trata la ley de Defensa de la Soberanía Nacional, conocida como Ley Malvinas.* La sesión empezó el miércoles 16 de diciembre. El proyecto lo impulsa el asesor presidencial Santiago Caputo y reemplaza la Ley 26.659 (Pino Solanas).",
+     "despues": "*Diputados trata la ley de Defensa de la Soberanía Nacional, conocida como Ley Malvinas*, en la sesión del miércoles 16 de diciembre. La impulsa Santiago Caputo, asesor presidencial. Deroga la Ley 26.659 (Pino Solanas) y endurece las penas a quien explote recursos en Malvinas sin autorización argentina. Si se aprueba, pasa al Senado."
+    },
+    {
+     "placa": 3,
+     "antes": "*El artículo 129 sanciona las campañas de injerencia extranjera que ocultan su vínculo con un Estado.* Deja afuera la diplomacia, el periodismo, la investigación académica y el lobby a cara descubierta. Opositores y aliados pidieron eliminar ese título.",
+     "despues": "*El artículo 129 sanciona las campañas de injerencia extranjera que ocultan su vínculo con un Estado extranjero.* Deja afuera la diplomacia, el periodismo, la investigación académica y el lobby a cara descubierta. Opositores y aliados advirtieron que la redacción es ambigua y pidieron eliminar ese título."
+    },
+    {
+     "placa": 4,
+     "antes": "*El CELS y Amnistía Internacional Argentina denunciaron amenazas y hostigamiento antes de la votación.* Paula Litvachky, directora ejecutiva del CELS, había advertido que la redacción tiene un “nivel de indefinición” que la vuelve “muy peligrosa”. El oficialismo sostiene que cuenta con los votos para aprobarlo y admite reparos en algunos artículos.",
+     "despues": "*El Centro de Estudios Legales y Sociales (CELS) y Amnistía Internacional Argentina denunciaron amenazas y hostigamiento.* Paula Litvachky, directora ejecutiva del CELS, advirtió que el proyecto tiene un “nivel de indefinición” que lo vuelve “muy peligroso”. Juan Pablo Carreira, director de Comunicación Digital del Gobierno, escribió que esperaba la ley para que ciertas organizaciones “no puedan interferir más en las cuestiones internas argentinas”."
+    },
+    {
+     "placa": 5,
+     "antes": "¿Seguiste el debate de la Ley Malvinas?",
+     "despues": "¿Tiene que entrar la injerencia extranjera en una ley sobre Malvinas?"
+    }
+   ],
+   "copy": "¿Seguís lo que pasa en el Congreso? Diputados trata este miércoles la Ley Malvinas. Además de endurecer las penas a quien explote recursos en las islas sin autorización argentina, el proyecto que impulsa el asesor presidencial Santiago Caputo incluye un artículo que sanciona las campañas de “injerencia extranjera”. El CELS y Amnistía Internacional denunciaron amenazas antes de la votación, y desde el Gobierno Juan Pablo Carreira escribió que espera la ley para que ciertas organizaciones “no puedan interferir más”. Te contamos qué dice el texto y quién dijo qué.",
+   "fuentes": [
+    "https://www.ambito.com/politica/diputados-sesiona-la-reforma-y-la-ley-malvinas-como-protagonistas-n6356103 (sesión del miércoles 16 de diciembre; la ley Malvinas deberá ir al Senado)",
+    "https://www.cronista.com/economia-politica/ley-malvinas-las-cinco-claves-del-proyecto-que-debate-diputados-y-los-articulos-mas-polemicos/ (deroga la Ley 26.659; artículo 129; prisión de hasta 20 años)",
+    "https://www.eldiarioar.com/politica/cels-amnistia-denuncian-amenazas-e-intentos-intimidacion-previa-votacion-ley-soberania_1_13741498.html (denuncia del CELS y Amnistía; cita de Litvachky; posteo de Juan Pablo Carreira)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.ambito.com/politica/diputados-sesiona-la-reforma-y-la-ley-malvinas-como-protagonistas-n6356103",
+      "cita": "Además, se debatirá la ley de Defensa de la soberanía nacional y el nuevo régimen de Biocombustibles."
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/ley-malvinas-las-cinco-claves-del-proyecto-que-debate-diputados-y-los-articulos-mas-polemicos/",
+      "cita": "El primer título, que podría aprobarse por unanimidad, deroga la Ley 26.659 (Ley Pino Solanas)"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/diputados-sesiona-la-reforma-y-la-ley-malvinas-como-protagonistas-n6356103",
+      "cita": "De aprobarse, a diferencia de las otras dos leyes, deberá ir al Senado para su sanción definitiva."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/ley-malvinas-las-cinco-claves-del-proyecto-que-debate-diputados-y-los-articulos-mas-polemicos/",
+      "cita": "El proyecto aclara que quedan afuera del castigo las tareas diplomáticas, el periodismo, la investigación académica y el lobby o representación de intereses ejercidos a cara descubierta y dentro de la ley."
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/ley-malvinas-las-cinco-claves-del-proyecto-que-debate-diputados-y-los-articulos-mas-polemicos/",
+      "cita": "opositores y aliados salieron a advertir que la redacción resulta ambigua y podría afectar la libertad de expresión y la labor de las organizaciones no gubernamentales, razón por la cual solicitaron la eliminación íntegra del título."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/cels-amnistia-denuncian-amenazas-e-intentos-intimidacion-previa-votacion-ley-soberania_1_13741498.html",
+      "cita": "La directora ejecutiva del CELS, Paula Litvachky, había advertido previamente que la redacción del proyecto presenta un \"nivel de indefinición\" que lo vuelve \"muy peligroso\""
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/cels-amnistia-denuncian-amenazas-e-intentos-intimidacion-previa-votacion-ley-soberania_1_13741498.html",
+      "cita": "una publicación del director de Comunicación Digital del Gobierno y responsable de la Oficina de Respuesta Oficial, Juan Pablo Carreira, quien escribió que esperaba la aprobación de un artículo de la futura ley para que determinadas organizaciones \"no puedan interferir más en las cuestiones internas argentinas\"."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/cels-amnistia-denuncian-amenazas-e-intentos-intimidacion-previa-votacion-ley-soberania_1_13741498.html",
+      "cita": "La directora ejecutiva del CELS, Paula Litvachky, había advertido previamente que la redacción del proyecto presenta un \"nivel de indefinición\" que lo vuelve \"muy peligroso\""
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/cels-amnistia-denuncian-amenazas-e-intentos-intimidacion-previa-votacion-ley-soberania_1_13741498.html",
+      "cita": "una publicación del director de Comunicación Digital del Gobierno y responsable de la Oficina de Respuesta Oficial, Juan Pablo Carreira, quien escribió que esperaba la aprobación de un artículo de la futura ley para que determinadas organizaciones \"no puedan interferir más en las cuestiones internas argentinas\"."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.ambito.com/politica/diputados-sesiona-la-reforma-y-la-ley-malvinas-como-protagonistas-n6356103",
+      "cita": "Además, se debatirá la ley de Defensa de la soberanía nacional y el nuevo régimen de Biocombustibles."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "“La sesión empezó el miércoles 16”: ninguna nota confirma el inicio ni el resultado",
+     "resuelta": true,
+     "como": "se escribió que la ley se trata en la sesión del miércoles 16, como dicen Ámbito y El Cronista"
+    },
+    {
+     "placa": 4,
+     "dato": "La cita de Litvachky estaba alterada (“la vuelve muy peligrosa”)",
+     "resuelta": true,
+     "como": "se copió textual de elDiarioAR"
+    },
+    {
+     "placa": 4,
+     "dato": "Faltaba qué dijo el Gobierno",
+     "resuelta": true,
+     "como": "se sumó el posteo de Juan Pablo Carreira citado por Amnistía en elDiarioAR"
+    }
+   ]
+  },
+  "fmi-tercera-revision-dispensa-meta-fiscal": {
+   "estado": "ok",
+   "motivos": [
+    "La cita de Kristalina Georgieva tenía comillas dobles y un “Hay que garantizar” que no es textual; queda solo la frase textual de elDiarioAR.",
+    "Se sumó la voz del Gobierno (Luis Caputo, Infobae) y adónde va la plata: el vencimiento de enero.",
+    "La placa 4 muestra a Luis Caputo detrás de la cita de Georgieva porque es la única foto del banco que da a sangre para ese diseño; el nombre de Georgieva va debajo de la cita.",
+    "Sin transcripciones de video para este tema."
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "*El directorio del Fondo Monetario Internacional aprobó la tercera revisión del acuerdo con la Argentina y habilitó unos US$ 900 millones.* Lo hizo el martes 15 de diciembre. Con este giro, el programa suma US$ 16.700 millones desde abril de 2025.",
+     "despues": "*El directorio del Fondo Monetario Internacional (FMI) aprobó la tercera revisión del acuerdo con la Argentina y habilitó unos US$ 900 millones.* Lo hizo el martes 15 de diciembre. Luis Caputo, ministro de Economía, explicó que la usará para pagar la deuda que vence en enero, de US$ 4.400 millones."
+    },
+    {
+     "placa": 3,
+     "antes": "*El Gobierno no alcanzó la meta de superávit primario de fines de junio de 2026 y el FMI concedió una dispensa.* El equipo económico atribuyó el desvío a la postergación de la declaración jurada de Ganancias. El Fondo calificó el desempeño del programa de sólido y destacó que se superó el objetivo de reservas.",
+     "despues": "*El Gobierno no cumplió la meta de superávit primario de fines de junio de 2026.* El FMI le dio una dispensa, un permiso por ese incumplimiento. El equipo económico lo atribuyó a la postergación de la declaración jurada de Ganancias. El Fondo igual calificó de “sólido” el desempeño del programa."
+    },
+    {
+     "placa": 4,
+     "antes": "Hay que garantizar “que los beneficios de la estabilización se distribuyan *de manera más amplia*”",
+     "despues": "Que los beneficios de la estabilización se distribuyan *de manera más amplia*"
+    },
+    {
+     "placa": 5,
+     "antes": "¿Sentiste mejoras en tu bolsillo este año?",
+     "despues": "¿Te llegaron a vos los beneficios de la estabilización?"
+    }
+   ],
+   "copy": "¿Sabés de dónde sale la plata para pagar la deuda? El directorio del FMI aprobó la tercera revisión del acuerdo con la Argentina y habilitó unos US$ 900 millones. El Gobierno no cumplió la meta fiscal de junio y el Fondo le dio una dispensa. Kristalina Georgieva, directora gerente del FMI, pidió que los beneficios de la estabilización se distribuyan de manera más amplia. Te contamos qué aprobó, qué meta no se cumplió y adónde va la plata.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/ (US$900 millones; dispensa por el saldo fiscal primario de fines de junio de 2026)",
+    "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/ (martes 15 de diciembre; postergación de la declaración jurada de Ganancias; vencimiento de USD 4.400 millones en enero)",
+    "https://www.eldiarioar.com/economia/fmi-aprobo-envio-us-900-millones-argentina-advirtio-reservas-insuficientes-intervenciones-controlar-dolar_1_13740082.html (frase textual de Kristalina Georgieva)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+      "cita": "La decisión del Directorio habilita un desembolso inmediato de aproximadamente US$900 millones"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/",
+      "cita": "Este martes, el Directorio Ejecutivo del Fondo Monetario Internacional (FMI) aprobó la tercera revisión del acuerdo con la Argentina y destrabó un desembolso de USD 900 millones."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/",
+      "cita": "Los fondos ya fueron contemplados por Caputo para el pago del vencimiento."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+      "cita": "una dispensa por el incumplimiento del criterio de desempeño correspondiente al saldo fiscal primario de fines de junio de 2026"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/",
+      "cita": "En el equipo económico atribuyen ese desvío a la postergación de la aplicación del impuesto a las Ganancias."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+      "cita": "“El desempeño del programa durante la tercera revisión fue sólido”, agregó el directorio."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.eldiarioar.com/economia/fmi-aprobo-envio-us-900-millones-argentina-advirtio-reservas-insuficientes-intervenciones-controlar-dolar_1_13740082.html",
+      "cita": "garantizar \"que los beneficios de la estabilización se distribuyan de manera más amplia\""
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.eldiarioar.com/economia/fmi-aprobo-envio-us-900-millones-argentina-advirtio-reservas-insuficientes-intervenciones-controlar-dolar_1_13740082.html",
+      "cita": "garantizar \"que los beneficios de la estabilización se distribuyan de manera más amplia\""
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+      "cita": "La decisión del Directorio habilita un desembolso inmediato de aproximadamente US$900 millones"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "“Hay que garantizar” no es textual de Georgieva",
+     "resuelta": true,
+     "como": "queda solo el fragmento textual entre comillas"
+    },
+    {
+     "placa": 3,
+     "dato": "La causa del desvío es la versión del Gobierno",
+     "resuelta": true,
+     "como": "se atribuye al equipo económico"
+    }
+   ]
+  },
+  "cepal-recorta-crecimiento-argentina-1-2": {
+   "estado": "frenar",
+   "motivos": [
+    "La foto de la placa 2 es una ilustración hecha con IA, la de la placa 3 es una postal de Florianópolis y la de la placa 4 es un restaurante de San Pablo (Brasil).",
+    "En el banco quedan solo dos o tres fotos reales de la Argentina o de la CEPAL; no alcanzan para 5 placas."
+   ]
+  },
+  "chile-respaldo-malvinas-politico-no-operativo": {
+   "estado": "ok",
+   "motivos": [
+    "La foto de la placa 2 era de José Antonio Kast con otra persona, no del canciller: va la de Francisco Pérez Mackenna (Perfil, AFP).",
+    "La placa 3 lleva la foto de Kast (La Gaceta) en lugar de una reunión sin identificar; la placa 4, la del buque Danstar.",
+    "Se sumaron la frase textual de Alejandro Riquelme y el permiso que exige la Argentina (Decreto 256 de 2010, sin el número en la placa porque el diseño no lleva fuente).",
+    "Sin transcripciones de video para este tema."
+   ],
+   "correcciones": [
+    {
+     "placa": 3,
+     "antes": "*Alejandro Riquelme, diputado del Partido Republicano, propuso retirar el respaldo chileno por falta de reciprocidad.* Es el partido del presidente José Antonio Kast. La comisión aprobó por unanimidad pedir a la Cancillería que informe sobre los efectos jurídicos del apoyo.",
+     "despues": "*Alejandro Riquelme, diputado del Partido Republicano, propuso retirar el respaldo chileno por falta de reciprocidad.* Es el partido del presidente José Antonio Kast. “Tenemos que quitar el respaldo chileno a las pretensiones argentinas sobre las Islas”, sostuvo. La comisión aprobó por unanimidad pedir a la Cancillería que informe sobre los efectos jurídicos del apoyo."
+    },
+    {
+     "placa": 4,
+     "antes": "*El buque Danstar reabrirá la ruta comercial entre Punta Arenas y las Islas Malvinas.* El canciller explicó que el puerto depende de las autoridades del Reino Unido y que el Estado chileno no puede autorizar ni obstaculizar operaciones privadas.",
+     "despues": "*El buque chileno Danstar quiere reabrir la ruta comercial entre Punta Arenas y las Islas Malvinas, que estaba cortada.* La Argentina exige un permiso propio para operar en las islas. Pérez Mackenna dijo que tramitarlo es decisión exclusiva de la empresa."
+    },
+    {
+     "placa": 5,
+     "antes": "¿Los aliados de la región apoyan el reclamo por Malvinas?",
+     "despues": "¿Alcanza con un apoyo político al reclamo por Malvinas?"
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-16-15/banco/chile-respaldo-malvinas-politico-no-operativo/03.jpg",
+    "3": "carruseles/fotos/2026-12-16-15/banco/chile-respaldo-malvinas-politico-no-operativo/04.jpg",
+    "4": "carruseles/fotos/2026-12-16-15/banco/chile-respaldo-malvinas-politico-no-operativo/07.jpg"
+   },
+   "copy": "¿Qué apoyo tiene el reclamo por Malvinas en la región? Francisco Pérez Mackenna, canciller de Chile, dijo que el respaldo de su país es “político, más bien no operativo”. En la misma sesión, Alejandro Riquelme, diputado del partido del presidente José Antonio Kast, propuso retirarlo. Y el buque chileno Danstar quiere reabrir la ruta entre Punta Arenas y las islas. Te contamos qué pasó.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/ (martes 15 de diciembre; cita de Pérez Mackenna; cita de Riquelme)",
+    "https://www.ambito.com/politica/chile-ratifico-su-respaldo-la-argentina-malvinas-pero-aclaro-que-no-implica-apoyo-operativo-n6356502 (comisión; pedido de informe aprobado por unanimidad)",
+    "https://www.perfil.com/internacional/el-canciller-de-chile-aclaro-que-el-apoyo-a-la-argentina-por-malvinas-es-politico-no-operativo-aXBBc0X6G5SG (ruta interrumpida desde 2011; Decreto 256 de 2010; foto de Pérez Mackenna, AFP)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/",
+      "cita": "“Nuestro respaldo a los derechos argentinos en la cuestión Malvinas, vigente desde el año 92, es político, más bien no operativo”."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/",
+      "cita": "Esa fue la definición central que el canciller Francisco Pérez Mackenna ofreció ayer, martes, ante la Comisión de Relaciones Exteriores de la Cámara de Diputados."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/politica/chile-ratifico-su-respaldo-la-argentina-malvinas-pero-aclaro-que-no-implica-apoyo-operativo-n6356502",
+      "cita": "El diputado oficialista Alejandro Riquelme, del Partido Republicano - la fuerza del presidente José Antonio Kast-, incluso propuso retirar ese apoyo por considerar que no existe reciprocidad. “Tenemos que quitar el respaldo chileno a las pretensiones argentinas sobre las Islas”, sostuvo."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/",
+      "cita": "un pedido aprobado por unanimidad para que la Cancillería realice un informe sobre los efectos jurídicos del apoyo chileno a la posición argentina sobre las Malvinas."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/internacional/el-canciller-de-chile-aclaro-que-el-apoyo-a-la-argentina-por-malvinas-es-politico-no-operativo-aXBBc0X6G5SG",
+      "cita": "La embarcación busca restablecer la conexión comercial entre Punta Arenas y las islas, interrumpida desde 2011, pero su recorrido abrió una discusión sobre los permisos que exige la Argentina"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/",
+      "cita": "la eventual tramitación del decreto 256 es decisión exclusiva de la empresa privada"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/el-canciller-de-chile-aclaro-que-el-apoyo-a-la-argentina-por-malvinas-es-politico-no-operativo-aXBBc0X6G5SG",
+      "cita": "la eventual presentación de documentación vinculada con el Decreto 256 de 2010 queda bajo responsabilidad de la empresa."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/internacional/el-canciller-de-chile-aclaro-que-el-apoyo-a-la-argentina-por-malvinas-es-politico-no-operativo-aXBBc0X6G5SG",
+      "cita": "La embarcación busca restablecer la conexión comercial entre Punta Arenas y las islas, interrumpida desde 2011, pero su recorrido abrió una discusión sobre los permisos que exige la Argentina"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/",
+      "cita": "la eventual tramitación del decreto 256 es decisión exclusiva de la empresa privada"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/el-canciller-de-chile-aclaro-que-el-apoyo-a-la-argentina-por-malvinas-es-politico-no-operativo-aXBBc0X6G5SG",
+      "cita": "la eventual presentación de documentación vinculada con el Decreto 256 de 2010 queda bajo responsabilidad de la empresa."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/16/el-gobierno-de-chile-aseguro-que-el-respaldo-a-la-argentina-sobre-la-soberania-de-malvinas-es-politico-no-operativo/",
+      "cita": "“Nuestro respaldo a los derechos argentinos en la cuestión Malvinas, vigente desde el año 92, es político, más bien no operativo”."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "La foto no era del canciller",
+     "resuelta": true,
+     "como": "se cambió por la foto de Pérez Mackenna con epígrafe de Perfil (AFP)"
+    },
+    {
+     "placa": 4,
+     "dato": "Alcance del permiso argentino",
+     "resuelta": true,
+     "como": "se escribió “para operar en las islas”, como la nota verbal de 2011 que citan Infobae y Perfil (ingreso y carga y descarga)"
+    }
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
  "edicion": "2026-12-16-11",
  "tema_id": "inflacion-noviembre-1-5-canastas-indec",
- "generado": "2026-12-16T14:18:47Z",
+ "generado": "2026-12-16T14:18:56Z",
  "aviso": "Texto automático (subtítulos de YouTube o whisper.cpp; ver fuente_texto de cada video): puede tener errores. Escuchar el video antes de usar una cita; se atribuye como una cita escrita, con medio y minuto.",
  "videos_en_notas": 2,
  "videos": [
@@ -120,14 +120,147 @@
      "verificar": true
     }
    ]
-  }
- ],
- "no_procesados": [
+  },
   {
    "url": "https://cdn.jwplayer.com/videos/PlzPRW4S-kTExGaWf.mp4",
    "medio": "La Nación",
    "nota_url": "https://www.lanacion.com.ar/politica/milei-celebro-la-baja-de-la-inflacion-con-un-video-hecho-con-ia-donde-debate-con-el-fantasma-de-la-nid15122026/",
-   "error": "no se procesó (tope por tema o por corrida)"
+   "tipo": "archivo",
+   "titulo": "aSPKSNYe-34587899",
+   "canal": "",
+   "duracion_s": null,
+   "fecha_video": "20261215",
+   "es_vivo": false,
+   "segundos_descarga": 2,
+   "modelo": "base",
+   "fuente_texto": "transcripción propia (whisper.cpp, modelo base)",
+   "segundos_transcripcion": 6,
+   "duracion_transcripta_s": 46,
+   "texto": [
+    {
+     "t": 0,
+     "hasta": 2,
+     "texto": "[Música de cierre]",
+     "minuto": "0:00"
+    },
+    {
+     "t": 2,
+     "hasta": 4,
+     "texto": "Imprimirla.",
+     "minuto": "0:02"
+    },
+    {
+     "t": 8,
+     "hasta": 11,
+     "texto": "[Música de cierre]",
+     "minuto": "0:08"
+    },
+    {
+     "t": 11,
+     "hasta": 13,
+     "texto": "Salir acá, fantasma.",
+     "minuto": "0:11"
+    },
+    {
+     "t": 13,
+     "hasta": 18,
+     "texto": "Dala, hagamos un plan platita para 2027, aumentemos el gasto.",
+     "minuto": "0:13"
+    },
+    {
+     "t": 18,
+     "hasta": 20,
+     "texto": "Si nosotros inyectamos plata,",
+     "minuto": "0:18"
+    },
+    {
+     "t": 20,
+     "hasta": 22,
+     "texto": "lo único que vamos a generar es más inflación,",
+     "minuto": "0:20"
+    },
+    {
+     "t": 22,
+     "hasta": 24,
+     "texto": "y eso perjudica los más vulnerables.",
+     "minuto": "0:22"
+    },
+    {
+     "t": 24,
+     "hasta": 26,
+     "texto": "Pero siempre se hizo así.",
+     "minuto": "0:24"
+    },
+    {
+     "t": 26,
+     "hasta": 27,
+     "texto": "y cómo no fue malo.",
+     "minuto": "0:26"
+    },
+    {
+     "t": 27,
+     "hasta": 33,
+     "texto": "No pensaba, dale la maquillita para ganar las elecciones un poquito.",
+     "minuto": "0:27"
+    },
+    {
+     "t": 33,
+     "hasta": 38,
+     "texto": "Olvidate, conmigo no, no voy a ruinar el sueldo de los trabajadores.",
+     "minuto": "0:33"
+    },
+    {
+     "t": 38,
+     "hasta": 41,
+     "texto": "Yo no voy a entregar mi reputación ni mi legado histórico,",
+     "minuto": "0:38"
+    },
+    {
+     "t": 41,
+     "hasta": 44,
+     "texto": "haciendo una barra basada monstruosa como hicieron todos.",
+     "minuto": "0:41"
+    },
+    {
+     "t": 44,
+     "hasta": 46,
+     "texto": "Alguien tiene que hacer las cosas bien.",
+     "minuto": "0:44"
+    }
+   ],
+   "citas": [
+    {
+     "segundo": 13,
+     "minuto": "0:13",
+     "texto": "Dala, hagamos un plan platita para 2027, aumentemos el gasto.",
+     "verificar": true
+    },
+    {
+     "segundo": 18,
+     "minuto": "0:18",
+     "texto": "Si nosotros inyectamos plata, lo único que vamos a generar es más inflación, y eso perjudica los más vulnerables.",
+     "verificar": true
+    },
+    {
+     "segundo": 27,
+     "minuto": "0:27",
+     "texto": "No pensaba, dale la maquillita para ganar las elecciones un poquito.",
+     "verificar": true
+    },
+    {
+     "segundo": 33,
+     "minuto": "0:33",
+     "texto": "Olvidate, conmigo no, no voy a ruinar el sueldo de los trabajadores.",
+     "verificar": true
+    },
+    {
+     "segundo": 38,
+     "minuto": "0:38",
+     "texto": "Yo no voy a entregar mi reputación ni mi legado histórico, haciendo una barra basada monstruosa como hicieron todos.",
+     "verificar": true
+    }
+   ]
   }
- ]
+ ],
+ "no_procesados": []
 }

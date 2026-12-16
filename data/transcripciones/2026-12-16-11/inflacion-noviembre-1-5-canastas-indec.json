@@ -1,17 +1,128 @@
 {
  "edicion": "2026-12-16-11",
  "tema_id": "inflacion-noviembre-1-5-canastas-indec",
- "generado": "2026-12-16T14:18:34Z",
+ "generado": "2026-12-16T14:18:47Z",
  "aviso": "Texto automático (subtítulos de YouTube o whisper.cpp; ver fuente_texto de cada video): puede tener errores. Escuchar el video antes de usar una cita; se atribuye como una cita escrita, con medio y minuto.",
  "videos_en_notas": 2,
- "videos": [],
- "no_procesados": [
+ "videos": [
   {
    "url": "https://cdn.jwplayer.com/videos/JeVDPlLf-HeIT2Id1.mp4",
    "medio": "Infobae",
    "nota_url": "https://www.infobae.com/economia/2026/12/15/el-fantasma-de-la-inflacion-la-maquinita-y-el-plan-platita-el-video-hecho-con-ia-con-el-que-milei-festejo-la-inflacion-de-15/",
-   "error": "no se procesó (tope por tema o por corrida)"
-  },
+   "tipo": "archivo",
+   "titulo": "S4ohf67S-34105382",
+   "canal": "",
+   "duracion_s": null,
+   "fecha_video": "20261215",
+   "es_vivo": false,
+   "segundos_descarga": 2,
+   "modelo": "base",
+   "fuente_texto": "transcripción propia (whisper.cpp, modelo base)",
+   "segundos_transcripcion": 9,
+   "duracion_transcripta_s": 46,
+   "texto": [
+    {
+     "t": 0,
+     "hasta": 2,
+     "texto": "(Música)",
+     "minuto": "0:00"
+    },
+    {
+     "t": 2,
+     "hasta": 4,
+     "texto": "Impremirla.",
+     "minuto": "0:02"
+    },
+    {
+     "t": 8,
+     "hasta": 11,
+     "texto": "(Música)",
+     "minuto": "0:08"
+    },
+    {
+     "t": 11,
+     "hasta": 13,
+     "texto": "Salir acá, fantasma.",
+     "minuto": "0:11"
+    },
+    {
+     "t": 13,
+     "hasta": 18,
+     "texto": "Dala, hagamos un plan platita para 2027. O metemos el gacha.",
+     "minuto": "0:13"
+    },
+    {
+     "t": 18,
+     "hasta": 22,
+     "texto": "Si nosotros inyectamos plata, lo único que vamos a generar es más inflación.",
+     "minuto": "0:18"
+    },
+    {
+     "t": 22,
+     "hasta": 24,
+     "texto": "Y eso perjudica los más vulnerables.",
+     "minuto": "0:22"
+    },
+    {
+     "t": 24,
+     "hasta": 26,
+     "texto": "Pero siempre se hizo así.",
+     "minuto": "0:24"
+    },
+    {
+     "t": 26,
+     "hasta": 28,
+     "texto": "Y como no fue, malo.",
+     "minuto": "0:26"
+    },
+    {
+     "t": 28,
+     "hasta": 32,
+     "texto": "Dale la maquinita para ganar las elecciones un poquito.",
+     "minuto": "0:28"
+    },
+    {
+     "t": 32,
+     "hasta": 39,
+     "texto": "Olvidate, conmigo no, no voy a ruinar el sueldo de los trabajadores, yo no voy a entregar",
+     "minuto": "0:32"
+    },
+    {
+     "t": 39,
+     "hasta": 43,
+     "texto": "mi reputación ni mi legado histórico haciendo una barra basada monstruosa como hicieron",
+     "minuto": "0:39"
+    },
+    {
+     "t": 43,
+     "hasta": 46,
+     "texto": "todos, alguien tiene que hacer las cosas bien.",
+     "minuto": "0:43"
+    }
+   ],
+   "citas": [
+    {
+     "segundo": 18,
+     "minuto": "0:18",
+     "texto": "Si nosotros inyectamos plata, lo único que vamos a generar es más inflación.",
+     "verificar": true
+    },
+    {
+     "segundo": 28,
+     "minuto": "0:28",
+     "texto": "Dale la maquinita para ganar las elecciones un poquito.",
+     "verificar": true
+    },
+    {
+     "segundo": 32,
+     "minuto": "0:32",
+     "texto": "Olvidate, conmigo no, no voy a ruinar el sueldo de los trabajadores, yo no voy a entregar mi reputación ni mi legado histórico haciendo una barra basada monstruosa como hicieron todos, alguien tiene que hacer las cosas bien.",
+     "verificar": true
+    }
+   ]
+  }
+ ],
+ "no_procesados": [
   {
    "url": "https://cdn.jwplayer.com/videos/PlzPRW4S-kTExGaWf.mp4",
    "medio": "La Nación",

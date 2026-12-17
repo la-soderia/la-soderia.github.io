@@ -37,8 +37,8 @@ Reglas (ver CURADURIA.md y CRITERIO-SODA.md):
      Las frases de inexistencia ("sin registro", "no hay pruebas", "nadie puede probar") y las absolutas ("nunca",
      "jamás", "nadie", "ningún", "único") solo pasan si una fuente del tema lo dice con esas mismas palabras: notas
      completas, primarias, "fuentes" o "respaldo" de la verificación. No mira las citas textuales entre comillas.
- 17. Oraciones de hasta 25 palabras en las placas (10/12/2026, referencia Corta: que no quede un choclo de texto).
- 20. Ninguna placa interior pasa de 70 palabras (estudio de Corta, 14/12/2026: con más, el carrusel rinde 0,69).
+ 17. Oraciones de hasta 15 palabras en las placas (10/12/2026, referencia Corta: que no quede un choclo de texto; bajó de 25 a 15 el 17/12/2026, pedido de J).
+ 20. Ninguna placa interior pasa de 40 palabras (estudio de Corta, 14/12/2026; bajó de 70 a 40 el 17/12/2026, pedido de J: Corta escribe 34 por placa).
  21. Si el carrusel cuenta algo del Gobierno nacional con la voz de otra persona, una placa dice qué dijo o respondió el
      Gobierno ("¿Qué dijo el Gobierno?", "lo niega", "no respondió"), con el dato que lo contradice.
  22. El dato mensual del INDEC no va solo: va contra lo que prometió o dijo el Gobierno (promesa, chequeo o su voz) o con
@@ -456,7 +456,7 @@ def norm_cifra(t):
 # Medido sobre 15 carruseles de Corta (criterio/2026-12-referencia-corta/CORTA.md): en total de palabras estamos parecidos,
 # pero ellos escriben oraciones de 11 palabras (nosotros 17), casi nunca pasan las 25 y cada placa arranca con una entrada
 # que se lee de un vistazo (cifra o título corto). Eso es lo que evita el "choclo de texto" (J, 10/12/2026).
-MAX_PALABRAS_ORACION = 25
+MAX_PALABRAS_ORACION = 15
 MAX_PALABRAS_ENTRADA = 6
 MIN_PALABRAS_SIN_ENTRADA = 12
 RE_CITA_TEXTUAL = re.compile(r"[“\"«][^”\"»]{3,}[”\"»]")
@@ -475,7 +475,7 @@ def cuerpos_placa(p):
 
 
 def falla_livianas(t, medios_lista):
-    """Regla 17: ninguna oración de más de 25 palabras (las citas textuales no cuentan).
+    """Regla 17: ninguna oración de más de 15 palabras (las citas textuales no cuentan).
     Regla 18: cada placa interior de texto arranca con una entrada de hasta 6 palabras ("Título|texto" o "titulo").
     Regla 19: la placa con una cifra lleva "fuente" (placa con diseño), y la fuente no es un medio."""
     ic = t.get("idea_carrusel") or {}
@@ -525,7 +525,7 @@ def falla_livianas(t, medios_lista):
 # Sobre los 2.285 carruseles de Corta (criterio/2026-12-referencia-corta/estudio-likes/ESTUDIO.md), medido contra la
 # mediana de su mes: con más de 70 palabras por placa rinden 0,69; el dato mensual del INDEC sin ángulo, 0,15 (ninguno de 23
 # duplicó su mes) y la economía explicada, 1; el explicador sobre el Gobierno que muestra todas las voces, 1,09.
-MAX_PALABRAS_PLACA = 70
+MAX_PALABRAS_PLACA = 40  # 17/12/2026: J pidió textos como los de Corta (34 palabras por placa, oraciones de 11)
 RE_GOBIERNO = re.compile(r"\b(Gobierno nacional|el Gobierno|del Gobierno|al Gobierno|Casa Rosada|Milei|Adorni|Caputo|Bullrich|"
                          r"Pettovello|Sturzenegger|Francos|Santilli|Cúneo Libarona|Petri|Ministerio de|Presidencia)\b")  # el partido votando en el Congreso no cuenta
 RE_VOZ_OFICIAL = re.compile(
@@ -545,7 +545,7 @@ RE_ESTADISTICA = re.compile(r"\b(INDEC|IPCBA|Estad[ií]stica y Censos|REM|Releva
 
 
 def falla_corta(t):
-    """Regla 20: ninguna placa interior pasa de 70 palabras.
+    """Regla 20: ninguna placa interior pasa de 40 palabras.
     Regla 21: si el carrusel cuenta algo del Gobierno nacional con la voz de otra persona (una cita), una placa dice qué
     dijo o respondió el Gobierno ("¿Qué dijo el Gobierno?", "lo niega", "no respondió"), con el dato que lo contradice.
     Regla 22: el dato mensual del INDEC (inflación, actividad, industria, desempleo, pobreza) no va solo: va contra lo que

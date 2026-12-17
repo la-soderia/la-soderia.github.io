@@ -635,14 +635,24 @@ def elementos_v(s, fotos, arte):
 
 
 def fuente_v(s):
-    """La fuente del dato, escrita en vertical sobre el borde derecho y en celeste pálido (Soda, 10/12/2026; la idea de
-    poner la fuente en cada placa con datos viene de Corta, que la pone al pie). Se lee de abajo hacia arriba."""
+    """La fuente del dato, al pie de la placa, a la izquierda y en celeste pálido, como en Corta (J, 17/12/2026: "no
+    pongas más las fuentes al costado sino abajo"; antes iba en vertical sobre el borde derecho). Va en la franja de
+    abajo, entre el final del texto (y 1170) y el logo (y 1255), a la izquierda de las flechas (x 880), en dos renglones
+    como mucho; un degradé azul abajo la deja leer sobre la foto."""
     f = str(s.get("fuente") or "").replace("*", "").strip()
     if not f or s.get("layout") in ("portada", "cierre", "servicio"):
         return []
-    largo, alto = 920, 34  # caja horizontal que se gira -90° alrededor de su centro (x 1047, y 640)
-    return [txt(1047 - largo // 2, 640 - alto // 2, largo, alto, "*Fuente* " + f, 21, V["palido"], V["blanco"],
-                v="center", alin="center", inter=1.0, rotar=-90, nombre="fuente")]
+    return [degrade_azul("abajo", 70, 92, 88),
+            txt(85, 1190, 770, 56, "*Fuente* " + f, 22, V["palido"], V["blanco"], v="start", alin="left", inter=1.1, nombre="fuente")]
+
+
+def con_fuente(els, s):
+    """Mete la fuente del pie antes del logo y las flechas, para que el degradé no los tape."""
+    fu = fuente_v(s)
+    if not fu:
+        return els
+    k = next((i for i, e in enumerate(els) if e.get("tipo") in ("logo", "flechas")), len(els))
+    return els[:k] + fu + els[k:]
 
 
 def trama_png(destino, paso=7, radio=1.6):
@@ -710,7 +720,7 @@ def main(a):
         if ref:
             shutil.copy(ref, salida / "referencia" / f"placa-{i}.png")
         entra = i > 1 and bool(s.get("foto") is not None)
-        els = elementos_v(s, fotos, arte) + fuente_v(s) if vertigo else elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)
+        els = con_fuente(elementos_v(s, fotos, arte), s) if vertigo else elementos(s, pal, fotos, arte.get("seccion", "Soda"), entra)
         if i == len(arte["slides"]):  # la última placa no lleva flechas de "seguí deslizando" (J, 4/12/2026)
             els = [e for e in els if e.get("tipo") != "flechas"]
         placas.append(dict(referencia=f"placa-{i}.png", elementos=els))

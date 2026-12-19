@@ -275,6 +275,54 @@
      2222,
      1482
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-19-11/banco/desocupacion-8-3-indec-tercer-trimestre/02.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-18",
+    "nota_url": "https://www.lanacion.com.ar/economia/el-desempleo-subio-en-el-tercer-trimestre-y-llego-al-83-segun-el-indec-nid18122026/",
+    "que_muestra": "La sede del Indec, en el microcentro porteño. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1333
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-19-11/banco/desocupacion-8-3-indec-tercer-trimestre/04.jpg",
+    "medio": "Página/12",
+    "fecha": "2026-12-18",
+    "nota_url": "https://www.pagina12.com.ar/2026/12/18/el-desempleo-aumento-en-el-tercer-trimestre-y-trepo-al-83-hay-12-millones-de-desocupados/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2222,
+     1482
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-19-11/banco/desocupacion-8-3-indec-tercer-trimestre/08.jpg",
+    "medio": "La Plata 1",
+    "fecha": "2026-12-19",
+    "nota_url": "https://www.laplata1.com/2026-12-19/el-desempleo-subio-al-83-y-alcanzo-su-nivel-mas-alto-en-cinco-anos-casi-dos-millones-de-argentinos-sin-trabajo-127656/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     676
+    ]
    }
   ],
   "banco": [
@@ -438,27 +486,28 @@
    {
     "layout": "texto",
     "titulo": "¿Cuánto subió?",
-    "texto": "*La desocupación llegó a 8,3% en el tercer trimestre de 2026.* Un año antes era de 6,6%. Lo midió el INDEC (Instituto Nacional de Estadística y Censos).",
+    "texto": "*La desocupación llegó a 8,3% en el tercer trimestre.* Un año antes era de 6,6%. Es la más alta desde 2021. Lo informó el INDEC (Instituto Nacional de Estadística y Censos) el viernes 18 de diciembre.",
     "fuente": "INDEC, informe del mercado de trabajo, tercer trimestre de 2026",
-    "foto": 2
+    "foto": 5
    },
    {
     "layout": "texto",
-    "titulo": "¿A cuántas personas?",
-    "texto": "*Son 1,84 millones de personas sin trabajo en el país.* El INDEC mide 31 aglomerados urbanos y luego proyecta. Son 417.600 más que un año antes.",
+    "titulo": "Los más golpeados, los jóvenes",
+    "texto": "*En un año, la desocupación de las mujeres jóvenes saltó de 12,7% a 17,5%.* Son las de 14 a 29 años. En los varones de esa edad pasó de 11,7% a 15,4%.",
     "fuente": "INDEC, informe del mercado de trabajo, tercer trimestre de 2026",
-    "foto": 3
+    "foto": 6
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dijo el Gobierno?",
-    "texto": "*Luis Caputo, ministro de Economía, escribió en X sobre el trimestre.* Fue tras la caída de 1,6% del PBI. Escribió “Un trimestre flojo”.",
-    "fuente": "Publicación de Luis Caputo en X, 16 de diciembre de 2026",
-    "foto": 4
+    "texto": "*Luis Caputo, ministro de Economía, habló de “un trimestre flojo”.* Lo tuiteó el miércoles 16 de diciembre. Ese día, el INDEC informó que el PBI (Producto Interno Bruto) cayó 1,6%.",
+    "fuente": "Luis Caputo en X, 16 de diciembre de 2026; INDEC, PBI del tercer trimestre",
+    "foto": 7,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Conocés a alguien que busque trabajo hace meses?",
+    "titulo": "¿Estás buscando trabajo o conocés a alguien que lo busca?",
     "texto": "Contanos en comentarios.",
     "foto": 1
    }
@@ -547,6 +596,38 @@
     "tam": [
      1920,
      1080
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-19-11/banco/ate-paro-aeropuertos-101-vuelos/02.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-18",
+    "nota_url": "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-ate-a-una-audiencia-el-lunes-para-garantizar-servicios-minimos-en-los-nid18122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     800
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-19-11/banco/ate-paro-aeropuertos-101-vuelos/08.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-18",
+    "nota_url": "https://www.lanacion.com.ar/sociedad/el-gremio-aeronautico-que-amenaza-con-medidas-de-fuerza-en-las-fiestas-publico-una-lista-de-los-nid18122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1998,
+     1333
     ]
    }
   ],
@@ -789,29 +870,30 @@
    {
     "layout": "texto",
     "titulo": "¿Qué anunció ATE?",
-    "texto": "*ATE publicó una lista de 101 vuelos que podrían afectarse.* Es entre el 22 y el 31 de diciembre. El listado no confirma cancelaciones.",
-    "fuente": "ATE, listado de vuelos afectados",
+    "texto": "*La Asociación Trabajadores del Estado (ATE) publicó una lista de 101 vuelos que podrían afectarse.* Es por su paro del 22 al 31 de diciembre. La difundió el viernes 18 de diciembre. No confirma cancelaciones.",
+    "fuente": "ATE, listado de vuelos afectados del 18 de diciembre de 2026",
     "foto": 2
    },
    {
     "layout": "texto",
     "titulo": "¿Qué vuelos son?",
-    "texto": "*85 son de Aerolíneas Argentinas, 13 de JetSMART y 3 de American Jet.* Comodoro Rivadavia suma 36, Salta 30 y Jujuy 10.",
-    "fuente": "ATE, listado de vuelos afectados",
+    "texto": "*85 son de Aerolíneas Argentinas, 13 de JetSMART y 3 de American Jet.* Están en nueve aeropuertos. Comodoro Rivadavia suma 36, Salta 30 y Jujuy 10.",
+    "fuente": "ATE, listado de vuelos afectados del 18 de diciembre de 2026",
     "foto": 3
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dijo el Gobierno?",
-    "texto": "*Capital Humano pidió garantizar el 75% de los servicios esenciales.* Convocó a ATE y a la ANAC (Administración Nacional de Aviación Civil) el lunes 21.",
-    "fuente": "Ministerio de Capital Humano, pedido a ATE y a la ANAC",
-    "foto": 4
+    "texto": "*El Ministerio de Capital Humano pidió garantizar el 75% de los servicios esenciales.* El lunes 21 hay audiencia con ATE y la Administración Nacional de Aviación Civil. ATE dice que ya garantiza ese 75%.",
+    "fuente": "Ministerio de Capital Humano, Subsecretaría de Relaciones del Trabajo",
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Tenés un vuelo en esas fechas?",
-    "texto": "Rodolfo Aguiar, secretario general de ATE, dijo que irá a la audiencia pero no levanta la medida.",
-    "foto": 1
+    "titulo": "¿Tenés un vuelo entre el 22 y el 31 de diciembre?",
+    "texto": "Buscá tu número de vuelo en la lista de ATE y consultá a tu aerolínea.",
+    "foto": 6
    }
   ]
  },

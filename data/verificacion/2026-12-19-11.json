@@ -1,0 +1,242 @@
+{
+ "edicion": "2026-12-19-11",
+ "hora": "2026-12-19T11:31:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "adorni-causa-patrimonial-penal-economico": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables suficientes en el banco: la portada y la placa 4 son la misma captura de la transmisión de una conferencia en Casa Rosada (Adorni en el atril), y la placa 3 es una foto de otra causa (dos hombres en una nota sobre Piccirillo). Quedan solo dos fotos reales (Adorni en el Congreso y el juez Lijo) para cinco placas.",
+    "Los datos de la remisión al fuero Penal Económico se confirmaron (Infobae, Ámbito, Perfil y Clarín); si la redacción consigue fotos, el tema puede volver con la frase de Adorni ante Diputados («nunca existió ocultación alguna», 29 de abril) y su admisión de «ahorros en negro» en LN+ en junio."
+   ]
+  },
+  "desocupacion-8-3-indec-tercer-trimestre": {
+   "estado": "ok",
+   "motivos": [
+    "Datos corregidos: la placa 3 decía que el INDEC proyecta a todo el país; la proyección de 1,84 millones es un cálculo de Infobae (La Nación calcula 1,92 millones). Va el dato del INDEC, 1,2 millones en los 31 aglomerados urbanos, en el copy.",
+    "La placa 3 pasa a contar a los jóvenes, que son el dato más fuerte para Soda: la desocupación de las mujeres de 14 a 29 años saltó de 12,7% a 17,5% y la de los varones de 11,7% a 15,4% (Infobae y La Política Online coinciden).",
+    "El 6,6% de un año antes se confirmó (La Nación, Infobae, elDiarioAR y la cobertura del informe de diciembre de 2025); el 6,3% que publicó Perfil es un error y no se usa.",
+    "La placa de Caputo se reescribió con la fecha del tuit y el dato del PBI en una oración aparte.",
+    "Fotos: la placa 2 tenía una foto de Casa Rosada de un yacimiento petrolero (Día del Petróleo), de otro hecho; va la sede del INDEC. La placa 3 lleva la fila de jóvenes (Página/12) y la 4 una fila de búsqueda de empleo (La Plata 1).",
+    "Segunda opinión de portada: la elegida sigue entre las mejores; ninguna candidata le saca 2 puntos.",
+    "Sin transcripciones: el relevamiento audiovisual no encontró videos para este tema. El sitio del INDEC no abre desde esta sesión.",
+    "Ojo: scripts/repetidos.py lo va a frenar por parecido con el carrusel del PBI del 17/12. Es otro dato (desempleo, no actividad) y el más fuerte para los jóvenes; si la redacción lo quiere, sale como edición especial con estas placas."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto subió?",
+     "texto": "*La desocupación llegó a 8,3% en el tercer trimestre.* Un año antes era de 6,6%. Es la más alta desde 2021. Lo informó el INDEC (Instituto Nacional de Estadística y Censos) el viernes 18 de diciembre.",
+     "fuente": "INDEC, informe del mercado de trabajo, tercer trimestre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "Los más golpeados, los jóvenes",
+     "texto": "*En un año, la desocupación de las mujeres jóvenes saltó de 12,7% a 17,5%.* Son las de 14 a 29 años. En los varones de esa edad pasó de 11,7% a 15,4%.",
+     "fuente": "INDEC, informe del mercado de trabajo, tercer trimestre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo el Gobierno?",
+     "texto": "*Luis Caputo, ministro de Economía, habló de “un trimestre flojo”.* Lo tuiteó el miércoles 16 de diciembre. Ese día, el INDEC informó que el PBI (Producto Interno Bruto) cayó 1,6%.",
+     "fuente": "Luis Caputo en X, 16 de diciembre de 2026; INDEC, PBI del tercer trimestre"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Estás buscando trabajo o conocés a alguien que lo busca?",
+     "texto": "Contanos en comentarios."
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-19-11/banco/desocupacion-8-3-indec-tercer-trimestre/02.jpg",
+    "3": "carruseles/fotos/2026-12-19-11/banco/desocupacion-8-3-indec-tercer-trimestre/04.jpg",
+    "4": "carruseles/fotos/2026-12-19-11/banco/desocupacion-8-3-indec-tercer-trimestre/08.jpg"
+   },
+   "copy": "¿Estás buscando trabajo o conocés a alguien que lo busca? La desocupación llegó a 8,3% en el tercer trimestre de 2026, la más alta desde 2021, según el informe del INDEC (Instituto Nacional de Estadística y Censos) del viernes 18 de diciembre. Un año antes era de 6,6%. Son 1,2 millones de personas sin trabajo en los 31 aglomerados urbanos que mide el organismo, 266.000 más que hace un año. Los más golpeados son los jóvenes. Entre las mujeres de 14 a 29 años la desocupación saltó de 12,7% a 17,5%, y entre los varones de esa edad pasó de 11,7% a 15,4%. Dos días antes, cuando el INDEC confirmó que el PBI cayó 1,6%, el ministro de Economía, Luis Caputo, había tuiteado “Un trimestre flojo y ya todos pidiendo emitir o ‘plan platita’ para ‘asegurar’ las elecciones”. Contanos en comentarios.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/el-desempleo-subio-en-el-tercer-trimestre-y-llego-al-83-segun-el-indec-nid18122026/ (8,3% en el tercer trimestre; 6,6% un año antes; 7,9% el trimestre anterior; 1.224.000 desocupados en 31 aglomerados; 266.000 más que un año atrás)",
+    "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/ (8,3%; nivel más alto desde el segundo trimestre de 2021; 6,6% en el tercer trimestre de 2025; mujeres de 14 a 29 años de 12,7% a 17,5%; varones de 11,7% a 15,4%; PBI cayó 1,6%)",
+    "https://www.lapoliticaonline.com/economia/la-desocupacion-trepo-al-8-3-el-peor-dato-desde-la-pandemia/ (8,3%, peor registro desde el segundo trimestre de 2021; 1,2 millones de desocupados; mujeres menores de 30 de 12,7% a 17,5%; varones de 11,7% a 15,4%)",
+    "https://www.infobae.com/economia/2026/12/16/que-dijo-caputo-tras-la-confirmacion-oficial-de-la-recesion-tecnica-del-tercer-trimestre/ (tuit de Luis Caputo del 16 de diciembre, “Un trimestre flojo y ya todos pidiendo emitir”; PBI cayó 1,6%)",
+    "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/ (Caputo, ministro de Economía, tuiteó tras el dato del PBI de 1,6%)",
+    "https://www.a24.com/economia/la-tasa-desempleo-descendio-al-66-el-tercer-trimestre-n1509393 (6,6% en el tercer trimestre de 2025)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/el-desempleo-subio-en-el-tercer-trimestre-y-llego-al-83-segun-el-indec-nid18122026/",
+      "cita": "la tasa de desempleo subió al 8,3%, frente al 7,9% registrado en los tres meses anteriores y al 6,6% de igual período de 2025"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
+      "cita": "alcanzó el nivel más alto desde el segundo trimestre de 2021, según los datos publicados por el Instituto Nacional de Estadística y Censos (Indec)"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
+      "cita": "La tasa de desocupación de las mujeres de esa franja pasó de 12,7% en el tercer trimestre de 2025 a 17,5% en el mismo período de este año, un incremento de 4,8 puntos porcentuales. Entre los varones jóvenes, el desempleo subió de 11,7% a 15,4%"
+     },
+     {
+      "fuente": "https://www.lapoliticaonline.com/economia/la-desocupacion-trepo-al-8-3-el-peor-dato-desde-la-pandemia/",
+      "cita": "La desocupación entre las mujeres menores de 30 años saltó del 12,7% al 17,5%, mientras que entre los varones de esa misma franja pasó del 11,7% al 15,4%."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/16/que-dijo-caputo-tras-la-confirmacion-oficial-de-la-recesion-tecnica-del-tercer-trimestre/",
+      "cita": "“Un trimestre flojo y ya todos pidiendo emitir o ‘plan platita’ para ‘asegurar’ las elecciones. Por eso valoro tanto a nuestro presidente Javier Milei y me llevo tan bien con él. Porque no pierde sus convicciones y porque entiende las causalidades”, escribió el ministro."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/",
+      "cita": "luego que el Instituto Nacional de Estadística y Censos (Indec) oficializara que el PBI cayó 1,6% en el tercer trimestre de 2026 frente al período anterior"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/el-desempleo-subio-en-el-tercer-trimestre-y-llego-al-83-segun-el-indec-nid18122026/",
+      "cita": "reveló, además, una caída en la cantidad de personas ocupadas y un fuerte aumento del desempleo entre los jóvenes"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Perfil publicó 6,3% para el tercer trimestre de 2025; La Nación e Infobae, 6,6%",
+     "resuelta": true,
+     "como": "La cobertura del informe del INDEC de diciembre de 2025 da 6,6%; va 6,6%."
+    },
+    {
+     "placa": 3,
+     "dato": "Desocupados en todo el país: 1,84 millones (Infobae) o 1,92 millones (La Nación), son proyecciones de cada medio",
+     "resuelta": true,
+     "como": "Se sacó la proyección; va el dato del INDEC (1,2 millones en 31 aglomerados) en el copy."
+    },
+    {
+     "placa": 3,
+     "dato": "Franja de los jóvenes: 14 a 29 años (Infobae) o menores de 30 (La Política Online)",
+     "resuelta": true,
+     "como": "Es la misma franja; va 14 a 29 años, como en Infobae."
+    }
+   ]
+  },
+  "ate-paro-aeropuertos-101-vuelos": {
+   "estado": "ok",
+   "motivos": [
+    "Placas completadas: la sigla ATE se desarrolla la primera vez, se suma la fecha del listado, los nueve aeropuertos y la respuesta de ATE sobre el 75%; el ministerio va con su nombre completo.",
+    "El cierre pasa a servicio: cómo revisar si tu vuelo está en la lista.",
+    "El encabezado del documento de ATE dice 100 vuelos pero el detalle suma 101 (El Cronista); Infobae y El Cronista cuentan 101.",
+    "Fotos: la placa 4 tenía un cartel genérico de “CERRADO” y el cierre un flyer gráfico de ATE; van trabajadores de ATE ANAC en un aeropuerto (La Nación) y un tablero de partidas (La Nación).",
+    "Segunda opinión de portada: la elegida sigue siendo la mejor.",
+    "Sin transcripciones: el relevamiento audiovisual no encontró videos para este tema.",
+    "Ojo: scripts/repetidos.py lo va a frenar por parecido con el paro nacional de ATE del 15/12. Lo nuevo es la lista de 101 vuelos de las Fiestas; si la redacción lo quiere, sale como edición especial."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué anunció ATE?",
+     "texto": "*La Asociación Trabajadores del Estado (ATE) publicó una lista de 101 vuelos que podrían afectarse.* Es por su paro del 22 al 31 de diciembre. La difundió el viernes 18 de diciembre. No confirma cancelaciones.",
+     "fuente": "ATE, listado de vuelos afectados del 18 de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué vuelos son?",
+     "texto": "*85 son de Aerolíneas Argentinas, 13 de JetSMART y 3 de American Jet.* Están en nueve aeropuertos. Comodoro Rivadavia suma 36, Salta 30 y Jujuy 10.",
+     "fuente": "ATE, listado de vuelos afectados del 18 de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo el Gobierno?",
+     "texto": "*El Ministerio de Capital Humano pidió garantizar el 75% de los servicios esenciales.* El lunes 21 hay audiencia con ATE y la Administración Nacional de Aviación Civil. ATE dice que ya garantiza ese 75%.",
+     "fuente": "Ministerio de Capital Humano, Subsecretaría de Relaciones del Trabajo"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Tenés un vuelo entre el 22 y el 31 de diciembre?",
+     "texto": "Buscá tu número de vuelo en la lista de ATE y consultá a tu aerolínea."
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-19-11/banco/ate-paro-aeropuertos-101-vuelos/02.jpg",
+    "5": "carruseles/fotos/2026-12-19-11/banco/ate-paro-aeropuertos-101-vuelos/08.jpg"
+   },
+   "copy": "¿Tenés vuelo entre el 22 y el 31 de diciembre? La Asociación Trabajadores del Estado (ATE) difundió el viernes 18 una lista de 101 vuelos que podrían verse afectados por su paro en nueve aeropuertos. Son 85 de Aerolíneas Argentinas, 13 de JetSMART y 3 de American Jet, y Comodoro Rivadavia (36), Salta (30) y Jujuy (10) concentran la mayoría. Que un vuelo esté en la lista no significa que esté cancelado. El Ministerio de Capital Humano pidió garantizar el 75% de los servicios esenciales y convocó a ATE y a la Administración Nacional de Aviación Civil (ANAC) a una audiencia el lunes 21 a las 12. Rodolfo Aguiar, secretario general de ATE, dijo que el gremio va a ir pero que el paro arranca igual el martes 22. Buscá tu número de vuelo en la lista y consultá a tu aerolínea.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/ (101 vuelos entre el 22 y el 31 de diciembre; nueve aeropuertos; 85 de Aerolíneas Argentinas, 13 de JetSMART y 3 de American Jet; Comodoro Rivadavia 36, Salta 30, Jujuy 10; Capital Humano pidió garantizar el 75%; la lista no implica cancelaciones)",
+    "https://www.cronista.com/economia-politica/paro-de-aeropuertos-en-navidad-y-ano-nuevo-ate-informo-los-vuelos-que-podrian-verse-afectados-por-la-medida-de-fuerza-en-las-fiestas/ (101 operaciones aunque el encabezado dice 100; ATE dice que garantiza el 75%; consultar el estado de la reserva)",
+    "https://www.ambito.com/politica/el-gobierno-convoco-ate-una-audiencia-garantizar-servicios-minimos-el-paro-aeropuertos-n6357515 (audiencia del lunes entre ATE y la ANAC; Aguiar concurrirá y las medidas empiezan el martes 22)",
+    "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-ate-a-una-audiencia-el-lunes-para-garantizar-servicios-minimos-en-los-nid18122026/ (audiencia el lunes a partir de las 12, convocada por la Subsecretaría de Relaciones de Trabajo de Capital Humano)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+      "cita": "la Asociación Trabajadores del Estado (ATE) difundió hoy un cronograma con 101 vuelos que podrían verse afectados entre el 22 y el 31 de diciembre, en plena temporada de Fiestas"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+      "cita": "la publicación no implica que las compañías hayan cancelado o reprogramado esos servicios"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+      "cita": "De los 101 vuelos, 85 corresponden a Aerolíneas Argentinas, 13 a JetSMART y tres a American Jet. Tres aeropuertos concentran 76 de esas operaciones. Comodoro Rivadavia encabeza la lista con 36 vuelos, seguido por Salta con 30 y Jujuy con diez."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+      "cita": "La medida alcanzaría a servicios de Aerolíneas Argentinas, JetSMART y American Jet en nueve aeropuertos del país."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+      "cita": "el Ministerio de Capital Humano les había solicitado a ATE y a la Administración Nacional de Aviación Civil (ANAC) que garantizaran el 75% de los servicios esenciales"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-ate-a-una-audiencia-el-lunes-para-garantizar-servicios-minimos-en-los-nid18122026/",
+      "cita": "El Gobierno convocó para el lunes próximo a partir de las 12 a una audiencia entre la Asociación Trabajadores de Estado (ATE) y la Administración Nacional de Aviación Civil (ANAC)"
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/paro-de-aeropuertos-en-navidad-y-ano-nuevo-ate-informo-los-vuelos-que-podrian-verse-afectados-por-la-medida-de-fuerza-en-las-fiestas/",
+      "cita": "“En toda la medida de fuerza se garantiza el 75% de vuelos requerido por la normativa actual”, señalaron desde ATE ANAC a través de sus redes sociales."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/paro-de-aeropuertos-en-navidad-y-ano-nuevo-ate-informo-los-vuelos-que-podrian-verse-afectados-por-la-medida-de-fuerza-en-las-fiestas/",
+      "cita": "quienes tengan pasajes para viajar entre el 22 y el 31 de diciembre deberán corroborar tanto la fecha como el número de vuelo en el listado difundido por el sindicato y consultar el estado de su reserva a través de los canales oficiales de cada com"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "100 o 101 vuelos",
+     "resuelta": true,
+     "como": "El encabezado del documento dice 100 y el detalle suma 101 (El Cronista); Infobae también cuenta 101."
+    },
+    {
+     "placa": 4,
+     "dato": "Quién convocó la audiencia y cuándo",
+     "resuelta": true,
+     "como": "La Subsecretaría de Relaciones de Trabajo de Capital Humano, para el lunes 21 a las 12 (La Nación y Ámbito)."
+    }
+   ]
+  },
+  "milei-agenda-cadena-nacional-laje-rosemblat": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos reales suficientes en el banco: las placas 2 y 4 usan el video hecho con inteligencia artificial que difundió Milei (el castillo), la portada es un montaje de dos fotos y el cierre una cadena nacional anterior que se confunde con la del martes 22. El resto del banco son montajes de medios o fotos de otras notas (un museo, un recital)."
+   ]
+  },
+  "pension-trans-diputados-bonaerense": {
+   "estado": "frenar",
+   "motivos": [
+    "Error de dibujo: la portada sale cortada («TRANS» tapado al pie).",
+    "Sin fotos utilizables suficientes en el banco: hay cuatro fotos reales de la sesión (palcos, recinto, activistas con banderas, palcos de La Opinión), y una de ellas solo entra en franja. Las otras son el recinto de la Cámara de Diputados de la Nación en otra votación (reforma electoral) y una bandera del orgullo de una marcha que no es de la Argentina. Repetir una foto no pasa el control, porque todas tienen el mismo encuadre.",
+    "Los datos se confirmaron (La Nación, Infobae y Perfil): media sanción el viernes 18 de diciembre, proyecto de Romina Barreiro (Fuerza Patria), $1.049.803 por mes con la escala de noviembre. Si la redacción consigue una foto más, el tema puede salir con la portada «MEDIA SANCIÓN PARA LA PENSIÓN TRANS»."
+   ]
+  }
+ }
+}

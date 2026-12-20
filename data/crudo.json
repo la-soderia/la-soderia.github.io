@@ -1,14 +1,382 @@
 {
- "generado": "2026-12-20T04:21:51-03:00",
- "total": 26481,
- "nuevas_ultima_corrida": 87,
+ "generado": "2026-12-20T05:05:02-03:00",
+ "total": 26494,
+ "nuevas_ultima_corrida": 37,
  "errores": [
   {
    "fuente": "rss Argentinos por la Educación",
    "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "fuente": "rss Ecofeminita",
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
  "notas": [
+  {
+   "id": "c12c1e328d",
+   "titulo": "Mueren al menos dos palestinos en un bombardeo israelí en el centro de Gaza pese al alto el fuego",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/mueren-al-menos-dos-palestinos-en-un-bombardeo-israeli-en-el-centro-de-gaza-pese-al-alto-el-fuego/",
+   "url_original": null,
+   "fecha": "2026-12-20T05:00:57-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "7d9f9bb6f8",
+   "titulo": "Olas de once metros y rachas de más de 100 km/h en Cantabria por la borrasca Diane",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/20/olas-de-once-metros-y-rachas-de-mas-de-100-kmh-en-cantabria-por-la-borrasca-diane/",
+   "url_original": null,
+   "fecha": "2026-12-20T05:00:37-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "09dc0711cb",
+   "titulo": "Advierten del riesgo de comprar a los niños juguetes con IA incorporada",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/advierten-del-riesgo-de-comprar-a-los-ninos-juguetes-con-ia-incorporada/",
+   "url_original": null,
+   "fecha": "2026-12-20T05:00:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "70ba0a7d0f",
+   "titulo": "El REBI Cuenca convoca una Asamblea Extraordinaria para abordar su futuro",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/20/el-rebi-cuenca-convoca-una-asamblea-extraordinaria-para-abordar-su-futuro/",
+   "url_original": null,
+   "fecha": "2026-12-20T05:00:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "750eb06c5c",
+   "titulo": "Advirtieron por una fuerte suba del río Paraná para Navidad y pidieron autoevacuaciones en Paso de la Patria",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/sociedad/2026/12/20/advirtieron-por-una-fuerte-suba-del-rio-parana-para-navidad-y-pidieron-autoevacuaciones-en-paso-de-la-patria/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:55:04-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "a1bbea4cee",
+   "titulo": "Cómo la Argentina salió de la crisis de 2001",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/edicion-impresa/como-la-argentina-salio-de-la-crisis-de-2001-aHZPW1e0yi9W",
+   "url_original": null,
+   "fecha": "2026-12-20T04:53:49-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e67dd4fda0",
+   "titulo": "La propaladora",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/arte-cultura/la-propaladora-ap4XQ2X0VyCb",
+   "url_original": null,
+   "fecha": "2026-12-20T04:49:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "762d622c52",
+   "titulo": "Un estudio vincula el microbioma con la salud cerebral y la neurodegeneración",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/un-estudio-vincula-el-microbioma-con-la-salud-cerebral-y-la-neurodegeneracion/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:45:19-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "8a33a21ea3",
+   "titulo": "Presente, ahora, y una duda",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/arte-cultura/presente-ahora-y-una-duda-a7eku9X2GE33",
+   "url_original": null,
+   "fecha": "2026-12-20T04:44:14-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2030b8018e",
+   "titulo": "Calado hasta los huesos",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/arte-cultura/calado-hasta-los-huesos-al9tv3u31N1q",
+   "url_original": null,
+   "fecha": "2026-12-20T04:40:24-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "c0a488cad4",
+   "titulo": "El extraño destino de lo real",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/arte-cultura/el-extrano-destino-de-lo-real-a1rqG6M5RCrG",
+   "url_original": null,
+   "fecha": "2026-12-20T04:37:47-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "8a311aca19",
+   "titulo": "La literatura como advertencia",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/arte-cultura/la-literatura-como-advertencia-agPff3S3HLSi",
+   "url_original": null,
+   "fecha": "2026-12-20T04:35:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "303db5c422",
+   "titulo": "El rescate en la mina de la India cumple una semana sin hallar aún nuevos supervivientes",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/el-rescate-en-la-mina-de-la-india-cumple-una-semana-sin-hallar-aun-nuevos-supervivientes/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:30:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "5c428fadcd",
+   "titulo": "Un terremoto de magnitud 5,7 causa cinco heridos en el este de Turquía",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/un-terremoto-de-magnitud-57-causa-cinco-heridos-en-el-este-de-turquia/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:30:19-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "3a835aae66",
+   "titulo": "Por la Ley de Tránsito, castigarán con la quita de 10 puntos de la licencia a los conductores de vehículos que transporten pasajeros y menores y tengan más de 0 gramos de alcohol en sangre",
+   "medio": "El Cronista",
+   "dominio": "cronista.com",
+   "url": "https://www.cronista.com/informacion-gral/por-la-ley-de-transito-castigaran-con-la-quita-de-10-puntos-de-la-licencia-a-los-conductores-de-vehiculos-que-transporten-pasajeros-y-menores-y-tengan-mas-de-0-gramos-de-alcohol-en-sangre/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:22:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b97e5d7d24",
+   "titulo": "Drama en Formosa: río Paraguay con récord de crecida y 2.000 evacuados",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/sociedad/drama-en-formosa-rio-paraguay-con-record-de-crecida-y-2.000-evacuados-aXuYt1A27vkV",
+   "url_original": null,
+   "fecha": "2026-12-20T04:21:15-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "7a2cb5b64e",
+   "titulo": "El cuadrado y el círculo",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/columnistas/el-cuadrado-y-el-circulo-an3hH4d4jbCy",
+   "url_original": null,
+   "fecha": "2026-12-20T04:19:04-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "742a924ec7",
+   "titulo": "Un eclipse anular de Sol y otro penumbral de Luna marcan el invierno que comienza mañana",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/20/un-eclipse-anular-de-sol-y-otro-penumbral-de-luna-marcan-el-invierno-que-comienza-manana/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:18:34-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e2adb183a0",
+   "titulo": "Ari Telch habla tras ser detenido nuevamente por un conflicto vecinal en Cuernavaca",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/ari-telch-habla-tras-ser-detenido-nuevamente-por-un-conflicto-vecinal-en-cuernavaca/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:18:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b088ad05c4",
+   "titulo": "Las curiosidades de la Lotería de Navidad que no todos conocen",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/20/las-curiosidades-de-la-loteria-de-navidad-que-no-todos-conocen/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:18:18-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "25c52eb67e",
+   "titulo": "Navidad y Reyes Magos, con juguetes más seguros",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/economia/navidad-y-reyes-magos-con-juguetes-mas-seguros-aUQNn5z3QS2A",
+   "url_original": null,
+   "fecha": "2026-12-20T04:18:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "eb22e11d07",
+   "titulo": "El Govern catalán impulsa una ley antiburocracia para conceder licencias de obra en un mes",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/20/el-govern-catalan-impulsa-una-ley-antiburocracia-para-conceder-licencias-de-obra-en-un-mes/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:18:01-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "5baa64f357",
+   "titulo": "Defensas antiaéreas rusas derriban casi medio millar de drones ucranianos",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/defensas-antiaereas-rusas-derriban-casi-medio-millar-de-drones-ucranianos/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:17:43-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b4ef31f7f9",
+   "titulo": "Golán acusa a Netanyahu de incitar contra la Policía tras 43 agentes heridos en protestas",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/golan-acusa-a-netanyahu-de-incitar-contra-la-policia-tras-43-agentes-heridos-en-protestas/",
+   "url_original": null,
+   "fecha": "2026-12-20T04:17:24-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "25df458f26",
+   "titulo": "“Este gobierno, en ciertas cosas, es un mamarracho”: Jorge Carrera, economista y exdirector del Banco Central, habló sin filtros",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/politica/este-gobierno-en-ciertas-cosas-es-un-mamarracho-jorge-carrera-economista-y-exdirector-del-banco-central-hablo-sin-filtros-aue6Q8a2Do9g",
+   "url_original": null,
+   "fecha": "2026-12-20T04:16:34-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "3a943a8fa6",
+   "titulo": "Advierten que puede haber un terremoto de grandes proporciones que afecte al Japón",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/edicion-impresa/advierten-que-puede-haber-un-terremoto-de-grandes-proporciones-que-afecte-al-japon-atfpd6x9dPkc",
+   "url_original": null,
+   "fecha": "2026-12-20T04:14:24-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
   {
    "id": "539a902091",
    "titulo": "Violencia en Haití: drones y crisis sanitaria sin freno",
@@ -24,11 +392,11 @@
    "periodistas": []
   },
   {
-   "id": "450683cde1",
+   "id": "b2af1a266f",
    "titulo": "Dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre",
    "medio": "Clarín",
    "dominio": "clarin.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTmVFbWNDTG1HTGtQWGd0LU9YNzRiUzN3MFZodjh3WkhKQmRQa2l6akExN0ZRVmhUYjAzZWgxSDE5WEgtSkF0TWF4QzVGNXJDUzBta1hWa0M5THFCaC1CdnVqTlk4dzcyQ0tWWlZOMzhpemFuZEp5eVNOV0ZLSmhtRHB5eGZpUk1vSnBROFBzb1ZMSGw4a0pn0gGcAUFVX3lxTE9qYndyZkJWVjZ6TE50b2xkb0EzU2l0YjlrY0V2YTdmSnZiZmZadlA3RE40RklzUjVJdzFLOHFKMFl6Q3huRnlKTk9xaDZ6TXVkRDN1cUZGbEpseTVhbWZ4RDBvcERGeWdjeThJbkhXNVN4blE5RjVhWXZqOXpiUUFUbnBNbmNzUHpHWU5BSE1jZ3pyMEFFOHdYZWhtUA?oc=5",
+   "url": "https://www.clarin.com/economia/dolar-blue-hoy-cotiza-domingo-20-diciembre_0_R9V8i7RBPC.html",
    "url_original": null,
    "fecha": "2026-12-20T04:00:08-03:00",
    "fuente_tipo": "medio",
@@ -37,6 +405,34 @@
     "dólar blue cotización"
    ],
    "visto": "2026-12-20T04:21:51-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "871fa4d88e",
+   "titulo": "El Senado confirma a más de 100 nominados de Trump antes de perder la mayoría republicana",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/estados-unidos/el-senado-confirma-a-mas-de-100-nominados-de-trump-antes-de-perder-la-mayoria-republicana_0_GZW5BIyfrP.html",
+   "url_original": null,
+   "fecha": "2026-12-20T04:00:08-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "94ddc30610",
+   "titulo": "Han Kang, escritora surcoreana y Nobel de Literatura, sobre el poder de los libros frente al olvido: \"La literatura no puede resucitar a los muertos, pero sí mantener el recuerdo y reconocer la humanidad de las víctimas\"",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/internacional/kang-escritora-surcoreana-nobel-literatura-poder-libros-frente-olvido-literatura-puede-resucitar-muertos-mantener-recuerdo-reconocer-humanidad-victimas_0_kUQDJ6uSTg.html",
+   "url_original": null,
+   "fecha": "2026-12-20T04:00:07-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -189,9 +585,13 @@
    "fecha": "2026-12-20T03:49:56-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "periodista:Hugo Alconada Mon"
+   ],
    "visto": "2026-12-20T04:21:51-03:00",
-   "periodistas": []
+   "periodistas": [
+    "Hugo Alconada Mon"
+   ]
   },
   {
    "id": "1d65cdcc72",
@@ -261,6 +661,20 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T04:21:51-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "a16d7e0493",
+   "titulo": "Transformó una propiedad abandonada en un espacio para el barrio: la historia detrás del proyecto",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/estados-unidos/transformo-propiedad-abandonada-espacio-barrio-historia-detras-proyecto_0_8edWI4H8yF.html",
+   "url_original": null,
+   "fecha": "2026-12-20T03:44:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -345,6 +759,20 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T04:21:51-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "9fc56b3f41",
+   "titulo": "Cristina de Hoyos, dermatóloga, sobre el cuidado facial: \"Si notás la cara tirante después de lavarla, quizá estás eliminando su protección natural\"",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/internacional/cristina-hoyos-dermatologa-cuidado-facial-notas-cara-tirante-despues-lavarla-eliminando-proteccion-natural_0_OLHPgwGSpq.html",
+   "url_original": null,
+   "fecha": "2026-12-20T03:32:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -531,6 +959,20 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T04:21:51-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "35b0b5bc55",
+   "titulo": "Viajaban a Concordia, pero una mala indicación del GPS los hizo volcar en la Ruta 18: un hombre resultó herido",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/sociedad/viajaban-concordia-mala-indicacion-gps-hizo-volcar-ruta-18-hombre-resulto-herido_0_TZ8ThpbwgX.html",
+   "url_original": null,
+   "fecha": "2026-12-20T03:12:32-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -1273,6 +1715,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T04:21:51-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "91858555b7",
+   "titulo": "El legado de un intendente: Recuerdos de Julio César Saguier en la política y el periodismo",
+   "medio": "Radio El Condor",
+   "dominio": "fmradioelcondor.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWZSbDlOdlJOYVd2YWRPN244S1h4SXNOaUhpUXlZZ29yRzhIUV9kalRyQnhTQXFZTldaYW9FR1hET3lrWXB2T0pYODFOX1VJT0JZM1gyaUhLVzBIRHN5ZW5ubTV1cW5TeTJuaURYeHBydzZTSjROenRFU2FKQnBKR0p0WXR4M1R2Nl9YNVR2ejFpVFpmcUFJazVEanIyejMtNUlXbi1SUndIV3JySXg0S1NmQi04WERRUWlQalJzWQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T02:22:26-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "política Argentina"
+   ],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -2857,7 +3315,8 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "inflación INDEC"
+    "inflación INDEC",
+    "riesgo país"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
    "periodistas": []
@@ -2874,6 +3333,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "0b6f89aa17",
+   "titulo": "Modelo Milei, el espejo de Vox",
+   "medio": "VIA Empresa",
+   "dominio": "viaempresa.cat",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0NucFAxTzQ4Q01RZ2FpWHFVeHhOYjVsdjN1bk5RQkJmVUx5V1JqUVh2b0E3YmFPcXhqWG5aTkJZTE8tZ043OVdiTjM1bG11d0pia2lydF84Y3otVjZvYzlIMmFXUF8zb1djcEtzMVZ1cTI1LXRHMkRPOTdEY29ZNzYxUzF5Zw?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:55:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Argentina Milei"
+   ],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -4085,6 +4560,7 @@
    "lista_seria": true,
    "busquedas": [
     "Argentina Milei",
+    "economía Argentina",
     "política Argentina"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
@@ -4135,6 +4611,22 @@
     "política Argentina"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e0481db02e",
+   "titulo": "Medanito: inicia el proceso de la tercera licitación",
+   "medio": "La Arena",
+   "dominio": "laarena.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVlwRHh0bmdtZEk2VHdiMTFTVGtoNHdlRFRrSGVsSEs0cG5yWFp1QTh1TkpCZEYtY2V5RkRmQW15bUFQc05uWDBQaTE4d0E5MFdwRHc2VmczbDM0dnY1TnRpYnEtbWQzWTJuUnNyZThVNmdaMzY5MTZuZTBvcENzOC1ON3BsWGNqc3NJaE9RWmpMS2FVVl9zZnB3dG5UMEJQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:08:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Boletín Oficial decreto"
+   ],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -4229,6 +4721,22 @@
     "medio ambiente clima Argentina"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "120c21d1a2",
+   "titulo": "Se reedita “La luna y las fogatas” de Cesare Pavese",
+   "medio": "Página/12",
+   "dominio": "pagina12.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWRJeFMxOHlsSjZ6ekVIeGZLd3VOUUZwV01OYS1jRDU3d1ZkX243Mzl5U1lESHpqM1RHQy13X0xRYUctU0xhNlFKb1VXcTk0VmQ2ODFhaE5LT1QwS2wxUVNDSWQzSHNhVURoZDJUR0o4bV9ZeG44c0JBTXZIVHZ5ZUlwTzNGSFRJcDVRNWFpNXU1RzQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:06:20-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "dólar blue cotización"
+   ],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -5526,6 +6034,22 @@
     "medio ambiente clima Argentina"
    ],
    "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "765cdcb6bf",
+   "titulo": "Gremiales | Un informe advierte que los salarios universitarios cayeron 24,8% desde 2023",
+   "medio": "cazador de noticias",
+   "dominio": "cazadordenoticias.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGNsanpQeTBqeTNtQkJSdUQ0U2VoaVR5Vk5hVXhJZGlfZXBpREJfaUtHdVVqMlBoU0gydmFpNktvdHVjb2hnM25pZTBaeTltTFNrTHppa3YyUnFyQ1hwNnpOWjcxZEp0RmNDS2VKRlQzd2dUd19rcFRmLXRHUVBwLVllTWpoVVdBSDJYcUVaZGdqX2NLTzdLX2cwNU8yVjNfTHRnaVB3emJFQ1RWaklialE3bENWWlhnUnlZWEgxVnN4MGt0?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "salarios paritarias"
+   ],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -9597,6 +10121,22 @@
     "seguridad narcotráfico Argentina"
    ],
    "visto": "2026-12-19T20:47:23-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "af19aa5429",
+   "titulo": "(S-1161/2026) PROYECTO DE DECLARACION El Senado de la Nación DECLARA Su reconocimiento y orgullo por la tarea que desarrollan l",
+   "medio": "Congreso (Senado)",
+   "dominio": "senado.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sUXRQT0EweGZLMEdCUWthN1N6NzA4Y01PWEpZeXhra09DYVJETldXajZYeVVROUhlVmNNVFFfbFJCNDEzYTJEWHVlR0p3RnBqdUJ1ajkwMURsaFZOa0hKaXJGeEdhcTNTcm1uSzhranNPX01BckR6MjdMang?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T20:40:44-03:00",
+   "fuente_tipo": "oficial",
+   "lista_seria": true,
+   "busquedas": [
+    "site:senado.gob.ar"
+   ],
+   "visto": "2026-12-20T05:05:02-03:00",
    "periodistas": []
   },
   {
@@ -391509,344 +392049,6 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "17a2b998d9",
-   "titulo": "Ucrania disminuye la cantidad de drones lanzados contra Rusia, según Moscú",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/america/agencias/2026/12/13/ucrania-disminuye-la-cantidad-de-drones-lanzados-contra-rusia-segun-moscu/",
-   "url_original": null,
-   "fecha": "2026-12-13T05:00:21-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "f18a33cac1",
-   "titulo": "Avanza una masa de humedad tropical que tenderá a intensificarse y generará inestabilidad, precipitaciones y fenómenos fuertes pero puntuales: las zonas afectadas",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/sociedad/avanza-una-masa-de-humedad-tropical-que-tendera-a-intensificarse-y-generara-inestabilidad-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T05:00:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "fa76adaa2a",
-   "titulo": "Daniel López Rosetti explicó cómo bajar el estrés después de una jornada intensa de trabajo",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-explico-como-bajar-el-estres-despues-de-una-jornada-intensa-de-trabajo-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T05:00:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "02448ace79",
-   "titulo": "Quién es Stefano Marconi Sgroi, el niño de 9 años fan de Colapinto que sorprende por su inteligencia",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/sociedad/quien-es-stefano-marconi-sgroi-el-nino-de-9-anos-fan-de-colapinto-que-sorprende-por-su-inteligencia-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T05:00:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "d82ca58b98",
-   "titulo": "Nicaragua apoya a La Habana sin saber que jerarcas cubanos ya negocian con Estados Unidos",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/cuba/2026/12/13/nicaragua-apoya-a-la-habana-sin-saber-que-jerarcas-cubanos-ya-negocian-con-estados-unidos/",
-   "url_original": null,
-   "fecha": "2026-12-13T05:00:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "72d44ac38b",
-   "titulo": "Dictaron prisión preventiva al hombre que mató a su pareja por error durante una pelea familiar",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/13/dictaron-prision-preventiva-al-hombre-que-mato-a-su-pareja-por-error-durante-una-pelea-familiar/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:55:02-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "308e3d0b49",
-   "titulo": "La ultraderecha alemana llega al poder por primera vez desde el nazismo: las claves que explican el voto de un estado que fue rico y que acabó siendo una región paria",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/2026/12/08/la-ultraderecha-alemana-llega-al-poder-por-primera-vez-desde-el-nazismo-las-claves-que-explican-el-voto-de-un-estado-que-fue-rico-y-que-acabo-siendo-una-region-paria/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:53:45-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "2c842c63aa",
-   "titulo": "Nogueras, el bonito pueblo de Aragón con un trazado medieval que es perfecto para los amantes de la naturaleza",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/viajes/2025/01/23/nogueras-el-bonito-pueblo-de-aragon-con-un-trazado-medieval-que-es-perfecto-para-los-amantes-de-la-naturaleza/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:52:42-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "e0c79a13f4",
-   "titulo": "La trampa de mirar",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/arte-cultura/la-trampa-de-mirar-aH8Z76m0BsWu",
-   "url_original": null,
-   "fecha": "2026-12-13T04:50:10-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "bf0ecd2158",
-   "titulo": "Trump ordena a las agencias federales usar IA para frenar la ola de ciberataques en EE.UU.",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/trump-ordena-a-las-agencias-federales-usar-ia-para-frenar-la-ola-de-ciberataques-en-ee.uu.-ai9kc4D5x1tZ",
-   "url_original": null,
-   "fecha": "2026-12-13T04:46:47-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "0f452a9572",
-   "titulo": "Dos herederos del castrismo, la apuesta de EE.UU. para Cuba",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/dos-herederos-del-castrismo-la-apuesta-de-ee.uu.-para-cuba-aNpH76P3u2p3",
-   "url_original": null,
-   "fecha": "2026-12-13T04:45:21-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "26dde3d296",
-   "titulo": "Incendio deja en cenizas áreas de zona exclusiva de hoteles en Tulum",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/incendio-deja-en-cenizas-areas-de-zona-exclusiva-de-hoteles-en-tulum/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:44:06-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "f3dfcd174d",
-   "titulo": "El separatismo regresa a España, con el país polarizado y el ascenso de la derecha al poder",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/el-separatismo-regresa-a-espana-con-el-pais-polarizado-y-el-ascenso-de-la-derecha-al-poder-aoWyk4f1jgE8",
-   "url_original": null,
-   "fecha": "2026-12-13T04:43:37-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "2b23a3553f",
-   "titulo": "Cerraron el Paso Cristo Redentor y Pehuenche por las nevadas: cuándo podría habilitarse el tránsito",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/sociedad/2026/12/13/cerraron-el-paso-cristo-redentor-y-pehuenche-por-las-nevadas-cuando-podria-habilitarse-el-transito/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:41:29-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "e451409912",
-   "titulo": "Drones, sabotajes y ciberataques, la escalada de Rusia en Europa",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/drones-sabotajes-y-ciberataques-la-escalada-de-rusia-en-europa-aSrrt7V2LoaI",
-   "url_original": null,
-   "fecha": "2026-12-13T04:40:41-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "c975e1115e",
-   "titulo": "Qué quedaría en el aire sin la actual ley de memoria: de Cuelgamuros a la Fundación Franco",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/13/que-quedaria-en-el-aire-sin-la-actual-ley-de-memoria-de-cuelgamuros-a-la-fundacion-franco/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:30:44-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "6c43c15752",
-   "titulo": "Los Pelucas: investigan a una banda poruna serie de robos en edificios porteños",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/los-pelucas-investigan-a-una-banda-por-una-serie-de-robos-en-edificios-portenos-acxZg6l1PZr2",
-   "url_original": null,
-   "fecha": "2026-12-13T04:30:27-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "b25d8858ba",
-   "titulo": "La credencial para votar el 29N no llegó a tiempo en consulados de China, Europa y América",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/13/la-credencial-para-votar-el-29n-no-llego-a-tiempo-en-consulados-de-china-europa-y-america/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:30:26-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "dec5c964dd",
-   "titulo": "Rusia responde a una economía en declive con una mayor represión",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/economist/2026/12/13/rusia-responde-a-una-economia-en-declive-con-una-mayor-represion/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:28:40-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "f4e9405d3a",
-   "titulo": "Resultado del Baloto y Revancha HOY: números ganadores del sábado 12 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/colombia/2026/12/13/resultados-baloto-y-revancha-ultimo-sorteo-del-sabado-12-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:26:14-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "36ffcb3f28",
-   "titulo": "Resultado oficial Lotería del Cauca, estos fueron los números ganadores hoy 12 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/colombia/2026/12/13/resultado-loteria-del-cauca-hoy-12-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:25:34-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "cdc52cfbf7",
-   "titulo": "Desde esta semana PERFIL llegará a los kioscos de lunes a viernes",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/sociedad/desde-esta-semana-perfil-llegara-a-los-kioscos-de-lunes-a-viernes-aheDE5E4hepP",
-   "url_original": null,
-   "fecha": "2026-12-13T04:25:25-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "86701d09a4",
-   "titulo": "Colombia y Países Bajos incautaron 1,5 toneladas de cocaína en el mar Caribe tras persecución a una embarcación",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/colombia/2026/12/13/colombia-y-paises-bajos-incautaron-15-toneladas-de-cocaina-en-el-mar-caribe-tras-persecucion-a-una-embarcacion/",
-   "url_original": null,
-   "fecha": "2026-12-13T04:23:40-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T05:27:35-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "4c391a40dc",
-   "titulo": "La Reacción de Milei ante la Pobreza: Un Efecto Barbra Streisand en la Política Argentina",
-   "medio": "Radio El Condor",
-   "dominio": "fmradioelcondor.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlBCaGVERTc4bnU2akthdmw3MTc3X1QtcGlPd1AybG5KR0NSQ2hBU2JTM2lYNnBQVWM0aFJIYkxtaWlzVWZuNHhqcy0xdlBDWmdhLVNOTkNNQkJJM005ODFMbkN1cGN3WFp2cmNiSzM4TC04ZjAyVk1uN3JFMjNoeC1Ya3diSl81d3ozRF8wcWtLQnVDckV5c0pYMGN6czZjVHhEVWpMVGExZEktbUZXMjlsZGNmNU4tWFY5Rw?oc=5",
-   "url_original": null,
-   "fecha": "2026-12-13T04:22:29-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": false,
-   "busquedas": [
-    "política Argentina"
-   ],
-   "visto": "2026-12-13T07:49:12-03:00",
    "periodistas": []
   }
  ]

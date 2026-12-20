@@ -83,6 +83,70 @@
      1280,
      709
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-20-15/banco/adorni-lijo-penal-economico/06.jpg",
+    "medio": "Chaco Prensa",
+    "fecha": "2026-12-19",
+    "nota_url": "https://chacoprensa.com/2026/12/19/ariel-lijo-envio-la-causa-patrimonial-de-manuel-adorni-a-la-camara-penal-economica/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1024,
+     576
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-20-15/banco/adorni-lijo-penal-economico/05.jpg",
+    "medio": "tucumandespierta",
+    "fecha": "2026-12-18",
+    "nota_url": "https://tucumandespierta.com/el-juez-lijo-envio-la-causa-contra-manuel-adorni-a-penal-economico-y-ya-no-lo-investigan-por-corrupcion/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1080,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-20-15/banco/adorni-lijo-penal-economico/07.jpg",
+    "medio": "Ahora",
+    "fecha": "2026-12-19",
+    "nota_url": "https://ahora.com.ar/politica/ahora-investigaran-a-manuel-adorni-por-evasion-fiscal",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-20-15/banco/adorni-lijo-penal-economico/03.jpg",
+    "medio": "Perfil",
+    "fecha": "",
+    "nota_url": "https://www.perfil.com/politica/el-fiscal-pollicita-descarto-el-enriquecimiento-ilicito-de-adorni-pero-pidio-investigarlo-por-evasion-tributaria-a7Bfg6f5ceLM",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     709
+    ]
    }
   ],
   "banco": [
@@ -214,31 +278,33 @@
    {
     "layout": "texto",
     "titulo": "¿Qué resolvió el juez?",
-    "texto": "*El juez federal Ariel Lijo dejó de investigar a Manuel Adorni por enriquecimiento ilícito.* Adorni fue jefe de Gabinete de la Nación. Lijo envió la causa a la Cámara Nacional de Apelaciones en lo Penal Económico.",
-    "foto": 2,
+    "texto": "*El juez federal Ariel Lijo dejó de investigar a Manuel Adorni por enriquecimiento ilícito.* Lo resolvió el viernes 18 de diciembre. Adorni fue jefe de Gabinete de la Nación.",
+    "fuente": "Resolución del juez federal Ariel Lijo, causa Adorni",
+    "foto": 5,
+    "foto_franja": true
+   },
+   {
+    "layout": "texto",
+    "titulo": "¿Cómo explicó su plata?",
+    "texto": "*Adorni dijo que invirtió unos 200.000 dólares en bitcoin entre 2014 y 2018.* Y que los vendió por 591.544 dólares. Los registros oficiales no prueban que esa plata fuera a bitcoin.",
+    "fuente": "Dictamen del fiscal federal Gerardo Pollicita, causa Adorni",
+    "foto": 6,
     "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué sigue abierto?",
-    "texto": "*Sigue la causa por presunta evasión de impuestos.* La defensa atribuyó el patrimonio a ahorros previos y a inversiones en bitcoin. Esas inversiones no figuraban declaradas ante la Agencia de Recaudación y Control Aduanero (ARCA).",
-    "foto": 3,
-    "foto_franja": true
-   },
-   {
-    "layout": "texto",
-    "titulo": "¿Y los vuelos privados?",
-    "texto": "*Lijo mantiene en su juzgado la causa por presunta malversación de caudales públicos.* Se vincula con vuelos privados contratados el 12 y el 17 de febrero de 2026.",
-    "fuente": "Resolución del juez federal Ariel Lijo, causa Adorni",
-    "foto": 4,
+    "texto": "*La causa pasó al fuero Penal Económico por posible evasión de impuestos.* Ahí la evasión puede cerrarse pagando la deuda. En abril, Adorni había dicho ante el Congreso que «nunca existió ocultación alguna».",
+    "fuente": "Dictamen del fiscal Gerardo Pollicita y resolución de Lijo",
+    "foto": 7,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Qué esperás de esta causa?",
-    "texto": "Contanos en los comentarios.",
-    "foto": 1,
-    "foto_alto": 820
+    "titulo": "¿Te convence la explicación del bitcoin?",
+    "texto": "La causa por sus vuelos privados a Punta del Este sigue con Lijo.",
+    "foto_alto": 720,
+    "foto": 8
    }
   ]
  },

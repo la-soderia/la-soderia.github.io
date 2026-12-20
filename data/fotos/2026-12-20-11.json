@@ -964,6 +964,38 @@
      2000,
      1500
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-20-11/banco/nuclear-licitacion-reactor-atucha/01.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-19",
+    "nota_url": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-20-11/banco/nuclear-licitacion-reactor-atucha/04.jpg",
+    "medio": "Ámbito",
+    "fecha": "2026-12-19",
+    "nota_url": "https://www.ambito.com/energia/nuclear-lanzan-licitacion-construir-la-cuarta-central-nuclear-del-pais-n6357684",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
    }
   ],
   "banco": [
@@ -1106,26 +1138,28 @@
    {
     "layout": "portada",
     "foto": 0,
-    "titulo": "LICITAN UN REACTOR NUCLEAR PARA PRIVADOS"
+    "titulo": "NUEVA CENTRAL NUCLEAR CON PLATA PRIVADA"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué se licita?",
-    "texto": "*Nucleoeléctrica Argentina licita un reactor nuclear modular junto a Atucha.* Lo construirá un inversor privado. Tendrá entre 200 y 400 megavatios.",
+    "texto": "*Nucleoeléctrica Argentina licita un reactor nuclear modular junto a Atucha, en Lima (Zárate).* Lo construirá un inversor privado. Tendrá entre 200 y 400 megavatios.",
     "fuente": "Nucleoeléctrica Argentina, comunicado oficial",
-    "foto": 2
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Quién tiene ventaja?",
     "texto": "*Meitner Energy presentó la propuesta original y tiene preferencia.* Puede igualar la mejor oferta si la diferencia no supera 10%. Su proyecto es de US$1.200 millones.",
     "fuente": "Nucleoeléctrica Argentina, condiciones del pliego",
-    "foto": 3
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué pone el Estado?",
-    "texto": "*La estatal cede el terreno por 70 años.* Conserva la asistencia técnica paga y la preferencia para operar. La Autoridad Regulatoria Nuclear (ARN) debe dar las licencias.",
+    "texto": "*La estatal cede el terreno por 70 años.* Cobra por la asistencia técnica y tiene preferencia para operar la central. La Autoridad Regulatoria Nuclear (ARN) debe dar las licencias.",
     "fuente": "Nucleoeléctrica Argentina, comunicado oficial",
     "foto": 4
    },
@@ -1297,23 +1331,23 @@
    },
    {
     "layout": "texto",
-    "titulo": "¿Quién fue Landriscina?",
-    "texto": "*Luis Landriscina fue humorista y narrador oral.* Nació en Colonia Baranda, Chaco, el 19 de diciembre de 1935. Trabajó en cine, teatro, televisión y radio.",
+    "titulo": "¿Qué pasó?",
+    "texto": "*Murió Luis Landriscina, humorista y narrador oral.* Fue el sábado, el mismo día de su cumpleaños. Su familia lo anunció en Instagram.",
     "foto": 2,
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "El día de su cumpleaños",
-    "texto": "*Landriscina murió a los 91 años*, el sábado 19 de diciembre. Cumplía años ese día. Su familia lo comunicó en Instagram.",
+    "titulo": "Cómo lo despidieron",
+    "texto": "*Su familia escribió que se fue “cerrando el cuento de su vida”.* Leonardo Cifelli, secretario de Cultura de la Nación, lo llamó “uno de los grandes narradores de nuestra cultura popular”.",
     "fuente": "Comunicado de la familia de Luis Landriscina",
     "foto": 3,
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "Cómo lo despidieron",
-    "texto": "*Leonardo Cifelli, secretario de Cultura de la Nación, lo llamó “uno de los grandes narradores de nuestra cultura popular”.* Su familia escribió “cerrando el cuento de su vida”.",
+    "titulo": "¿Quién fue?",
+    "texto": "*Fue humorista y narrador oral.* Nació en Colonia Baranda, Chaco, en 1935. Se consagró en el Festival de Cosquín de 1964. Contó los cuentos del interior en radio, televisión, teatro y cine.",
     "foto": 4
    },
    {

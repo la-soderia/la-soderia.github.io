@@ -1,14 +1,854 @@
 {
- "generado": "2026-12-20T01:01:04-03:00",
- "total": 26445,
- "nuevas_ultima_corrida": 193,
+ "generado": "2026-12-20T01:59:22-03:00",
+ "total": 26485,
+ "nuevas_ultima_corrida": 101,
  "errores": [
   {
    "fuente": "rss Argentinos por la Educación",
    "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "fuente": "rss Ecofeminita",
+   "error": "URLError: <urlopen error timed out>"
   }
  ],
  "notas": [
+  {
+   "id": "42b311c443",
+   "titulo": "Mentes violentas, actos violentos",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/columnistas/mentes-violentas-actos-violentos-alkKZ1t7IpFp",
+   "url_original": null,
+   "fecha": "2026-12-20T01:51:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "8007f427ac",
+   "titulo": "Predicción del clima: estas son las temperaturas en Zaragoza",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/espana/2026/12/20/prediccion-del-clima-estas-son-las-temperaturas-en-zaragoza/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:48:43-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e5ef50131c",
+   "titulo": "Predicción del estado del tiempo en Culiacán Rosales para este domingo 20 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/prediccion-del-estado-del-tiempo-en-culiacan-rosales-para-este-domingo-20-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:48:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "c29f907be4",
+   "titulo": "Clima: las temperaturas que predominarán este 20 de diciembre en Santiago Ixcuintla",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/clima-las-temperaturas-que-predominaran-este-20-de-diciembre-en-santiago-ixcuintla/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:47:47-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "29b26f8cb3",
+   "titulo": "Lo que dejó la semana: Milei, luces, sombras y una semana deseada",
+   "medio": "Via Libre",
+   "dominio": "vialibre.ar",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEdvalF5WVBLdVdoVHZCeGFKdWI2VUVEd1V2ZjNqYkFlN1dBZVZNT1puUHY4S2JNRWtGUHhQcnhPMDNYdlRsV2o2UzhuXzNoWjZ2LVlDR0c1RC1LeEFTTDhrVjBnQlBZa0RWUXA1b1pOZnlqbVFPX1p5SEpuWlRuZWs1dFhldEFQMjJYOURhZHdLenUwX3ZBeA?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T01:47:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Argentina Milei"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2854995c2e",
+   "titulo": "Clima en Ecatepec: conoce el pronóstico y prepárate antes de salir",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/clima-en-ecatepec-conoce-el-pronostico-y-preparate-antes-de-salir/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:47:28-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "3de97b87b0",
+   "titulo": "Clima en Acapulco de Juárez: cuál será la temperatura máxima y mínima este 20 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/clima-en-acapulco-de-juarez-cual-sera-la-temperatura-maxima-y-minima-este-20-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:47:09-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "deed36e1a8",
+   "titulo": "Conoce el clima de este 20 de diciembre en Monterrey",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/conoce-el-clima-de-este-20-de-diciembre-en-monterrey/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:46:50-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "79ec4bafa1",
+   "titulo": "Tijuana: la predicción del tiempo para este 20 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/tijuana-la-prediccion-del-tiempo-para-este-20-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:46:32-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "808c995aca",
+   "titulo": "Lotería Nacional: todos los números ganadores del Gana Gato de este 19 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/loteria-nacional-todos-los-numeros-ganadores-del-gana-gato-de-este-19-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:46:11-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "360687c2db",
+   "titulo": "Más de 20 personas detenidas y 6 policías heridos en protestas en Tel Aviv contra Eisenkot",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/mas-de-20-personas-detenidas-y-6-policias-heridos-en-protestas-en-tel-aviv-contra-eisenkot/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:45:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "7cad57c067",
+   "titulo": "Al menos cuatro muertos en un nuevo bombardeo de EEUU contra una presunta narcolancha en el Caribe",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/al-menos-cuatro-muertos-en-un-nuevo-bombardeo-de-eeuu-contra-una-presunta-narcolancha-en-el-caribe/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:45:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "73064bf899",
+   "titulo": "El Comando Sur de Estados Unidos lanzó un ataque contra una narco lancha en el mar Caribe: cuatro muertos",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/20/el-comando-sur-de-estados-unidos-lanzo-un-ataque-contra-una-narco-lancha-en-el-mar-caribe-cuatro-muertos/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:40:34-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "cd497b291a",
+   "titulo": "Milei, exultante: por qué crece su optimismo para el 2027 y el indicador clave que preocupa a parte del Gobierno",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/politica/2026/12/20/milei-exultante-por-que-crece-su-optimismo-para-el-2027-y-el-indicador-clave-que-preocupa-a-parte-del-gobierno/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:39:02-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Argentina Milei",
+    "Gobierno nacional Milei",
+    "elecciones Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "5004533d7c",
+   "titulo": "Reuniones reservadas, ofertas y acusaciones cruzadas: la trama oculta del juicio por Maradona",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/edicion-impresa/reuniones-reservadas-ofertas-y-acusaciones-cruzadas-la-trama-oculta-del-juicio-por-maradona-aGTwD6z5sZdu",
+   "url_original": null,
+   "fecha": "2026-12-20T01:37:11-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "0724707672",
+   "titulo": "Las Fuerzas Armadas arrestan al opositor y exjefe del Ejército Mugisha Muntu por \"actividades subversivas\"",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/las-fuerzas-armadas-arrestan-al-opositor-y-exjefe-del-ejercito-mugisha-muntu-por-actividades-subversivas/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:30:38-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "1c276d4ed0",
+   "titulo": "¡Olimpia es campeón de Honduras! La atajada que definió el título 41 de los albos en el último segundo de la final del Apertura 2026",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/honduras/2026/12/20/olimpia-es-campeon-de-honduras-la-atajada-que-definio-el-titulo-41-de-los-albos-en-el-ultimo-segundo-de-la-final-del-apertura-2026/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:27:36-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "43b14b221d",
+   "titulo": "“El miedo ha cambiado de bando”: la ofensiva con tropas salvadoreñas presiona a las pandillas en Haití",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/el-salvador/2026/12/20/el-miedo-ha-cambiado-de-bando-la-ofensiva-con-tropas-salvadorenas-presiona-a-las-pandillas-en-haiti/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:26:27-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "a734a3bc73",
+   "titulo": "La entrega como política de Estado",
+   "medio": "Página/12",
+   "dominio": "pagina12.com.ar",
+   "url": "https://www.pagina12.com.ar/2026/12/20/la-entrega-como-politica-de-estado/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:22:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Argentina Milei",
+    "política Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "bf85a45f32",
+   "titulo": "Previsión meteorológica del clima en Bahía de Banderas para este domingo 20 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/prevision-meteorologica-del-clima-en-bahia-de-banderas-para-este-domingo-20-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:18:46-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2e01e78c85",
+   "titulo": "Tini y Da Paul dieron el “sí, quiero” en una estancia bonaerense tras años de romance",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/protagonistas/tini-y-da-paul-dieron-el-si-quiero-en-una-estancia-bonaerense-tras-anos-de-romance-aGrwK7d4Y9Wu",
+   "url_original": null,
+   "fecha": "2026-12-20T01:18:39-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "129050586c",
+   "titulo": "Conoce el clima de este 20 de diciembre en Mérida",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/conoce-el-clima-de-este-20-de-diciembre-en-merida/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:18:26-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "d92fbb1659",
+   "titulo": "Prepárese antes de salir: Este es el pronóstico del clima en Puebla de Zaragoza este 20 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-puebla-de-zaragoza-este-20-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:18:07-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "56345b3427",
+   "titulo": "Adiós a la incertidumbre, conoce las condiciones climáticas en Guadalajara este 20 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/adios-a-la-incertidumbre-conoce-las-condiciones-climaticas-en-guadalajara-este-20-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:17:48-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "47a703d4ac",
+   "titulo": "Conoce el clima de este día en Cancún",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/conoce-el-clima-de-este-dia-en-cancun/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:17:29-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "703b840675",
+   "titulo": "Clima: las temperaturas que predominarán este 20 de diciembre en Ciudad de México",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/clima-las-temperaturas-que-predominaran-este-20-de-diciembre-en-ciudad-de-mexico/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:17:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2e8ec1cf4f",
+   "titulo": "Tris: todos los números ganadores de hoy 19 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/tris-todos-los-numeros-ganadores-de-hoy-19-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:16:46-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "30e610cca2",
+   "titulo": "Resultado Super Astro Luna HOY: número ganador del sábado 19 de diciembre",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/colombia/2026/12/20/resultado-super-astro-luna-hoy-numero-ganador-del-sabado-19-de-diciembre/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:16:27-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "c62eb98936",
+   "titulo": "Resultados de Powerball: todos los números ganadores del 19 de diciembre del 2026",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/resultados-de-powerball-todos-los-numeros-ganadores-del-19-de-diciembre-del-2026/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:16:08-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "a5cad0d12e",
+   "titulo": "Parlamento cubano aprobó una Ley de Educación sin dar respuesta a la falta de docentes, apagones y ausentismo escolar",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/cuba/2026/12/20/parlamento-cubano-aprobo-una-ley-de-educacion-sin-dar-respuesta-a-la-falta-de-docentes-apagones-y-ausentismo-escolar/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:16:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "educación Argentina escuelas"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "48feaf813f",
+   "titulo": "Irán reporta cuatro petroleros incendiados en el estrecho de Ormuz durante un traspaso de crudo",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/iran-reporta-cuatro-petroleros-incendiados-en-el-estrecho-de-ormuz-durante-un-traspaso-de-crudo/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:15:29-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b7fd6d7f47",
+   "titulo": "Caso de dopaje no frena a Israel Reyes: presume fotos de su pretemporada con el Club América",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/caso-de-dopaje-no-frena-a-israel-reyes-presume-fotos-de-su-pretemporada-con-el-club-america/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:14:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e77e9cac19",
+   "titulo": "Tali Goldman y su novela sobre la vida comunitaria judía: “La ficción me permitió sobre todo tomar distancia, ponerle humor y despegarme”",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/cultura/2026/12/20/tali-goldman-y-su-novela-sobre-la-vida-comunitaria-judia-la-ficcion-me-permitio-sobre-todo-tomar-distancia-ponerle-humor-y-despegarme/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:14:16-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "40a4e20182",
+   "titulo": "Quiénes son los famosos que asistieron a la boda de Tini Stoessel y Rodrigo de Paul: qué conexión los une a la pareja",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/teleshow/2026/12/20/quienes-son-los-famosos-que-asistieron-a-la-boda-de-tini-stoessel-y-rodrigo-de-paul-que-conexion-los-une-a-la-pareja/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:13:44-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "778b8b2b2e",
+   "titulo": "Navidad sin culpa ni restricciones: la nutricionista que explica cómo cuidarse después de los 50 sin convertir la mesa en una penitencia",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/generacion-silver/2026/12/20/navidad-sin-culpa-ni-restricciones-la-nutricionista-que-explica-como-cuidarse-despues-de-los-50-sin-convertir-la-mesa-en-una-penitencia/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:13:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e3afe64fe3",
+   "titulo": "Facundo Medina: qué pasó en la final del Mundial, cómo viven la era post Messi y un consejo para los chicos que sueñan con ser futbolistas",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/deportes/2026/12/20/facundo-medina-que-paso-en-la-final-del-mundial-como-viven-la-era-post-messi-y-un-consejo-para-los-chicos-que-suenan-con-ser-futbolistas/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:12:34-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "jóvenes empleo Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "5ced9da1d3",
+   "titulo": "Todo lo que hay que saber sobre la despedida de Carlos Tevez en la Bombonera: horario, lista de invitados, shows y cómo verlo",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/deportes/2026/12/20/todo-lo-que-hay-que-saber-sobre-la-despedida-de-carlos-tevez-en-la-bombonera-horario-lista-de-invitados-shows-y-como-verlo/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:12:13-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "d4eeffffde",
+   "titulo": "Explota mina terrestre en Apatzingán y hiere a un elemento durante operativo de desactivación",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/explota-mina-terrestre-en-apatzingan-y-hiere-a-un-elemento-durante-operativo-de-desactivacion/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:11:23-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "4f8f2f8b3f",
+   "titulo": "“Mi marido me engañó y descubrirlo fue un alivio”",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/sociedad/2026/12/20/mi-marido-me-engano-y-descubrirlo-fue-un-alivio/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:10:47-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "7773b20baa",
+   "titulo": "Antes de casarse le preguntó a su ex si se oponía y años después deseó que su hija fuera de él: la historia de un amor que no olvida",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/amores-reales/2026/12/20/antes-de-casarse-le-pregunto-a-su-ex-si-se-oponia-y-anos-despues-deseo-que-su-hija-fuera-de-el-la-historia-de-un-amor-que-no-olvida/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:10:31-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "1a44f8a1cc",
+   "titulo": "La niña que desapareció tras un concierto de Navidad, el ministro juvenil obsesionado con el caso y la verdad que llegó 38 años después",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/historias/2026/12/20/la-nina-que-desaparecio-tras-un-concierto-de-navidad-el-ministro-juvenil-obsesionado-con-el-caso-y-la-verdad-que-llego-38-anos-despues/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:09:43-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "4233c71b76",
+   "titulo": "El encierro dorado de Hitler: pasó 264 días en prisión, escribió “Mi lucha” y cambió la estrategia nazi para llegar al poder",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/historias/2026/12/20/el-encierro-dorado-de-hitler-paso-264-dias-en-prision-escribio-mi-lucha-y-cambio-la-estrategia-nazi-para-llegar-al-poder/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:09:09-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "4e204f9263",
+   "titulo": "La leyenda de Nelly Omar: ¿fue o no la musa que inspiró a Homero Manzi a escribir Malena?",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/sociedad/2026/12/20/la-leyenda-de-nelly-omar-fue-o-no-la-musa-que-inspiro-a-homero-manzi-a-escribir-malena/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:08:45-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2b5016c653",
+   "titulo": "Trump advirtió a Cuba que “no tendrán más remedio que caer”",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/edicion-impresa/trump-advirtio-a-cuba-que-no-tendran-mas-remedio-que-caer-aJEvT2f3MLYR",
+   "url_original": null,
+   "fecha": "2026-12-20T01:08:42-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "55f2721e07",
+   "titulo": "El retrato de un país estallado: los testimonios de dos fotógrafos y 40 imágenes desde adentro y desde afuera de la Casa Rosada",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/fotos/2026/12/20/el-retrato-de-un-pais-estallado-los-testimonios-de-dos-fotografos-y-40-imagenes-desde-adentro-y-desde-afuera-de-la-casa-rosada/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:08:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Casa Rosada"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "4414733a4d",
+   "titulo": "¿El regreso de Peso Pluma a México? Los avistamientos y pistas de su reaparición que ilusionan a los fans",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/el-regreso-de-peso-pluma-a-mexico-los-avistamientos-y-pistas-de-su-reaparicion-que-ilusionan-a-los-fans/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:06:41-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2815837079",
+   "titulo": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar al año electoral",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:06:16-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "elecciones Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "23e78ab8fd",
+   "titulo": "Alex Caniggia denunció que le cerraron su cuenta de Instagram y apuntó contra Wanda Nara: “Ya volveré con todo”",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/teleshow/2026/12/20/alex-caniggia-denuncio-que-le-cerraron-su-cuenta-de-instagram-y-apunto-contra-wanda-nara-ya-volvere-con-todo/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:06:11-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e8e958943e",
+   "titulo": "Peronismo duda en pagar a FMI, pedir quita o ir por los bonistas",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/columnistas/peronismo-duda-en-pagar-a-fmi-pedir-quita-o-ir-por-los-bonistas-alyJd3P6bHs9",
+   "url_original": null,
+   "fecha": "2026-12-20T01:05:42-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Casa Rosada"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "f698a2e4ef",
+   "titulo": "Clima de Negocios: Marcelo Mindlin, el zar de un imperio energético que participa en mega proyectos por más de USD 40.000 millones",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/economia/2026/12/20/clima-de-negocios-marcelo-mindlin-el-zar-de-un-imperio-energetico-que-participa-en-mega-proyectos-por-mas-de-usd-40000-millones/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:05:23-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "d8c97f63ce",
+   "titulo": "Clima hoy en San Luis, el pronóstico del tiempo para este 20 diciembre 2026",
+   "medio": "Infocampo",
+   "dominio": "infocampo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeU1lX0pLR21LaHZVUzZEb1VETWhfY09wYUlSR21Sd0dXVDdDcURGT0s5RkxUWmdibmsyUE5aNjdRZzgtQy1yeXhHc3Exc01CVFJrelZOaHp3UkdGbG9GdXA2bDdyUXYwWnNtMG95NE9GUl9Ta2dvTnZwU201a1B0QkF5QjZQY1BNdDlwdFNTX1Q2cHZ2T0RaMzVCSmlmWlRrMi1mX2x6WQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T01:05:04-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "medio ambiente clima Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "49c4b73397",
+   "titulo": "Cómo seguirá la desinflación tras la sorpresa positiva de noviembre: el límite que ponen los precios de servicios",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/economia/2026/12/20/como-seguira-la-desinflacion-tras-la-sorpresa-positiva-de-noviembre-el-limite-que-ponen-los-precios-de-servicios/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:04:59-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "39a425d71e",
+   "titulo": "Padres del joven Olín Hernando Vargas participan en marcha de zapatistas y madres buscadoras",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/padres-del-joven-olin-hernando-vargas-participan-en-marcha-de-zapatillas-y-madres-buscadoras/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:04:29-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "4de10aa582",
+   "titulo": "Para vencer a Milei",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/columnistas/para-vencer-a-milei-a6DpE1F5pgEM",
+   "url_original": null,
+   "fecha": "2026-12-20T01:03:21-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "902f0a111c",
+   "titulo": "Una ONG venezolana registró que una familia necesitó más de 700 dólares para acceder a la canasta alimentaria",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/venezuela/2026/12/20/una-ong-venezolana-registro-que-una-familia-necesito-766-dolares-para-acceder-a-la-canasta-alimentaria/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:03:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "cae2d407fd",
+   "titulo": "Tras la crecida del río Paraguay, cerraron el paso fronterizo entre Clorinda y Puerto José Falcón",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/sociedad/2026/12/20/tras-la-crecida-del-rio-paraguay-cerraron-el-paso-fronterizo-entre-clorinda-y-puerto-jose-falcon/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:02:08-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "21b844902b",
+   "titulo": "Economía Argentina 2026: Crédito B2B y Factoring",
+   "medio": "Política 3D",
+   "dominio": "politica3d.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFg1RTN4NkhjVkJBeF9GbTA2Y0Rna2VmX2hhSUtBRTJHU1dtM2FtRlVJRjQtanhhdUhyc2JNSUk3cHJuOUctUGI0M3FoZ3pMc2FVZmo0enlWMk5WWi1Cbk93MHc0Tkh1VnVfVGh2OWlXMnRIbklha2ZybDd6Y081YnJsQ1hwQS1a?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T01:01:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "economía Argentina",
+    "política Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "113ddf6927",
+   "titulo": "Gobierno de Venezuela firma alianza con empresa italiana para proyectos de infraestructura",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/gobierno-de-venezuela-firma-alianza-con-empresa-italiana-para-proyectos-de-infraestructura/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:00:48-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
   {
    "id": "3cc732c030",
    "titulo": "FRACASO DE QUIRNO. MILEI SE VUEVE DE EE.UU SIN LA FOTO CON TRUMP",
@@ -23,6 +863,110 @@
     "Argentina Milei"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "40754eb915",
+   "titulo": "Clima en La Rioja: Lluvia y nieve el pronóstico para hoy, 20 de diciembre",
+   "medio": "Infocampo",
+   "dominio": "infocampo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTC16bzJ1X2tsVVJNdENGY25OTm9nX2tmNFNVanNRZlhTd2FIcktPc3cxZzZhbnJCWE1mN2g2aUpwRjRYTEQ3OW9sS0dqSWhXcFQ4SDJMQUsyb0w2aXJOSG5LUWRXRWszaVp1RUcxUkt3Y0hXVHdkZ0NvcGhRdU9ZNTF3WTRBNkptYVJOREhkU3hKbXM4UllsZ3o1M1NfU1ZNR2I0?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T01:00:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "medio ambiente clima Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "7593f5f09f",
+   "titulo": "El Gobierno de Australia sufre \"incidente cibernético\" entre ola de ataques informáticos",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/el-gobierno-de-australia-sufre-incidente-cibernetico-entre-ola-de-ataques-informaticos/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:00:31-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "2792331a9a",
+   "titulo": "Mónica Hortensia Epstein, Hilda Margarita Farías, Juan Carlos Pérez Viera",
+   "medio": "Página/12",
+   "dominio": "pagina12.com.ar",
+   "url": "https://www.pagina12.com.ar/2026/12/20/monica-hortensia-epstein-hilda-margarita-farias-juan-carlos-perez-viera/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "5aa4cc245c",
+   "titulo": "\"No había paja mental, era solo intuición\": Juan Gatti repasa los años en que patentó la estética del rock argentino de Pappo, Spinetta y Charly García",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/cultura/2026/12/20/no-habia-paja-mental-era-solo-intuicion-juan-gatti-repasa-los-anos-en-que-patento-la-estetica-del-rock-argentino-de-pappo-spinetta-y-charly-garcia/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "cultura Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "aca6b19d6d",
+   "titulo": "Se acerca una fuerte tormenta este domingo 20 con ráfagas de 90 km/h, lluvias de 60 mm y granizo",
+   "medio": "El Cronista",
+   "dominio": "cronista.com",
+   "url": "https://www.cronista.com/informacion-gral/se-acerca-una-fuerte-tormenta-este-domingo-20-con-rafagas-de-90-kmh-lluvias-de-60-mm-y-granizo/",
+   "url_original": null,
+   "fecha": "2026-12-20T01:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "d0a9f3e771",
+   "titulo": "Desmantelaron diez búnkeres de droga en La Matanza durante un megaoperativo bonaerense",
+   "medio": "Semanario Actualidad",
+   "dominio": "semanarioactualidad.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQXVzUklEVE5QQTJIcUpwT3J1WWZsUGZRdFMwYXBIWVE0UWU2dHFfVW5aUENFclNWdEVZTThOSDM1RTFmUGo3SkxOTW5ZNVl3R0JSMHlVMmZidWVVQXo1NXhKTlE0Unl6Z2tPaW9Pb3R5M0trTjRCaS1Hd0F4Y0FLOWE1N0M0cVhsWl9BYjFyNEtrNFJUM2lERjN0S3NNaEVEYndycGVfN3FabDJDVlpxdk9lRm9Rd3VkaGpYVkE2SQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:58:12-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "seguridad narcotráfico Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "dc9b29d709",
+   "titulo": "Educación superior en México recibirá más de 13 mil millones de pesos adicionales en 2027",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://www.infobae.com/mexico/2026/12/20/educacion-superior-en-mexico-recibira-mas-de-13-mil-millones-de-pesos-adicionales-en-2027/",
+   "url_original": null,
+   "fecha": "2026-12-20T00:57:03-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -53,6 +997,20 @@
     "inflación INDEC"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "65dc47d67c",
+   "titulo": "Ida y vuelta",
+   "medio": "La Nación",
+   "dominio": "lanacion.com.ar",
+   "url": "https://www.lanacion.com.ar/lifestyle/ida-y-vuelta-nid20122026/",
+   "url_original": null,
+   "fecha": "2026-12-20T00:55:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -274,6 +1232,22 @@
    "periodistas": []
   },
   {
+   "id": "19902f735f",
+   "titulo": "Afuera de la cancha: el polo argentino como fenómeno deportivo, económico y social",
+   "medio": "La Gaceta",
+   "dominio": "lagaceta.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVRkVE1zSjdIZ08wdnlWT2NwR3dubzU4S0pFeUxlbnJzNXdzelFLa0VTX3pFc2lHbk0wYXp3ZUpZNGgxaXJSWWJkVlpJQUV5emVyemk5dW9ZVjlRU0k0Zjdmb3V4amFDWUMzUFJQemxpeE50cHdna0dReFB6c1gtMVcyczh6UlNmaHpsVXdzdmx1dDVKWl9KRGtUM1ZQTjZ0WmNjSHNQdW1SQU90eHZmRmJCc1BUT3J1b3ZLczlydUZiZ9IBxwFBVV95cUxOU0dfNGVlbEtUUTFob3N1Z2xxei1nQ2Y5RjZLeEFfOFFGZ3VTcXZJZ0dTUjhTVVFvaC11VlNqc2xCV1ZVVk5jT1A2djBEVmpJT3RMZlVxQXFKZTFuUG12S3ZvRmU1TlNhTXp1OWJrZWNyT0s5RTI2NkIyZDJSal9iR2o2QlF1eXo3UF8tZU51cXZHN1VqYzVITG5Jcl9oWlRkcVM4VjRmdGhaWUZkVTZKVndfSFk5SnA1YXNNaVMxaU81OXA3MllF?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:40:23-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "economía Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "b51636ecad",
    "titulo": "Estados Unidos ayuda a Javier Milei y también a Jaldo",
    "medio": "La Gaceta",
@@ -284,9 +1258,24 @@
    "fuente_tipo": "medio",
    "lista_seria": false,
    "busquedas": [
-    "Argentina Milei"
+    "Argentina Milei",
+    "Gobierno nacional Milei"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "eac7c7a556",
+   "titulo": "EE.UU. mata a cuatro personas en un nuevo ataque a una lancha en el Caribe",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/estados-unidos/ee-uu-mata-a-cuatro-personas-en-un-nuevo-ataque-a-una-lancha-en-el-caribe_0_8iFGO3lrrZ.html",
+   "url_original": null,
+   "fecha": "2026-12-20T00:40:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -345,6 +1334,38 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "c40eb68fdd",
+   "titulo": "Número de Expediente 2101/26",
+   "medio": "Congreso (Senado)",
+   "dominio": "senado.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GTVFkTDV5elRuYWdIZkhIOUZ0ZG1Vbm1pVzRWV0xYOThOZjhTMUxfLUVGVW5WN1huczdPUVk5VXJYSlZpSWUtVWpvWm41cldTLTN1VWh6cDU4aXRVaXZtR3I2cXFGLTgyVkpfU0tzekxfLUN4RVQwWlBR?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:35:54-03:00",
+   "fuente_tipo": "oficial",
+   "lista_seria": true,
+   "busquedas": [
+    "site:senado.gob.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "74386abfa4",
+   "titulo": "Número de Expediente 2080/26",
+   "medio": "Congreso (Senado)",
+   "dominio": "senado.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5reUFCckV6RjJDNV9SMHQtN0dNQ2NaZGkwczJmN2QyWEhSQWphVUxmc3J3SmpKdG13aGJ6MG1qc3FqaGJVamlwNVlkU0ozU0d2cHlZWHhOMHRwaHg2Sm1rbUNjUHI5aXJhV2g2RjhJeENqSTZMUkphS1pn?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:35:48-03:00",
+   "fuente_tipo": "oficial",
+   "lista_seria": true,
+   "busquedas": [
+    "site:senado.gob.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -540,6 +1561,22 @@
    "periodistas": []
   },
   {
+   "id": "a362ac0980",
+   "titulo": "Clima en Mendoza: cómo estará el tiempo este domingo 20 de diciembre",
+   "medio": "Cadena 3",
+   "dominio": "cadena3.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTJ6M1cyOF9BZm5WNlFreEFTUEFXVnMtbGhzQ05xR0pKQmpzNHpQaDQ3WU9SZHdWZmpxN1lrNWxzQ3NSVUdCczZ5di1KVWFoVF9wd3cteDY0RDNGUFdfcFNuQmstMHNLaDhtYllWaHhtTEM1Mmg0d0R2M1ZobTByQ2pVZFVvSlJ6NF9uNzBYWHpPSG1saTdOR1FzZnZieWs0MVBmLWVvN19wQ09uMjAtNjlB0gG3AUFVX3lxTE9LNzZmeTZCSTVBX2hXWkFQQ2JlbFRSYmZ4TVR2ekVDdlZ1YmtqamxhQVplUU9lMDFTM1lNc3J0SHl6Vmx5RWlsWUJ5T2ZmT3Fib1dEMDBvTE9xYlFUNzZIV2NMSC0tZm9LblRzVmRVQ2hhVWUzdGplQTM5QzVRRlBwX2dTcWowWnBtTllQVm1vSDJVWDQ0ZGMtbXY5ODlzcXN4Tmt1cU5UN1VJZEx0OXluWlNtbVM4RQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:28:56-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "medio ambiente clima Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "3b6830ca8a",
    "titulo": "Los desafíos de una transformación todavía incompleta",
    "medio": "Infobae",
@@ -719,6 +1756,36 @@
    "periodistas": []
   },
   {
+   "id": "343894c103",
+   "titulo": "Clima en Santa Fe: cómo estará el tiempo este domingo 20 de diciembre",
+   "medio": "Cadena 3",
+   "dominio": "cadena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGZIb2Zxa0VhUTJvNGlwdXRiSzZ3Nl8yZkFocC11SkdEamVXUEp6Z0hFRGhBdTVyckM3SVZoM0pmLV9uU2RaVHFSSkp3aEFSN1k2bmd2MU5udGN6OHB2ODlwUElVLTVvQ1diczRMUXEycW8tUmdZN0xxTjBTLWxiVXJTQ2FTUUF2Q3VzeDRHV2ZUZWNtNHpfXzhJQjJpMmxuaHktaUM0amhRaHdzNmxxVUdrMNIBuAFBVV95cUxQS0xWZ05KVkxvMUxDMFQ5TVJmWmZibnZtTzMzeG5xUlpOenZ5NGxGMXN2ZUlOcW82LTA4R0toVnhsVGY2a2VJSWZ1aXNYNnVsMHR5NDU0WkhYWXZoNGt0WUFSb2lRQ0tYWjhpSEN5dm1wN3ZxbG1tT21XeG1zenZITVpiMVJ4VFZyYzR3OHVKM1Y2X21rbHJIb2E3WWROd1RzeE5lV3hIamNjQXdLZXY2ZnhuR2NNODN1?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:21:07-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "medio ambiente clima Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "26b80f0368",
+   "titulo": "Entró en funcionamiento Waico, la Organización Mundial de Cooperación de IA impulsada por China",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/mundo/entro-funcionamiento-waico-organizacion-mundial-cooperacion-ia-impulsada-china_0_QV3XzBQHBg.html",
+   "url_original": null,
+   "fecha": "2026-12-20T00:20:56-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "c8b5e52449",
    "titulo": "LO QUE CUMPLIÓ Y LO QUE FALTA CUANDO LA GESTIÓN MILEI LLEVA TRES AÑOS",
    "medio": "Medios del Aire",
@@ -746,6 +1813,20 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "f50706e41c",
+   "titulo": "Alexander-Walker anota 24 puntos y Hawks se imponen 99-91 para frenar racha de Magic fuera de casa",
+   "medio": "Clarín",
+   "dominio": "clarin.com",
+   "url": "https://www.clarin.com/estados-unidos/alexander-walker-anota-24-puntos-y-hawks-se-imponen-99-91-para-frenar-racha-de-magic-fuera-de-casa_0_Ki6kL9mHE1.html",
+   "url_original": null,
+   "fecha": "2026-12-20T00:20:05-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -962,8 +2043,26 @@
    "fecha": "2026-12-20T00:13:45-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "inflación INDEC"
+   ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "8518e47a49",
+   "titulo": "Cuántos políticos gambetearon el \"que se vayan todos\" del 2001 y volvieron a ser funcionarios",
+   "medio": "C5N",
+   "dominio": "c5n.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajNoM0d6OGlkeGRaUnFCQVMxX3FacFhqVXFFX0VuLVNneFExT1RIVzBnZVhOYWxyamtHZ3hsaFBZWTJJN0xDdW8wWmlUQkdZY3JkVUhMQXdoWXdsd1ZDUE1UMWExUzliUHp0RWhORHN6SFQ4VHlyNHpDZXdOYnRBeDY2NERwOWYzNEVMcHhpMVJtcjVSa1pHclB1VXlnaFBxZkxidlM0YUM4dmJiLU53dHdTYjZCbDBTcDZYVnNEbnh0bVRm0gHKAUFVX3lxTE5YNDU0dVFLNzJKNmpPcXA5Wi1QZmp3UXYyd2NMX09jdzRtN1ZDSjZvZVpqaE1HaXI1YnNKZm5YT294MDFoZUhiMmJWejVjX2hRQmRyVEdsSmJfNVdvWnRqZ3V2di1mVHVXRGF2Ny1RV1VXaWVnSTgybzF4N2l1am90MHBaaXd1ZTJmUnhIQ1V4NmszMlJCR3NQWjJXZEZabHBOaXZzU1lqZmlQM2FLNlQzelF4a0xmTm4zUERQVG5mUGdtMXotZi1iakE?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:13:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Casa Rosada"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -1041,11 +2140,11 @@
    "periodistas": []
   },
   {
-   "id": "33881bb954",
+   "id": "284733efd1",
    "titulo": "Los festejos de la Casa Rosada, la mano del tío Bessent y una alarma que ya suena",
    "medio": "Clarín",
    "dominio": "clarin.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ09ialJYd3BzNW9mS3BNdmRSYUdpaEFhcWhvLTZJLXZMdHRMZDNnbjlKOGUyWjJ6RHRrNGhlZjYtZ3VmMjdrUWpzVG5ITnJHeVAxV00zVHNzZTFXZi1ULWI4d2k3WnliVzJ5SVpiN01CRllnUmxkQWJKVU1ZaV92X1h4VnB0VmNCZTVwandWQTN5bk5pOEszNnk5VjhpejVJcXc?oc=5",
+   "url": "https://www.clarin.com/politica/festejos-casa-rosada-mano-tio-bessent-alarma-suena_0_nXHLJAD1NR.html",
    "url_original": null,
    "fecha": "2026-12-20T00:10:46-03:00",
    "fuente_tipo": "medio",
@@ -1117,6 +2216,22 @@
     "política Argentina"
    ],
    "visto": "2026-12-20T01:01:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "1a52c5088a",
+   "titulo": "Javier Milei está en Estados Unidos por la cumbra del G20",
+   "medio": "Uno Entre Rios",
+   "dominio": "unoentrerios.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2dYM1JrdnRqNWRGWklhRVJqVnlXZmxXeC1hWTE3Q0dYTWJ4N3ljVTVxUF9JVzJnNVdLMzRFTmhyei1jYjFTeWZVazFuaWh3cjg0cEdlYmxmbVhfdThfTzBzU21oT2hka240elktckhxT3lEcVBvdUNrZWFhdDhfN3JXTmtpZ0lCUDdpMEdwMmZZUEwzNHpFN3Z1UFIxQlFfVVVmNkVKM2h4QdIBrwFBVV95cUxQdEZyNjRHMS1EY2FQWHowbkgtZkxoLS0xTThqNHlOVk5BMXJwYUhzU1BGVjhPNTJwRGFGd2NmU2Nyc202WGk5bEstUXdpWDhReHl6Wk5feHFlN0ZWSHpiVlRWNF9ZY3l1amx2ZUNwVk92SHc3VmExcTRIa1RmT1d1bF9tSkFHN2hEdkRhQmNOYjhWR0pCd0VBQXgzTUpveWMzeTRLWkxvQlN5c2Z6Zk5v?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:08:06-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Argentina Milei"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -1313,6 +2428,24 @@
    "periodistas": []
   },
   {
+   "id": "aa852fbef2",
+   "titulo": "El plan W de Javier Milei: en Río Negro, el gobernador suena como compañero de fórmula del Presidente",
+   "medio": "Letra P",
+   "dominio": "letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMENZZ3djRVBpRTlVTHdQVnloRUhvZkZUUk1JR0d3N0dudEhLTTItUGtkQzVxMS1DOHRzam1YRUdmWGI1Tk1sbkZ6OTZ3cVF4b0RxdURVbXRmUVJrN2ZTaWxEZUk0WVhKWFRNa2lWQjFSTzYtYWRWbGFCYmdMSGQzWmNtQ0s4VnAzMTFOeDBGUzd3cnlQSHEwdUlEdFAzYU9fRHdETTJqa0VqdXkzblJCMnY0NlJ2LXR1M0I0U2tnUGUwUllUaTVzOUltcWRJYUHSAdQBQVVfeXFMT3ZPR1dWem9yMEt5cXc3elJaNGRFWjNlckZHLUIxb0MyalJyLWFEY0wwRl91VjlFQ29qT0d3UVYtSkdzWVdUVjhSQjlJTDRVNE40cXc0VTdsNG5sZFMxb0s3S2FkVjdYSmg1c2FJaGFqa3BsNnRibUFuNEw1UUFibXVFRUxPQmpLaWVRR1Z0anB5Q0piLVJlRGxCY01FbFVnWElqQmxFb0QtUDhWMmNNZ2IxSjZoQnAzdXUxREdNZWdTWDZWeFVPb1ZhQk5WNVl6VlpjUkU?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:05:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Argentina Milei",
+    "Gobierno nacional Milei",
+    "gobernadores Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "52b9630ff5",
    "titulo": "MAYANS DENUNCIÓ EN EL SENADO UNA INFLACIÓN ACUMULADA DEL 354 %: LA LICUADORA YA VENÍA ADVIRTIENDO SOBRE EL VERDADERO IMPACTO DEL AUMENTO DE PRECIOS",
    "medio": "La Licuadora",
@@ -1470,7 +2603,9 @@
    "fecha": "2026-12-20T00:02:08-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "Argentina Milei"
+   ],
    "visto": "2026-12-20T01:01:04-03:00",
    "periodistas": []
   },
@@ -1512,7 +2647,9 @@
    "fecha": "2026-12-20T00:02:07-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "Gobierno nacional Milei"
+   ],
    "visto": "2026-12-20T01:01:04-03:00",
    "periodistas": []
   },
@@ -1540,7 +2677,11 @@
    "fecha": "2026-12-20T00:02:06-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "Argentina Milei",
+    "gobernadores Argentina",
+    "reforma laboral"
+   ],
    "visto": "2026-12-20T01:01:04-03:00",
    "periodistas": []
   },
@@ -2355,6 +3496,103 @@
    "periodistas": []
   },
   {
+   "id": "1f68b1353f",
+   "titulo": "El plan de Carlos Sadir para romper con Gerardo Morales en Jujuy",
+   "medio": "Letra P",
+   "dominio": "letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXFpYnJqckdlUGRqZ1lEb0tqWnVjbjc1ZjBNYllZc041MENzc2xYUGxGYzhJcWtJWDR1bG1iZGN4aVN2anptaUUwc01Vc2ZKTGR6X0RXUjBWMEZEaVNOR2ZpcUJFc0hvVFdTcGY4TnR4dy1MTHhYMFBfLXRRNG00ZXlSUGkwSWtPSEExcjl5bVJoTGlpaDBHRQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:letrap.com.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "7a7d9a432e",
+   "titulo": "La reforma electoral de Martín Llaryora: la ley y la trampa",
+   "medio": "Letra P",
+   "dominio": "letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVZkczNKbkpxQWwxZDJOb2ZldHFCM1lUNnc2WXlUenhqRDFuSHFINWdTdGpGQllnTUE2cXJjQjFlRC0xSFplNkVENHp2OVRQU3FDVF9nUGg5em5NUzM3b2dhemtxbmZiR0tTcmJ0MGVabUJzR3pqbHJYaXlPNG03OEUtcjJXaWlCVE12VmU3dFBqcnpkTmhKYTZaX1BBYmZE0gGmAUFVX3lxTE9lQktVMTZXRXhMSEI4ZkRKYWJFMVZvQWhsa1V6Z1FqUjRJWVBMRldoaERiZUhmWHU1YzhyV0RFNUVvMkwtZTljRG5UbFpyUjdsQ3o5RldqOEcxRXhGYXJhLVl1dnp2Y1NtcVk1Q2l1a3gxVmM0QV9oMTJYV1hWYjR1eDQwRlhCdTZaUDFfaHNEREs4dFRmMlFMa1JxS1pTT0JNWUN0MWc?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:letrap.com.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b46b098429",
+   "titulo": "Outsiders en Santa Fe en 2027, ¡afuera!",
+   "medio": "Letra P",
+   "dominio": "letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTnZQTUpsSFVxUk9ONmM5bmQ1bUhGZDdLV3d6dUlaVnhmUFhUMU5Qb2lwa1NNczBfc2JTUUlTaFVPd0l4UVREWmJjLURENGtUOEpxd21MLUxvdVZMLVJoUkVXRGRhaGZ1R0xCbERZd00xWlZUWUJVaW1YbElTdGvSAYQBQVVfeXFMTlJaTWpYZkZVOEtIOUYtNDJRcWtoTzZBc2JEcXFWVUl3eGZYVDZKMFN4Y0IzRW5fcVB6UjNIdWZHNFh0c0J1andvMlNEeVhGaDBhNFhjTGE1UndFRlhjQUhDcDE5ak15QWxGeG5EbEJXejRiSThRS2UyUzFsUkVmQ0pkYUhr?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:letrap.com.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "62aaac6073",
+   "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
+   "medio": "Letra P",
+   "dominio": "letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNck0tNjVWM2dNTXBZbFRNbVFxQ3ZJdHRlOXBUTk5GeGNzaFVodWlYZV8wUV80OE9KTGdMaDhGSjEzQVVyUkF3Ml82SEZKTG5Qc3NHSnY3WGhYVEtQRjJrRDNhXzVfejlBWFBqR3JDZ2JxN2wtbzVmY185UW05TE9tUkoxcDJiek1rYVBsTnBrUHo3WFdPLWJwQklDM0RPbHF0dUQtbVVxVU9Zd2l3S2xvQlVOTnNmNVhxRHR2dDJ4dE1zaUJtX0Npa2RyVdIB0AFBVV95cUxPWmFXdmxJa0tfQW1IT0J6SlZNT283UWpySTN4WUZ4NFRlemdZWVR2MVlDYjlTYkpKZV85b2lnTmY0ekV2c3NHMXVvUTRrWkZDelRuTU5QU1FlU2lVTVhEemdScTdXd2dleFk2X0JKTTJtTnV4MS1LWjd6M3EyaTBpZTBURUgzUmxyemJzV2hueE5xRlpXQWJWb2tsY1BSUk1BUUM0TkJqZlAxWHhlaWJSSFNwRS1pNjBINDlEMlp0VVdGRTRGb3ZBT1NaWlUzdTI1?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "Argentina Milei",
+    "elecciones Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e8a5550775",
+   "titulo": "Jóvenes en Argentina: creció la asistencia educativa, pero persiste la informalidad laboral",
+   "medio": "Desde Entre Ríos",
+   "dominio": "desdeentrerios.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajczLTFnU3V2QUNXaDk3N1ZoX3lxb0VYT0hlRVkyQUo4S0JDSFEydFNOX211WDlaVjZEMENFaGRpUFM1ZU9EaUxYb1cwMkNzVXFLeUdDZzVCVVRTNzlPWkJLajFLVG5IWlp2WS1aZENSS3V2dlZjVTZNcGdNUnJSekVqcGZlX0pzVDF6bWZfT1ptYXZfb0Q3Qlo4bU44Zkp5dVk4R01TU1I5OXNTSUZpekNacGhDMmJXMnlSZ1Z1YjN1Zw?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "jóvenes empleo Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "e3d98b4da9",
+   "titulo": "Clima hoy en Mar del Plata: el pronóstico del tiempo para este 20 diciembre 2026",
+   "medio": "Infocampo",
+   "dominio": "infocampo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQak8yZk1IYnN2R1ptLXhtcG53ZnQzQ1ZiU0NGWXlFNUJsbEtVQUZlUmlYMVFrZ1QwVVVjWTZiXzBLTDBVTDgwRDBuMFUxaUxFWW5pNTNGaWpRMHJCS2k4UXgxa3llTkZqQW9lNzlHNWZaUXFfZ2hyWkJHMm50VVVjS1VDMmx3NlB1MVJoNFhjdDg0aGg3cTlKLXY2VFZPblo3UkNhX1ZRSzE2WmM1R3c?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-20T00:00:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "medio ambiente clima Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "a0d02401b6",
    "titulo": "Aluvión en Huancavelica eleva a 22 la cifra de fallecidos: Midis lleva ayuda alimentaria a las familias damnificadas",
    "medio": "Infobae",
@@ -2487,6 +3725,20 @@
    "periodistas": []
   },
   {
+   "id": "0ab61da6d4",
+   "titulo": "Sergio Uñac:“Las economías regionales están destruídas”",
+   "medio": "Perfil",
+   "dominio": "perfil.com",
+   "url": "https://www.perfil.com/periodismo-puro/sergio-unaclas-economias-regionales-estan-destruidas-aL2gO3z0hpjZ",
+   "url_original": null,
+   "fecha": "2026-12-19T23:55:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "5d5576958c",
    "titulo": "Sonora: Alfonso Durazo pide al pueblo Yaqui no dejarse engañar por promesas electorales",
    "medio": "Infobae",
@@ -2609,6 +3861,7 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
+    "gobernadores Argentina",
     "reforma laboral"
    ],
    "visto": "2026-12-20T00:00:31-03:00",
@@ -2656,6 +3909,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-20T00:00:31-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "170bd1112a",
+   "titulo": "Número de Expediente 2096/26",
+   "medio": "Congreso (Senado)",
+   "dominio": "senado.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHQydGY4MTZPWUpaTjhkblNzRFhLMk9uSEdWUjkyOW9jdkdsX0pYcXhUZnptMll1elQ1b3N6YXljaFd6UEp2RTI2VHdHQk5EbkZqd0k0TV9IMnQ4Rl93eS1SYnE4blpsZDNyZFpGQjRDMURra2k3Qk93M3lpVUdnRDNmZ1ZTeFJJN3ZHQ296QkxfVWktSHJiclZGX0VWbVQ2NDRJS09hQzBMSmRLSldNOTdkcURrdlJTWFBzRQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T23:38:16-03:00",
+   "fuente_tipo": "oficial",
+   "lista_seria": true,
+   "busquedas": [
+    "site:senado.gob.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -5125,6 +6394,22 @@
    "periodistas": []
   },
   {
+   "id": "387248ddef",
+   "titulo": "Volvé a gritar los goles de una noche inolvidable para River en el Kempes",
+   "medio": "Cadena 3",
+   "dominio": "cadena3.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGUwZnlLYkI1MmxxVGJ3bWNLbi11a2NjQ3VWdWJFY21TRDNkYVFBN2plY1pOVzU1WHRLMUVYb2JkcHVpUXRxeUtjbkZpNllvOVVMcGJUV2lTbjB3ZXdVYlU4cEZvZ2lVUEZCVHBPdVpzQWR3OHprZGdCaWZBb2ZFVTN5VkZmMmdpbkh3dGlwenA3dGxKcjF3NVYyTXphQVBwdVc0cmY2QlE4QVVmRzRYWVU4NmdHRTJMbHNV0gHAAUFVX3lxTE5zOEJUdTRvbUU0RGFUdVVJTlFOU01TTWlrSHlWNW1KdFZCM2Q4NWtpU3UxM0EwM0ZqRnYyUFVZUk90WkVtOUhKZVBNUGNKR2QydlpJRnlDUXZCeEwxdnNPeTZXY08yOHB3VWowbFRlMExRLXZpSWVBMk9wbndPYm16Y3NQZTljcFdteXFvd2c3NEREQUJZRXhNZkNwdWgtaURQcGF6X3VfbjI2VkxvRGF0QVE3cWpIU3h1ZlBBbEI3Vw?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T21:30:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "site:cadena3.com"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "b5a0fb1e4c",
    "titulo": "River se quedó con el Trofeo de Campeones y habrá dos finales con Superclásico ante Boca: cuáles son y cuándo podrían jugarse",
    "medio": "Doble Amarilla",
@@ -5165,7 +6450,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "dólar blue cotización"
+    "dólar blue cotización",
+    "riesgo país"
    ],
    "visto": "2026-12-19T22:22:38-03:00",
    "periodistas": []
@@ -5430,6 +6716,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T22:22:38-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "f120dbe2a7",
+   "titulo": "(S-2001/2026) PROYECTO DE COMUNICACIÓN El Senado de la Nación Vería con agrado que el Poder Ejecutivo Nacional, a través del",
+   "medio": "Congreso (Senado)",
+   "dominio": "senado.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5N2QyQ2JUOGFpRnkwLXhvQm9QSWhpdmRiQ0pmZDAwNk9UOUtzZHNJZXc5UUdkSktfS25SbW1zNGgtSGpGd0ZyZ0dleDBwVGFqOXZ6QWxDQUloZm9JMUc0NWJybHZCSWprbWx0TlpmWmp4YUtScGNKcjFqbGg?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T21:12:44-03:00",
+   "fuente_tipo": "oficial",
+   "lista_seria": true,
+   "busquedas": [
+    "site:senado.gob.ar"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -5840,7 +7142,9 @@
    "fecha": "2026-12-19T21:00:00-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "Argentina Milei"
+   ],
    "visto": "2026-12-19T22:22:38-03:00",
    "periodistas": []
   },
@@ -5868,7 +7172,9 @@
    "fecha": "2026-12-19T20:58:27-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "Argentina Milei"
+   ],
    "visto": "2026-12-19T22:22:38-03:00",
    "periodistas": []
   },
@@ -6481,6 +7787,22 @@
     "riesgo país"
    ],
    "visto": "2026-12-19T22:22:38-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b50a4eec1c",
+   "titulo": "Después del incendio, la prueba que define a una aseguradora",
+   "medio": "Economis",
+   "dominio": "economis.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblcxMDl4NU1fRW54dUxDT1poQk81eGFCcWVNZWtsWU84V3hTaW5HMXBxSUVxeVFnVUtxMzRRcFMwMjYwVWFOUFpGU2RiVEU0N1ZRNEV4Sm9tRTk0MXpja3JtLThEbTF3VDd6R1B1cEVadVFGQVpMRlhPdlN1QXAwdFBYUzVhY2RJNm1jWQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T20:27:43-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "riesgo país"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -8264,6 +9586,22 @@
    "periodistas": []
   },
   {
+   "id": "e0e96d2c82",
+   "titulo": "Tolosa Paz se lanzó como candidata a gobernadora bonaerense por el Peronismo Federal",
+   "medio": "Agencia DIB",
+   "dominio": "dib.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3EwX2NtUnl1THNUME0xb1VPUTZ6bEVKdTl4bVJlaVVsQXNRVzNfbDdQaTFxSmtpVkxHcC1iQlFySUdHWkhrZGxYd2tDT2tBVXpBSzBUTGlBeWZyNUMxbGdEcmYxV3Y2S3JDaktBZ2lodjVnQjdRendIcmFKNUdZNWgwZzZQTG1MUXdLT0cwSEFhWVhiM3VnNXEyb0R1SmdzTUtESE9ZVVpZUV9CUzBBUWhyUdIBuAFBVV95cUxNZzc0RU9DOE5waEU2TVZPVllOSVlxVzNuMzkzc3RYUHA2TC1GV2hEU19HclEyMzNFYUxXVngtY0dCaF83aE9SYWJRaWZ4cDVjckN2eHoycjNTdUotM3pOaUhLWHFyak05Ty1XbDZ4SkdOaTV5bG02VXlSMlJyWXFZZ0JKYWxQbFgxVFJ0MDJXWE9McUFlNFVac3hlMk9WZFFQdEdjMWZMZDl3MXA4V3g0M1BBd1NhM3l3?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T19:26:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "gobernadores Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "32516a1614",
    "titulo": "Para el FMI, el gobierno de Milei no está en condiciones de levantar completamente el cepo",
    "medio": "El Destape",
@@ -8586,6 +9924,22 @@
     "Justicia Corte Suprema"
    ],
    "visto": "2026-12-19T19:52:09-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "1713bfa0fa",
+   "titulo": "FELIPE SOLÁ: “ESTE GOBIERNO TIENE PASIÓN POR EL VASALLAJE”",
+   "medio": "Radio Provincia",
+   "dominio": "provinciaradio.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PUVNjYmVET2Q5Y0NTRUR5ZDFWTFpiYkFITGtScFA4b1p3SFRTcjFmX1ZpQXcxb1p6SVZ0WDNTUVRyekVhenpUMUp1QjVDckZHU0hESnRZU19uVm9OSmpxOFBuVmV5dw?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T19:12:35-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Gobierno nacional Milei"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -8950,6 +10304,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T19:52:09-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "b7e6b7cedf",
+   "titulo": "La Escuela de Comercio abre vacantes para aspirantes suplentes",
+   "medio": "El Zonda",
+   "dominio": "diarioelzondasj.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGZlQ3hXbDlsVFBlMHJ2ckUzNjJ6SVFVRGRzMTNtc3V2ZlVPbWxxSzI5Y1A3cHltOFlobFpoZlhncU9wZmNZemNsMzN0UGpva3R1QXhMaXJqWk1sRU9FbW5ab2h4Vy13X1VLLTY0b0RZMl9lMnJUcUpXQTdOYXBnQmIzLWxVaDJmd3FwSzJTTW4wanpVZ21NbU9uLU1mVFFpSFZyXzZCbFU?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T19:00:21-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "educación Argentina escuelas"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -10132,7 +11502,9 @@
    "fecha": "2026-12-19T18:23:25-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
-   "busquedas": [],
+   "busquedas": [
+    "Argentina Milei"
+   ],
    "visto": "2026-12-19T18:52:01-03:00",
    "periodistas": []
   },
@@ -14549,7 +15921,8 @@
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [
-    "Argentina Milei"
+    "Argentina Milei",
+    "economía Argentina"
    ],
    "visto": "2026-12-19T16:51:57-03:00",
    "periodistas": []
@@ -14666,6 +16039,22 @@
     "site:senado.gob.ar"
    ],
    "visto": "2026-12-19T18:52:01-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "3752fa8167",
+   "titulo": "Milei cierra el año con un escenario favorable y quiere sumar electorado, pero debe resolver un factor clave",
+   "medio": "Análisis Digital",
+   "dominio": "analisisdigital.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPckVnd1JlUWNZZVhRZUdQS0QyTE1qRVR4Z291T3dQdDZyNjVMZS1jeWFyWEFEVzhtak1PTi16ZUI4MllWcGx6ZFlvYzlhdDJjLXhFMHByVFlhbmdzaG5GV1VTTHptc2dpejZfQzFYTEN2ZW5wMEVGVmF6WkFwYlZXcFZSYkJiOFlEN3Z5TXdFN1BQUEk1M09ZZ3RzWmgtbmxvcVVRSXJDLXBKMHhpSlNJb1JKRWc2eHE1cHNBWVV5M3pOZWJFanQxQnJ4TmVRc1UyTGJKOEFBTTNXQVdJQlRrZkljR0dhdVRmeGxQVHlFRDFrb3o2YlJ3?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T16:15:01-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Argentina Milei"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -15823,6 +17212,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T16:01:14-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "87381ebc23",
+   "titulo": "Más de 530.000 argentinos adhirieron al Régimen Simplificado de Ganancias para usar \"dólares del colchón\"",
+   "medio": "Rosario Finanzas",
+   "dominio": "rosariofinanzas.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeVl3Ry05TnFQSWZHbFlBLWlPSWluWjVxa0hJdGhhMWxLOGxxTEdjcjZvZldHcWU5VFM4WFR4VzlodHNhcTBhLURocmxnQ21Gak9lQXJEcnk1WTN2VE9DOVlYNXI5WnZueU4wVXhtZGZUelh6bHRDX3MwaV9aakw1RWtUVUJvWDNsYmY0clJ2NTBwT0RESWtjcjN6bWlOOTU5THR4aEtWblk0WTlRclVVcDg0bjhQOEJMMUxVNVlwRlFLck5zNzhsdUFUNHBIY01ycU5mbURR?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T15:47:47-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "economía Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -22855,6 +24260,22 @@
    "periodistas": []
   },
   {
+   "id": "8fdfd6f91a",
+   "titulo": "De un proyecto escolar a revolucionar la justicia: RivoLegal, la plataforma que ya usan más de 300 estudios jurídicos",
+   "medio": "Economis",
+   "dominio": "economis.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU25zaU81UXJaaDJsOTlwZnBKT2tqZVNNVmNtSXYzSHBMblNiLUhSVWdxbzhINTZCTVluMmJWMkR4LTJNVFpCb2psMWpVaW8yV3BCYnV4eWhvUnlKek5fMDFLeEdZNVlCT0tLTThRTlRuMnRwLXQ0VUZ6NFJJRC1zNGtOVzZMWlRfcTNTY1p4RVRFTHlzWXRLODk4WHg5Tjl6RjlRQjdhQkFLcjlRZE1DNndqN09PZkFOVGVvc0VoUU1pcWgzSkk5VzRabm1JSUtiLXFuS0lRUQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T12:49:46-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "riesgo país"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "42872e0285",
    "titulo": "El Gobierno de Milei anunció una licitación para construir una nueva central nuclear con inversión privada en Argentina",
    "medio": "qpasó",
@@ -22911,6 +24332,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T13:57:34-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "773b65c7a8",
+   "titulo": "Pinta Verano: el pomelo llega a la Octava Canilla de Cerveza Patagonia",
+   "medio": "Economis",
+   "dominio": "economis.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1JrVnJaVm5sOHZxbVdXMklaV21ZOWJhTlhxV2lFSU90dDQ1d1NRNlhPWHdNRFBVbnlVYXhKMy1hUDRvNTRGQVBYV3BkcTVFVHdGTnd4QXFRWGZaSmhhajI1ZG02NGhiV3N3cndTSHNlX0xtdUQyamZwT0w3TTRxcm1nS1JRN3ZfRDdKbEUtVVBIX2g0Mm11M2ln?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T12:46:57-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "riesgo país"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -23240,6 +24677,22 @@
     "elecciones Argentina"
    ],
    "visto": "2026-12-19T12:53:27-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "9d39a456ab",
+   "titulo": "Clima en Salta: cómo seguirá el tiempo este sábado 19 de diciembre",
+   "medio": "Cadena 3",
+   "dominio": "cadena3.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNenBpcFN6VE9jbm9fWU1IMWJYNWlRMGszX1V3RzJ1Z3RUa3MyWmRFX1kxWldGb3RPU0VPNElKZ0M2VVg4LTRBd2tMSWZnZHZKZzlsUy1kc2s3Z21IanVvTGNHb2FIM2NNbUNrZUd3a0JKZEVCS1pjbk9raFluQTVxRlQtUDVpYnByYUpXeG9md2FkdjBqY1U0NTQwMzdvZ1JBT082QW9OZGktRnhzMnFn0gG0AUFVX3lxTE1zQmlRN29vNjRjbXBSVjc5X1JtcTJ0SFg1VGlldEc2dUxpQWRWVjN1YVFpaU9xd0F5aVhpa1ZQN0JsQnVGaERxQk1Wc3lQblEwZU9VNURpeFJFR2tQb29ZdWZMT2I4aU9ENWlMbFpyakg1WWsyamZhR1NuanNxeE8xczRuYzZ4dUVrT1ZMNnRZT2xITTlMLXdQR1hjN1JwY1pNdW03NXZnVTM4ejI5LXM5bHNGYQ?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T12:42:26-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": true,
+   "busquedas": [
+    "medio ambiente clima Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -25109,6 +26562,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T12:53:27-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "cb6f4b315b",
+   "titulo": "Veinticinco años de aquel 19 de diciembre: lo que el 2001 rompió | 19 de diciembre de 2026",
+   "medio": "Hoy Día Córdoba",
+   "dominio": "hoydia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1lJMUpralk0LVdOYjc2XzdmVVZ4OEplUkJBemNXSnN1SGhoVFptMktxZzM0N2ZCTDVuSDBjekxtTFdfRzljczl1eDdqOHc2UXpkaFBKMTZQbGRxdDJQUVJKb2pBeVk4SnJSdUgwME9GT0g1QzZ6M2JDRHpUbElLaDBfQ1JjMTl5RXFpcU9hdjRBbzdITnlBSDB1a9IBoAFBVV95cUxNV2hiRDlRXzU2azdrY2czUGxma3lJNVk4R1V5Z3ZHcXcxSEFweEZtTkZjTVhKM3NfdkI5QTF3QnJBZ0U1RUhRUkRXampMSDEzZmlnRG1BME1DWUxYWWZKbFQ1ajVldlNyOFp6b3pwMTZvUDBZWDFraDEweFE0QTdUSmI0c1NCR013dG85V004ZFNHZjQtYTVrZFMwWWVuRk94?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T12:00:10-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "política Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -28351,6 +29820,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T10:56:16-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "ad2eac017a",
+   "titulo": "Misiones se sumó a las provincias que desdoblan las elecciones",
+   "medio": "Diario del Oeste",
+   "dominio": "diariodeloeste.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYko2LTdwMWJnNlowb3h2UkRVallrUFZyT0c5MW1kZ1lTUDFpM2xYTlNrUUxCVF9UMjNUNXA4UF9rc2FhVG1xbVRVT2tGR0twVHdPekttaTlXV3hZV2ZRUFFPNl9mODFGQlkxOXpCaE8xSmVqTzFoeUxwOURkMENhUUQ0c295T3JmWWRBemdMWlFVT1IyZkhUVzhEQUxLdw?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T10:45:31-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "elecciones Argentina"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -31951,6 +33436,22 @@
    "periodistas": []
   },
   {
+   "id": "4019257095",
+   "titulo": "Superávit comercial: Argentina acumuló casi u$s28.000 millones hasta noviembre de 2026",
+   "medio": "Diario Mendoza",
+   "dominio": "diariomendoza.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2xfeF9hUTNrajEwaVprVUZKZk4tV2JYNTc5cVRwNkxXTTkzb3BvaExxZWdvVGE0TDdZYzVHYzQ1X3ozSXZieHNwNGVZSHIwalRBVmtLQ3FOUFJNUXNRZjZqR2FQc3V5TWZOUFZBelJIUTlBd0J4aU9XdmVzNUh4Q3dRYjVNX2l6ZU5mMUpXVGtLNDU1MVNQLXFpTW1CZ2Q4OUFwQWd2dzlDeDFOaTQwUldBSFBFc0hLSk9hWng4TmN4bXpaSUs40gHHAUFVX3lxTE4zbF94X2FRM2tqMTBpWmtVRkpmTi1XYlg1NzlxVHA2TFdNOTNvcG9oTHFlZ29UYTRMN1ljNUdjNDVfejNJdmJ4c3A0ZVlIcjBqVEFWa0tDcU5QUk1Rc1FmNmpHYVBzdXlNZk5QVkF6UkhROUF3QnhpT1d2ZXM1SHhDd1FiNU1faXplTmYxSldUa0s0NTUxU1AtcWlNbUJnZDg5QXBBZ3Z3OUN4MU5pNDBSV0FIUEVzSEtKT2FaeDhOY3htelpJSzg?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T09:30:00-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "riesgo país"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
+   "periodistas": []
+  },
+  {
    "id": "e3ce01339f",
    "titulo": "Festival Faro 2027: anunciaron la grilla de artistas para las tres noches en Rosario",
    "medio": "Rosario3",
@@ -32842,6 +34343,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T10:11:04-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "8647a8cbf9",
+   "titulo": "El riesgo país cayó 140 puntos y las acciones argentinas escalaron hasta 15% tras el respaldo de EEUU",
+   "medio": "Mnews diario digital",
+   "dominio": "mnews.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2QtRGF4MFpvb3pXOWV2cm85WkVkdG9HNzVKSTBibUpSNGZBN2hjeGVWNlM4cDBjYUZkRE00YTFVWEM2a2YyQVA2Y0Q0RVFCTGdicm0yNEpUTl9aNVZKZ2Q5eExrd3UwTkpaU0oya2M5b2Ewcy1WbVo1WkNONTR1U1BuckpZYUlNekdodEVCbWd5cll4cENjelZsRjNZQnltWVFrYjczWEU1dFlGTmwxd3BPUGtpcFB1cEFlMzNBcXFNVjl2T3QtMlNxbWQ2eVhsbnp1SEJRUWRZZmR0c3lR?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T09:06:17-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "riesgo país"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -36606,6 +38123,22 @@
    "lista_seria": true,
    "busquedas": [],
    "visto": "2026-12-19T07:53:28-03:00",
+   "periodistas": []
+  },
+  {
+   "id": "1f6148b430",
+   "titulo": "Javier Milei reemplaza al embajador argentino en Chile",
+   "medio": "Notitdf",
+   "dominio": "notitdf.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRnN0YXgxVy1uQmN0dXZlWm9UNnVCQWR0T0E2TUE1YTRiSEI5VGJBb25aaUxicW1CemhqdmViNzhlUjZOc3BiZnpaMmEyQi1UazdlblV5X19Pa1ZKa0hPQWp2dHVSZXFXWWNIazNzMGd4djNTWDdhRFBSQzA3OFhHQUQwZGpldw?oc=5",
+   "url_original": null,
+   "fecha": "2026-12-19T07:26:22-03:00",
+   "fuente_tipo": "medio",
+   "lista_seria": false,
+   "busquedas": [
+    "Argentina Milei"
+   ],
+   "visto": "2026-12-20T01:59:22-03:00",
    "periodistas": []
   },
   {
@@ -124222,7 +125755,8 @@
    "lista_seria": false,
    "busquedas": [
     "Argentina Milei",
-    "elecciones Argentina"
+    "elecciones Argentina",
+    "política Argentina"
    ],
    "visto": "2026-12-18T16:59:57-03:00",
    "periodistas": []
@@ -390396,881 +391930,6 @@
    "url": "https://www.infobae.com/colombia/2026/12/13/corex-holding-anuncia-inversiones-de-hasta-us5000-millones-en-colombia-para-proyectos-portuarios-y-logisticos/",
    "url_original": null,
    "fecha": "2026-12-13T01:59:43-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "75bdce4968",
-   "titulo": "Guttman Tango Quintet: un encuentro musical entre dos tradiciones",
-   "medio": "Página/12",
-   "dominio": "pagina12.com.ar",
-   "url": "https://www.pagina12.com.ar/2026/12/13/guttman-tango-quintet-un-encuentro-musical-entre-dos-tradiciones/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:57:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "68ffd90267",
-   "titulo": "Longevidad y salud: el riesgo de que el mercado se apropie de las verdades sanitarias y las monetice",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/generacion-silver/2026/12/13/longevidad-y-salud-el-riesgo-de-que-el-mercado-se-apropie-de-las-verdades-sanitarias-y-las-monetice/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:56:02-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "821c2eea0f",
-   "titulo": "Habla por primera vez el padre de Tatiana Fernández, la trabajadora sexual asesinada en Retiro: “Mi hija no me defraudó”",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/13/habla-por-primera-vez-el-padre-de-tatiana-fernandez-la-trabajadora-sexual-asesinada-en-retiro-mi-hija-no-me-defraudo/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:53:25-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "41225bb767",
-   "titulo": "Los republicanos ganaron en Luisiana dos escaños de la Cámara de Representantes tras los últimos balotajes de las elecciones legislativas",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/estados-unidos/2026/12/13/los-republicanos-ganaron-en-luisiana-dos-escanos-de-la-camara-de-representantes-tras-los-ultimos-balotajes-de-las-elecciones-legislativas/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:53:12-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "ded97541a4",
-   "titulo": "Enzo Fernández habló de su amistad con Haaland y contó el pedido que le hace antes de cada partido: “Tenemos una cábala”",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/deportes/enzo-fernandez-hablo-de-su-amistad-con-haaland-y-conto-el-pedido-que-le-hace-antes-de-cada-partido-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:53:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "11a25ef3ef",
-   "titulo": "Las perlitas del documental de Macaya Márquez: cómo jugaba al fútbol, su vínculo con Maradona y la historia de la pregunta a Scaloni",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/deportes/2026/12/13/las-perlitas-del-documental-de-macaya-marquez-como-jugaba-al-futbol-su-vinculo-con-maradona-y-la-historia-de-la-pregunta-a-scaloni/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:52:05-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "bd4e1adea7",
-   "titulo": "El FMI liberará dólares, pero alerta por actividad y empleo",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/columnistas/el-fmi-liberara-dolares-pero-alerta-por-actividad-y-empleo-a9Oer8w3xSzN",
-   "url_original": null,
-   "fecha": "2026-12-13T01:51:53-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "FMI Argentina",
-    "riesgo país"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "caae29f375",
-   "titulo": "Fue campeón de Fórmula 2, llegó como una amenaza para Colapinto en Alpine, pero se quedó sin lugar en la F1 y se irá a la Indy Car",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/deportes/2026/12/13/fue-campeon-de-formula-2-llego-como-una-amenaza-para-colapinto-en-alpine-pero-se-quedo-sin-lugar-en-la-f1-y-se-ira-a-la-indy-car/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:51:36-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "6c8660f324",
-   "titulo": "Independiente celebrará unas elecciones históricas con cinco listas en la pelea por la presidencia: todo lo que hay que saber",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/deportes/2026/12/13/independiente-celebrara-unas-elecciones-historicas-con-cinco-listas-en-la-pelea-por-la-presidencia-todo-lo-que-hay-que-saber/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:51:09-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "elecciones Argentina"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "67b5cc220f",
-   "titulo": "Clima en Zaragoza: cuál será la temperatura máxima y mínima este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/2026/12/13/clima-en-zaragoza-cual-sera-la-temperatura-maxima-y-minima-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:46:11-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "73930e951c",
-   "titulo": "ONPE terminó el procesamiento del 100 % de actas de la Segunda vuelta regional y estos son los resultados en las 15 regiones",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/peru/2026/12/13/onpe-termino-el-procesamiento-del-100-de-actas-de-la-segunda-vuelta-regional-y-estos-son-los-resultados-en-las-15-regiones/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:46:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "6cb953f219",
-   "titulo": "Adolfo Cambiaso, la leyenda que disfrutó como un chico, ante el récord: “Voy a trabajar para que mi hijo y mis sobrinos pasen los 20 torneos”",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/deportes/polo/adolfo-cambiaso-la-leyenda-que-disfruto-como-un-chico-ante-el-record-voy-a-trabajar-para-que-mi-hijo-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:45:45-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "13eaf8d2ba",
-   "titulo": "Agroindustria, energía y minería liquidaron más de USD 53.000 millones en diez meses",
-   "medio": "El Diario de Carlos Paz",
-   "dominio": "eldiariodecarlospaz.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSXdFaEZmZkd3NV9ncXlaUWN6VWZqdlF5b3RvZ3Y2QmtCSnVQQnhNOVlfanRvNy10VnMwck10UzdRbjZ2OTlJZ0hQLUxYaXJhbDJxcm16MDYtNnlEODdQOWs3cjR3Y1FMR0NUb1g1bDZFTjZsdEZyeFNyYi1Eb3B3eXhISHZ6MFRNYW5xNndDZUZtc1R1Qk5wUngzeVd4WUNtTW9faVF2ODJpWjRaSm5tRlRPZ2FNdXlXLW43cDFXczBsbzFQdkFlX2ZuZmlQV3FsdjF4eXVuNkxmYWFoVkw1dHFCRWdiWDJIWllr?oc=5",
-   "url_original": null,
-   "fecha": "2026-12-13T01:45:18-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": false,
-   "busquedas": [
-    "riesgo país"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "85bb84d6ed",
-   "titulo": "Chechu Bonelli y Felipe Colombo se reencontraron en PH y recordaron su romance adolescente",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/espectaculos/personajes/chechu-bonelli-y-felipe-colombo-se-reencontraron-en-ph-y-recordaron-su-romance-adolescente-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:44:55-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "2d0e7ac936",
-   "titulo": "Superpotencia global",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/superpotencia-global-afMHr0U3eNaa",
-   "url_original": null,
-   "fecha": "2026-12-13T01:43:38-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "16a0422550",
-   "titulo": "El G20 que le espera a Milei: Trump debilitado, un foro partido y cita con el premier británico",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/politica/el-g20-que-le-espera-a-milei-trump-debilitado-un-foro-partido-y-cita-con-el-premier-britanico-ahS6P9O5s52j",
-   "url_original": null,
-   "fecha": "2026-12-13T01:43:11-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "ffa5fd3190",
-   "titulo": "Juana Viale lució un look negro y contó cómo está Mirtha Legrand antes de su regreso a la televisión: “Se van a sorprender”",
-   "medio": "La Nación",
-   "dominio": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/espectaculos/personajes/juana-viale-lucio-un-look-negro-y-conto-como-esta-mirtha-legrand-antes-de-su-regreso-a-la-television-nid13122026/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:42:37-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "a642edb4ea",
-   "titulo": "Antetokounmpo anota 23, Heat resisten a Knicks 104-98 y hunden a los campeones NBA",
-   "medio": "Clarín",
-   "dominio": "clarin.com",
-   "url": "https://www.clarin.com/estados-unidos/antetokounmpo-anota-23-heat-resisten-a-knicks-104-98-y-hunden-a-los-campeones-nba_0_0gpEjzGs04.html",
-   "url_original": null,
-   "fecha": "2026-12-13T01:40:04-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "b46aca5e11",
-   "titulo": "La Suprema Corte activa la Inteligencia Artificial para agilizar la impartición de justicia: así se usará",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/la-suprema-corte-activa-la-inteligencia-artificial-para-agilizar-la-imparticion-de-justicia-asi-se-usara/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:40:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "Justicia Corte Suprema"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "9abc6cae01",
-   "titulo": "La Oficina Anticorrupción investiga a Santiago Caputo y ya adoptó medidas",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/politica/la-oficina-anticorrupcion-investiga-a-santiago-caputo-y-ya-adopto-medidas-aiAhE8c8wm23",
-   "url_original": null,
-   "fecha": "2026-12-13T01:39:28-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "48dca7b7de",
-   "titulo": "El reseteo de Milito: poder central, disculpas y su alianza con Granados",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/deportes/el-reseteo-de-milito-poder-central-disculpas-y-su-alianza-con-granados-akL8W5M8nUAq",
-   "url_original": null,
-   "fecha": "2026-12-13T01:39:25-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "e0d39237b9",
-   "titulo": "El director deportivo, de manejar todo a ser fusible",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/deportes/el-director-deportivo-de-manejar-todo-a-ser-fusible-aSIoQ5B46X3w",
-   "url_original": null,
-   "fecha": "2026-12-13T01:35:30-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "f93d3c5324",
-   "titulo": "Fabio Wasserman: la historia como arma del presente",
-   "medio": "Página/12",
-   "dominio": "pagina12.com.ar",
-   "url": "https://www.pagina12.com.ar/2026/12/13/fabio-wasserman-la-historia-como-arma-del-presente/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:35:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "2b143c8a3a",
-   "titulo": "Se aproximan tormentas cargadas de lluvias muy fuertes con vientos de hasta 100 km/h para este domingos: hay alerta por bajas temperaturas y posible caída de árboles.",
-   "medio": "El Cronista",
-   "dominio": "cronista.com",
-   "url": "https://www.cronista.com/mexico/actualidad-mx/se-aproximan-tormentas-cargadas-de-lluvias-muy-fuertes-con-vientos-de-hasta-100-kmh-para-este-domingos-hay-alerta-por-bajas-temperaturas-y-posible-caida-de-arboles/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:33:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "dólar blue cotización"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "0aa3fbb8d4",
-   "titulo": "Clima: las temperaturas que predominarán este 13 de diciembre en Santiago Ixcuintla",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/clima-las-temperaturas-que-predominaran-este-13-de-diciembre-en-santiago-ixcuintla/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:32:43-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "9fbe48a455",
-   "titulo": "Prepárese antes de salir: Este es el pronóstico del clima en Bahía de Banderas este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-bahia-de-banderas-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:32:26-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "a7f2d0b93d",
-   "titulo": "Previsión meteorológica del clima en Ecatepec para este domingo 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/prevision-meteorologica-del-clima-en-ecatepec-para-este-domingo-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:32:07-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "54de9096f2",
-   "titulo": "Prepárese antes de salir: Este es el pronóstico del clima en Monterrey este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-monterrey-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:31:47-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "f7a90a4726",
-   "titulo": "Resultado Super Astro Luna HOY: número ganador del sábado 12 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/colombia/2026/12/13/resultado-super-astro-luna-hoy-numero-ganador-del-sabado-12-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:31:26-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "53f8119185",
-   "titulo": "Resultados de Powerball: todos los números ganadores del 12 de diciembre del 2026",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/estados-unidos/2026/12/13/resultados-de-powerball-todos-los-numeros-ganadores-del-12-de-diciembre-del-2026/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:31:06-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "4dc639d1dd",
-   "titulo": "La Dirección General del Tesoro de Francia sufre un nuevo ciberataque tras los robos de datos este verano",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/america/agencias/2026/12/13/la-direccion-general-del-tesoro-de-francia-sufre-un-nuevo-ciberataque-tras-los-robos-de-datos-este-verano/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:30:39-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "6a7d36ac40",
-   "titulo": "2-0. Brian White lleva al Vancouver a su segunda final seguida de la MLS Cup",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/13/2-0-brian-white-lleva-al-vancouver-a-su-segunda-final-seguida-de-la-mls-cup/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:30:37-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "28c84f5fce",
-   "titulo": "104-98. Un Antetokounmpo colosal amarga a los Knicks en Miami",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/13/104-98-un-antetokounmpo-colosal-amarga-a-los-knicks-en-miami/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:30:20-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "3304e5acc3",
-   "titulo": "Un túnel ferroviario construido a través del Monte Washington de Pittsburgh en 1903 permaneció en desuso durante décadas y se reabrió en 2004. Pero una factura impaga podría terminar en su cierre definitivo",
-   "medio": "Clarín",
-   "dominio": "clarin.com",
-   "url": "https://www.clarin.com/estados-unidos/tunel-ferroviario-construido-traves-monte-washington-pittsburgh-1903-permanecio-desuso-decadas-reabrio-2004-factura-impaga-podria-terminar-cierre-definitivo_0_asQCiscwnh.html",
-   "url_original": null,
-   "fecha": "2026-12-13T01:30:11-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "19200816ff",
-   "titulo": "Sinuano Noche: Resultado y números ganadores del sorteo de este sábado 12 de diciembre de 2026",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/colombia/2026/12/13/resultado-sinuano-noche-hoy-12-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:26:45-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "5970697125",
-   "titulo": "Granizo, calles convertidas en ríos y fuertes vientos: así fue el paso del temporal en Córdoba",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/sociedad/2026/12/13/granizo-calles-convertidas-en-rios-y-fuertes-vientos-asi-fue-el-paso-del-temporal-en-cordoba/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:22:12-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "d172aaae87",
-   "titulo": "¿De quien es el futuro? La democracia frente al poder de las grandes tecnológicas",
-   "medio": "Clarín",
-   "dominio": "clarin.com",
-   "url": "https://www.clarin.com/revista-n/futuro-democracia-frente-poder-grandes-tecnologicas_0_YUYxfUIajO.html",
-   "url_original": null,
-   "fecha": "2026-12-13T01:21:02-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "07f5122fac",
-   "titulo": "Clima Hoy en Córdoba, el pronóstico del tiempo para este 13 diciembre 2026",
-   "medio": "Infocampo",
-   "dominio": "infocampo.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEV4LWRfZkxFSFpWY1B3RWhZdEppdFBxc0ZNVGxvRlljVGJ5Z0tIalA3ZURaM3ZKWnhoY2k2ZmhjZ05kX3E3SGJuRjV5ZURnZkVMWFlIVENjWkIxR3BQc2hHSm1Xc1RxQmp1VnJ1OFl1UUJ6OVJyVHdMemwwT0R4a0JWcnZtYWtkTzktZ1BBLUtoM0VEOFpLZkpWVmg0RjJRcEFUeU9B?oc=5",
-   "url_original": null,
-   "fecha": "2026-12-13T01:20:06-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": false,
-   "busquedas": [
-    "medio ambiente clima Argentina"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "6a21d5f82b",
-   "titulo": "Yaxel Lendeborg anota 27 puntos, Curry añade 24 y Warriors vencen 116-106 a Cavaliers decaídos",
-   "medio": "Clarín",
-   "dominio": "clarin.com",
-   "url": "https://www.clarin.com/estados-unidos/yaxel-lendeborg-anota-27-puntos-curry-anade-24-y-warriors-vencen-116-106-a-cavaliers-decaidos_0_vjUHobZOEO.html",
-   "url_original": null,
-   "fecha": "2026-12-13T01:20:03-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "32859173b4",
-   "titulo": "Prepárese antes de salir: Este es el pronóstico del clima en Mazatlán este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-mazatlan-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:19:09-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "b79aaba03c",
-   "titulo": "Clima en Culiacán Rosales: conoce el pronóstico y prepárate antes de salir",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/clima-en-culiacan-rosales-conoce-el-pronostico-y-preparate-antes-de-salir/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:18:49-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "84584d6193",
-   "titulo": "Acapulco de Juárez: el pronóstico del tiempo para este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/acapulco-de-juarez-el-pronostico-del-tiempo-para-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:18:30-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "811e606037",
-   "titulo": "Conoce el clima de este 13 de diciembre en Mérida",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/conoce-el-clima-de-este-13-de-diciembre-en-merida/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:18:11-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "80b3ee977c",
-   "titulo": "Pronóstico del clima en Puebla de Zaragoza este 13 de diciembre: temperatura, lluvias y viento",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/pronostico-del-clima-en-puebla-de-zaragoza-este-13-de-diciembre-temperatura-lluvias-y-viento/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:17:53-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "2ca08c527c",
-   "titulo": "Prepárese antes de salir: Este es el pronóstico del clima en Tijuana este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-tijuana-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:17:34-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "8373bb68a9",
-   "titulo": "Prepárese antes de salir: Este es el pronóstico del clima en Guadalajara este 13 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-guadalajara-este-13-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:17:16-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "9a393e97d6",
-   "titulo": "Clima en Cancún: pronóstico de lluvias y ráfagas de viento",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/clima-en-cancun-pronostico-de-lluvias-y-rafagas-de-viento/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:16:56-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "1f83950f4b",
-   "titulo": "Conoce el clima de este 13 de diciembre en Ciudad de México",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/conoce-el-clima-de-este-13-de-diciembre-en-ciudad-de-mexico/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:16:34-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "medio ambiente clima Argentina"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "be9679490c",
-   "titulo": "Tris: jugada ganadora y resultado de los últimos sorteo de hoy 12 de diciembre",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/2026/12/13/tris-jugada-ganadora-y-resultado-de-los-ultimos-sorteo-de-hoy-12-de-diciembre/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:16:14-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "74579580af",
-   "titulo": "Hoy domingo habrá nieblas en la mitad norte peninsular y tormentas en los archipiélagos",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/13/hoy-domingo-habra-nieblas-en-la-mitad-norte-peninsular-y-tormentas-en-los-archipielagos/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:15:56-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "86e8ce26e9",
-   "titulo": "Seguidores de River celebran título en el Obelisco y en distintos puntos de Argentina",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/13/seguidores-de-river-celebran-titulo-en-el-obelisco-y-en-distintos-puntos-de-argentina/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:15:37-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "cultura Argentina"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "d2630df91f",
-   "titulo": "Sospechas de guerra híbrida tras el estallido de la planta militar en Serbia: 11 muertos",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/sospechas-de-guerra-hibrida-tras-el-estallido-de-la-planta-militar-en-serbia-11-muertos-aIm9o5H77qlp",
-   "url_original": null,
-   "fecha": "2026-12-13T01:15:27-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "bfd038f8b1",
-   "titulo": "Don Omar brilla en la noche de cierre del Festival Presidente en Santo Domingo",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/america/agencias/2026/12/13/don-omar-brilla-en-la-noche-de-cierre-del-festival-presidente-en-santo-domingo/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:15:20-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "b8e54f0c91",
-   "titulo": "Maxi López y Daniela Christiansson bautizaron a su hijo Lando: las tiernas imágenes",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/teleshow/2026/12/13/maxi-lopez-y-daniela-christiansson-bautizaron-a-su-hijo-lando-las-tiernas-imagenes/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:13:13-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "fe50aa67fa",
-   "titulo": "Desde “Don Chatarrín de los tubos caros” al indulto, cómo fue el deshielo entre Milei y Rocca",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/economia/desde-don-chatarrin-de-los-tubos-caros-al-indulto-como-fue-el-deshielo-entre-milei-y-rocca-aLsjc3r5eZVB",
-   "url_original": null,
-   "fecha": "2026-12-13T01:12:07-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [
-    "Casa Rosada"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "51d46175fc",
-   "titulo": "Mauricio Toro confrontó a Gustavo Petro por señalamientos sobre el Icetex y presuntos contratos sexuales: “La justicia decidirá”",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/colombia/2026/12/13/mauricio-toro-confronto-a-gustavo-petro-por-senalamientos-sobre-el-icetex-y-presuntos-contratos-sexuales-la-justicia-decidira/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:11:52-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "38486b5410",
-   "titulo": "Una muerte, presuntas coimas y una interna libertaria que golpea a la Casa Rosada",
-   "medio": "Agencia Comunas",
-   "dominio": "agenciacomunas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1FobzZzR3NVZXcydWVETGhydU1meEgtOFM1T3p2ZzZYc2U1UW9LTFU5YkJQbWJRVzdObGxEdUhucjNCUkQ1TU45b2xoM2YzR1pYZGZfd09TLXB6VEpIbWVrQ3lGTGR5NEJCTVFvdDFKRkVJcWxsVXNVSUN5Nm9UZE95Z3V2aGhmaUR5M3dMc2pycnVWSXREdTNOa0M2d0ktcWN1RlJTZWZWTzU1U0ljNw?oc=5",
-   "url_original": null,
-   "fecha": "2026-12-13T01:07:32-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": false,
-   "busquedas": [
-    "Casa Rosada"
-   ],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "d5bfc4514a",
-   "titulo": "El nuevo mapa de la droga: el silencioso desembarco de los narcos uruguayos en el país",
-   "medio": "Perfil",
-   "dominio": "perfil.com",
-   "url": "https://www.perfil.com/edicion-impresa/el-nuevo-mapa-de-la-droga-el-silencioso-desembarco-de-los-narcos-uruguayos-en-el-pais-a1bt95M7xpSd",
-   "url_original": null,
-   "fecha": "2026-12-13T01:07:30-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "9cd9b0ef0a",
-   "titulo": "Joel Huiqui y un gran gesto con la afición de Cruz Azul en Guadalajara: firmó autógrafos durante una hora",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/mexico/deportes/2026/12/13/joel-huiqui-y-un-gran-gesto-con-la-aficion-de-cruz-azul-en-guadalajara-firmo-autografos-durante-una-hora/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:02:12-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "0eb2e8222e",
-   "titulo": "El gran “tecnoansiolítico” de época",
-   "medio": "Página/12",
-   "dominio": "pagina12.com.ar",
-   "url": "https://www.pagina12.com.ar/2026/12/13/el-gran-tecnoansiolitico-de-epoca/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:02:00-03:00",
-   "fuente_tipo": "medio",
-   "lista_seria": true,
-   "busquedas": [],
-   "visto": "2026-12-13T02:26:04-03:00",
-   "periodistas": []
-  },
-  {
-   "id": "925927aad2",
-   "titulo": "Trump anunció que Putin participará de la cumbre del G20 por videoconferencia e instó a Zelensky cerrar un acuerdo de paz",
-   "medio": "Infobae",
-   "dominio": "infobae.com",
-   "url": "https://www.infobae.com/america/mundo/2026/12/13/trump-anuncio-que-putin-participara-de-la-cumbre-del-g20-por-videoconferencia-e-insto-a-zelensky-a-aceptar-un-acuerdo-de-paz/",
-   "url_original": null,
-   "fecha": "2026-12-13T01:01:42-03:00",
    "fuente_tipo": "medio",
    "lista_seria": true,
    "busquedas": [],

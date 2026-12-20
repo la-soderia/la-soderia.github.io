@@ -1,0 +1,380 @@
+{
+ "edicion": "2026-12-20-11",
+ "hora": "2026-12-20T11:25:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "paro-cgt-ate-21-diciembre": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó este tema el 15/12 (paro de ATE y de la CGT del 21 de diciembre)",
+    "Además, trenes y subtes tienen versiones distintas entre Infobae y Ámbito del 20/12, y la placa 3 decía «demoras» cuando el gremio de pilotos anunció que no habrá vuelos de 10 a 14"
+   ]
+  },
+  "presupuesto-2027-universidades-diputados": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó este tema el 16/12 (acuerdo de $9,3 billones entre Bullrich y los rectores)"
+   ]
+  },
+  "desocupacion-8-3-indec-tercer-trimestre": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó el 17/12 el carrusel del PBI con la frase de Luis Caputo «un trimestre flojo», que esta idea repite en la placa 4; el control de repetidos lo frena"
+   ]
+  },
+  "nuclear-licitacion-reactor-atucha": {
+   "estado": "ok",
+   "motivos": [
+    "Portada cambiada: la elegida se cortaba en el PNG (no entraba «PRIVADOS») y la candidata «NUEVA CENTRAL NUCLEAR CON PLATA PRIVADA» saca 9 contra 7 (dice el hecho con una palabra de Soda y entra en tres renglones)",
+    "Placa 2 tenía una foto del Poder Judicial de Río Negro (otra noticia) y la placa 3 un reactor de investigación marcado como posible foto de banco; se cambiaron por fotos de Atucha del banco (Perfil y Ámbito)",
+    "Placa 4 reescrita en palabras simples"
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LICITAN UN REACTOR NUCLEAR PARA PRIVADOS",
+     "despues": "NUEVA CENTRAL NUCLEAR CON PLATA PRIVADA"
+    },
+    {
+     "placa": 2,
+     "antes": "licita un reactor nuclear modular junto a Atucha.",
+     "despues": "licita un reactor nuclear modular junto a Atucha, en Lima (Zárate)."
+    },
+    {
+     "placa": 4,
+     "antes": "Conserva la asistencia técnica paga y la preferencia para operar.",
+     "despues": "Cobra por la asistencia técnica y tiene preferencia para operar la central."
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-20-11/banco/nuclear-licitacion-reactor-atucha/01.jpg",
+    "3": "carruseles/fotos/2026-12-20-11/banco/nuclear-licitacion-reactor-atucha/04.jpg"
+   },
+   "copy": "¿Quién tiene que construir las centrales nucleares del país? Nucleoeléctrica Argentina, la estatal que opera Atucha I, Atucha II y Embalse, abrió una licitación para que un inversor privado construya y opere un reactor modular de entre 200 y 400 megavatios en Lima, partido de Zárate, junto a Atucha. El Estado pone el terreno por 70 años y cobra por la asistencia técnica. Meitner Energy, la empresa que presentó la propuesta original, puede igualar la mejor oferta si la diferencia no supera el 10%. La Autoridad Regulatoria Nuclear (ARN) tiene que dar las licencias antes de cualquier obra. ¿Vos qué pensás?",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/ (entre 200 y 400 megavatios; 70 años; 10%; USD 1.200 millones de la propuesta de Meitner; ARN)",
+    "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT (US$1.200 millones; 70 años; hasta el 10%)",
+    "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html (derecho real de superficie por 70 años; preferencia de Meitner Energy hasta 10%)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "Nucleoeléctrica Argentina abrió un proceso competitivo para seleccionar al desarrollador de un reactor nuclear modular de entre 200 y 400 megavatios eléctricos en un terreno contiguo al complejo Atucha, en Lima, partido bonaerense de Zárate. La obra quedará en manos de capital privado"
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+      "cita": "Por haber presentado la iniciativa Meitner Energy tendrá derecho de preferencia para igualar la mejor oferta si existe una diferencia económica de hasta el 10% de acuerdo con las condiciones del pliego."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "La inversión comunicada para esa propuesta ascendía a USD 1.200 millones, con financiamiento privado"
+     },
+     {
+      "fuente": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+      "cita": "Nucleoeléctrica brindará servicios remunerados de asistencia técnica durante el desarrollo del proyecto y conservará un derecho de preferencia para prestar los servicios de operación y mantenimiento de la futura central nuclear."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "El terreno será cedido mediante un derecho real de superficie con una vigencia de 70 años."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+      "cita": "Por haber presentado la iniciativa Meitner Energy tendrá derecho de preferencia para igualar la mejor oferta si existe una diferencia económica de hasta el 10% de acuerdo con las condiciones del pliego."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "La inversión comunicada para esa propuesta ascendía a USD 1.200 millones, con financiamiento privado"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "Nucleoeléctrica Argentina abrió un proceso competitivo para seleccionar al desarrollador de un reactor nuclear modular de entre 200 y 400 megavatios eléctricos en un terreno contiguo al complejo Atucha, en Lima, partido bonaerense de Zárate. La obra quedará en manos de capital privado"
+     },
+     {
+      "fuente": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+      "cita": "Nucleoeléctrica brindará servicios remunerados de asistencia técnica durante el desarrollo del proyecto y conservará un derecho de preferencia para prestar los servicios de operación y mantenimiento de la futura central nuclear."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "El terreno será cedido mediante un derecho real de superficie con una vigencia de 70 años."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+      "cita": "Nucleoeléctrica brindará servicios remunerados de asistencia técnica durante el desarrollo del proyecto y conservará un derecho de preferencia para prestar los servicios de operación y mantenimiento de la futura central nuclear."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "El terreno será cedido mediante un derecho real de superficie con una vigencia de 70 años."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "Nucleoeléctrica Argentina abrió un proceso competitivo para seleccionar al desarrollador de un reactor nuclear modular de entre 200 y 400 megavatios eléctricos en un terreno contiguo al complejo Atucha, en Lima, partido bonaerense de Zárate. La obra quedará en manos de capital privado"
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+      "cita": "Por haber presentado la iniciativa Meitner Energy tendrá derecho de preferencia para igualar la mejor oferta si existe una diferencia económica de hasta el 10% de acuerdo con las condiciones del pliego."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "La inversión comunicada para esa propuesta ascendía a USD 1.200 millones, con financiamiento privado"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "Nucleoeléctrica Argentina abrió un proceso competitivo para seleccionar al desarrollador de un reactor nuclear modular de entre 200 y 400 megavatios eléctricos en un terreno contiguo al complejo Atucha, en Lima, partido bonaerense de Zárate. La obra quedará en manos de capital privado"
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+      "cita": "Por haber presentado la iniciativa Meitner Energy tendrá derecho de preferencia para igualar la mejor oferta si existe una diferencia económica de hasta el 10% de acuerdo con las condiciones del pliego."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "La inversión comunicada para esa propuesta ascendía a USD 1.200 millones, con financiamiento privado"
+     },
+     {
+      "fuente": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+      "cita": "Nucleoeléctrica brindará servicios remunerados de asistencia técnica durante el desarrollo del proyecto y conservará un derecho de preferencia para prestar los servicios de operación y mantenimiento de la futura central nuclear."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "El terreno será cedido mediante un derecho real de superficie con una vigencia de 70 años."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "Nucleoeléctrica Argentina abrió un proceso competitivo para seleccionar al desarrollador de un reactor nuclear modular de entre 200 y 400 megavatios eléctricos en un terreno contiguo al complejo Atucha, en Lima, partido bonaerense de Zárate. La obra quedará en manos de capital privado"
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+      "cita": "Por haber presentado la iniciativa Meitner Energy tendrá derecho de preferencia para igualar la mejor oferta si existe una diferencia económica de hasta el 10% de acuerdo con las condiciones del pliego."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "La inversión comunicada para esa propuesta ascendía a USD 1.200 millones, con financiamiento privado"
+     },
+     {
+      "fuente": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+      "cita": "Nucleoeléctrica brindará servicios remunerados de asistencia técnica durante el desarrollo del proyecto y conservará un derecho de preferencia para prestar los servicios de operación y mantenimiento de la futura central nuclear."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+      "cita": "El terreno será cedido mediante un derecho real de superficie con una vigencia de 70 años."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Si US$1.200 millones es el monto de la licitación",
+     "resuelta": true,
+     "como": "Infobae lo da como la inversión comunicada para la propuesta de Meitner; la placa dice «Su proyecto es de US$1.200 millones», referido a Meitner"
+    },
+    {
+     "placa": 0,
+     "dato": "2.000 empleos directos (solo Perfil)",
+     "resuelta": true,
+     "como": "No va en placas ni en copy"
+    }
+   ]
+  },
+  "landriscina-murio-91": {
+   "estado": "ok",
+   "motivos": [
+    "Placas reordenadas con correcciones: la noticia (la muerte) pasa a la placa 2, la despedida de la familia y de la Secretaría de Cultura a la 3 y la biografía a la 4; antes la placa 2 y la 3 repetían el 19 de diciembre",
+    "Se suma la consagración en el Festival de Cosquín de 1964 (La Nación, confirmado con parlamentario.com)",
+    "La foto de la portada se repite una vez en la placa 3 o 4 (el banco tiene 4 fotos); no hay transcripciones de video para este tema"
+   ],
+   "copy": "¿Qué cuento de Landriscina escuchabas en tu casa? Luis Landriscina, humorista y narrador oral, murió el sábado 19 de diciembre, el día en que cumplía 91 años. Había nacido en Colonia Baranda, Chaco, en 1935, y se consagró en el Festival de Cosquín de 1964. Durante décadas contó en radio, televisión, teatro y cine los usos y costumbres del interior. Su familia lo despidió en Instagram con estas palabras, “Intentando siempre sonrisas, en el día de su natalicio, cerrando el cuento de su vida”.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/ (murió a los 91 años; nació el 19 de diciembre de 1935 en Colonia Baranda; Festival de Cosquín de 1964)",
+    "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/ (EFE: 91 años; Chaco, 1935; cine, teatro, televisión y radio; cita de Leonardo Cifelli)",
+    "https://www.lacapital.com.ar/zoom/a-los-91-anos-murio-el-humorista-y-narrador-luis-landriscina-n10298521.html (91 años; murió el día de su cumpleaños; comunicado de la familia)",
+    "https://www.parlamentario.com/2024/08/13/la-camara-de-diputados-distinguio-al-humorista-luis-landriscina/ (debut y revelación en Cosquín en 1964)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lacapital.com.ar/zoom/a-los-91-anos-murio-el-humorista-y-narrador-luis-landriscina-n10298521.html",
+      "cita": "El reconocido humorista y cuentista Luis Landriscina murió este sábado a los 91 años, en el mismo día de su cumpleaños"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Murió Luis Landriscina a los 91 años, así lo anunció su familia a través de su cuenta de Instagram."
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "nació en Colonia Baranda, en la norteña provincia argentina de Chaco el 19 de diciembre de 1935 y se hizo muy popular por su estilo narrativo y su humor basado en los usos y costumbres regionales"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "hasta llegar a la consagración en el Festival de Cosquín de 1964"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Con el más profundo dolor queremos comunicarles el fallecimiento de Luis. Intentando siempre sonrisas en el día de su natalicio, cerrando el cuento de su vida"
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "Nos enteramos de la triste partida de Luis Landriscina, uno de los grandes narradores de nuestra cultura popular."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "nació en Colonia Baranda, en la norteña provincia argentina de Chaco el 19 de diciembre de 1935 y se hizo muy popular por su estilo narrativo y su humor basado en los usos y costumbres regionales"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "hasta llegar a la consagración en el Festival de Cosquín de 1964"
+     },
+     {
+      "fuente": "https://www.lacapital.com.ar/zoom/a-los-91-anos-murio-el-humorista-y-narrador-luis-landriscina-n10298521.html",
+      "cita": "El reconocido humorista y cuentista Luis Landriscina murió este sábado a los 91 años, en el mismo día de su cumpleaños"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Murió Luis Landriscina a los 91 años, así lo anunció su familia a través de su cuenta de Instagram."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Con el más profundo dolor queremos comunicarles el fallecimiento de Luis. Intentando siempre sonrisas en el día de su natalicio, cerrando el cuento de su vida"
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "Nos enteramos de la triste partida de Luis Landriscina, uno de los grandes narradores de nuestra cultura popular."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Con el más profundo dolor queremos comunicarles el fallecimiento de Luis. Intentando siempre sonrisas en el día de su natalicio, cerrando el cuento de su vida"
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "Nos enteramos de la triste partida de Luis Landriscina, uno de los grandes narradores de nuestra cultura popular."
+     },
+     {
+      "fuente": "https://www.lacapital.com.ar/zoom/a-los-91-anos-murio-el-humorista-y-narrador-luis-landriscina-n10298521.html",
+      "cita": "El reconocido humorista y cuentista Luis Landriscina murió este sábado a los 91 años, en el mismo día de su cumpleaños"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Murió Luis Landriscina a los 91 años, así lo anunció su familia a través de su cuenta de Instagram."
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "nació en Colonia Baranda, en la norteña provincia argentina de Chaco el 19 de diciembre de 1935 y se hizo muy popular por su estilo narrativo y su humor basado en los usos y costumbres regionales"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "hasta llegar a la consagración en el Festival de Cosquín de 1964"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lacapital.com.ar/zoom/a-los-91-anos-murio-el-humorista-y-narrador-luis-landriscina-n10298521.html",
+      "cita": "El reconocido humorista y cuentista Luis Landriscina murió este sábado a los 91 años, en el mismo día de su cumpleaños"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Murió Luis Landriscina a los 91 años, así lo anunció su familia a través de su cuenta de Instagram."
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "nació en Colonia Baranda, en la norteña provincia argentina de Chaco el 19 de diciembre de 1935 y se hizo muy popular por su estilo narrativo y su humor basado en los usos y costumbres regionales"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "hasta llegar a la consagración en el Festival de Cosquín de 1964"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Con el más profundo dolor queremos comunicarles el fallecimiento de Luis. Intentando siempre sonrisas en el día de su natalicio, cerrando el cuento de su vida"
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "Nos enteramos de la triste partida de Luis Landriscina, uno de los grandes narradores de nuestra cultura popular."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.lacapital.com.ar/zoom/a-los-91-anos-murio-el-humorista-y-narrador-luis-landriscina-n10298521.html",
+      "cita": "El reconocido humorista y cuentista Luis Landriscina murió este sábado a los 91 años, en el mismo día de su cumpleaños"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Murió Luis Landriscina a los 91 años, así lo anunció su familia a través de su cuenta de Instagram."
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "nació en Colonia Baranda, en la norteña provincia argentina de Chaco el 19 de diciembre de 1935 y se hizo muy popular por su estilo narrativo y su humor basado en los usos y costumbres regionales"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "hasta llegar a la consagración en el Festival de Cosquín de 1964"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "cita": "Con el más profundo dolor queremos comunicarles el fallecimiento de Luis. Intentando siempre sonrisas en el día de su natalicio, cerrando el cuento de su vida"
+     },
+     {
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/19/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "cita": "Nos enteramos de la triste partida de Luis Landriscina, uno de los grandes narradores de nuestra cultura popular."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 0,
+     "dato": "Causa de la muerte y lugar de la despedida",
+     "resuelta": true,
+     "como": "Ninguna nota los informa; no van"
+    },
+    {
+     "placa": 4,
+     "dato": "Cargo de Leonardo Cifelli",
+     "resuelta": true,
+     "como": "Secretario de Cultura de la Nación (Decreto 994/2024, confirmado en argentina.gob.ar y en la nota de EFE)"
+    }
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "¿Quién fue Landriscina?",
+     "despues": "¿Qué pasó?"
+    },
+    {
+     "placa": 2,
+     "antes": "*Luis Landriscina fue humorista y narrador oral.* Nació en Colonia Baranda, Chaco, el 19 de diciembre de 1935. Trabajó en cine, teatro, televisión y radio.",
+     "despues": "*Murió Luis Landriscina, humorista y narrador oral.* Fue el sábado, el mismo día de su cumpleaños. Su familia lo anunció en Instagram."
+    },
+    {
+     "placa": 3,
+     "antes": "El día de su cumpleaños",
+     "despues": "Cómo lo despidieron"
+    },
+    {
+     "placa": 3,
+     "antes": "*Landriscina murió a los 91 años*, el sábado 19 de diciembre. Cumplía años ese día. Su familia lo comunicó en Instagram.",
+     "despues": "*Su familia escribió que se fue “cerrando el cuento de su vida”.* Leonardo Cifelli, secretario de Cultura de la Nación, lo llamó “uno de los grandes narradores de nuestra cultura popular”."
+    },
+    {
+     "placa": 4,
+     "antes": "Cómo lo despidieron",
+     "despues": "¿Quién fue?"
+    },
+    {
+     "placa": 4,
+     "antes": "*Leonardo Cifelli, secretario de Cultura de la Nación, lo llamó “uno de los grandes narradores de nuestra cultura popular”.* Su familia escribió “cerrando el cuento de su vida”.",
+     "despues": "*Fue humorista y narrador oral.* Nació en Colonia Baranda, Chaco, en 1935. Se consagró en el Festival de Cosquín de 1964. Contó los cuentos del interior en radio, televisión, teatro y cine."
+    }
+   ]
+  }
+ }
+}

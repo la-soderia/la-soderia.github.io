@@ -83,6 +83,86 @@
      2000,
      1500
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/01.jpg",
+    "medio": "Clarín",
+    "fecha": "2026-12-22",
+    "nota_url": "https://www.clarin.com/politica/imputaron-manuel-adorni-esposa-presunta-evasion-tributaria_0_ZFoWHyOWwe.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/07.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-22",
+    "nota_url": "https://www.lanacion.com.ar/politica/formalizaron-la-acusacion-contra-manuel-adorni-por-evasion-nid22122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1170,
+     878
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/12.jpg",
+    "medio": "Wikimedia Commons",
+    "fecha": "",
+    "nota_url": "https://commons.wikimedia.org/wiki/File:Adorniprensa.jpg",
+    "que_muestra": "Conferencia de prensa del Vocero Presidencial, Manuel Adorni, el 25 de marzo de 2024. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1539,
+     1080
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/08.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-22",
+    "nota_url": "https://www.lanacion.com.ar/politica/formalizaron-la-acusacion-contra-manuel-adorni-por-evasion-nid22122026/",
+    "que_muestra": "El Bitcoin, la apuesta de Adorni que, segun declaró, le hizo ganar alrededor de 300 mil dólares (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1253,
+     940
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/09.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-22",
+    "nota_url": "https://www.lanacion.com.ar/politica/formalizaron-la-acusacion-contra-manuel-adorni-por-evasion-nid22122026/",
+    "que_muestra": "Manuel Adorni y Bettina Angeletti (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1500
+    ]
    }
   ],
   "banco": [
@@ -289,52 +369,49 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "ADORNI, IMPUTADO POR EVASIÓN TRIBUTARIA"
+    "foto": 5,
+    "titulo": "ADORNI, IMPUTADO POR EVASIÓN"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué pasó?",
-    "texto": "*La fiscal Gabriela Ruiz Morales imputó a Manuel Adorni y a su esposa.* Es por presunta evasión tributaria. Fue el martes 22 de diciembre. Intervino el juez Javier López Biscayart (del fuero Penal Económico).",
-    "fuente": "Dictamen de la fiscal Gabriela Ruiz Morales",
-    "foto": 2
+    "texto": "*La fiscal Gabriela Ruiz Morales imputó a Manuel Adorni y a su esposa, Bettina Angeletti.* Es por presunta evasión tributaria. Se conoció el martes 22 de diciembre. Adorni fue jefe de Gabinete de Javier Milei.",
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "cronologia",
-    "titulo": "Cómo cambió la causa",
+    "titulo": "Paso a paso",
     "hitos": [
      {
       "fecha": "6 de noviembre",
-      "texto": "El fiscal Gerardo Pollicita pidió cambiar de fuero la causa."
+      "texto": "El fiscal Gerardo Pollicita descartó enriquecimiento ilícito y pidió investigar evasión."
      },
      {
       "fecha": "18 de diciembre",
-      "texto": "El juez Ariel Lijo declaró la incompetencia."
+      "texto": "El juez Ariel Lijo la pasó al fuero Penal Económico."
      },
      {
-      "fecha": "22 de diciembre",
-      "texto": "La fiscal Ruiz Morales los imputó por presunta evasión."
+      "fecha": "21 de diciembre",
+      "texto": "La tomó el juez Javier López Biscayart."
      }
     ],
-    "foto": 3
+    "foto": 7
    },
    {
     "layout": "texto",
-    "titulo": "¿Cuánta plata está en juego?",
-    "texto": "*Los pagos en moneda extranjera sumaron 402 mil dólares, y el 92,9% fue en efectivo.* La imputación indica que se usaron en propiedades, refacciones y viajes.",
+    "titulo": "¿Cuánta plata?",
+    "texto": "*Adorni y su esposa pagaron 402 mil dólares.* El 92,9% fue en efectivo. Según el dictamen de la fiscal, fueron propiedades, refacciones y viajes.",
     "fuente": "Dictamen de la fiscal Gabriela Ruiz Morales",
-    "foto": 4
+    "foto": 8
    },
    {
     "layout": "cierre",
-    "titulo": "Imputado no es condenado",
-    "texto": "*Adorni sostiene que el dinero salió de la venta de bitcoins.* La evasión simple tiene pena de 2 a 6 años. ¿Cuánto tienen que explicar los funcionarios sobre su plata?",
-    "fuente": "Régimen penal tributario, Ley 27.799",
-    "foto": 1
+    "titulo": "¿Vos guardarías medio millón de dólares fuera del banco?",
+    "texto": "*Adorni dice que la plata salió de vender bitcoins entre 2014 y 2018.* Todavía no hay condena. La evasión simple tiene pena de 2 a 6 años de prisión.",
+    "fuente": "Régimen Penal Tributario, Ley 27.799",
+    "foto": 9
    }
-  ],
-  "frenado": [
-   "La placa 2 tiene una nota interna («(del fuero Penal Económico)»): lo que no va publicado no va en la placa"
   ]
  },
  "milei-cadena-nacional-18-meses-dificiles": {
@@ -566,6 +643,38 @@
      2440,
      1720
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/presupuesto-2027-universidades-diputados/05.jpg",
+    "medio": "Rosario3",
+    "fecha": "2026-12-22",
+    "nota_url": "https://www.rosario3.com/politica/diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-tras-aceptar-los-cambios-del-senado-20261222-0049.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/presupuesto-2027-universidades-diputados/03.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-22",
+    "nota_url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-logro-sancionar-el-presupuesto-2027-nid22122026/",
+    "que_muestra": "Juan Grabois y Sebastián Pareja charlan durante la sesión en Diputados (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2440,
+     1720
+    ]
    }
   ],
   "banco": [
@@ -788,8 +897,8 @@
    {
     "layout": "texto",
     "titulo": "¿Cuánto cambió?",
-    "texto": "*Diputados había votado $11 billones; el acuerdo del Senado con los rectores dejó $9,3 billones.* Son $1,95 billones más que el proyecto original del Poder Ejecutivo.",
-    "fuente": "Presupuesto 2027, ley sancionada el 22 de diciembre de 2026",
+    "texto": "*El Gobierno había propuesto $7,35 billones.* Diputados lo subió a $11 billones. El Senado lo dejó en $9,3 billones, tras un acuerdo con los rectores.",
+    "fuente": "Presupuesto 2027, proyecto del Poder Ejecutivo y ley sancionada",
     "foto": 3
    },
    {
@@ -797,14 +906,15 @@
     "titulo": "¿Qué más entró?",
     "texto": "*El Senado eliminó el Fondo Anticíclico.* Sumó partidas para el Conicet (Consejo Nacional de Investigaciones Científicas y Técnicas). Agregó $45.000 millones para el Enard (Ente Nacional de Alto Rendimiento Deportivo).",
     "fuente": "Presupuesto 2027, ley sancionada el 22 de diciembre de 2026",
-    "foto": 4
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Cómo se nota en tu facultad?",
-    "texto": "*Las universidades recibirán $9,3 billones en 2027.* Los rectores del Consejo Interuniversitario Nacional (CIN) reclamaban $11 billones.",
+    "titulo": "¿Cómo se va a notar en tu facultad?",
+    "texto": "*Las universidades recibirán $1,95 billones más que lo que proponía el Gobierno.* Emiliano Yacobitti, rector de la Universidad de Buenos Aires (UBA), pidió aprobarlo.",
     "fuente": "Presupuesto 2027, ley sancionada el 22 de diciembre de 2026",
-    "foto": 1
+    "foto": 6
    }
   ]
  }

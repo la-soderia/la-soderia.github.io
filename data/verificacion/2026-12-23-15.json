@@ -1,0 +1,493 @@
+{
+ "edicion": "2026-12-23-15",
+ "hora": "2026-12-23T15:33:46-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "aysa-privatizacion-completada": {
+   "estado": "ok",
+   "motivos": [
+    "La portada se cortaba en el borrador (la última línea, «PRIVADAS», quedaba afuera); en la segunda opinión la mejor era «EL AGUA DEL AMBA TIENE NUEVOS DUEÑOS» (9 contra 7), pero también se cortaría; va «AYSA YA ES PRIVADA», el mismo hecho en dos renglones.",
+    "El cierre llevaba una foto de un encuentro de empresas B de otra nota de Forbes; se cambia por la planta de AySA vista desde arriba; el tanque de AySA con la bandera va en la placa de las obras. La placa 2 llevaba a dos empresarios sin identificar en ninguna nota; se cambia por operarios de AySA.",
+    "«El consorcio de Rowing» era impreciso: el 55% del comprador es de PHX Aqua, un fondo con sede en Curazao cuyos beneficiarios finales no son públicos (Clarín y Chequeado, con el aviso del Boletín Oficial). Se suma una placa con el reparto.",
+    "Tarifas: se aclara que siguen subiendo cada mes con la inflación (Clarín y Perfil). El cierre ahora pregunta por las cloacas, con la meta de 75% recién a los 30 años.",
+    "No hubo videos para transcribir en esta edición (LISTO.json: 0 videos)."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "AYSA PASÓ A MANOS PRIVADAS",
+     "despues": "AYSA YA ES PRIVADA"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Quién la compró?",
+     "texto": "*Un consorcio de cuatro empresas pagó USD 340,2 millones por el 90% de AySA.* El traspaso se concretó el martes 22 de diciembre. El 10% sigue en manos de los trabajadores.",
+     "fuente": "Ministerio de Economía, anuncio de Luis Caputo"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Quién manda en el consorcio?",
+     "texto": "*El 55% es de un fondo neerlandés con sede en Curazao.* Sus dueños finales no son públicos. Rowing tiene el 20%, la brasileña Arcos el 15% y Transclor el 10%.",
+     "fuente": "Boletín Oficial, constitución de Compañía Aguas del Plata"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué tiene que hacer?",
+     "texto": "*Entre 2027 y 2031 debe invertir $2,89 billones, más de USD 2.000 millones.* Para 2031, la cobertura deberá llegar a 75,3% en agua potable y 63,9% en cloacas.",
+     "fuente": "Ministerio de Economía, Plan de Acción de la licitación"
+    },
+    {
+     "layout": "cierre",
+     "foto_alto": 700,
+     "titulo": "¿En tu barrio hay cloacas?",
+     "texto": "*La meta del contrato es llegar al 75% de cobertura de cloacas recién a los 30 años.* Las tarifas siguen subiendo todos los meses con la inflación.",
+     "fuente": "Ministerio de Economía, contrato de concesión"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-23-15/banco/aysa-privatizacion-completada/01.jpg",
+    "2": "carruseles/fotos/2026-12-23-15/banco/aysa-privatizacion-completada/02.jpg",
+    "3": "carruseles/fotos/2026-12-23-15/banco/aysa-privatizacion-completada/04.jpg",
+    "4": "carruseles/fotos/2026-12-23-15/banco/aysa-privatizacion-completada/10.jpg",
+    "5": "carruseles/fotos/2026-12-23-15/banco/aysa-privatizacion-completada/03.jpg"
+   },
+   "copy": "¿Tomás agua de la red en el AMBA? AySA volvió a manos privadas. El martes 22 de diciembre, un consorcio de cuatro empresas pagó USD 340,2 millones por el 90% de la empresa; el 10% sigue en manos de los trabajadores.\n\nEl socio mayor del consorcio, con el 55%, es un vehículo de inversión neerlandés con sede en Curazao cuyos dueños finales no son públicos. Lo acompañan Rowing (20%), la brasileña Arcos (15%) y Transclor (10%), dos de ellas contratistas de AySA.\n\nEntre 2027 y 2031 tienen que invertir más de USD 2.000 millones y llevar la cobertura a 75,3% en agua potable y 63,9% en cloacas. La meta de 75% en cloacas llega recién a los 30 años de concesión. Mientras tanto, las tarifas siguen subiendo cada mes con la inflación.\n\n¿En tu barrio hay cloacas? Contanos en comentarios.",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/ (USD 340,2 millones; 90%; 10% de los trabajadores; martes 22 de diciembre; $2,89 billones; USD 2.000 millones; 75,3% y 63,9%; 90% y 75 por ciento a los 30 años)",
+    "https://www.clarin.com/economia/privatizacion-aysa-hecho-nuevos-duenos-pagaron-cash-us-340-millones_0_RtGufyxcjB.html (PHX Aqua 55%, Rowing 20%, Arcos 15%, Transclor 10%; fondo con sede en Curazao y beneficiarios finales no públicos; aumentos mensuales según la inflación pasada)",
+    "https://chequeado.com/el-explicador/privatizacion-de-aysa-el-gobierno-no-exigio-identificar-a-los-duenos-finales-de-la-sociedad-que-lidera-el-consorcio-comprador/ (búsqueda propia: el aviso de constitución en el Boletín Oficial fija 55% para PHX Aqua AR B.V., 20% Rowing, 15% Arcos y 10% Transclor; el Gobierno no exigió identificar a los dueños finales)",
+    "https://www.perfil.com/economia/tras-dos-postergaciones-el-gobierno-cerro-la-privatizacion-de-aysa-por-us-340-millones-aHFck8k50HUb (primer ciclo tarifario sin aumentos por encima de la inflación; 75% de cloacas al cabo de los primeros 30 años; multas y pérdida de la concesión)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
+      "cita": "La adjudicación correspondió a la propuesta de Rowing S.A., Arcos Saneamento e Participações S.A., PHX AQUA AR B.V. y Transclor S.A., por un monto de USD 340,2 millones"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
+      "cita": "El traspaso se concretó este martes 22 de diciembre."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
+      "cita": "El 10% restante de las acciones quedará en manos de los trabajadores a través del Programa de Propiedad Participada."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.clarin.com/economia/privatizacion-aysa-hecho-nuevos-duenos-pagaron-cash-us-340-millones_0_RtGufyxcjB.html",
+      "cita": "La estructura societaria quedó conformada por el vehículo de inversión neerlandés PHX Aqua (55%) Rowing (20%) la brasilera Arcos Saneamento e Participações (15%) y Transclor (10%)."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/privatizacion-aysa-hecho-nuevos-duenos-pagaron-cash-us-340-millones_0_RtGufyxcjB.html",
+      "cita": "El fondo tiene sede en Curazao un paraíso fiscal en el Caribe y sus beneficiarios finales no son públicos."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
+      "cita": "entre 2027 y 2031, el nuevo operador deberá ejecutar un Plan de Acción obligatorio de $2,89 billones (a valores de diciembre de 2025, sin IVA), equivalente a más de USD 2.000 millones en obras de infraestructura para el AMBA"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/",
+      "cita": "Para 2031, la cobertura deberá alcanzar el 75,3% en agua potable y el 63,9% en cloacas"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/economia/tras-dos-postergaciones-el-gobierno-cerro-la-privatizacion-de-aysa-por-us-340-millones-aHFck8k50HUb",
+      "cita": "Al finalizar los primeros 30 años de concesión, las metas serán del 90% y del 75%, respectivamente."
+     },
+     {
+      "fuente": "https://www.clarin.com/economia/privatizacion-aysa-hecho-nuevos-duenos-pagaron-cash-us-340-millones_0_RtGufyxcjB.html",
+      "cita": "Los aumentos de tarifas seguirán siendo mensuales en función de la inflación pasada"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 5,
+     "dato": "Perfil escribe el plan como «USD 2,89 billones»",
+     "resuelta": true,
+     "como": "Infobae cita textual a Caputo con «$2,89 billones» (pesos), equivalente a más de USD 2.000 millones; va en pesos."
+    },
+    {
+     "placa": 3,
+     "dato": "Quiénes son los dueños de Rowing y Transclor",
+     "resuelta": true,
+     "como": "No se nombran en la placa; solo el reparto accionario, que coincide en Clarín y Chequeado (Boletín Oficial)."
+    },
+    {
+     "placa": 5,
+     "dato": "Clarín menciona otra suba desde febrero de 2027 para financiar a usuarios vulnerables",
+     "resuelta": true,
+     "como": "No está en ninguna otra nota; no va. La placa dice solo que las tarifas siguen subiendo cada mes con la inflación, en lo que coinciden Clarín y Perfil."
+    }
+   ]
+  },
+  "economia-decreto-1515-127-cargos": {
+   "estado": "ok",
+   "motivos": [
+    "La portada se cortaba en el borrador («JERÁRQUICOS» quedaba afuera); va «DEL CONTROL DE PRECIOS AL RIGI» (8 contra 6 en la segunda opinión), más corta y con el choque que cuenta el carrusel.",
+    "La placa 4 llevaba el tablero de otra votación en Diputados y el cierre una foto de Casa Rosada de otro acto; se cambian por el organigrama con Milei y Sturzenegger, la conferencia de Caputo y un retrato de Sturzenegger. La placa 2 lleva el frente del Ministerio de Economía.",
+    "Los 174 cargos derogados y 47 nuevos no coinciden entre medios (otra nota del anexo da 173 y 46); se saca el desglose y queda el neto de 127, en el que coinciden todas.",
+    "Se desarrolla la sigla RIGI y se suma la voz del Gobierno (Sturzenegger y el cerco) en el cierre; se aclara que los empleados de las áreas menores siguen."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "ECONOMÍA ELIMINÓ 127 CARGOS JERÁRQUICOS",
+     "despues": "DEL CONTROL DE PRECIOS AL RIGI"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué decidió el Gobierno?",
+     "texto": "*El Decreto 1515/2026 eliminó 127 cargos jerárquicos del Ministerio de Economía.* Tocó seis secretarías de la cartera de Luis Caputo. El oficialismo calcula un ahorro de más de $5.000 millones al año.",
+     "fuente": "Decreto 1515/2026, Boletín Oficial"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué se eliminó?",
+     "texto": "*Se eliminaron las áreas de monitoreo de precios y de promoción del consumo interno.* También la Dirección Nacional de Economía, Igualdad y Género y la de Agroecología.",
+     "fuente": "Decreto 1515/2026, Boletín Oficial"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué se creó?",
+     "texto": "*Se crearon áreas para evaluar proyectos del Régimen de Incentivo para Grandes Inversiones (RIGI).* Industria pasó de 80 a 44 áreas. Política Económica, de 11 a 2.",
+     "fuente": "Decreto 1515/2026, Boletín Oficial"
+    },
+    {
+     "layout": "cierre",
+     "foto_alto": 820,
+     "titulo": "¿Hacía falta un área que mire los precios?",
+     "texto": "*Federico Sturzenegger, ministro de Desregulación, comparó el recorte con podar un cerco.* Los empleados de las áreas menores siguen hasta que termine la reestructuración.",
+     "fuente": "Decreto 1515/2026, Boletín Oficial"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-23-15/banco/economia-decreto-1515-127-cargos/01.jpg",
+    "2": "carruseles/fotos/2026-12-23-15/banco/economia-decreto-1515-127-cargos/05.jpg",
+    "3": "carruseles/fotos/2026-12-23-15/banco/economia-decreto-1515-127-cargos/11.jpg",
+    "4": "carruseles/fotos/2026-12-23-15/banco/economia-decreto-1515-127-cargos/06.jpg",
+    "5": "carruseles/fotos/2026-12-23-15/banco/economia-decreto-1515-127-cargos/12.jpg"
+   },
+   "copy": "¿Quién mira los precios en el Estado? El Decreto 1515/2026 eliminó 127 cargos jerárquicos del Ministerio de Economía que conduce Luis Caputo y rearmó seis secretarías. El oficialismo calcula un ahorro de más de $5.000 millones al año.\n\nSe fueron las áreas de monitoreo de precios, de promoción del consumo interno y del Compre Argentino; también la Dirección Nacional de Economía, Igualdad y Género y la de Agroecología. Al mismo tiempo nacieron áreas para evaluar proyectos del Régimen de Incentivo para Grandes Inversiones (RIGI).\n\nFederico Sturzenegger, ministro de Desregulación, lo comparó con un jardinero que poda un cerco. Los empleados de las áreas menores siguen en sus puestos hasta que termine la reestructuración.\n\n¿Qué área te parece que hacía falta? Contanos.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/ (Decreto 1515/2026; 127 cargos jerárquicos; seis secretarías; más de $5000 millones anuales; Industria de 80 a 44; Política Económica de 11 a dos; Economía, Igualdad y Género; Agroecología; RIGI; cerco)",
+    "https://www.infobae.com/economia/2026/12/22/desregulacion-anuncio-la-eliminacion-de-127-areas-del-ministerio-de-economia/ (búsqueda propia: 127 áreas eliminadas en Economía, anunciado por Desregulación; la nota del anexo da 173 derogadas y 46 incorporadas)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "La medida, instrumentada a través del Decreto 1515/2026, alcanzó a seis secretarías de la cartera que conduce Luis Caputo."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "contempla la eliminación de 127 cargos jerárquicos en términos netos y un ahorro estimado por el oficialismo de más de $5000 millones anuales"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "se eliminaron dependencias que estaban dedicadas al monitoreo de precios, la promoción del consumo interno y el desarrollo de proveedores bajo el régimen de Compre Argentino"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "Entre las dependencias eliminadas figura la Dirección Nacional de Economía, Igualdad y Género. En Agricultura se suprimen, entre otras, las direcciones de Agroecología y de Producciones Sostenibles."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "tendrá entre sus competencias la evaluación técnica de proyectos presentados bajo el RIGI"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "al pasar de 80 a 44, según detalló Sturzenegger"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "Política Económica (de 11 a dos)"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "“Es como la tarea de un jardinero, lidiando con un cerco que necesita ser podado cada dos por tres”, graficó el funcionario a través de su cuenta de X."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+      "cita": "hasta tanto concluya la reestructuración, las áreas de menor rango mantendrán sus funciones, cargos, dotaciones y suplementos vigentes"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "174 derogados y 47 incorporados contra 173 y 46 en otra nota",
+     "resuelta": true,
+     "como": "Se sacó el desglose; queda el neto de 127, en el que coinciden todas las notas."
+    },
+    {
+     "placa": 2,
+     "dato": "Ahorro de más de $5.000 millones",
+     "resuelta": true,
+     "como": "Se atribuye al oficialismo («calcula»), como lo escribe La Nación."
+    }
+   ]
+  },
+  "ley-cabotaje-buques-extranjeros": {
+   "estado": "ok",
+   "motivos": [
+    "Fotos: la placa 3 llevaba el recinto de otra sesión (la reforma electoral) y la 4 a dos diputados sin identificar; el cierre, obreros de un astillero sin dato de dónde. Van el puerto con un buque de contenedores, una grúa de carga, la bandera de los marinos mercantes contra la desregulación del cabotaje y la de la Federación de Sindicatos Marítimos (FeSiMaF).",
+    "Portada: «TRIPULANTES EXTRANJEROS, LEY LABORAL EXTRANJERA» (8 contra 6 de la elegida en la segunda opinión), lo que más le cambia a quien trabaja en un barco.",
+    "El cierre ahora tiene las dos voces con nombre: Alejandro Cacace, secretario de Desregulación, con el ahorro que estimó, y Mariano Vilar, del Sindicato de Conductores y Motoristas Navales. Se saca el 25% de Ganancias, que según Infobae es solo para ciertas actividades que no se pudieron precisar."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "BARCOS EXTRANJEROS PODRÁN HACER CABOTAJE",
+     "despues": "TRIPULANTES EXTRANJEROS, LEY LABORAL EXTRANJERA"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué cambia?",
+     "texto": "*Diputados convirtió en ley la apertura del cabotaje*, el martes 22 de diciembre. Ahora los buques extranjeros pueden llevar carga entre puertos argentinos. Votaron 137 a favor y 102 en contra.",
+     "fuente": "Cámara de Diputados, votación del 22 de diciembre"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué sigue reservado?",
+     "texto": "*La pesca, el remolque de maniobra, el practicaje y los hidrocarburos siguen para buques argentinos.* Hay excepciones, como el gas natural licuado.",
+     "fuente": "Ley de Cabotaje, Marina Mercante y Admisión Temporaria"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y los trabajadores?",
+     "texto": "*En los buques extranjeros regirá la ley laboral del país de bandera.* El piso es el Convenio sobre el Trabajo Marítimo de 2006. Los gremios advierten que un barco paraguayo podrá operar con leyes paraguayas.",
+     "fuente": "Ley de Cabotaje, Marina Mercante y Admisión Temporaria"
+    },
+    {
+     "layout": "cierre",
+     "foto_alto": 820,
+     "titulo": "¿Quién gana con la apertura?",
+     "texto": "*El Gobierno calcula un ahorro en fletes de entre 100 y 500 millones de dólares.* Lo estimó Alejandro Cacace, secretario de Desregulación. Mariano Vilar, del sindicato de conductores navales, teme por el empleo.",
+     "fuente": "Secretaría de Desregulación, debate en comisión"
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-23-15/banco/ley-cabotaje-buques-extranjeros/03.jpg",
+    "3": "carruseles/fotos/2026-12-23-15/banco/ley-cabotaje-buques-extranjeros/08.jpg",
+    "4": "carruseles/fotos/2026-12-23-15/banco/ley-cabotaje-buques-extranjeros/05.jpg",
+    "5": "carruseles/fotos/2026-12-23-15/banco/ley-cabotaje-buques-extranjeros/06.jpg"
+   },
+   "copy": "¿Trabajás en el río o en un puerto? Diputados convirtió en ley la apertura del cabotaje, el martes 22 de diciembre, con 137 votos a favor y 102 en contra. Desde ahora, buques de bandera extranjera pueden llevar carga entre puertos argentinos.\n\nSiguen reservados para barcos argentinos la pesca, el remolque de maniobra, el practicaje y los hidrocarburos, con excepciones. En los buques extranjeros rige la ley laboral del país de bandera, con el Convenio sobre el Trabajo Marítimo de 2006 como piso.\n\nAlejandro Cacace, secretario de Desregulación, estimó un ahorro en fletes de entre 100 y 500 millones de dólares. Mariano Vilar, secretario general del Sindicato de Conductores y Motoristas Navales (SICONARA), advirtió que se hace a costa del empleo argentino.\n\n¿Quién creés que gana con la apertura?",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/ (137 votos positivos, 102 negativos y 2 abstenciones; ley laboral del país de bandera; Convenio sobre el Trabajo Marítimo de 2006; buque de bandera paraguaya)",
+    "https://www.perfil.com/politica/diputados-convirtio-en-ley-la-apertura-del-cabotaje-a-buques-extranjeros-y-modifico-las-reglas-del-transporte-maritimo-aT5qD1e4rqYy (sanción del régimen de Cabotaje; actividades reservadas; excepción del gas natural licuado; Cacace: ahorros de entre 100 y 500 millones de dólares; Mariano Vilar, SICONARA)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
+      "cita": "La Cámara de Diputados aprobó la nueva ley de cabotaje que libera el transporte de carga a barcos extranjeros."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
+      "cita": "fue aprobada con 137 votos positivos, 102 negativos y 2 abstenciones"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/diputados-convirtio-en-ley-la-apertura-del-cabotaje-a-buques-extranjeros-y-modifico-las-reglas-del-transporte-maritimo-aT5qD1e4rqYy",
+      "cita": "permitirá que embarcaciones de bandera extranjera transporten mercaderías entre puertos argentinos"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
+      "cita": "seguirán excluidas de la apertura actividades como la pesca, el remolque de maniobra, ciertos servicios portuarios, el practicaje, el transporte de hidrocarburos —con excepciones—"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/diputados-convirtio-en-ley-la-apertura-del-cabotaje-a-buques-extranjeros-y-modifico-las-reglas-del-transporte-maritimo-aT5qD1e4rqYy",
+      "cita": "el transporte de hidrocarburos líquidos y gaseosos (con excepción del gas natural licuado)"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
+      "cita": "en los buques extranjeros regirá la legislación laboral del país de bandera, con el Convenio sobre el Trabajo Marítimo de 2006 como estándar mínimo"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
+      "cita": "Desde los gremios afirman que este punto permitiría que un buque de bandera paraguaya pueda operar con tripulación paraguaya y bajo legislación paraguaya"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/politica/diputados-convirtio-en-ley-la-apertura-del-cabotaje-a-buques-extranjeros-y-modifico-las-reglas-del-transporte-maritimo-aT5qD1e4rqYy",
+      "cita": "Cacace había estimado durante el debate que la disponibilidad de una mayor oferta de embarcaciones podría generar ahorros de entre 100 y 500 millones de dólares en los costos de los fletes"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/diputados-convirtio-en-ley-la-apertura-del-cabotaje-a-buques-extranjeros-y-modifico-las-reglas-del-transporte-maritimo-aT5qD1e4rqYy",
+      "cita": "Mariano Vilar , secretario general de SICONARA"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/diputados-convirtio-en-ley-la-apertura-del-cabotaje-a-buques-extranjeros-y-modifico-las-reglas-del-transporte-maritimo-aT5qD1e4rqYy",
+      "cita": "esa transformación pueda realizarse a costa del empleo argentino"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Resultado de la votación, que Perfil no informa",
+     "resuelta": true,
+     "como": "Infobae da 137, 102 y 2, y la foto del tablero del banco (portada) muestra 137, 102 y 2."
+    },
+    {
+     "placa": 5,
+     "dato": "Alícuota de 25% en Ganancias para armadores",
+     "resuelta": true,
+     "como": "Es solo para ciertas actividades que las notas no precisan; se sacó de la placa."
+    }
+   ]
+  },
+  "rigi-ypf-shell-vaca-muerta-23068": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos insuficientes: el banco tiene cuatro, sin personas; una es una formación geológica de Wikimedia que no muestra las áreas del proyecto y la foto del pozo se repite en dos placas.",
+    "Las placas solo repiten las estimaciones de las empresas (pozos, barriles, empleos, exportaciones) sin ninguna otra voz ni lo que dice el Gobierno sobre la aprobación."
+   ]
+  },
+  "pobreza-di-tella-36-2": {
+   "estado": "ok",
+   "motivos": [
+    "La portada se cortaba en el borrador (la cifra quedaba afuera); va «LA CANASTA LE GANÓ A LOS INGRESOS» (9 contra 7 en la segunda opinión), que cuenta por qué sube.",
+    "La placa 3 mezclaba la canasta del Gran Buenos Aires (36,8%) con los ingresos de los hogares de menores recursos (25,1%); se usan las dos cifras de la misma comparación (canasta básica total 37,2%, ingresos de los hogares de menores recursos 25,1%).",
+    "Fotos: la placa 4 llevaba una fila de desempleo de otra nota y el cierre una familia que parece de banco de imágenes; van una verdulería con precios, una olla popular y un cartonero.",
+    "Es una estimación de la Universidad Torcuato Di Tella que anticipa al INDEC; se dice así, con «según» el informe. En el copy va que Milei acusó a Agustín Salvia (UCA) de manipular datos, con la cifra de la UCA."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LA DI TELLA ESTIMA UNA POBREZA DE 36,2%",
+     "despues": "LA CANASTA LE GANÓ A LOS INGRESOS"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué estima la Di Tella?",
+     "texto": "*La pobreza llegó a 36,2% en octubre y noviembre, según la Universidad Torcuato Di Tella.* En el tercer trimestre había estimado 30,6%.",
+     "fuente": "Universidad Torcuato Di Tella, nowcast de pobreza"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Por qué sube?",
+     "texto": "*La canasta básica total subió 37,2% en un año.* Los ingresos de los hogares de menores recursos subieron 25,1%. Cuando la canasta sube más que los ingresos, más personas quedan bajo la línea.",
+     "fuente": "Universidad Torcuato Di Tella, nowcast de pobreza"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Cuántas personas son?",
+     "texto": "*Unas 9,8 millones de personas, el 33,1% entre junio y noviembre.* Un año antes era 28,5%. El Instituto Nacional de Estadística y Censos (INDEC) informó 32,3% para el primer semestre.",
+     "fuente": "Universidad Torcuato Di Tella, nowcast de pobreza"
+    },
+    {
+     "layout": "cierre",
+     "foto_alto": 700,
+     "titulo": "¿A vos te alcanza la plata a fin de mes?",
+     "texto": "*Es una estimación que se adelanta al dato oficial del INDEC.* La indigencia pasó de 6,2% a 7,3% en un año.",
+     "fuente": "Universidad Torcuato Di Tella, nowcast de pobreza"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-23-15/banco/pobreza-di-tella-36-2/01.jpg",
+    "2": "carruseles/fotos/2026-12-23-15/banco/pobreza-di-tella-36-2/02.jpg",
+    "3": "carruseles/fotos/2026-12-23-15/banco/pobreza-di-tella-36-2/10.jpg",
+    "4": "carruseles/fotos/2026-12-23-15/banco/pobreza-di-tella-36-2/03.jpg",
+    "5": "carruseles/fotos/2026-12-23-15/banco/pobreza-di-tella-36-2/04.jpg"
+   },
+   "copy": "¿A vos te alcanza la plata a fin de mes? Según la estimación de la Universidad Torcuato Di Tella, la pobreza llegó a 36,2% en octubre y noviembre, contra 30,6% en el tercer trimestre.\n\nLa explicación está en la brecha. En un año la canasta básica total subió 37,2% y los ingresos de los hogares de menores recursos, 25,1%. Entre junio y noviembre la pobreza fue de 33,1%, unas 9,8 millones de personas; un año antes era 28,5%. La indigencia pasó de 6,2% a 7,3%.\n\nEs una estimación que se adelanta al dato oficial del INDEC, que informó 32,3% para el primer semestre. Llega después de que el presidente Javier Milei acusara de manipular los datos a Agustín Salvia, director del Observatorio de la Deuda Social Argentina de la Universidad Católica Argentina, que había estimado 43,4% para los mismos meses.",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/ (36,2% en octubre-noviembre; 30,6% en el tercer trimestre; 33,1% y 9,8 millones; 28,5%; indigencia de 6,2% a 7,3%; CBT 37,2%; ingresos de hogares de menores recursos 25,1%; UCA 43,4%; Milei acusó a Salvia de manipular los datos)",
+    "https://www.ambito.com/economia/la-pobreza-volvio-subir-y-alcanzo-el-362-octubre-y-noviembre-segun-la-universidad-di-tella-n6359037 (mismas cifras; INDEC 32,3% para la primera mitad de 2026; Canasta Básica Total subió un 37,2%; ingresos de los hogares de menores recursos avanzaron un 25,1%)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "La pobreza alcanzó al 36,2% de la población urbana durante el bimestre octubre-noviembre, de acuerdo con el nowcast elaborado por la Universidad Torcuato Di Tella (UTDT)."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "después de que la tasa proyectada para el tercer trimestre se ubicara en el 30,6 por ciento"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-volvio-subir-y-alcanzo-el-362-octubre-y-noviembre-segun-la-universidad-di-tella-n6359037",
+      "cita": "Canasta Básica Total (CBT): subió un 37,2%."
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-volvio-subir-y-alcanzo-el-362-octubre-y-noviembre-segun-la-universidad-di-tella-n6359037",
+      "cita": "Ingresos de los hogares de menores recursos: avanzaron un 25,1%."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "Cuando el costo de los bienes y servicios necesarios para no ser pobre aumenta por encima de los recursos de los hogares, más personas quedan por debajo de ese umbral."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "el informe calcula que la incidencia de la pobreza para el semestre junio-noviembre fue del 33,1%"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "Esto implica que alrededor de 9,8 millones de personas viven en hogares urbanos cuyos ingresos no alcanzan para cubrir la Canasta Básica Total (CBT)."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "la pobreza pasó del 28,5% al 33,1% para los semestres correspondientes"
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-volvio-subir-y-alcanzo-el-362-octubre-y-noviembre-segun-la-universidad-di-tella-n6359037",
+      "cita": "superior al 32,3% que el INDEC informó para la primera mitad de 2026"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "La estimación, que anticipa la evolución del indicador antes de la publicación de los datos oficiales del Indec"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/para-la-universidad-di-tella-la-pobreza-aumento-y-alcanzo-el-362-entre-octubre-y-noviembre/",
+      "cita": "La indigencia, por su parte, también mostró un deterioro: pasó del 6,2% al 7,3%"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "La placa comparaba la canasta del GBA (36,8%) con los ingresos de los hogares de menores recursos (25,1%) de todo el país",
+     "resuelta": true,
+     "como": "Se usan las cifras de la misma comparación interanual (CBT 37,2% e ingresos de menores recursos 25,1%), que coinciden en Infobae y Ámbito."
+    },
+    {
+     "placa": 2,
+     "dato": "Todas las notas repiten el mismo informe",
+     "resuelta": true,
+     "como": "Es la cifra del propio informe y se atribuye a la Universidad Di Tella con «según»."
+    }
+   ]
+  }
+ }
+}

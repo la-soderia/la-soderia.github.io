@@ -1,0 +1,260 @@
+{
+ "edicion": "2026-12-23-11",
+ "hora": "2026-12-23T11:30:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "adorni-imputado-evasion-tributaria": {
+   "estado": "ok",
+   "motivos": [
+    "La portada usaba una placa de redes de Diario Chilecito con texto encima; va la foto de Clarín de Adorni y Bettina Angeletti.",
+    "Portada más corta, «ADORNI, IMPUTADO POR EVASIÓN»: «tributaria» queda en la placa 2. Sin portadas candidatas en la idea, la segunda opinión se hizo sobre esta.",
+    "La placa 2 tenía «(del fuero Penal Económico)», que el control lee como nota interna; se reescribió.",
+    "La cronología usaba «declaró la incompetencia»; se explica en palabras simples y se suma que el fiscal Pollicita no encontró enriquecimiento ilícito, para no dejar afuera el contexto.",
+    "Las cifras quedan en 402 mil dólares y 92,9% en efectivo, que coinciden en Clarín y La Política Online; los 523.000 y 565.000 dólares no coinciden entre medios y no van.",
+    "El cierre ahora es una pregunta del tema, con la foto de Adorni y Angeletti en un desfile que publicó La Nación; la placa 4 lleva la foto de Adorni con el papel de los bitcoins y la cronología un retrato suyo de vocero de 2024 (Wikimedia Commons), que no se confunde con el hecho."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "ADORNI, IMPUTADO POR EVASIÓN TRIBUTARIA",
+     "despues": "ADORNI, IMPUTADO POR EVASIÓN"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pasó?",
+     "texto": "*La fiscal Gabriela Ruiz Morales imputó a Manuel Adorni y a su esposa, Bettina Angeletti.* Es por presunta evasión tributaria. Se conoció el martes 22 de diciembre. Adorni fue jefe de Gabinete de Javier Milei."
+    },
+    {
+     "layout": "cronologia",
+     "titulo": "Paso a paso",
+     "hitos": [
+      {
+       "fecha": "6 de noviembre",
+       "texto": "El fiscal Gerardo Pollicita descartó enriquecimiento ilícito y pidió investigar evasión."
+      },
+      {
+       "fecha": "18 de diciembre",
+       "texto": "El juez Ariel Lijo la pasó al fuero Penal Económico."
+      },
+      {
+       "fecha": "21 de diciembre",
+       "texto": "La tomó el juez Javier López Biscayart."
+      }
+     ]
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánta plata?",
+     "texto": "*Adorni y su esposa pagaron 402 mil dólares.* El 92,9% fue en efectivo. Según el dictamen de la fiscal, fueron propiedades, refacciones y viajes.",
+     "fuente": "Dictamen de la fiscal Gabriela Ruiz Morales"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Vos guardarías medio millón de dólares fuera del banco?",
+     "texto": "*Adorni dice que la plata salió de vender bitcoins entre 2014 y 2018.* Todavía no hay condena. La evasión simple tiene pena de 2 a 6 años de prisión.",
+     "fuente": "Régimen Penal Tributario, Ley 27.799"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/01.jpg",
+    "2": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/07.jpg",
+    "3": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/12.jpg",
+    "4": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/08.jpg",
+    "5": "carruseles/fotos/2026-12-23-11/banco/adorni-imputado-evasion-tributaria/09.jpg"
+   },
+   "copy": "¿Cuánta plata tiene que explicar alguien que pasó por el Gobierno? La fiscal Gabriela Ruiz Morales imputó a Manuel Adorni, exjefe de Gabinete de Javier Milei, y a su esposa, Bettina Angeletti, por presunta evasión tributaria.\n\nLa causa empezó en Comodoro Py por enriquecimiento ilícito. El fiscal Gerardo Pollicita no encontró pruebas de ese delito, pero sí pidió investigar la plata que la propia defensa reconoció como no declarada. Ahora la tiene el juez en lo Penal Económico Javier López Biscayart.\n\nAdorni y su esposa hicieron pagos por 402 mil dólares, y el 92,9% fue en efectivo. Él dice que la plata salió de vender bitcoins entre 2014 y 2018, antes de ser funcionario. La fiscal pidió que la Agencia de Recaudación y Control Aduanero (ARCA) calcule la deuda de los dos.\n\nEstá imputado y todavía no hay condena. ¿Vos qué pensás?",
+   "fuentes": [
+    "https://www.clarin.com/politica/imputaron-manuel-adorni-esposa-presunta-evasion-tributaria_0_ZFoWHyOWwe.html (imputación de la fiscal Gabriela Ruiz Morales a Adorni y Bettina Angeletti; dictamen de Pollicita del 6 de noviembre; USD 402.578,12 en moneda extranjera, 374.081,66 en efectivo; Ley 27.799, evasión simple de 2 a 6 años)",
+    "https://www.lapoliticaonline.com/politica/imputaron-a-adorni-por-evasion-tributaria/ (pagos por 402 mil dólares; el 92,9% en efectivo; propiedades, refacciones y viajes; pena de 2 a 6 años)",
+    "https://www.lacapital.com.ar/politica/imputaron-adorni-y-su-esposa-presunta-evasion-tributaria-n10299072.html (la fiscal pidió que ARCA determine la deuda; Pollicita descartó el enriquecimiento ilícito)",
+    "https://www.infobae.com/judiciales/2026/12/21/el-juez-en-lo-penal-economico-javier-lopez-biscayart-investigara-a-manuel-adorni-por-los-bitcoins-no-declarados/ (López Biscayart a cargo por sorteo el lunes 21 de diciembre; Lijo envió la causa el viernes; poco más de medio millón de dólares en negro; bitcoins)",
+    "https://www.ambito.com/politica/la-causa-evasion-contra-manuel-adorni-quedo-manos-del-juez-penal-economico-javier-lopez-biscayart-n6358115 (Lijo, juez federal, remitió el expediente al fuero Penal Económico el viernes 18 de diciembre)",
+    "https://www.eldiarioar.com/politica/causa-adorni-definio-juez-quedo-cargo-investigacion-presunta-evasion-fiscal_1_13751592.html (exjefe de gabinete de Javier Milei; bitcoin entre 2014 y 2018)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.clarin.com/politica/imputaron-manuel-adorni-esposa-presunta-evasion-tributaria_0_ZFoWHyOWwe.html",
+      "cita": "la fiscal federal Gabriela Ruiz Morales imputó a Manuel Adorni y a su esposa Bettina Angeletti por el delito de presunta evasión tributaria"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/causa-adorni-definio-juez-quedo-cargo-investigacion-presunta-evasion-fiscal_1_13751592.html",
+      "cita": "el exjefe de gabinete de Javier Milei deje de ser investigado por posible enriquecimiento ilícito"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.clarin.com/politica/imputaron-manuel-adorni-esposa-presunta-evasion-tributaria_0_ZFoWHyOWwe.html",
+      "cita": "El 6 de noviembre el fiscal federal Gerardo Pollicita presentó un dictamen a través del cual solicitó que la causa contra Adorni deje de tramitarse como un delito de corrupción -bajo la figura de enriquecimiento ilícito- y sea remitida al fuero Penal Económico para investigarse como una presunta evasión tributaria."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/21/el-juez-en-lo-penal-economico-javier-lopez-biscayart-investigara-a-manuel-adorni-por-los-bitcoins-no-declarados/",
+      "cita": "Pollicita había dictaminado que no había elementos para sostener que Manuel Adorni se hubiera enriquecido ilícitamente durante su paso por la función pública"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/la-causa-evasion-contra-manuel-adorni-quedo-manos-del-juez-penal-economico-javier-lopez-biscayart-n6358115",
+      "cita": "El juez del Juzgado Criminal y Correccional Federal N° 4 Ariel Lijo resolvió el viernes remitir el expediente al fuero Penal Económico"
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/21/el-juez-en-lo-penal-economico-javier-lopez-biscayart-investigara-a-manuel-adorni-por-los-bitcoins-no-declarados/",
+      "cita": "El juez en lo penal económico Javier López Biscayart quedó a cargo por sorteo este lunes de investigar al ex jefe de Gabinete Manuel Adorni por presunta evasión"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lapoliticaonline.com/politica/imputaron-a-adorni-por-evasion-tributaria/",
+      "cita": "Según el dictamen que Ruiz Morales le presentó al juez Javier López Biscayart, Adorni y su esposa realizaron pagos por 402 mil dólares y el 92,9% de esos movimientos fueron realizados en efectivo."
+     },
+     {
+      "fuente": "https://www.lapoliticaonline.com/politica/imputaron-a-adorni-por-evasion-tributaria/",
+      "cita": "Ese dinero fue utilizado para la compra de propiedades, refacciones y viajes al exterior."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/21/el-juez-en-lo-penal-economico-javier-lopez-biscayart-investigara-a-manuel-adorni-por-los-bitcoins-no-declarados/",
+      "cita": "haber dicho que guardó poco más de medio millón de dólares en negro producto de la venta de bitcoins"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/causa-adorni-definio-juez-quedo-cargo-investigacion-presunta-evasion-fiscal_1_13751592.html",
+      "cita": "Adorni explicó a la Justicia que muchos de los gastos que realizó se hicieron con ahorros en bitcoin que obtuvo entre 2014 y 2018, antes de asumir un cargo en el Gobierno."
+     },
+     {
+      "fuente": "https://www.clarin.com/politica/imputaron-manuel-adorni-esposa-presunta-evasion-tributaria_0_ZFoWHyOWwe.html",
+      "cita": "se fijó en $ 100.000.000 para la evasión simple con penas de \"2 a 6 años de prisión\""
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "El monto fuera del sistema tributario: Clarín dice más de 523.000 dólares y La Política Online al menos 565.000",
+     "resuelta": true,
+     "como": "No va ninguno de los dos; queda la cifra de pagos en moneda extranjera (402 mil dólares, 92,9% en efectivo), que coincide en las dos notas"
+    },
+    {
+     "placa": 2,
+     "dato": "Fecha exacta del dictamen de la fiscal",
+     "resuelta": true,
+     "como": "Se dice que se conoció el martes 22 de diciembre, fecha de las notas de Clarín, La Política Online y La Capital"
+    },
+    {
+     "placa": 3,
+     "dato": "Fecha del pase de Lijo",
+     "resuelta": true,
+     "como": "Ámbito e Infobae del lunes 21 dicen que fue «el viernes»: 18 de diciembre"
+    }
+   ]
+  },
+  "milei-cadena-nacional-18-meses-dificiles": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos insuficientes: el banco tiene dos fotos, una captura de la transmisión con la intérprete de lengua de señas y una de Milei en el Congreso en otro acto; la placa 2 queda sin foto.",
+    "Los datos se confirmaron (cita de los 18 meses en el discurso completo de La Nación; caída del PBI de 1% y 1,6% con recesión técnica en Infobae y Perfil; 4% de crecimiento y 18% de inflación del Presupuesto 2027), pero la placa del Congreso repetía la acusación de los «siete intentos de golpe de Estado» sin ningún dato que la contraste."
+   ],
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/el-discurso-completo-de-javier-milei-en-cadena-nacional-por-el-cierre-de-2026-nid22122026/ (texto completo del mensaje: «Quiero agradecerles por soportar los que han sido 18 meses difíciles para nuestro país»)",
+    "https://www.infobae.com/economia/2026/12/21/estancamiento-tras-confirmarse-la-recesion-tecnica-el-indice-de-actividad-economica-marco-0-en-octubre/ (el PBI cayó 1,6% en el tercer trimestre y 1% en el segundo; recesión técnica)"
+   ]
+  },
+  "presupuesto-2027-universidades-diputados": {
+   "estado": "ok",
+   "motivos": [
+    "El cierre decía que los rectores del Consejo Interuniversitario Nacional (CIN) reclamaban $11 billones, pero los $9,3 billones salieron de un acuerdo con ellos; se cambió por la cronología correcta (Gobierno $7,35, Diputados $11, Senado $9,3) y por el pedido de Emiliano Yacobitti de aprobarlo.",
+    "La foto del cierre mostraba el tablero del Súper RIGI (134 a favor, 96 en contra) y no la del Presupuesto; va la foto de Juan Grabois y Sebastián Pareja en la sesión, y en la placa 4 la del tablero con la votación del Presupuesto (144, 6 y 85).",
+    "El dato de 85 abstenciones se mantiene sin atribuir bloques, como en la nota de Infobae."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué se aprobó?",
+     "texto": "*Diputados convirtió en ley el Presupuesto 2027, con 9,3 billones de pesos para las universidades.* Lo votó el martes 22 de diciembre, con 144 votos a favor y 85 abstenciones.",
+     "fuente": "Cámara de Diputados, sesión del 22 de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto cambió?",
+     "texto": "*El Gobierno había propuesto $7,35 billones.* Diputados lo subió a $11 billones. El Senado lo dejó en $9,3 billones, tras un acuerdo con los rectores.",
+     "fuente": "Presupuesto 2027, proyecto del Poder Ejecutivo y ley sancionada"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué más entró?",
+     "texto": "*El Senado eliminó el Fondo Anticíclico.* Sumó partidas para el Conicet (Consejo Nacional de Investigaciones Científicas y Técnicas). Agregó $45.000 millones para el Enard (Ente Nacional de Alto Rendimiento Deportivo).",
+     "fuente": "Presupuesto 2027, ley sancionada el 22 de diciembre de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Cómo se va a notar en tu facultad?",
+     "texto": "*Las universidades recibirán $1,95 billones más que lo que proponía el Gobierno.* Emiliano Yacobitti, rector de la Universidad de Buenos Aires (UBA), pidió aprobarlo.",
+     "fuente": "Presupuesto 2027, ley sancionada el 22 de diciembre de 2026"
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-23-11/banco/presupuesto-2027-universidades-diputados/05.jpg",
+    "5": "carruseles/fotos/2026-12-23-11/banco/presupuesto-2027-universidades-diputados/03.jpg"
+   },
+   "copy": "¿Estudiás en una universidad pública o pensás hacerlo? Esto te toca.\n\nDiputados convirtió en ley el Presupuesto 2027 el martes 22 de diciembre, con 144 votos a favor, 6 en contra y 85 abstenciones. Las universidades nacionales van a recibir $9,3 billones.\n\nEl Gobierno había propuesto $7,35 billones. Diputados lo subió a $11 billones y el Senado lo dejó en $9,3 billones, después de un acuerdo con los rectores del Consejo Interuniversitario Nacional (CIN). Son $1,95 billones más que el proyecto original. El Senado también eliminó el Fondo Anticíclico, sumó partidas para el Conicet y $45.000 millones para el Ente Nacional de Alto Rendimiento Deportivo (Enard).\n\n¿Cómo se va a notar en tu facultad? Contanos en comentarios.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/ (144 votos a favor, seis en contra y 85 abstenciones; Diputados había votado 11 billones de pesos; el Senado lo redujo a $9,3 billones; Emiliano Yacobitti, rector de la UBA, pidió que se aprobara)",
+    "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-logro-sancionar-el-presupuesto-2027-nid22122026/ (la partida que Diputados había elevado a $11 billones quedó en $9,3 billones tras un acuerdo con los rectores del CIN; incremento de $1,95 billones respecto del proyecto del Poder Ejecutivo)",
+    "https://www.cronista.com/economia-politica/super-martes-en-el-congreso-diputados-tratara-el-presupuesto-2027-y-super-rigi-y-el-senado-el-acuerdo-con-eeuu/ (el Gobierno había propuesto $ 7,35 billones, Diputados subió la cifra a $ 11 billones y el Senado la dejó en $ 9,3 billones)",
+    "https://www.rosario3.com/politica/diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-tras-aceptar-los-cambios-del-senado-20261222-0049.html (el Senado eliminó el Fondo Anticíclico y sumó $45.000 millones para el ENARD)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/",
+      "cita": "La pantalla mostró que el oficialismo consiguió aprobar el proyecto tal como llegó del Senado, con 144 votos a favor, seis en contra y 85 abstenciones"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/super-martes-en-el-congreso-diputados-tratara-el-presupuesto-2027-y-super-rigi-y-el-senado-el-acuerdo-con-eeuu/",
+      "cita": "el Gobierno había propuesto $ 7,35 billones, Diputados subió la cifra a $ 11 billones y el Senado la dejó en $ 9,3 billones, tras un acuerdo con los rectores"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/",
+      "cita": "En el Senado también se eliminó el Fondo Anticíclico"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/",
+      "cita": "se incorporó una partida de $45.000 millones para el Ente Nacional de Alto Rendimiento Deportivo (Enard)"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/",
+      "cita": "logró incorporar una asignación adicional para el INTA, el Conicet, el Senasa y el INTI"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-logro-sancionar-el-presupuesto-2027-nid22122026/",
+      "cita": "Esto supone un incremento de $1,95 billones respecto de lo previsto originalmente por el Poder Ejecutivo."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/",
+      "cita": "el rector de la Universidad de Buenos Aires (UBA), Emiliano Yacobitti, pidió este lunes que se aprobara la iniciativa"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Una nota habla de un acuerdo final de $9,7 billones",
+     "resuelta": true,
+     "como": "Los $9,7 billones suman contribuciones patronales (lo explica Yacobitti); la partida es de $9,3 billones en Infobae, La Nación, Rosario3 y El Cronista"
+    },
+    {
+     "placa": 5,
+     "dato": "La placa decía que los rectores del CIN reclamaban $11 billones",
+     "resuelta": true,
+     "como": "Se sacó: los $9,3 billones salieron de un acuerdo con los rectores, y los $11 billones fueron lo que votó Diputados"
+    }
+   ]
+  }
+ }
+}

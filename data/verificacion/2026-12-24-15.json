@@ -1,0 +1,245 @@
+{
+ "edicion": "2026-12-24-15",
+ "hora": "2026-12-24T15:32:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "milei-errores-admitidos-gelatina": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables suficientes en el banco: la portada es una captura con zócalo de Ar12 y la placa 5 un montaje con zócalo; del resto, 06 a 09 son montajes y solo quedan tres capturas de la entrevista (dos del mismo plano) para cinco placas.",
+    "El código ya lo había frenado por las placas 3 y 5 sin foto."
+   ]
+  },
+  "gordo-dan-indagatoria-marijuan": {
+   "estado": "ok",
+   "motivos": [
+    "Datos confirmados en las notas completas de La Nación y El Ciudadano y en la de Perfil; las citas de los tuits y del dictamen están textuales en La Nación.",
+    "Placa 2: se nombra a los otros tres tuiteros y se suma la fecha del pedido.",
+    "Placa 4: se nombra al autor del mensaje de dinamitar el Congreso y se respeta el potencial del dictamen (habrían incitado).",
+    "Placa 5: se suma que el Poder Ejecutivo vetó la suba de jubilaciones votada ese día.",
+    "Sin transcripciones: las notas del tema no tenían videos.",
+    "Segunda opinión de portada: la elegida sigue siendo la mejor (nombre propio y hecho seco); ninguna candidata le saca 2 puntos."
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "*El fiscal Guillermo Marijuan pidió indagar a Daniel Parisini, el Gordo Dan.* Pidió lo mismo para otros tuiteros. Decide el juez Sebastián Ramos.",
+     "despues": "*El fiscal Guillermo Marijuan pidió indagar a Daniel Parisini, el Gordo Dan.* Lo pidió el miércoles 23 de diciembre. También a Franco Antunes Puchol, Tomás Dell Elce y Pedro Lantaron. Decide el juez federal Sebastián Ramos."
+    },
+    {
+     "placa": 4,
+     "antes": "Otro de los tuiteros pidió dinamitar el Congreso con legisladores adentro. El fiscal sostuvo que incitaron a la violencia.",
+     "despues": "Antunes Puchol pidió \"dinamitar\" el Congreso \"con diputados y senadores adentro\". Para el fiscal, habrían incitado a la violencia."
+    },
+    {
+     "placa": 5,
+     "antes": "*El Senado sancionó la suba de jubilaciones y la emergencia en discapacidad.* Fue el 10 de julio de 2025.",
+     "despues": "*Ese día el Senado sancionó la suba de jubilaciones y la emergencia en discapacidad.* El Poder Ejecutivo vetó la suba."
+    }
+   ],
+   "copy": "¿Hasta dónde llega un tuit? 🧐\n\nEl fiscal Guillermo Marijuan pidió indagar a Daniel Parisini, el Gordo Dan, y a otros tres tuiteros libertarios por los mensajes que publicaron en X el 10 y 11 de julio de 2025, mientras el Senado votaba la suba de jubilaciones y la emergencia en discapacidad.\n\n\"LOS TANQUES A LA CALLE YA\", tuiteó Parisini. Otro escribió que había que dinamitar el Congreso con diputados y senadores adentro. Para el fiscal, esos mensajes habrían incitado a la violencia contra los legisladores y no fueron hechos aislados.\n\nAhora decide el juez federal Sebastián Ramos, que reemplaza a Sebastián Casanello. Es un pedido de indagatoria: nadie está condenado.\n\n¿Dónde ponés vos el límite de lo que se puede decir en redes? 👇",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/ (pedido de indagatoria de Parisini, Antunes Puchol, Dell Elce y Lantaron; juez Sebastián Ramos; tuit del 10 de julio de 2025 con 389,8 mil visualizaciones; dictamen textual)",
+    "https://elciudadanoweb.com/piden-indagar-al-gordo-dan-y-otros-tuiteros-libertarios-por-las-amenazas-contra-el-senado/ (pedido de Marijuan; decide el juez federal Sebastián Ramos, que subroga a Casanello; mensajes del 10 y 11 de julio de 2025)",
+    "https://www.perfil.com/politica/la-justicia-pide-la-indagatoria-del-gordo-dan-y-otros-tuiteros-por-incitar-a-la-violencia-colectiva-atX9R7F4N5C7 (pedido de indagatoria del Gordo Dan y otros tuiteros)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "El fiscal Guillermo Marijuan pidió hoy la indagatoria de Daniel Parisini, más conocido como el Gordo Dan"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "Además de Parisini, el fiscal pidió la indagatoria de las personas que están detrás de esas cuentas: Franco Iván Jeremías Antunes Puchol, Tomás Ariel Dell Elce y Pedro María Lantaron."
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/piden-indagar-al-gordo-dan-y-otros-tuiteros-libertarios-por-las-amenazas-contra-el-senado/",
+      "cita": "Marijuán espera ahora la decisión del juez federal Sebastián Ramos , quien subroga a Sebastián Casanello, que deberá definir si los convoca."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "“LOS TANQUES A LA CALLE YA”, publicó Parisini el 10 de julio de 2025 a las 15:45. Ese mensaje, según el dictamen, tuvo al menos 389,8 mil visualizaciones."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "“Javo pone un F16 a sobrevolar el congreso ya”"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "“Hay que dinamitar todo el Congreso con diputados y senadores adentro”, alentó Jeremías Antunes Puchol desde la cuenta @FranFijap."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "Marijuan sostuvo que con esos mensajes se “habrían instigado a la comisión de delitos e incitado al ejercicio de la violencia contra el Congreso de la Nación"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "En la sesión del 10 de julio de 2025 el Senado sancionó la ley que otorgaba una recomposición de las jubilaciones"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026/",
+      "cita": "Pero nunca entró en vigencia porque fue vetada por el Poder Ejecutivo. En esa misma sesión, la Cámara Alta convirtió en ley la declaración de emergencia en materia de atención pública a las personas con discapacidad."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Quién denunció: La Nación dice diputados de Unión por la Patria y El Ciudadano la senadora Juliana Di Tullio",
+     "resuelta": true,
+     "como": "El denunciante no va en las placas ni en el copy."
+    },
+    {
+     "placa": 4,
+     "dato": "Las fotos de Parisini con Milei son de otro momento (La Misa y una selfie)",
+     "resuelta": true,
+     "como": "Son retratos del protagonista y no se confunden con el hecho; van sin aclaración, como pide VERIFICACION.md."
+    },
+    {
+     "placa": 3,
+     "dato": "La foto de Parisini en su stream es un cuadro de video",
+     "resuelta": true,
+     "como": "Se miró la placa: se ve limpia, sin zócalo ni pixelado, y es la imagen pública del protagonista; se deja en franja."
+    },
+    {
+     "placa": 5,
+     "dato": "En el cierre la caja de la pregunta pisa la parte de abajo de la cara de Parisini",
+     "resuelta": true,
+     "como": "Se probó poner la foto de portada en el cierre y el control lo frena por mismo encuadre; la única otra foto que da para ir a sangre es la de La Misa. La caja deja ver los ojos de los tres y la escena se entiende; se deja."
+    }
+   ]
+  },
+  "jubilados-enero-2027-bono-70000": {
+   "estado": "frenar",
+   "motivos": [
+    "El banco tiene una sola foto (genérica, marcada como posible banco de imágenes) para cinco placas: no hay reemplazo.",
+    "El código ya lo había frenado por las placas 2, 3 y 4 sin foto."
+   ]
+  },
+  "apagon-noa-23-diciembre": {
+   "estado": "ok",
+   "motivos": [
+    "Error de dibujo en la portada: el título se cortaba (\"SEMANA\" quedaba afuera). Se cambia por una candidata más corta que puntúa mejor.",
+    "Placa 2: Infobae cuenta seis provincias y El Ciudadano y el comunicado de EDET cinco (sin La Rioja). Se saca la cantidad y se nombran las provincias en las que coinciden.",
+    "Placa 4: la placa 4 tenía una foto con marca de agua de MundoEmpresarial y el cierre una foto de la Casa de Gobierno de Entre Ríos (otra noticia). Se cambian por fotos del banco de notas de Tucumán y Salta del 23 de diciembre.",
+    "Placa 4: se precisa que en los dos apagones se desconectó un transformador de El Bracho (Tucumán); Transener dijo que la falla no fue en sus instalaciones, por eso no se afirma la causa.",
+    "Cierre: los 47 °C de sensación térmica fueron en Tucumán y se dice así.",
+    "Sin transcripciones de video para este tema."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "SEGUNDO APAGÓN MASIVO EN UNA SEMANA",
+     "despues": "OTRA VEZ SIN LUZ EN EL NORTE"
+    },
+    {
+     "placa": 2,
+     "antes": "*Un apagón masivo dejó sin luz a seis provincias del Noroeste argentino (NOA).* Fue el miércoles 23 de diciembre. Afectó a Tucumán, Salta, Jujuy, La Rioja, Catamarca y Santiago del Estero.",
+     "despues": "*Un apagón masivo dejó sin luz a Tucumán, Salta y Jujuy.* Fue el miércoles 23 de diciembre, a la hora de la siesta. Catamarca y Santiago del Estero tuvieron cortes parciales."
+    },
+    {
+     "placa": 4,
+     "antes": "¿Otra vez?",
+     "despues": "Dos en una semana"
+    },
+    {
+     "placa": 4,
+     "antes": "El anterior fue el jueves 17 de diciembre. También falló un transformador de El Bracho.",
+     "despues": "El anterior fue el jueves 17 de diciembre. Las dos veces se desconectó un transformador de El Bracho, en Tucumán."
+    },
+    {
+     "placa": 5,
+     "antes": "*Con sensación térmica de 47 °C, la luz se cortó a la hora de la siesta.*",
+     "despues": "*En Tucumán, la luz se cortó con 47 °C de sensación térmica.*"
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-24-15/banco/apagon-noa-23-diciembre/10.jpg",
+    "4": "carruseles/fotos/2026-12-24-15/banco/apagon-noa-23-diciembre/07.jpg",
+    "5": "carruseles/fotos/2026-12-24-15/banco/apagon-noa-23-diciembre/01.jpg"
+   },
+   "copy": "¿Vivís en el norte? ¿Te quedaste sin luz esta semana? 🥵🕯️\n\nEl miércoles 23 de diciembre, a las 14:25 y en plena siesta, un apagón masivo dejó sin luz a Tucumán, Salta y Jujuy, con cortes parciales en Catamarca y Santiago del Estero. La falla generó restricciones por 1.900 megavatios y los sistemas de protección desconectaron varios transformadores.\n\nEs el segundo apagón masivo en menos de una semana: el anterior fue el jueves 17. Las dos veces se desconectó un transformador de la estación de El Bracho, en Tucumán. En San Miguel de Tucumán la sensación térmica rozaba los 47 °C.\n\n¿Qué hacés cuando te quedás sin luz con este calor? Contanos 👇",
+   "fuentes": [
+    "https://www.infobae.com/sociedad/2026/12/23/nuevo-apagon-masivo-en-el-noa-seis-provincias-sufrieron-un-corte-de-luz-por-las-altas-temperaturas/ (restricciones de 1.900 megavatios; 14:25; desconexión del trafo de Bracho N°2; Tucumán, Salta y Jujuy con los cortes más severos y cortes parciales en Catamarca y Santiago del Estero; 47 °C de sensación térmica)",
+    "https://elciudadanoweb.com/nuevo-apagon-masivo-en-el-noa-por-las-altas-temperaturas-cinco-provincias-estan-sin-luz/ (segundo apagón en menos de una semana; el anterior fue el jueves 17; transformador de El Bracho; 1.900 megavatios; 47 grados de sensación térmica en Tucumán)",
+    "https://ambito.com/masivo-apagon-el-norte-argentino-cinco-provincias-afectadas-una-falla-en-el-sistema-transporte-electrico-n6357065 (apagón del jueves 17 de diciembre en el NOA, con transformadores de El Bracho desconectados)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/23/nuevo-apagon-masivo-en-el-noa-seis-provincias-sufrieron-un-corte-de-luz-por-las-altas-temperaturas/",
+      "cita": "Mientras el norte del NOA —Salta, Jujuy y Tucumán— sufrió las interrupciones más severas, la zona sur de la región, que incluye a La Rioja, Catamarca y Santiago del Estero, atravesó cortes parciales."
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/nuevo-apagon-masivo-en-el-noa-por-las-altas-temperaturas-cinco-provincias-estan-sin-luz/",
+      "cita": "A la hora de la siesta, en medio de los últimas compras navideñas y con temperaturas por encima de los 40 grados, varias ciudades de las provincias de Tucumán, Salta, Jujuy, Catamarca y Santiago del Estero sufrieron un apagón masivo"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/23/nuevo-apagon-masivo-en-el-noa-seis-provincias-sufrieron-un-corte-de-luz-por-las-altas-temperaturas/",
+      "cita": "El episodio se desencadenó alrededor de las 14:25 cuando una falla generó restricciones de 1.900 megavatios (MW)"
+     },
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/23/nuevo-apagon-masivo-en-el-noa-seis-provincias-sufrieron-un-corte-de-luz-por-las-altas-temperaturas/",
+      "cita": "La salida de servicio de esos equipos se produjo por la actuación de los sistemas automáticos de protección."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://elciudadanoweb.com/nuevo-apagon-masivo-en-el-noa-por-las-altas-temperaturas-cinco-provincias-estan-sin-luz/",
+      "cita": "El corte masivo es el segundo registrado en menos de una semana, tras el apagón ocurrido el jueves 17."
+     },
+     {
+      "fuente": "https://www.infobae.com/sociedad/2026/12/23/nuevo-apagon-masivo-en-el-noa-seis-provincias-sufrieron-un-corte-de-luz-por-las-altas-temperaturas/",
+      "cita": "Tres minutos después, a las 14:28, se registró la desconexión automática de varios transformadores de potencia: el trafo de Bracho N°2"
+     },
+     {
+      "fuente": "https://ambito.com/masivo-apagon-el-norte-argentino-cinco-provincias-afectadas-una-falla-en-el-sistema-transporte-electrico-n6357065",
+      "cita": "se desconectaron los transformadores de las estaciones El Bracho, Santiago y San Juancito"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://elciudadanoweb.com/nuevo-apagon-masivo-en-el-noa-por-las-altas-temperaturas-cinco-provincias-estan-sin-luz/",
+      "cita": "Al momento del apagón la sensación térmica alcanzaba los 47 grados en las calles tucumanas."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Seis o cinco provincias (La Rioja solo en Infobae)",
+     "resuelta": true,
+     "como": "Se sacó la cantidad y se nombran las cinco en las que coinciden las fuentes."
+    },
+    {
+     "placa": 4,
+     "dato": "La causa de la falla: Infobae la atribuye a aires no inverter con fuentes sin nombre y Transener dice que la falla no fue en sus instalaciones",
+     "resuelta": true,
+     "como": "No se afirma la causa; solo la desconexión del transformador de El Bracho, que confirman las notas de los dos días."
+    },
+    {
+     "placa": 1,
+     "dato": "Las fotos de velas y del tablero son de ambientación de las notas del día",
+     "resuelta": true,
+     "como": "Son fotos de las notas del 23 de diciembre de Página/12, Infobae, El Intransigente y Los Primeros TV, sin marcas de agua; no se presentan como de un lugar concreto."
+    }
+   ]
+  },
+  "narco-peaje-ruta-8-cocaina": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables suficientes: del banco sirven solo dos (los paquetes con gendarmes y la PDI); el resto es una captura de video borrosa del tiroteo, un montaje, un procedimiento de la Policía Federal de otro caso, la Casa de Gobierno de Entre Ríos y un acto navideño.",
+    "El código ya lo había frenado por la placa 5 sin foto."
+   ]
+  }
+ }
+}

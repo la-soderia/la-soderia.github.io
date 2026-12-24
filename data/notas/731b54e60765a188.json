@@ -1,0 +1,39 @@
+{
+ "url": "https://www.infobae.com/tecno/2026/12/24/openai-dejara-de-dar-soporte-a-chatgpt-y-codex-en-las-mac-con-procesador-intel/",
+ "url_final": "https://www.infobae.com/tecno/2026/12/24/openai-dejara-de-dar-soporte-a-chatgpt-y-codex-en-las-mac-con-procesador-intel/",
+ "titulo": "OpenAI dejará de dar soporte a ChatGPT y Codex en las Mac con procesador Intel",
+ "bajada": "Las computadoras de Apple anteriores al cambio de chip deberán reemplazarse para tener una versión respaldada; las instalaciones actuales seguirán funcionando y el chat web no se toca",
+ "autor": "Bautista Salaverri",
+ "fecha": "2026-12-24T09:51:07Z",
+ "enlaces_oficiales": [],
+ "texto": "OpenAI dejará de dar soporte oficial a la aplicación de escritorio de ChatGPT en las Mac con procesador Intel el 15 de enero de 2027, según informó la empresa en su centro de ayuda. La medida alcanza también a la herramienta de programación Codex, tanto en su versión de línea de comandos como en la extensión para editores de código. Quienes tengan una Mac con chip propio de Apple (las series M1 y posteriores) no deben hacer nada, salvo comprobar que usan la versión nativa. Quienes tengan la computadora con Intel necesitarán cambiar de equipo para seguir usando una versión con soporte. OpenAI aclara que no se trata de un cambio que rompa el funcionamiento de las instalaciones actuales: la empresa dice que no planea desactivar las copias que ya existen. Tampoco el correo o el aviso dentro de la app implican que el soporte termine antes de esa fecha. La compañía justifica el paso por la transición de Apple. Según el texto de OpenAI, Apple completó su cambio a chips propios con macOS 27, la primera gran versión del sistema operativo que los exige, y la empresa concentrará el desarrollo y las pruebas en esos equipos. Qué cambia después del 15 de enero para quien usa una Mac con Intel Tras esa fecha, OpenAI podrá seguir publicando versiones actualizadas, pero advierte que no puede garantizar compatibilidad ni correcciones de errores. Si alguien necesita reinstalar la aplicación, la empresa recomienda comprobar antes si sigue disponible una versión para Intel, y no borrar la copia actual hasta confirmarlo. El uso de ChatGPT en la web para conversaciones habituales no se ve afectado. En cambio, una tarea que se ejecutó solo en una Mac se reabre desde la aplicación de escritorio de esa misma computadora. La empresa recuerda que actualizar macOS no cambia el procesador. Para saber de qué tipo es el equipo, hay que abrir el menú Apple, elegir “Acerca de esta Mac” y mirar la línea correspondiente: si dice “Chip” seguido de un nombre de Apple, el equipo usa Apple silicon; si dice “Procesador” seguido de un nombre de Intel, es un modelo con Intel. Cómo comprobar si la app es nativa en una Mac con chip de Apple Hay un caso intermedio: Macs con chip de Apple que ejecutan la versión para Intel de ChatGPT mediante Rosetta, el sistema que permite abrir en esos equipos aplicaciones creadas para Intel. Para comprobarlo, según OpenAI, se selecciona la app en Finder, se abre el menú Archivo y la opción “Obtener información”, y se lee el campo “Tipo”. Si dice “Aplicación (Intel)”, hay que instalar la versión para Apple silicon, descargando de nuevo ChatGPT y ejecutando el instalador. No hace falta una computadora nueva: la versión nativa puede instalarse en el mismo equipo. Si dice “Aplicación (Apple silicon)”, ya se usa la versión nativa. Para Codex, la empresa indica usar el instalador independiente para macOS en el caso de la línea de comandos y seguir las instrucciones de cada editor en el caso de la extensión. Trabajos automáticos y computadoras de empresas Los equipos que usan el comando codex exec en scripts o en sistemas de integración continua (tareas automáticas que prueban y publican código) deben revisar en qué máquina corre cada trabajo, que puede ser distinta de la computadora de desarrollo. OpenAI recomienda moverlos a una Mac con Apple silicon o a un servidor Linux compatible, y comprobar que terminan bien antes del cambio. El aviso alcanza a las Mac administradas por organizaciones, incluidas las de los espacios de trabajo Enterprise y Edu. Los responsables de informática deben revisar el procesador y la versión de cada aplicación, probar la versión nativa con un grupo pequeño y avisar a los usuarios cuándo se instalará la actualización. Antes de cambiar de equipo, OpenAI pide iniciar sesión con la misma cuenta y abrir en la Mac nueva los archivos, repositorios y proyectos necesarios mientras todavía se tiene acceso a la anterior. Que una conversación aparezca en el historial no significa que sus archivos se hayan trasladado. Un segundo calendario corre en paralelo: según otra página de ayuda de la empresa, la aplicación anterior, ChatGPT Classic, se retirará el 30 de enero de 2027. La nueva aplicación reúne Chat, Work y Codex en macOS y Windows, y OpenAI señala que su soporte en Mac con Intel termina el mismo 15 de enero.",
+ "foto_mayor": {
+  "url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/QAKKCEKDLVHQ5BKD763CPVO2HA.jpg",
+  "epigrafe": "",
+  "tam": [
+   3000,
+   1688
+  ],
+  "portada_a_sangre": true,
+  "portada_con_foto_arriba": true
+ },
+ "fotos": [
+  {
+   "url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/QAKKCEKDLVHQ5BKD763CPVO2HA.jpg",
+   "epigrafe": "",
+   "tam": [
+    3000,
+    1688
+   ]
+  },
+  {
+   "url": "https://www.infobae.com/resizer/v2/NCYGYV4JW5CQHKEULJMKQU6MZU.png?auth=31eb621d6ad5fda030d6c893a4efe3120a76cc8178216c9c9a07fd3dd89a360f",
+   "epigrafe": "",
+   "tam": [
+    255,
+    60
+   ]
+  }
+ ],
+ "bajada_el": "2026-12-24T10:11:34+00:00"
+}

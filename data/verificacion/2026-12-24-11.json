@@ -1,0 +1,363 @@
+{
+ "edicion": "2026-12-24-11",
+ "hora": "2026-12-24T11:35:51-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "andis-spagnuolo-nueva-indagatoria": {
+   "estado": "ok",
+   "motivos": [
+    "Fotos: la foto de Javier Milei y Karina Milei saludando se usaba dos veces (portada y placa 4) y la placa 2 tenía una placa gráfica de La Nación con texto encima. Queda la de los Milei solo en la portada (es la única del banco que da el tamaño), y van el retrato oficial de Spagnuolo (placa 2), la selfie de Spagnuolo con los Milei (placa 3), Milei en Gelatina (placa 4) y Spagnuolo llegando a los tribunales (cierre).",
+    "Segunda opinión de portada: con la foto de los Milei, «SPAGNUOLO, OTRA VEZ ANTE LIJO» confundía a quién se ve; «EL EXABOGADO DE MILEI, ANTE LIJO» dice el hecho con el dato del vínculo, en tres renglones (10 contra 8 en mi puntaje). La cita pasa a placa de texto para que la foto de Gelatina entre en franja.",
+    "Se suma el dato que le da peso a la causa, del dictamen del fiscal Franco Picardi (Infobae, confirmado con búsqueda propia): un remedio para la esclerosis múltiple comprado a $92.000 por unidad que la ANDIS pagó hasta $4.063.912. Se aclara que Spagnuolo fue abogado personal de Milei.",
+    "El cierre preguntaba «¿Qué esperás de la Justicia?», que sirve para cualquier causa; ahora pregunta por la plata de la discapacidad y dice qué pasa en febrero.",
+    "La frase de Milei «se demostró que los audios eran falsos» no va: ninguna fuente muestra un peritaje que lo confirme."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "SPAGNUOLO, OTRA VEZ ANTE LIJO",
+     "despues": "EL EXABOGADO DE MILEI, ANTE LIJO"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué decidió el juez?",
+     "texto": "*El juez Ariel Lijo citó a Diego Spagnuolo a ampliar su indagatoria.* Será el 4 de febrero de 2027. Spagnuolo dirigía la Agencia Nacional de Discapacidad (ANDIS). Fue abogado personal de Javier Milei.",
+     "fuente": "Juzgado Federal N.° 11, cronograma de indagatorias"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué se investiga?",
+     "texto": "*La causa investiga sobreprecios en remedios de alto costo comprados por la ANDIS.* El fiscal Franco Picardi señaló un remedio para la esclerosis múltiple. Se compró a $92.000 por unidad. La ANDIS lo pagó hasta $4.063.912.",
+     "fuente": "Fiscal Franco Picardi, dictamen de la causa ANDIS",
+     "foto_franja": true
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo Milei?",
+     "texto": "*Javier Milei dijo que la causa “está en la Justicia”.* Fue en la entrevista con Pedro Rosemblat en Gelatina, el 23 de diciembre. Y agregó “si Spagnuolo hizo lo que estás diciendo y es culpable, pagará”.",
+     "foto_franja": true
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Quién tiene que responder por la plata de la discapacidad?",
+     "texto": "*Daniel Garbellini, Matías Palotti Bertola y Diego D´Giano también declaran en febrero.* Después, el juez Lijo podrá resolver su situación.",
+     "foto_alto": 700
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-24-11/banco/andis-spagnuolo-nueva-indagatoria/02.jpg",
+    "2": "carruseles/fotos/2026-12-24-11/banco/andis-spagnuolo-nueva-indagatoria/11.jpg",
+    "3": "carruseles/fotos/2026-12-24-11/banco/andis-spagnuolo-nueva-indagatoria/09.jpg",
+    "4": "carruseles/fotos/2026-12-24-11/banco/andis-spagnuolo-nueva-indagatoria/04.jpg",
+    "5": "carruseles/fotos/2026-12-24-11/banco/andis-spagnuolo-nueva-indagatoria/08.jpg"
+   },
+   "copy": "¿Dependés de un remedio de alto costo o de una prestación por discapacidad? Esta causa es sobre esa plata. El juez Ariel Lijo citó de nuevo a Diego Spagnuolo, extitular de la Agencia Nacional de Discapacidad (ANDIS) y exabogado personal de Javier Milei, a ampliar su indagatoria el 4 de febrero de 2027. Spagnuolo y su exnúmero dos, Daniel Garbellini, ya están procesados (procesado no es condenado). Según el dictamen del fiscal Franco Picardi, un remedio para la esclerosis múltiple que se compró a $92.000 por unidad se le vendió a la ANDIS a entre $3.870.392 y $4.063.912. En la entrevista con Pedro Rosemblat en Gelatina, Milei dijo que la causa \"está en la Justicia\" y que \"si Spagnuolo hizo lo que estás diciendo y es culpable, pagará\".",
+   "fuentes": [
+    "https://www.ambito.com/politica/diego-spagnuolo-mas-complicado-lo-citan-una-nueva-indagatoria-n6359092 (citación del 4 de febrero de 2027 en el Juzgado Federal N° 11; Spagnuolo y Garbellini procesados; Palotti Bertola y D´Giano el 5 de febrero)",
+    "https://www.infobae.com/judiciales/2026/12/23/causa-andis-el-juez-lijo-cito-a-diego-spagnuolo-para-que-amplie-su-declaracion-indagatoria/ (dictamen del fiscal Franco Picardi: remedio para la esclerosis múltiple a $92.000 por unidad vendido a la ANDIS por entre $3.870.392 y $4.063.912; Garbellini, ex segundo de Spagnuolo)",
+    "https://www.infobae.com/politica/2026/12/23/el-tenso-cruce-entre-milei-y-rosemblat-cuando-hablaron-de-la-causa-andis-gracias-a-vos-le-cantaron-alta-coimera-a-mi-hermana/ (Spagnuolo, exabogado personal de Milei; cita de Milei en Gelatina)",
+    "https://www.lanacion.com.ar/politica/el-fuerte-cruce-entre-milei-y-rosemblat-por-la-corrupcion-en-la-andis-gracias-a-vos-le-cantaron-alta-nid23122026/ (cita textual «Es simple, está en la Justicia y Spagnuolo se está defendiendo»)",
+    "https://www.iprofesional.com/legales/473202-andis-ariel-lijo-cito-a-spagnuolo-para-ampliar-su-declaracion-en-febrero-de-2027 (citación para febrero de 2027, búsqueda propia)",
+    "https://www.mdzol.com/politica/2026/10/21/andis-piden-indagar-a-los-duenos-de-suizo-argentina-y-de-otras-droguerias-1989810.html (dictamen de Picardi con el ejemplo de la esclerosis múltiple, búsqueda propia)",
+    "data/transcripciones/2026-12-24-11/andis-spagnuolo-nueva-indagatoria.json (video de Infobae, minuto 0:00: «está en la justicia y [Spagnuolo] se está defendiendo en la justicia»)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.ambito.com/politica/diego-spagnuolo-mas-complicado-lo-citan-una-nueva-indagatoria-n6359092",
+      "cita": "4 de febrero de 2027: Diego Orlando Spagnuolo, a las 10"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/diego-spagnuolo-mas-complicado-lo-citan-una-nueva-indagatoria-n6359092",
+      "cita": "Entre los convocados figura el ex titular del organismo Diego Spagnuolo, quien ya se encuentra procesado y deberá ampliar su declaración indagatoria."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/23/el-tenso-cruce-entre-milei-y-rosemblat-cuando-hablaron-de-la-causa-andis-gracias-a-vos-le-cantaron-alta-coimera-a-mi-hermana/",
+      "cita": "durante la gestión de Diego Spagnuolo, exabogado personal del mandatario, al frente de la Agencia Nacional de Discapacidad"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/23/causa-andis-el-juez-lijo-cito-a-diego-spagnuolo-para-que-amplie-su-declaracion-indagatoria/",
+      "cita": "Uno de los ejemplos incorporados al expediente refiere a un medicamento para tratar la esclerosis múltiple. De acuerdo con la acusación, la empresa lo había adquirido a $92.000 por unidad y luego lo vendió a la ANDIS por valores de entre $3.870.392 y $4.063.912."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/23/causa-andis-el-juez-lijo-cito-a-diego-spagnuolo-para-que-amplie-su-declaracion-indagatoria/",
+      "cita": "De acuerdo con el dictamen del fiscal Franco Picardi un grupo de empresarios y funcionarios públicos coordinó acciones para desviar fondos públicos mediante la simulación de competencia y la aplicación de sobreprecios."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/23/el-tenso-cruce-entre-milei-y-rosemblat-cuando-hablaron-de-la-causa-andis-gracias-a-vos-le-cantaron-alta-coimera-a-mi-hermana/",
+      "cita": "Milei respondió que el caso está bajo investigación judicial y defendió la actuación de su Gobierno: “Está en la Justicia y Spagnuolo se está defendiendo en la Justicia”."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/23/el-tenso-cruce-entre-milei-y-rosemblat-cuando-hablaron-de-la-causa-andis-gracias-a-vos-le-cantaron-alta-coimera-a-mi-hermana/",
+      "cita": "Y concluyó: “Si Spagnuolo hizo lo que estás diciendo y es culpable, pagará”."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-fuerte-cruce-entre-milei-y-rosemblat-por-la-corrupcion-en-la-andis-gracias-a-vos-le-cantaron-alta-nid23122026/",
+      "cita": "El presidente Javier Milei tuvo un fuerte cruce con Pedro Rosemblat durante la entrevista realizada en Casa Rosada"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/23/causa-andis-el-juez-lijo-cito-a-diego-spagnuolo-para-que-amplie-su-declaracion-indagatoria/",
+      "cita": "También fueron citados los ex funcionarios de ANDIS Matías Javier Palotti Bertola y Diego D´Giano para el 5 de febrero del año próximo."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/23/causa-andis-el-juez-lijo-cito-a-diego-spagnuolo-para-que-amplie-su-declaracion-indagatoria/",
+      "cita": "Tras escuchar en febrero a los exfuncionarios, el magistrado quedará en condiciones de resolver situaciones procesales."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "El sobreprecio de la esclerosis múltiple sale de la acusación fiscal, no de una condena",
+     "resuelta": true,
+     "como": "Se atribuye al fiscal Franco Picardi en la placa y en el copy; aparece en Infobae y en otras coberturas del dictamen (búsqueda propia)"
+    },
+    {
+     "placa": 2,
+     "dato": "El cronograma del juzgado no se pudo abrir",
+     "resuelta": true,
+     "como": "Ámbito e Infobae, redacciones distintas, coinciden en la fecha del 4 de febrero de 2027"
+    },
+    {
+     "placa": 4,
+     "dato": "Milei dijo que los audios eran falsos",
+     "resuelta": true,
+     "como": "No va en las placas ni en el copy: no hay peritaje que lo confirme"
+    }
+   ]
+  },
+  "milei-gelatina-jubilados-infiltrados": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables en el banco: son capturas del video de Gelatina (con zócalo, reloj y marca de agua) y fotos de otros actos (un evento de Tesla, una foto de gabinete); ninguna de las marchas de jubilados.",
+    "Mezcla otro tema: las placas de Israel y Malvinas no tienen respaldo en las notas de este tema."
+   ]
+  },
+  "corte-insfran-noveno-mandato": {
+   "estado": "ok",
+   "motivos": [
+    "Fotos: la portada llevaba a los jueces y la cita una foto de Insfrán pixelada (agrandada de origen). Va Insfrán en la portada, los jueces sentados en la placa 2, Insfrán con el cartel «GILDO 2027-2031» en la placa 3, su retrato oficial en la cita y los tres jueces que firmaron en el cierre.",
+    "La placa 2 quedaba partida («habilitaba a Gildo Insfrán. Podía buscar…») y sin fecha; se reescribe con el martes 22 de diciembre. La placa 3 suma qué prohibió el fallo de 2024 y cuánto lleva Insfrán en el poder.",
+    "La cita ponía «La decisión» dentro de las comillas, y no es parte de la frase; pasa a una placa de texto con la frase textual y la otra parte de su respuesta (los «discutibles argumentos de naturaleza política»), dicha en un comunicado.",
+    "El «artilugio» del fallo se confirma en Ámbito, Palabras del Derecho e iProfesional, además de La Nación (búsqueda propia).",
+    "Segunda opinión de portada: «INSFRÁN, FUERA DE LA BOLETA 2027» queda.",
+    "Las transcripciones de video no trajeron citas de este tema."
+   ],
+   "correcciones": [],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué resolvió la Corte?",
+     "texto": "*La Corte Suprema anuló la cláusula que habilitaba un noveno mandato de Gildo Insfrán.* Fue el martes 22 de diciembre. Firmaron Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti.",
+     "fuente": "Corte Suprema, expediente 2218/2025",
+     "foto_franja": true
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Por qué la anuló?",
+     "texto": "*Los jueces dijeron que la cláusula fue un “artilugio” para eludir el fallo de 2024.* Ese fallo prohibió la reelección indefinida en Formosa. Insfrán gobierna la provincia desde hace más de tres décadas.",
+     "fuente": "Corte Suprema, expediente 2218/2025"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué respondió Insfrán?",
+     "texto": "*Gildo Insfrán dijo que el fallo “condiciona el escenario electoral de 2027”.* Lo escribió en un comunicado. Agregó que la Corte usó “discutibles argumentos de naturaleza política”.",
+     "foto_franja": true
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Tendría que haber límite a las reelecciones?",
+     "texto": "*La Corte también tiene planteos contra Gustavo Sáenz, de Salta, y Osvaldo Jaldo, de Tucumán.*"
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-24-11/banco/corte-insfran-noveno-mandato/12.jpg",
+    "2": "carruseles/fotos/2026-12-24-11/banco/corte-insfran-noveno-mandato/11.jpg",
+    "3": "carruseles/fotos/2026-12-24-11/banco/corte-insfran-noveno-mandato/06.jpg",
+    "4": "carruseles/fotos/2026-12-24-11/banco/corte-insfran-noveno-mandato/14.jpg",
+    "5": "carruseles/fotos/2026-12-24-11/banco/corte-insfran-noveno-mandato/07.jpg"
+   },
+   "copy": "¿Hasta cuándo puede gobernar Gildo Insfrán? La Corte Suprema anuló el martes 22 de diciembre la cláusula de la Constitución de Formosa que dejaba a Gildo Insfrán, que gobierna la provincia desde hace más de tres décadas, ir por un noveno mandato en 2027. Los jueces Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti dijeron que fue un \"artilugio\" para eludir el fallo de 2024 contra la reelección indefinida. La decisión también deja afuera al vicegobernador Eber Solís. Insfrán respondió en un comunicado que el fallo \"condiciona el escenario electoral de 2027\". Ahora la Corte tiene planteos contra las reelecciones de Gustavo Sáenz en Salta y Osvaldo Jaldo en Tucumán.",
+   "fuentes": [
+    "https://www.perfil.com/politica/tras-fallo-corte-suprema-gildo-insfran-podria-impulsar-hija-para-gobernar-formosa-arqHw8H71Isx (expediente CSJ 2218/2025, firmas de Rosatti, Rosenkrantz y Lorenzetti, noveno mandato consecutivo en 2027, más de tres décadas)",
+    "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/ (artilugio, fallo de 2024, comunicado de Insfrán)",
+    "https://www.infobae.com/politica/2026/12/23/coletazos-del-freno-de-la-corte-a-insfran-como-impacta-en-el-camino-a-la-reeleccion-de-jaldo-y-saenz/ (demanda contra Osvaldo Jaldo tomada por la Corte el 4 de diciembre)",
+    "https://www.ambito.com/tras-el-fallo-insfran-presentaron-un-recurso-que-la-corte-suprema-defina-la-reeleccion-gustavo-saenz-n6359014 (acción declarativa ante la Corte por la reelección de Gustavo Sáenz)",
+    "https://www.losandes.com.ar/politica/la-corte-suprema-le-prohibio-gildo-insfran-buscar-un-noveno-mandato-como-gobernador-formosa-n6018814 (fallo del 22 de diciembre de 2026, búsqueda propia)",
+    "https://www.palabrasdelderecho.com.ar/articulo/7187/La-Corte-Suprema-declaro-inconstitucional-la-clausula-que-permitia-a-Insfran-volver-a-presentarse-como-candidato-a-gobernador (cláusula sancionada como un artilugio, búsqueda propia)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/politica/tras-fallo-corte-suprema-gildo-insfran-podria-impulsar-hija-para-gobernar-formosa-arqHw8H71Isx",
+      "cita": "La Corte Suprema anuló hoy la cláusula constitucional que habilitaba a Gildo Insfrán a competir por un noveno mandato consecutivo en 2027."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/tras-fallo-corte-suprema-gildo-insfran-podria-impulsar-hija-para-gobernar-formosa-arqHw8H71Isx",
+      "cita": "Con las firmas conjuntas de Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti en el expediente CSJ 2218/2025"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
+      "cita": "Este martes, la Corte declaró la inconstitucionalidad de la cláusula transitoria de la Constitución de Formosa"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
+      "cita": "Los magistrados consideraron que la disposición constituyó un “artilugio” para eludir el cumplimiento del fallo que en 2024 invalidó la reelección indefinida en la provincia."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/tras-fallo-corte-suprema-gildo-insfran-podria-impulsar-hija-para-gobernar-formosa-arqHw8H71Isx",
+      "cita": "Después de más de tres décadas en las que cada elección provincial funcionó como un deja vú del mismo liderazgo"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
+      "cita": "“Consideramos que lo hace con discutibles argumentos de naturaleza política que sientan un peligroso precedente para el federalismo argentino”, remarcó."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
+      "cita": "Sin embargo, cuestionó la decisión de la Corte Suprema y marcó que “condiciona el escenario electoral de 2027”."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
+      "cita": "A través de un comunicado dirigido a los habitantes de la provincia"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/23/coletazos-del-freno-de-la-corte-a-insfran-como-impacta-en-el-camino-a-la-reeleccion-de-jaldo-y-saenz/",
+      "cita": "El 4 de diciembre la Corte Suprema tomó la demanda presentada por los partidos de la oposición Cambia Tucumán, Propuesta Republicana y Fuerza Republicana para que el gobernador norteño no pueda presentarse"
+     },
+     {
+      "fuente": "https://www.ambito.com/tras-el-fallo-insfran-presentaron-un-recurso-que-la-corte-suprema-defina-la-reeleccion-gustavo-saenz-n6359014",
+      "cita": "presentaron una acción declarativa ante el máximo Tribunal buscando determinar si el gobernador Gustavo Sáenz está habilitado para pelear por un nuevo mandato en Salta"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "La palabra «artilugio» salía de una sola nota",
+     "resuelta": true,
+     "como": "Confirmada en otras coberturas del fallo con la frase «fue sancionada como un artilugio para eludir el cabal cumplimiento» (búsqueda propia)"
+    },
+    {
+     "placa": 2,
+     "dato": "No se pudo leer el fallo en csjn.gov.ar",
+     "resuelta": true,
+     "como": "Perfil, La Nación, Infobae y Los Andes coinciden en la decisión, los firmantes y la fecha; la sentencia es de instancia originaria y no tiene apelación"
+    }
+   ]
+  },
+  "indec-desigualdad-tercer-trimestre": {
+   "estado": "ok",
+   "motivos": [
+    "Datos cotejados en Infobae, Perfil y Clarín (Gini 0,435; 15 veces; $2,24 millones y $150.000; mediana de $562.500; brecha de género de 29,3%). La cifra del 32,4% o 24,4% de la torta, que no coincide entre medios, no va.",
+    "La placa de género decía que la brecha «subió» a 29,3%; el dato anterior solo aparece en Clarín con errores de tipeo, así que se deja «fue de 29,3%».",
+    "Se suma el contraste que da peso al dato: un año antes la distancia entre el 10% más rico y el más pobre era de 13 veces (Perfil).",
+    "El cierre explicaba la mediana en palabras técnicas; ahora dice que la mitad de las personas vivió con $562.500 por mes o menos.",
+    "Fotos: son de las notas del tema (cartonero, Villa 31 frente a las torres, fila, verdulería, barrio popular), todas argentinas; la marcada como posible foto de banco es una vista real de la Villa 31. Quedan como están."
+   ],
+   "correcciones": [],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto creció?",
+     "texto": "*El coeficiente de Gini llegó a 0,435 en el tercer trimestre.* Mide la desigualdad de 0 a 1. Era 0,428 en el trimestre anterior y 0,431 un año antes.",
+     "fuente": "INDEC, Evolución de la distribución del ingreso (EPH), tercer trimestre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "15 veces",
+     "texto": "*El 10% más rico tuvo 15 veces el ingreso del 10% más pobre.* Fueron $2,24 millones contra $150.000 por persona, por mes. Un año antes, la distancia era de 13 veces.",
+     "fuente": "INDEC, Evolución de la distribución del ingreso (EPH), tercer trimestre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y entre varones y mujeres?",
+     "texto": "*La brecha de ingresos laborales fue de 29,3%.* Los varones cobraron $1.408.109 por su ocupación principal. Las mujeres, $994.956.",
+     "fuente": "INDEC, Evolución de la distribución del ingreso (EPH), tercer trimestre de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿A vos te alcanza la plata a fin de mes?",
+     "texto": "*La mitad de las personas vivió con $562.500 por mes o menos.* Es la mediana del ingreso por persona de cada hogar.",
+     "fuente": "INDEC, Evolución de la distribución del ingreso (EPH), tercer trimestre de 2026",
+     "foto_alto": 700
+    }
+   ],
+   "copy": "¿Llegás a fin de mes? El Instituto Nacional de Estadística y Censos (INDEC) informó que la desigualdad volvió a subir en el tercer trimestre de 2026. El coeficiente de Gini, que mide la desigualdad de 0 a 1, llegó a 0,435, contra 0,428 del trimestre anterior y 0,431 de un año antes. El 10% más rico tuvo 15 veces el ingreso del 10% más pobre ($2,24 millones contra $150.000 por persona, por mes); un año antes eran 13 veces. La mitad de las personas vivió con $562.500 por mes o menos. Y entre quienes trabajan, los varones cobraron en promedio $1.408.109 por su ocupación principal y las mujeres $994.956, una brecha de 29,3%.",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/ (Gini 0,435, 0,428 y 0,431; 15 veces; $2,24 millones y 150.000 pesos; mediana de $562.500)",
+    "https://www.perfil.com/economia/la-desigualdad-aumento-en-el-tercer-trimestre-aXfhj9T1AlKS (un año atrás la brecha era de 13 veces; varones $1.408.109 y mujeres $994.956, diferencia del 29,3%)",
+    "https://www.clarin.com/economia/tercer-trimestre-volvio-crecer-desigualdad-distribucion-ingresos_0_jEL3XtfGPj.html (Gini de 0431 a 0435; varones $1.408.109 y mujeres $994.956)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/",
+      "cita": "llegó a 0,435 en los 31 aglomerados urbanos relevados"
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/",
+      "cita": "La cifra fue superior al 0,428 del trimestre anterior y al 0,431 de igual período de 2025."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/",
+      "cita": "el 10% de la población con mayores recursos registró una mediana de ingreso per cápita familiar de $ 2,24 millones por mes. En el otro extremo, para el 10% de menores ingresos, esa cifra fue de 150.000 pesos. La diferencia entre ambos grupos fue de 15 veces."
+     },
+     {
+      "fuente": "https://www.perfil.com/economia/la-desigualdad-aumento-en-el-tercer-trimestre-aXfhj9T1AlKS",
+      "cita": "La diferencia se amplió respecto de un año atrás, cuando la brecha era de 13 veces."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/economia/la-desigualdad-aumento-en-el-tercer-trimestre-aXfhj9T1AlKS",
+      "cita": "El ingreso promedio proveniente de la ocupación principal fue de $1.408.109 para los varones y de $994.956 para las mujeres , lo que representa una diferencia del 29,3%."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/",
+      "cita": "El ingreso per cápita familiar promedio de la población alcanzó los $795.463 durante el tercer trimestre de 2026, mientras que la mediana fue de $562.500."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "Si la brecha de género subió o no",
+     "resuelta": true,
+     "como": "Se saca «subió»: el dato anterior solo está en Clarín con errores de tipeo"
+    },
+    {
+     "placa": 1,
+     "dato": "Porcentaje de la torta del 10% más rico (32,4% o 24,4%)",
+     "resuelta": true,
+     "como": "No va en ninguna placa ni en el copy"
+    }
+   ]
+  },
+  "presupuesto-2027-universidades-cin": {
+   "estado": "frenar",
+   "motivos": [
+    "Una sola fuente: las tres notas son la misma de Ámbito, sobre el comunicado del CIN, que no se pudo leer.",
+    "Los $11 billones que reclamaban los rectores no aparecen en ninguna nota completa.",
+    "La portada afirma que las universidades «reciben» $9,7 billones, pero el Presupuesto todavía no está promulgado."
+   ]
+  }
+ }
+}

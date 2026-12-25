@@ -1,0 +1,39 @@
+{
+ "url": "https://www.infobae.com/tecno/2026/12/25/los-mejores-agentes-de-ia-fallan-en-cerca-de-un-tercio-de-las-tareas-cotidianas-segun-google-deepmind/",
+ "url_final": "https://www.infobae.com/tecno/2026/12/25/los-mejores-agentes-de-ia-fallan-en-cerca-de-un-tercio-de-las-tareas-cotidianas-segun-google-deepmind/",
+ "titulo": "Los mejores agentes de IA fallan en cerca de un tercio de las tareas cotidianas, según Google DeepMind",
+ "bajada": "La prueba simuló 35 aplicaciones como Gmail y WhatsApp, y mostró que los asistentes casi nunca preguntan al usuario el dato que les falta",
+ "autor": "INFOBAE",
+ "fecha": "2026-12-25T11:20:29Z",
+ "enlaces_oficiales": [],
+ "texto": "Los mejores agentes de inteligencia artificial, los asistentes que ejecutan tareas por su cuenta en aplicaciones como Gmail o Slack, fallan en cerca de un tercio de los encargos de una nueva prueba de Google DeepMind. La combinación de modelo y herramienta con mejor resultado resolvió el 70% de las tareas, según el estudio publicado el 27 de noviembre de 2026. La prueba se llama MultiVerse y la desarrollaron investigadores de Google DeepMind junto con colegas de Google, University College London, la Universidad de Tel Aviv y MLCommons, una organización sin fines de lucro dedicada a medir sistemas de IA. El código está publicado en GitHub y las tareas, en el repositorio de datos Hugging Face. MultiVerse recrea 35 servicios de uso cotidiano, entre ellos Gmail, Google Calendar, Slack, WhatsApp, Instagram, Spotify y Stripe, con 809 funciones que el agente puede ejecutar, como enviar un mensaje o hacer un reembolso. Todo ocurre en un entorno aislado, de modo que ninguna prueba toca cuentas reales. Los autores evaluaron 12 modelos, nueve de empresas privadas y tres de código abierto, sobre 396 tareas de validación. Cada experimento se repitió tres veces, lo que suma 71.280 intentos puntuados. Además, existe un conjunto de 400 tareas reservadas, que mantendrá una organización sin fines de lucro para evitar que las empresas entrenen sus modelos con las respuestas. El mejor resultado individual, 70%, lo obtuvo GPT 6 Astra con la herramienta OpenHands. El mejor modelo de código abierto llegó a 52,4%. Qué significa que un agente falle el 30% de las tareas Un agente de IA es un programa al que se le delega una gestión de varios pasos, por ejemplo buscar un correo, cruzarlo con una reunión del calendario y responder por Slack. En la prueba, la tasa de éxito promedio entre todos los modelos fue de 49,2%, según el apéndice del estudio. Solo 32,9% de las tareas se resolvieron en las tres repeticiones, lo que indica que el mismo agente puede acertar una vez y fallar la siguiente. Las tareas son más complejas que un pedido simple: la solución de referencia de cada una requiere una mediana de 17 llamadas a funciones, en al menos dos servicios. En la mayoría de los fallos (95% en las tareas de un solo turno), el agente terminó con los datos de las aplicaciones en un estado incorrecto. Para quien delega tareas, el hallazgo práctico es que los agentes aún necesitan supervisión: lo que hicieron puede no coincidir con lo que se pidió, aunque la respuesta final suene convincente. Los agentes no preguntan lo que no saben Uno de los hallazgos centrales es que los agentes rara vez piden datos que solo el usuario tiene. En las tareas diseñadas para eso, un simulador de usuario escueto retenía la información clave. En 29,5% de los intentos, el agente terminó sin consultar al usuario. Esa omisión tuvo un costo: solo 4,7% de esos intentos tuvo éxito, frente a 50,5% cuando el agente sí recibió una respuesta. La tasa de consulta varió mucho entre modelos, de 47,7% en el más reservado a 96,2% en GPT 6 Astra. Según una revisión cualitativa de los autores, en 22 de 30 primeros mensajes de Claude Fable 5 el agente pidió el dato faltante. En el resto informó que había terminado con un valor supuesto. El estudio también midió si los agentes obedecen instrucciones de conducta, como verificar requisitos antes de actuar, apoyarse en datos recuperados o usar un formato de respuesta. Entre los intentos fallidos de esas tareas, 30,6% cumplió con el resultado esperado en las aplicaciones y la respuesta, pero violó una instrucción. Las infracciones fueron más frecuentes en lo que el agente debía decir y cómo, en cuándo preguntar o seguir adelante, y en los procedimientos a respetar. La herramienta que rodea al modelo cambia poco el resultado Los investigadores compararon el modelo solo, en un ciclo simple de llamadas, con cuatro herramientas de uso final que envuelven al modelo: Hermes, OpenCode, OpenHands y OpenClaw. En promedio, la diferencia fue de -0,05 puntos porcentuales, es decir, prácticamente nula. Ninguna fue la mejor de manera constante. Hubo, sin embargo, casos puntuales con grandes ganancias o pérdidas. Para el mismo modelo y la misma tarea, el resultado cambió entre el modelo solo y una herramienta en 24,7% de las comparaciones. Entre dos repeticiones de la misma configuración, la diferencia fue de 21,7%, por lo que los autores advierten que esas inversiones no prueban por sí solas que una herramienta resuelva tareas distintas. El orden entre modelos se mantuvo estable: el ranking del modelo solo se conservó en 251 de 264 comparaciones entre pares. Ningún modelo se movió más de dos puestos en la clasificación de los 12. Los autores señalan que los servicios son simulaciones construidas a partir de su documentación pública y que los resultados son comparaciones exploratorias. El conjunto de tareas reservadas y una tabla de clasificación con envíos de modelos estarán a cargo de la organización sin fines de lucro, según el artículo.",
+ "foto_mayor": {
+  "url": "https://www.infobae.com/resizer/v2/26FDBOGQRVHN5JUVZ5DANG2WGI.png?auth=f405c7e94753d3a5f352c8b0b242907f4f902eb5c12170ff7c2e92dfd3126a6b",
+  "epigrafe": "",
+  "tam": [
+   2752,
+   1536
+  ],
+  "portada_a_sangre": true,
+  "portada_con_foto_arriba": true
+ },
+ "fotos": [
+  {
+   "url": "https://www.infobae.com/resizer/v2/26FDBOGQRVHN5JUVZ5DANG2WGI.png?auth=f405c7e94753d3a5f352c8b0b242907f4f902eb5c12170ff7c2e92dfd3126a6b",
+   "epigrafe": "",
+   "tam": [
+    2752,
+    1536
+   ]
+  },
+  {
+   "url": "https://www.infobae.com/resizer/v2/NCYGYV4JW5CQHKEULJMKQU6MZU.png?auth=31eb621d6ad5fda030d6c893a4efe3120a76cc8178216c9c9a07fd3dd89a360f",
+   "epigrafe": "",
+   "tam": [
+    255,
+    60
+   ]
+  }
+ ],
+ "bajada_el": "2026-12-25T11:59:51+00:00"
+}

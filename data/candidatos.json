@@ -1,13 +1,73 @@
 {
- "generado": "2026-12-25T06:08-03:00",
+ "generado": "2026-12-25T07:07-03:00",
  "horas": 12,
- "notas_ventana": 753,
+ "notas_ventana": 682,
  "descartadas": {
-  "ruido": 71,
-  "exterior": 87
+  "ruido": 64,
+  "exterior": 81
  },
- "grupos": 536,
+ "grupos": 492,
  "candidatos": [
+  {
+   "id": "4e4489f3f0",
+   "pre_semaforo": "verde?",
+   "prioritaria": false,
+   "medios_serios": [
+    "cadena3.com",
+    "cronista.com",
+    "lanacion.com.ar"
+   ],
+   "cant_medios": 5,
+   "cant_notas": 5,
+   "ultima": "2026-12-25T07:03:48-03:00",
+   "notas": [
+    {
+     "titulo": "Dólar blue hoy: a cuánto cotiza este viernes 25 de diciembre con el MEP y el CCL",
+     "medio": "El Cronista",
+     "dominio": "cronista.com",
+     "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-viernes-25-de-diciembre-con-el-mep-y-el-ccl/",
+     "fecha": "2026-12-25T00:00:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Dólar blue hoy: a cuánto cotiza el viernes 25 de diciembre",
+     "medio": "La Nación",
+     "dominio": "lanacion.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzhDUTlQS2RqSUJrVUV2TVdOV0ZHSm5NdURYQk0zOHB5VnczWHhQT1VCNmRrTlRkWjg2Q200eGRMX1JZRE84RXpOQ19uRzlPaU15RG1ScHdCNUJfbGZ2YzRsUF9iZHdrb2gxNmo1YWZDTGhNcXZkYlZqWVQ3dFhnZTlMY3JxdUU2aXVZOGtBcDRHSmYxbVhuQXRBMVpjSWRNMFRsSENmYktEeEs3Zk5sQWtfbw?oc=5",
+     "fecha": "2026-12-25T02:00:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza este viernes 25 de diciembre",
+     "medio": "Cadena 3",
+     "dominio": "cadena3.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONEstekd6QTdFbkQydDBhN00wYjBjbDNPUnpmWng0dE9IeGdYSF9ObWNjNjNuYmNMazdqcEhSLUx4QnFQamVwRHczLW9VU1VndlRUYTFJdzFKLXl6bjYyLXZscnpvLXJid3UxYXN0TEQ5dksxQkNpQ1hmdDVReDhsbk5zM0l1cTBnYjVvVU9vdmdUcWJaS29jdWxyNHl5MUV6aU95YU5SZW9INVhQZFBkZXdJM2xhZFU3NS1OdlNRaVV1Tkw2Y2Vv0gHMAUFVX3lxTE9JcmxFUXh3bGhLcmVjb3NhLXZUQTllMmtGckFHRF9FTG45clBWdXV3QjBXaGF0WWFENzNxVEM4YlRsMGNpdU1kTlZaeUQxQW9NNUxJUlA0YnphQVZUSVp4c1dveS1FT3pBd0R6M3RwZ2lPcG1YaUk2M2xZT0M3LXNSVEhiVUUwZ3pLQzRqWHkxNVZlT3V1bDhjUHRZY3hzLTQxaXcyWmdmZFZtdXVBeG02eGhWOWszeS1YOFUxTjNxd3NsR0ttR21UQ2J4SQ?oc=5",
+     "fecha": "2026-12-25T07:03:48-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Dólar BLUE HOY: a cuánto cotiza el 25 diciembre 2026",
+     "medio": "Infocampo",
+     "dominio": "infocampo.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjFFWEhlN1VpSC1IMld3M0xpc0xaNHo5T1ozaE1sUG10d3NwbHc1Q2tJSmZvNFNrN1NoTHpHWkIzdzdrYmtDbDl2X1lVRTQwVzI1Y21PWHpoQmtoT0NRYi05bEZVNEFSUUh6YUFjZHNyaVNaSk9HYXBGdU93Vk1pbTNFSnZLR214?oc=5",
+     "fecha": "2026-12-25T07:00:26-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Mercados. Dólar blue hoy en Córdoba: cuál es el valor de referencia de este viernes 25 de diciembre",
+     "medio": "La Voz del Interior",
+     "dominio": "lavoz.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3dfMnFldGltd3pkRjdNblMxRWdJOWktOUhkd0xHUjJKaHlxSnowemxCR0lTWjdMX241SnNUNFA4VzMwWFBkbDdmek4wSXJjZjJCcTVkLXNnYlNadlV3SE44MTlfU1lGUDZrV2pVenVJSUdyRHpJUkd0U0g5LUhPWVNseUNrd1dqMnVWcXFScXZfdmRHY25KVFlWUzgtcndsRUhEU1NyOVRVZGJRSVVvLXdB?oc=5",
+     "fecha": "2026-12-25T07:01:06-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
   {
    "id": "60c2f70096",
    "pre_semaforo": "verde?",
@@ -51,102 +111,51 @@
    ]
   },
   {
-   "id": "e087898782",
+   "id": "a66de20eb0",
    "pre_semaforo": "verde?",
    "prioritaria": false,
    "medios_serios": [
-    "infobae.com",
-    "lanacion.com.ar",
-    "perfil.com"
+    "clarin.com",
+    "infobae.com"
    ],
-   "cant_medios": 3,
-   "cant_notas": 3,
-   "ultima": "2026-12-24T19:42:07-03:00",
+   "cant_medios": 2,
+   "cant_notas": 4,
+   "ultima": "2026-12-25T07:00:15-03:00",
    "notas": [
     {
-     "titulo": "El mensaje de Faustino Oro tras la polémica por el Olimpia de Oro: qué hará con el premio que ganó",
+     "titulo": "León XIV, en la misa de gallo: \"Que la paz de la Navidad se difunda hoy en todo el mundo\"",
      "medio": "Infobae",
      "dominio": "infobae.com",
-     "url": "https://www.infobae.com/deportes/2026/12/24/el-mensaje-de-faustino-oro-tras-la-polemica-por-el-olimpia-de-oro-que-hara-con-el-premio-que-gano/",
-     "fecha": "2026-12-24T18:57:29-03:00",
+     "url": "https://www.infobae.com/america/agencias/2026/12/24/leon-xiv-en-la-misa-de-gallo-que-la-paz-de-la-navidad-se-difunda-hoy-en-todo-el-mundo/",
+     "fecha": "2026-12-24T19:30:38-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "Faustino Oro rompió el silencio tras la polémica en los Premios Olimpia: \"Quiero donar la estatuilla\"",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/deportes/faustino-oro-donara-el-olimpia-de-oro-al-club-torre-blanca-que-dijo-tras-la-polemica-a5Qzz3Q4MKm9",
-     "fecha": "2026-12-24T19:21:05-03:00",
+     "titulo": "León XIV pidió en la misa de Nochebuena que la paz de la Navidad llegue a todo el mundo",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/mundo/2026/12/24/leon-xiv-pidio-en-la-misa-de-nochebuena-que-la-paz-de-la-navidad-llegue-a-todo-el-mundo/",
+     "fecha": "2026-12-24T19:46:21-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con su distinción",
-     "medio": "La Nación",
-     "dominio": "lanacion.com.ar",
-     "url": "https://www.lanacion.com.ar/deportes/faustino-oro-rompio-el-silencio-tras-la-rectificacion-de-los-premios-olimpia-que-hara-con-su-nid24122026/",
-     "fecha": "2026-12-24T19:42:07-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "afe46b2e90",
-   "pre_semaforo": "verde?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com",
-    "rosario3.com"
-   ],
-   "cant_medios": 5,
-   "cant_notas": 5,
-   "ultima": "2026-12-24T23:00:00-03:00",
-   "notas": [
-    {
-     "titulo": "En la previa de Navidad, el Gobierno pagó US$332 millones al FMI y afrontará vencimientos por más de US$28....",
-     "medio": "Rosario3",
-     "dominio": "rosario3.com",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUWhzM2hXWXlBTEtzczhYemkyZXVCYjZSRWNJNTRxX1Z0cV9MeFBNeXN5NW54ZlVVWjh0am1faGJ3X0RxTWQyZlMxaE9UVy1WYmRxeXYxeHJuNzVicVZTVTg4WVl0bGZtQy10VnNqYVFjOWFaTlFsMUFYbWhsYlZWdnVheHU2b2dkeGItZWJRZUdIclNvZXd6S0FZdDhsbHo0RzFra2VzUkVuS2ZCN3V4WmxqbUhGQWxPRE1xZ2NGNlVKeEVfZzJtZDBVUzVPVWlISjJPOVNYQ01YUjhFOHZkQTEzbzNYX2N2SXBrT0RleXAyOC1uRmtaYXFkcndzM1FOWjJTTTNJalY2VGZoenZDaVo3bl8zZ9IBlgJBVV95cUxOUWhzM2hXWXlBTEtzczhYemkyZXVCYjZSRWNJNTRxX1Z0cV9MeFBNeXN5NW54ZlVVWjh0am1faGJ3X0RxTWQyZlMxaE9UVy1WYmRxeXYxeHJuNzVicVZTVTg4WVl0bGZtQy10VnNqYVFjOWFaTlFsMUFYbWhsYlZWdnVheHU2b2dkeGItZWJRZUdIclNvZXd6S0FZdDhsbHo0RzFra2VzUkVuS2ZCN3V4WmxqbUhGQWxPRE1xZ2NGNlVKeEVfZzJtZDBVUzVPVWlISjJPOVNYQ01YUjhFOHZkQTEzbzNYX2N2SXBrT0RleXAyOC1uRmtaYXFkcndzM1FOWjJTTTNJalY2VGZoenZDaVo3bl8zZw?oc=5",
-     "fecha": "2026-12-24T18:35:00-03:00",
+     "titulo": "“Que la paz de la Navidad crezca y se extienda por todo el mundo”: el mensaje de León XIV en la misa de Nochebuena",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/mundo/paz-navidad-crezca-extienda-mundo-mensaje-leon-xiv-misa-nochebuena_0_jNcubihMi9.html",
+     "fecha": "2026-12-25T00:01:53-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "El Gobierno pagó USD 332 millones al FMI en Navidad y enfrenta vencimientos por más de USD 28.000 millones en 2027",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL",
-     "fecha": "2026-12-24T19:33:05-03:00",
+     "titulo": "El papa León XIV celebra la misa de Navidad desde el Vaticano",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/mundo/2026/12/25/el-papa-leon-xiv-celebra-la-misa-de-navidad-desde-el-vaticano/",
+     "fecha": "2026-12-25T07:00:15-03:00",
      "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Regalo de navidad: el Gobierno giró US$ 332 millones al FMI",
-     "medio": "El Submarino Jujuy",
-     "dominio": "elsubmarinojujuy.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkxNWEtheFA3bWVLRW96bVVGOFpRNXNjOE13RE0wNGNzc0pwSFo3akNnV0ZGT0doelFPQXJVNWxvRWtyQmY2QlZna3ZHOG40MDR6Vk5FVE82X3VQaDNyTGxqN1VBVE9oUkgxaGIyN1JwdDJfa2x3YWpEM2dTS3BDbEc1ODJuRW1OZ1dwUzdVdENSdThm0gGaAUFVX3lxTE1yUmM1SkMwLVZ3b0V4ck1GYk80MnNOaDFRWFdLbXU1TktuZG5QeFVCMFN2aXEzQThLSS1kdUdRXzBlSXpOYWNFWEt1UzVtYnpGSDFDYm45TVVVZXpTc192QnJGNTFyOTA3eUV4Wl9aMHlZUm8yWWlvdmhCbzRnUkhlMzU1WWYtMnEyYWZfaDBGaEdHTndSamMwR1E?oc=5",
-     "fecha": "2026-12-24T19:50:36-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "El Gobierno pagó US$ 332 millones al FMI en la previa de Navidad",
-     "medio": "Diario Popular",
-     "dominio": "diariopopular.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOG14bC0wUVUybGdjUGQzMXVkVmNlN01ndkt0NlZYbnBubmVTWjgweUtaQnBxY2k0RVNMTVZDRXJrLVpJbzk3X1N5LVdUa2VPb0JJT18zU2dNeVlON29YR1NsNGNJQ2NlWEtueHNjc1JJMGthNHVRbWxZa2VuZnZZYXctVmxaZzBvWktueDlDTVV0MzJhbWlnNk9qelIwNWdZeUFtNUZpbnZfZmvSAasBQVVfeXFMTThteGwtMFFVMmxnY1BkMzF1ZFZjZTdNZ3ZLdDZWWG5wbm5lU1o4MHlLWkJwcWNpNEVTTE1WQ0Vyay1aSW85N19TeS1XVGtlT29CSU9fM1NnTXlZTjdvWEdTbDRjSUNjZVhLbnhzY3NSSTBrYTR1UW1sWWtlbmZ2WWF3LVZsWmcwb1pLbng5Q01VdDMyYW1pZzZPanpSMDVnWXlBbTVGaW52X2Zr?oc=5",
-     "fecha": "2026-12-24T20:24:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Argentina pagó US$332 millones al FMI antes de Navidad",
-     "medio": "Impacto Castex",
-     "dominio": "impactocastex.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzJiaTh4MEdzODRHM2t5X1BUd2NKUk41S0FvR25USU9iS2Z6cWM0aDNQbTlEaVhGNTZYR2dNX1R1RjliR09SSUVoRXc1QXMweGVKM1IwcXVveXJsZkx3Mkd4cHNRR3dyRWI4cXNJS2FxXzhMQ01VZU9rVjRZcm50SVVsOHI1THhHTFZtUVdmSmJSNmx2OWhvZWRJSmx2UHdZakE?oc=5",
-     "fecha": "2026-12-24T23:00:00-03:00",
-     "lista_seria": false,
      "fuente_tipo": "medio"
     }
    ]
@@ -192,33 +201,15 @@
     "lanacion.com.ar"
    ],
    "cant_medios": 2,
-   "cant_notas": 4,
+   "cant_notas": 2,
    "ultima": "2026-12-25T04:20:00-03:00",
    "notas": [
-    {
-     "titulo": "Dólar blue hoy: a cuánto cotiza este viernes 25 de diciembre con el MEP y el CCL",
-     "medio": "El Cronista",
-     "dominio": "cronista.com",
-     "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-viernes-25-de-diciembre-con-el-mep-y-el-ccl/",
-     "fecha": "2026-12-25T00:00:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
     {
      "titulo": "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este viernes 25 de diciembre",
      "medio": "El Cronista",
      "dominio": "cronista.com",
      "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-25-de-diciembre/",
      "fecha": "2026-12-25T00:00:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Dólar blue hoy: a cuánto cotiza el viernes 25 de diciembre",
-     "medio": "La Nación",
-     "dominio": "lanacion.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzhDUTlQS2RqSUJrVUV2TVdOV0ZHSm5NdURYQk0zOHB5VnczWHhQT1VCNmRrTlRkWjg2Q200eGRMX1JZRE84RXpOQ19uRzlPaU15RG1ScHdCNUJfbGZ2YzRsUF9iZHdrb2gxNmo1YWZDTGhNcXZkYlZqWVQ3dFhnZTlMY3JxdUU2aXVZOGtBcDRHSmYxbVhuQXRBMVpjSWRNMFRsSENmYktEeEs3Zk5sQWtfbw?oc=5",
-     "fecha": "2026-12-25T02:00:00-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     },
@@ -266,47 +257,6 @@
    ]
   },
   {
-   "id": "11f649a6b9",
-   "pre_semaforo": "verde?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com",
-    "infobae.com"
-   ],
-   "cant_medios": 2,
-   "cant_notas": 3,
-   "ultima": "2026-12-25T00:01:53-03:00",
-   "notas": [
-    {
-     "titulo": "León XIV, en la misa de gallo: \"Que la paz de la Navidad se difunda hoy en todo el mundo\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/leon-xiv-en-la-misa-de-gallo-que-la-paz-de-la-navidad-se-difunda-hoy-en-todo-el-mundo/",
-     "fecha": "2026-12-24T19:30:38-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "León XIV pidió en la misa de Nochebuena que la paz de la Navidad llegue a todo el mundo",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/mundo/2026/12/24/leon-xiv-pidio-en-la-misa-de-nochebuena-que-la-paz-de-la-navidad-llegue-a-todo-el-mundo/",
-     "fecha": "2026-12-24T19:46:21-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "“Que la paz de la Navidad crezca y se extienda por todo el mundo”: el mensaje de León XIV en la misa de Nochebuena",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/mundo/paz-navidad-crezca-extienda-mundo-mensaje-leon-xiv-misa-nochebuena_0_jNcubihMi9.html",
-     "fecha": "2026-12-25T00:01:53-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
    "id": "f2574ca714",
    "pre_semaforo": "verde?",
    "prioritaria": false,
@@ -333,6 +283,38 @@
      "dominio": "eldiarioar.com",
      "url": "https://www.eldiarioar.com/mundo/hallan-enorme-mosaico-lugar-aristoteles-enseno-alejandro-magno-pm_1_13754921.html",
      "fecha": "2026-12-25T00:01:39-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "e087898782",
+   "pre_semaforo": "verde?",
+   "prioritaria": false,
+   "medios_serios": [
+    "lanacion.com.ar",
+    "perfil.com"
+   ],
+   "cant_medios": 2,
+   "cant_notas": 2,
+   "ultima": "2026-12-24T19:42:07-03:00",
+   "notas": [
+    {
+     "titulo": "Faustino Oro rompió el silencio tras la polémica en los Premios Olimpia: \"Quiero donar la estatuilla\"",
+     "medio": "Perfil",
+     "dominio": "perfil.com",
+     "url": "https://www.perfil.com/deportes/faustino-oro-donara-el-olimpia-de-oro-al-club-torre-blanca-que-dijo-tras-la-polemica-a5Qzz3Q4MKm9",
+     "fecha": "2026-12-24T19:21:05-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con su distinción",
+     "medio": "La Nación",
+     "dominio": "lanacion.com.ar",
+     "url": "https://www.lanacion.com.ar/deportes/faustino-oro-rompio-el-silencio-tras-la-rectificacion-de-los-premios-olimpia-que-hara-con-su-nid24122026/",
+     "fecha": "2026-12-24T19:42:07-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     }
@@ -397,80 +379,49 @@
    ]
   },
   {
-   "id": "9523cba1db",
+   "id": "afe46b2e90",
    "pre_semaforo": "amarillo?",
    "prioritaria": false,
    "medios_serios": [
-    "infobae.com"
+    "perfil.com"
    ],
-   "cant_medios": 3,
+   "cant_medios": 4,
    "cant_notas": 4,
-   "ultima": "2026-12-24T19:50:09-03:00",
+   "ultima": "2026-12-24T23:00:00-03:00",
    "notas": [
     {
-     "titulo": "Fortalecer el diálogo y los consensos: el mensaje de la Iglesia a Javier Milei en la previa de la Navidad",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/politica/2026/12/24/fortalecer-el-dialogo-y-los-consensos-el-mensaje-de-la-iglesia-a-javier-milei-en-la-previa-de-la-navidad/",
-     "fecha": "2026-12-24T19:02:58-03:00",
+     "titulo": "El Gobierno pagó USD 332 millones al FMI en Navidad y enfrenta vencimientos por más de USD 28.000 millones en 2027",
+     "medio": "Perfil",
+     "dominio": "perfil.com",
+     "url": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL",
+     "fecha": "2026-12-24T19:33:05-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "El arzobispo de Mendoza le envió un mensaje a Milei por Navidad y pidió más diálogo y consensos",
-     "medio": "Diario Mendoza",
-     "dominio": "diariomendoza.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSmFtVFFxdmt3VVNzcXZ2eUJKczB1MUpHZ2lzNjJIMkdaSUlMc082OEtRd1ZUYjN2QnRXdmhuTkk4S1lRY2pKcXdEZVdGajFmaWtidjBULVl4bVg3T01jeUVOUHlRaE9pY29sS2dwSnlSTlN3TjJobTJOc25uZlNObDM5MlBsa255emIyOVc4UVdLVEdQX0hKaV9JcG9YUEJFOFpGV2lHQ3Y2aFdoUUlrckpJRTBLZ01jRHBPODhCdkJCSlBhWF9CcNIBzgFBVV95cUxNcDhSbWo2WHBEMGQ0REZrOGJQcmJRR1M3OG56R2Q5QlZDNWhCX2xBT3hxR2o4S1VJM0NjdFBURGhZZmx0SGdtSUQ5R1M3LTJIVDNEek1qZGVUVmJxVnFMdy1nU0tOdXRUMmFOaUtOd2xQQXl2b2ZlcWR2X2syc2JRUU9TNFk3S2stZkQxOUxfMlFjeXlzcWRpeEJLb2dOSnA2WVZLdmhZV2xCN3ZqVFZWUVJEZUItWmpORFdMakkxQ1FIU2s5VmxxY3hIYURBUQ?oc=5",
-     "fecha": "2026-12-24T18:25:00-03:00",
+     "titulo": "Regalo de navidad: el Gobierno giró US$ 332 millones al FMI",
+     "medio": "El Submarino Jujuy",
+     "dominio": "elsubmarinojujuy.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkxNWEtheFA3bWVLRW96bVVGOFpRNXNjOE13RE0wNGNzc0pwSFo3akNnV0ZGT0doelFPQXJVNWxvRWtyQmY2QlZna3ZHOG40MDR6Vk5FVE82X3VQaDNyTGxqN1VBVE9oUkgxaGIyN1JwdDJfa2x3YWpEM2dTS3BDbEc1ODJuRW1OZ1dwUzdVdENSdThm0gGaAUFVX3lxTE1yUmM1SkMwLVZ3b0V4ck1GYk80MnNOaDFRWFdLbXU1TktuZG5QeFVCMFN2aXEzQThLSS1kdUdRXzBlSXpOYWNFWEt1UzVtYnpGSDFDYm45TVVVZXpTc192QnJGNTFyOTA3eUV4Wl9aMHlZUm8yWWlvdmhCbzRnUkhlMzU1WWYtMnEyYWZfaDBGaEdHTndSamMwR1E?oc=5",
+     "fecha": "2026-12-24T19:50:36-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "El mensaje de la Iglesia en Navidad: le pidió a Milei fortalecer el diálogo y buscar consensos",
-     "medio": "La Nueva Mañana",
-     "dominio": "lmdiario.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0NqdzVyaHZnOE5QTU1scDh2SGhqcFJkUUF6WWU3akRkYVVMNExQRDUweGZpR1BSSVpwb1c0SWxRLS1JVUp1RzJITXZ4Mmlzbk1zZWV6bFp3Um02Y2pxV3VwLXM2czRJXy1DbURYVUpfa1dudVVSNnVFR2QtUlpkTWpHOENOYVpWbWNfZFVsU2J3VS15VmN1b2Z6d2cxLURMczVkVE8tc0k4V0E1Sl92TnZ2TkV6Y2RTNE5CaW1n0gG2AUFVX3lxTFAteHNpMFN2VC1mOHdRTDd6c3hXblgxaGI0R0NhXy1xSjZQNjRtZmVvM3FHa2RnTzl6U19RcE12dGdpQ0VuNG4tUG1MSXhpdmQ5aGZXMnJ4TTNjMG5aS3JZaVo1aGlUdDN5YUJRSC1CMkVvblBvdExGVmVsUE1Pa2pyLUY3anVVanpmbXhVejJwdHlRUF9ZenFBSVQ2cjJYcnJEWVAyaFNSTkt0cndtcDBFWjZ2eVRR?oc=5",
-     "fecha": "2026-12-24T19:08:00-03:00",
+     "titulo": "El Gobierno pagó US$ 332 millones al FMI en la previa de Navidad",
+     "medio": "Diario Popular",
+     "dominio": "diariopopular.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOG14bC0wUVUybGdjUGQzMXVkVmNlN01ndkt0NlZYbnBubmVTWjgweUtaQnBxY2k0RVNMTVZDRXJrLVpJbzk3X1N5LVdUa2VPb0JJT18zU2dNeVlON29YR1NsNGNJQ2NlWEtueHNjc1JJMGthNHVRbWxZa2VuZnZZYXctVmxaZzBvWktueDlDTVV0MzJhbWlnNk9qelIwNWdZeUFtNUZpbnZfZmvSAasBQVVfeXFMTThteGwtMFFVMmxnY1BkMzF1ZFZjZTdNZ3ZLdDZWWG5wbm5lU1o4MHlLWkJwcWNpNEVTTE1WQ0Vyay1aSW85N19TeS1XVGtlT29CSU9fM1NnTXlZTjdvWEdTbDRjSUNjZVhLbnhzY3NSSTBrYTR1UW1sWWtlbmZ2WWF3LVZsWmcwb1pLbng5Q01VdDMyYW1pZzZPanpSMDVnWXlBbTVGaW52X2Zr?oc=5",
+     "fecha": "2026-12-24T20:24:00-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "El arzobispo de Mendoza y un fuerte mensaje a Milei por la Navidad: más diálogo y consensos",
-     "medio": "Diario Mendoza",
-     "dominio": "diariomendoza.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTBMa183N3NIZTFfV0FPUFprU2hIMU5oU0tSdnVRNG96czNwNUNtNUlMRlV1YlFMcTB0cGZhaVVvMG41V01CLURlLVQ5UGY4akxiLUV2S3RESDNKZVk2SGRQMm1reTRuM2wwVDdFdjVaUTc0TE9XdnBWT1VpWjdYelp1TThHV1Z3azhYNGk0eGdMczBGcUkxVGFDWnRNM2xiX2xsZGotdDIzN3pKMXEyeFR0XzBBT3VGOFdnb2hR0gHDAUFVX3lxTFA0anJuSGZnR0N3RC1YSy01VkdHSklROVgzbWplT1pkc2pnREtfckVrMXUyai1EdTRXT3VBSnh3aE5VWUJWTG04LTF2ZkNqNzJJYWN2Z2s0dlpaNWp3UDlEQ2dfNXVUcHhDRTl5LVdQMzRkaVNCdk0tZVpfN3FnenpLeU1jVzllZDZNRVhWVTJwX2NoWXI0TmRZcG1mLXRUT1hWdHR5WUc5Q1ZxS1Y5Wm9yUktJZFZaY1lhNFZ0TkJwdGh1aw?oc=5",
-     "fecha": "2026-12-24T19:50:09-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "b15b065f5d",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cadena3.com"
-   ],
-   "cant_medios": 2,
-   "cant_notas": 2,
-   "ultima": "2026-12-25T05:00:37-03:00",
-   "notas": [
-    {
-     "titulo": "Celebraciones navideñas alrededor del mundo: un vistazo a tradiciones y festividades",
-     "medio": "Cadena 3",
-     "dominio": "cadena3.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnpJTjN1SzcwZkxCb2JIcWZjSExnSHRrN2VEWUg0bTVKUHY1ak92TWw5T1RFN1VzY3ZDRi1pblhuV2Fqd2gybGoydDJaUjk4VWd1RHBvWnY5eGY0VU1DWTk0bnpIR284SjdadU9pU0RWMnZoM0laa2d2RGx5U0JyY0UtcUMzZ0hkVkJUR2ZDRjMzQ3J5aXZOc0VIVjhwallMVnRoeWpsOTRVdHRYN1RzQnhETTB0aGt0Mng4dWszdVRoTUVwWUpj0gHMAUFVX3lxTE5xTWs2eERVQnVaeFkzcW9VaFAyc0o1Qllydk1KdHZVMkc2bkdtb1U3b3lFSGZDZXNpQS0tb0w4Y0RwbUlXZmRobWxZXzBQZ3d0dWkwcU1GY0tCT3NzRm1SVVVHbDdwRXNyUFlWR1liYTlzYzNrSF9lQUJ1MnduakIzTDJEWFhUZ3NaaHRaMUwzbkhDLWN0YlVMYWw1YmxiTTFIckxiNElFOE8zZHlWeW5Gc29CSGJjbUJpQnlod0d4WF9XVFA2RDlfbUdMWg?oc=5",
-     "fecha": "2026-12-25T05:00:37-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Un recorrido por las tradiciones navideñas alrededor del mundo | 24 de diciembre de 2026 (mobile)",
-     "medio": "Mnews diario digital",
-     "dominio": "mnews.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGtuakd3VnhMeWw1QXpjb01saTdlZkdiQlg4UFhkYW8zeGdnTnhTT1E4NVJ2RTJiRjdQSV9USXl6aU9ybVJ5T01NQUpyMFFPQnNvc04wYnB5WFB2MDQxaWtHU2N5akhOZ0JOMkowdzN6Qm9wb2ZIU2JTdGxLR3prVXpEQS1wb0ZrY0xSWG5hcloxb0E1bDdOS1FYbGxoa0w3Nll5d3djVi1saVhlaE1VN2swVUJobVJuZHRhU2NTU3d5YnotbXdJ?oc=5",
-     "fecha": "2026-12-24T19:00:36-03:00",
+     "titulo": "Argentina pagó US$332 millones al FMI antes de Navidad",
+     "medio": "Impacto Castex",
+     "dominio": "impactocastex.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzJiaTh4MEdzODRHM2t5X1BUd2NKUk41S0FvR25USU9iS2Z6cWM0aDNQbTlEaVhGNTZYR2dNX1R1RjliR09SSUVoRXc1QXMweGVKM1IwcXVveXJsZkx3Mkd4cHNRR3dyRWI4cXNJS2FxXzhMQ01VZU9rVjRZcm50SVVsOHI1THhHTFZtUVdmSmJSNmx2OWhvZWRJSmx2UHdZakE?oc=5",
+     "fecha": "2026-12-24T23:00:00-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     }
@@ -508,6 +459,698 @@
    ]
   },
   {
+   "id": "64ada14fee",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:01:33-03:00",
+   "notas": [
+    {
+     "titulo": "El cambio climático, ese \"invitado\" que puede arruinar las comidas y cenas navideñas",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/el-cambio-climatico-ese-invitado-que-puede-arruinar-las-comidas-y-cenas-navidenas/",
+     "fecha": "2026-12-25T07:01:33-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "3bb0e2c532",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:01:17-03:00",
+   "notas": [
+    {
+     "titulo": "Aviso naranja por viento en Canarias y amarillo por niebla en norte y noreste peninsular",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/aviso-naranja-por-viento-en-canarias-y-amarillo-por-niebla-en-norte-y-noreste-peninsular/",
+     "fecha": "2026-12-25T07:01:17-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "601158cf4f",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:01:13-03:00",
+   "notas": [
+    {
+     "titulo": "Rull: \"Haremos todo lo posible para ser dignos de esta nación\"",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/rull-haremos-todo-lo-posible-para-ser-dignos-de-esta-nacion/",
+     "fecha": "2026-12-25T07:01:13-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "29e6fd3330",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:00:59-03:00",
+   "notas": [
+    {
+     "titulo": "Tailandia condena a 3 activistas a prisión por proponer reformar la ley de lesa majestad",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/tailandia-condena-a-3-activistas-a-prision-por-proponer-reformar-la-ley-de-lesa-majestad/",
+     "fecha": "2026-12-25T07:00:59-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "2077b8253f",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:00:56-03:00",
+   "notas": [
+    {
+     "titulo": "Pepe Álvarez (UGT) valora el discurso del Rey como \"más necesario que nunca\" por su defensa del derecho a la vivienda",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/pepe-alvarez-ugt-valora-el-discurso-del-rey-como-mas-necesario-que-nunca-por-su-defensa-del-derecho-a-la-vivienda/",
+     "fecha": "2026-12-25T07:00:56-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "2afd8f4789",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:00:43-03:00",
+   "notas": [
+    {
+     "titulo": "El papa dice en misa de Navidad que la raíz de las guerras es el \"desprecio de la persona\"",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/el-papa-dice-en-misa-de-navidad-que-la-raiz-de-las-guerras-es-el-desprecio-de-la-persona/",
+     "fecha": "2026-12-25T07:00:43-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "2d5836338d",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "cronista.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:52:00-03:00",
+   "notas": [
+    {
+     "titulo": "Lo recomienda la AESAN: estos son los cuatro pescados con más mercurio y cuánto pueden comer los niños según su edad",
+     "medio": "El Cronista",
+     "dominio": "cronista.com",
+     "url": "https://www.cronista.com/espana/actualidad-es/lo-recomienda-la-aesan-estos-son-los-cuatro-pescados-con-mas-mercurio-y-cuanto-pueden-comer-los-ninos-segun-su-edad/",
+     "fecha": "2026-12-25T06:52:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "3d858c7dd7",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:46:31-03:00",
+   "notas": [
+    {
+     "titulo": "El BNG critica \"el abrazo de Felipe VI a la ola reaccionaria\" durante su discurso",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/el-bng-critica-el-abrazo-de-felipe-vi-a-la-ola-reaccionaria-durante-su-discurso/",
+     "fecha": "2026-12-25T06:46:31-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "8bfc0c9120",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:46:14-03:00",
+   "notas": [
+    {
+     "titulo": "Illa asegura que las lecciones de Macià \"interpelan\" en el momento de cambio político",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/illa-asegura-que-las-lecciones-de-macia-interpelan-en-el-momento-de-cambio-politico/",
+     "fecha": "2026-12-25T06:46:14-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "5de38cfbad",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 4,
+   "ultima": "2026-12-25T06:46:09-03:00",
+   "notas": [
+    {
+     "titulo": "Cupón Diario de la Once: números ganadores del 24 de diciembre",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/2026/12/24/cupon-diario-de-la-once-numeros-ganadores-del-24-de-diciembre/",
+     "fecha": "2026-12-24T20:16:02-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Resultados del Gana Diario de este jueves 24 de diciembre: todos los números ganadores del último sorteo",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/peru/2026/12/25/resultados-del-gana-diario-de-este-jueves-24-de-diciembre-todos-los-numeros-ganadores-del-ultimo-sorteo/",
+     "fecha": "2026-12-25T00:31:08-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Resultados de la Kábala de este jueves 24 de diciembre: ganadores del último sorteo",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/peru/2026/12/25/resultados-de-la-kabala-de-este-jueves-24-de-diciembre-ganadores-del-ultimo-sorteo/",
+     "fecha": "2026-12-25T02:46:06-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Estos son los ganadores del Sorteo 1 de Super Once del 25 diciembre",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/2026/12/25/estos-son-los-ganadores-del-sorteo-1-de-super-once-del-25-diciembre/",
+     "fecha": "2026-12-25T06:46:09-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "45de8979dd",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:45:59-03:00",
+   "notas": [
+    {
+     "titulo": "Illa reivindica la \"confianza, perseverancia y apertura\" de Macià ante el cambio de época",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/illa-reivindica-la-confianza-perseverancia-y-apertura-de-macia-ante-el-cambio-de-epoca/",
+     "fecha": "2026-12-25T06:45:59-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "10348b34ce",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:45:41-03:00",
+   "notas": [
+    {
+     "titulo": "Bancos de Alimentos lusos alertan de que pobreza puede empeorar si perdura crisis vivienda",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/bancos-de-alimentos-lusos-alertan-de-que-pobreza-puede-empeorar-si-perdura-crisis-vivienda/",
+     "fecha": "2026-12-25T06:45:41-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "0d8fe95f88",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:45:37-03:00",
+   "notas": [
+    {
+     "titulo": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/ikea-informa-de-un-incidente-de-ciberseguridad-que-expone-los-nombres-y-correos-electronicos-de-sus-clientes/",
+     "fecha": "2026-12-25T06:45:37-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "693c3f565d",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:36:00-03:00",
+   "notas": [
+    {
+     "titulo": "Certificados del SENA: pasos para descargar y verificar los documentos que acreditan su formación",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/colombia/2026/12/25/certificados-del-sena-pasos-para-descargar-y-verificar-los-documentos-que-acreditan-su-formacion/",
+     "fecha": "2026-12-25T06:36:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "83f92fb66a",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:32:55-03:00",
+   "notas": [
+    {
+     "titulo": "La Casa del Diablo en Tampico está a la venta por 4.5 millones de pesos: ¿cuál es la historia detrás de Quinta Rosarito?",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/mexico/2026/12/25/la-casa-del-diablo-en-tampico-esta-a-la-venta-por-45-millones-de-pesos-cual-es-la-historia-detras-de-quinta-rosarito/",
+     "fecha": "2026-12-25T06:32:55-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "058313dbb5",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:31:42-03:00",
+   "notas": [
+    {
+     "titulo": "El fiscal pide incluir como víctima de la dana a un fallecido por una parada cardíaca",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/el-fiscal-pide-incluir-como-victima-de-la-dana-a-un-fallecido-por-una-parada-cardiaca/",
+     "fecha": "2026-12-25T06:31:42-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "2f0138b8af",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:31:25-03:00",
+   "notas": [
+    {
+     "titulo": "La deuda se estabiliza a final de año pese a la subida de tipos y a la elevada inflación",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/la-deuda-se-estabiliza-a-final-de-ano-pese-a-la-subida-de-tipos-y-a-la-elevada-inflacion/",
+     "fecha": "2026-12-25T06:31:25-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "fd186396b1",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 2,
+   "ultima": "2026-12-25T06:31:00-03:00",
+   "notas": [
+    {
+     "titulo": "El Supremo condena a una mujer por difundir fotos sexuales de un hombre sin consentimiento",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/el-supremo-condena-a-una-mujer-por-difundir-fotos-sexuales-de-un-hombre-sin-consentimiento/",
+     "fecha": "2026-12-25T03:15:34-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "El Supremo impone una multa a una mujer que hizo capturas de fotos sexuales de un hombre y se las enseñó a su pareja",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/el-supremo-impone-una-multa-a-una-mujer-que-hizo-capturas-de-fotos-sexuales-de-un-hombre-y-se-las-enseno-a-su-pareja/",
+     "fecha": "2026-12-25T06:31:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "436056d0c9",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:30:51-03:00",
+   "notas": [
+    {
+     "titulo": "Mueren 11 soldados y 60 terroristas en combates entre el Ejército de Chad y yihadistas",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/mueren-11-soldados-y-60-terroristas-en-combates-entre-el-ejercito-de-chad-y-yihadistas/",
+     "fecha": "2026-12-25T06:30:51-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "35ce11819a",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:30:41-03:00",
+   "notas": [
+    {
+     "titulo": "La CUP llama a que el independentismo vuelva a \"tomar la iniciativa\" ante el próximo Gobierno",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/la-cup-llama-a-que-el-independentismo-vuelva-a-tomar-la-iniciativa-ante-el-proximo-gobierno/",
+     "fecha": "2026-12-25T06:30:41-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "24c2d70584",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:30:34-03:00",
+   "notas": [
+    {
+     "titulo": "La princesa Catalina elogia el poder de la conexión humana en su misa anual de villancicos",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/la-princesa-catalina-elogia-el-poder-de-la-conexion-humana-en-su-misa-anual-de-villancicos/",
+     "fecha": "2026-12-25T06:30:34-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "7dbd2fac60",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:25:59-03:00",
+   "notas": [
+    {
+     "titulo": "Oleada de cancelaciones por Navidad: de ‘Citadel’ a ‘Sugar’ o ‘Materia Oscura, estas son todas las series que no continuarán",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/cultura/2026/12/25/oleada-de-cancelaciones-por-navidad-de-citadel-a-sugar-o-materia-oscura-estas-son-todas-las-series-que-no-continuaran/",
+     "fecha": "2026-12-25T06:25:59-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "56ba522771",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:18:58-03:00",
+   "notas": [
+    {
+     "titulo": "Feijóo comparte el “lúcido y reconfortante” discurso del rey, Vox no se pronuncia y la izquierda protesta: “Parece un vídeo de Idealista”",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/2026/12/25/feijoo-comparte-el-lucido-y-reconfortante-discurso-del-rey-vox-no-se-pronuncia-y-la-izquierda-protesta-parece-un-video-de-idealista/",
+     "fecha": "2026-12-25T06:18:58-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "2b934eb263",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:18:19-03:00",
+   "notas": [
+    {
+     "titulo": "Los incendios forestales amenazan cada vez más a viviendas de la interfaz urbanoforestal",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/los-incendios-forestales-amenazan-cada-vez-mas-a-viviendas-de-la-interfaz-urbanoforestal/",
+     "fecha": "2026-12-25T06:18:19-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "9862b3c415",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:18:03-03:00",
+   "notas": [
+    {
+     "titulo": "Cavas, espumosos y brandys conviven con las innovaciones en los brindis navideños",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/cavas-espumosos-y-brandys-conviven-con-las-innovaciones-en-los-brindis-navidenos/",
+     "fecha": "2026-12-25T06:18:03-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "049e2f26c6",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:17:44-03:00",
+   "notas": [
+    {
+     "titulo": "James Brown: 20 años de su partida",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/james-brown-20-anos-de-su-partida/",
+     "fecha": "2026-12-25T06:17:44-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "0ce4300507",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 3,
+   "ultima": "2026-12-25T06:16:17-03:00",
+   "notas": [
+    {
+     "titulo": "Junqueras (ERC) critica \"la obsesión\" contra el catalán de Álvarez de Toledo",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/junqueras-erc-critica-la-obsesion-contra-el-catalan-de-alvarez-de-toledo/",
+     "fecha": "2026-12-25T06:01:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "Junqueras acusa a Álvarez de Toledo de estar \"obsesionada\" con \"perseguir\" el catalán",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/junqueras-acusa-a-alvarez-de-toledo-de-estar-obsesionada-con-perseguir-el-catalan/",
+     "fecha": "2026-12-25T06:01:45-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    },
+    {
+     "titulo": "(AMP) Junqueras (ERC) critica \"la obsesión\" de Álvarez de Toledo contra el catalán",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/amp-junqueras-erc-critica-la-obsesion-de-alvarez-de-toledo-contra-el-catalan/",
+     "fecha": "2026-12-25T06:16:17-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "737e1ce9e8",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:15:58-03:00",
+   "notas": [
+    {
+     "titulo": "Ayuso destaca del discurso del Rey el llamamiento a los jóvenes para que no hereden \"un país enfadado y dividido\"",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/ayuso-destaca-del-discurso-del-rey-el-llamamiento-a-los-jovenes-para-que-no-hereden-un-pais-enfadado-y-dividido/",
+     "fecha": "2026-12-25T06:15:58-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "9acb60a27e",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:05:14-03:00",
+   "notas": [
+    {
+     "titulo": "Ángela Aguilar manda mensaje de Navidad junto a Christian Nodal durante la cena familiar",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/mexico/2026/12/25/angela-aguilar-manda-mensaje-de-navidad-junto-a-christian-nodal-durante-la-cena-familiar/",
+     "fecha": "2026-12-25T06:05:14-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
    "id": "71abe738be",
    "pre_semaforo": "amarillo?",
    "prioritaria": false,
@@ -524,6 +1167,72 @@
      "dominio": "cronista.com",
      "url": "https://www.cronista.com/espana/actualidad-es/por-condiciones-comerciales-de-renfe-los-mayores-de-60-anos-pueden-obtener-un-25-de-descuento-en-billetes-ave-con-la-tarjeta-dorada/",
      "fecha": "2026-12-25T06:03:00-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "9f62624093",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:02:01-03:00",
+   "notas": [
+    {
+     "titulo": "George Orwell, librero",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/25/george-orwell-librero/",
+     "fecha": "2026-12-25T06:02:01-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "a0c57a0339",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:01:27-03:00",
+   "notas": [
+    {
+     "titulo": "La UA celebra los \"indicios de desescalada\" entre Etiopía y Sudán por la guerra",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/la-ua-celebra-los-indicios-de-desescalada-entre-etiopia-y-sudan-por-la-guerra/",
+     "fecha": "2026-12-25T06:01:27-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "c8a5fd9577",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "infobae.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:01:10-03:00",
+   "notas": [
+    {
+     "titulo": "La ONU contabiliza en 2026 el mayor número de ataques de colonos en Cisjordania desde 2006",
+     "medio": "Infobae",
+     "dominio": "infobae.com",
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/la-onu-contabiliza-en-2026-el-mayor-numero-de-ataques-de-colonos-en-cisjordania-desde-2006/",
+     "fecha": "2026-12-25T06:01:10-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     }
@@ -590,6 +1299,182 @@
      "dominio": "infobae.com",
      "url": "https://www.infobae.com/america/agencias/2026/12/25/azcon-sobre-el-discurso-del-rey-una-loa-a-la-unidad-la-convivencia-y-el-respeto-para-prosperar-conjuntamente/",
      "fecha": "2026-12-25T06:00:42-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "fb492b3344",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:24-03:00",
+   "notas": [
+    {
+     "titulo": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
+     "fecha": "2026-12-25T06:00:24-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "49886cf893",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:24-03:00",
+   "notas": [
+    {
+     "titulo": "El tráiler de \"Bridgerton\" ya da que hablar: cuándo se estrena la nueva temporada",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
+     "fecha": "2026-12-25T06:00:24-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "07ec582aff",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:23-03:00",
+   "notas": [
+    {
+     "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+     "fecha": "2026-12-25T06:00:23-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "19ce2d888e",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:23-03:00",
+   "notas": [
+    {
+     "titulo": "De penthouses a unidades de dos ambientes fueron las estrellas del 2026",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/arq/inmobiliario/penthouses-unidades-ambientes-estrellas-2026_0_kCg6eeiBFF.html",
+     "fecha": "2026-12-25T06:00:23-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "52362ed7ed",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:23-03:00",
+   "notas": [
+    {
+     "titulo": "El \"milagro\" de Angelina en Navidad: una bala perdida la hirió en la cabeza hace un año y ahora podrá celebrar con su familia, pero \"adentro\"",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/policiales/milagro-angelina-navidad-bala-perdida-hirio-cabeza-hace-ano-ahora-podra-celebrar-familia-adentro_0_VV8w2CWERL.html",
+     "fecha": "2026-12-25T06:00:23-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "91efce19f6",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:23-03:00",
+   "notas": [
+    {
+     "titulo": "iPhone 19, en duda: Apple prepara un cambio histórico para su teléfono estrella en 2027",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/tecnologia/iphone-19-duda-apple-prepara-cambio-historico-telefono-estrella-2027_0_fksZylwPzW.html",
+     "fecha": "2026-12-25T06:00:23-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "eb0c4d6117",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:22-03:00",
+   "notas": [
+    {
+     "titulo": "Crece el uso de salas VIP en Argentina: qué aeropuertos lideran y cuándo hay más (o menos) gente",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/viajes/crece-uso-salas-vip-argentina-aeropuertos-lideran-gente_0_ZJci0E6Dhy.html",
+     "fecha": "2026-12-25T06:00:22-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "9384a64e71",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "clarin.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:22-03:00",
+   "notas": [
+    {
+     "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
+     "medio": "Clarín",
+     "dominio": "clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
+     "fecha": "2026-12-25T06:00:22-03:00",
      "lista_seria": true,
      "fuente_tipo": "medio"
     }
@@ -2044,6 +2929,28 @@
    ]
   },
   {
+   "id": "b15b065f5d",
+   "pre_semaforo": "amarillo?",
+   "prioritaria": false,
+   "medios_serios": [
+    "cadena3.com"
+   ],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T05:00:37-03:00",
+   "notas": [
+    {
+     "titulo": "Celebraciones navideñas alrededor del mundo: un vistazo a tradiciones y festividades",
+     "medio": "Cadena 3",
+     "dominio": "cadena3.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnpJTjN1SzcwZkxCb2JIcWZjSExnSHRrN2VEWUg0bTVKUHY1ak92TWw5T1RFN1VzY3ZDRi1pblhuV2Fqd2gybGoydDJaUjk4VWd1RHBvWnY5eGY0VU1DWTk0bnpIR284SjdadU9pU0RWMnZoM0laa2d2RGx5U0JyY0UtcUMzZ0hkVkJUR2ZDRjMzQ3J5aXZOc0VIVjhwallMVnRoeWpsOTRVdHRYN1RzQnhETTB0aGt0Mng4dWszdVRoTUVwWUpj0gHMAUFVX3lxTE5xTWs2eERVQnVaeFkzcW9VaFAyc0o1Qllydk1KdHZVMkc2bkdtb1U3b3lFSGZDZXNpQS0tb0w4Y0RwbUlXZmRobWxZXzBQZ3d0dWkwcU1GY0tCT3NzRm1SVVVHbDdwRXNyUFlWR1liYTlzYzNrSF9lQUJ1MnduakIzTDJEWFhUZ3NaaHRaMUwzbkhDLWN0YlVMYWw1YmxiTTFIckxiNElFOE8zZHlWeW5Gc29CSGJjbUJpQnlod0d4WF9XVFA2RDlfbUdMWg?oc=5",
+     "fecha": "2026-12-25T05:00:37-03:00",
+     "lista_seria": true,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
    "id": "2de73c70b1",
    "pre_semaforo": "amarillo?",
    "prioritaria": false,
@@ -2506,28 +3413,6 @@
    ]
   },
   {
-   "id": "723e8dd80c",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-25T03:15:34-03:00",
-   "notas": [
-    {
-     "titulo": "El Supremo condena a una mujer por difundir fotos sexuales de un hombre sin consentimiento",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/25/el-supremo-condena-a-una-mujer-por-difundir-fotos-sexuales-de-un-hombre-sin-consentimiento/",
-     "fecha": "2026-12-25T03:15:34-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
    "id": "43a7955341",
    "pre_semaforo": "amarillo?",
    "prioritaria": false,
@@ -2814,46 +3699,6 @@
    ]
   },
   {
-   "id": "b6e3da7d73",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 3,
-   "ultima": "2026-12-25T02:46:06-03:00",
-   "notas": [
-    {
-     "titulo": "Cupón Diario de la Once: números ganadores del 24 de diciembre",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/espana/2026/12/24/cupon-diario-de-la-once-numeros-ganadores-del-24-de-diciembre/",
-     "fecha": "2026-12-24T20:16:02-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Resultados del Gana Diario de este jueves 24 de diciembre: todos los números ganadores del último sorteo",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/25/resultados-del-gana-diario-de-este-jueves-24-de-diciembre-todos-los-numeros-ganadores-del-ultimo-sorteo/",
-     "fecha": "2026-12-25T00:31:08-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Resultados de la Kábala de este jueves 24 de diciembre: ganadores del último sorteo",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/25/resultados-de-la-kabala-de-este-jueves-24-de-diciembre-ganadores-del-ultimo-sorteo/",
-     "fecha": "2026-12-25T02:46:06-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
    "id": "4cc834e4e0",
    "pre_semaforo": "amarillo?",
    "prioritaria": false,
@@ -3103,36 +3948,9 @@
     "infobae.com"
    ],
    "cant_medios": 1,
-   "cant_notas": 4,
+   "cant_notas": 1,
    "ultima": "2026-12-25T02:16:23-03:00",
    "notas": [
-    {
-     "titulo": "Precio del dólar hoy en Canadá: cotización de cierre del 24 de diciembre",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/noticias/2026/12/24/precio-del-dolar-hoy-en-canada-cotizacion-de-cierre-del-24-de-diciembre/",
-     "fecha": "2026-12-24T18:16:41-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Dólar hoy en Guatemala: cotización de cierre del 24 de diciembre",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/noticias/2026/12/24/dolar-hoy-en-guatemala-cotizacion-de-cierre-del-24-de-diciembre/",
-     "fecha": "2026-12-24T18:16:58-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Euro hoy en Canadá: cotización de cierre del 24 de diciembre",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/noticias/2026/12/24/euro-hoy-en-canada-cotizacion-de-cierre-del-24-de-diciembre/",
-     "fecha": "2026-12-24T18:17:15-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
     {
      "titulo": "Cotización del euro frente al dólar hoy 25 de diciembre",
      "medio": "Infobae",
@@ -9073,1649 +9891,6 @@
    ]
   },
   {
-   "id": "7877e367c0",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:06:59-03:00",
-   "notas": [
-    {
-     "titulo": "El binomio presidencial de Guatemala difunde mensajes navideños con llamados a la dignidad, la paz y la solidaridad",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/guatemala/2026/12/24/el-binomio-presidencial-de-guatemala-difunde-mensajes-navidenos-con-llamados-a-la-dignidad-la-paz-y-la-solidaridad/",
-     "fecha": "2026-12-24T19:06:59-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "26911f233c",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:06:48-03:00",
-   "notas": [
-    {
-     "titulo": "Motociclistas en Bogotá aún no reciben devolución de multas impuestas antes de Halloween: el Concejo exigió reintegrar el dinero",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/colombia/2026/12/24/motociclistas-en-bogota-aun-no-reciben-devolucion-de-multas-impuestas-antes-de-halloween-el-concejo-exigio-reintegrar-el-dinero/",
-     "fecha": "2026-12-24T19:06:48-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "d74e5d99c0",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:05:36-03:00",
-   "notas": [
-    {
-     "titulo": "Petro aseguró que la captura de Angélica Monsalve es un “secuestro político”: instó a los abogados a presentar una acción de tutela",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/colombia/2026/12/24/petro-aseguro-que-la-captura-de-angelica-monsalve-es-un-secuestro-politico-insto-a-los-abogados-a-presentar-una-accion-de-tutela/",
-     "fecha": "2026-12-24T19:05:36-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "3179aabf67",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "pagina12.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:05:32-03:00",
-   "notas": [
-    {
-     "titulo": "La respuesta de Hamas a Milei luego de describir a los palestinos como “neonazis”",
-     "medio": "Página/12",
-     "dominio": "pagina12.com.ar",
-     "url": "https://www.pagina12.com.ar/2026/12/24/la-respuesta-de-hamas-a-milei-luego-de-describir-a-los-palestinos-como-neonazis/",
-     "fecha": "2026-12-24T19:05:32-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "4959bed52b",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:04:51-03:00",
-   "notas": [
-    {
-     "titulo": "Comenzaron los controles de alcoholemia por Navidad en la Ciudad de Buenos Aires: cómo será el operativo",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/sociedad/2026/12/24/comenzaron-los-controles-de-alcoholemia-por-navidad-en-la-ciudad-de-buenos-aires-como-sera-el-operativo/",
-     "fecha": "2026-12-24T19:04:51-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "7e16f06a62",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:01:00-03:00",
-   "notas": [
-    {
-     "titulo": "Los looks con bordados indígenas que marcaron a Claudia Sheinbaum en 2026: de las artesanas muxes de Oaxaca a su modista en CDMX",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/los-looks-con-bordados-indigenas-que-marcaron-a-claudia-sheinbaum-en-2026-de-las-artesanas-muxes-de-oaxaca-a-su-modista-en-cdmx/",
-     "fecha": "2026-12-24T19:01:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "fc267f8890",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:00:38-03:00",
-   "notas": [
-    {
-     "titulo": "Nochebuena solidaria: miles de personas se reúnen para compartir la Navidad",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/sociedad/nochebuena-solidaria-miles-de-personas-se-reunen-para-compartir-la-navidad-apWyi7m4h2BM",
-     "fecha": "2026-12-24T19:00:38-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "16ede39145",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "lanacion.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:00:00-03:00",
-   "notas": [
-    {
-     "titulo": "Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigrantes de larga data en EE.UU.",
-     "medio": "La Nación",
-     "dominio": "lanacion.com.ar",
-     "url": "https://www.lanacion.com.ar/estados-unidos/florida/las-condiciones-de-la-ley-federal-que-impulsa-maria-elvira-salazar-para-regularizar-a-inmigrantes-de-nid24122026/",
-     "fecha": "2026-12-24T19:00:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "1097ebba5f",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cronista.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:00:00-03:00",
-   "notas": [
-    {
-     "titulo": "Prender una vela blanca o dorada en Nochebuena: para qué sirve hacerlo en las vísperas de Navidad y qué significado tiene",
-     "medio": "El Cronista",
-     "dominio": "cronista.com",
-     "url": "https://www.cronista.com/informacion-gral/prender-una-vela-blanca-o-dorada-en-nochebuena-para-que-sirve-hacerlo-en-las-visperas-de-navidad-y-que-significado-tiene/",
-     "fecha": "2026-12-24T19:00:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "5499575b3b",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:58:24-03:00",
-   "notas": [
-    {
-     "titulo": "DIF intentó quitarle sus hijos a Federica Quijano por denuncia de vecinos",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/dif-intento-quitarle-sus-hijos-a-federica-quijano-por-denuncia-de-vecinos/",
-     "fecha": "2026-12-24T18:58:24-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "69731d3af0",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:57:31-03:00",
-   "notas": [
-    {
-     "titulo": "Las impactantes fotos de la Luna Fría: la última superluna de 2026 que iluminó todo el planeta",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/ciencia-y-tecnologia/en-fotos-la-ultima-superluna-de-2026-que-ilumino-el-cielo-de-todo-el-mundo-a50-bgd-aMvus1b1FoDm",
-     "fecha": "2026-12-24T18:57:31-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "9ecae84652",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:57:31-03:00",
-   "notas": [
-    {
-     "titulo": "Cuando el muro se convierte en mural y la pared, en lienzo",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/arq/diseno/muro-convierte-mural-pared-lienzo_0_7N9ZtIOGyu.html",
-     "fecha": "2026-12-24T18:57:31-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "4dfd4a6ab6",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:53:37-03:00",
-   "notas": [
-    {
-     "titulo": "Volvía a casa por Navidad y murió en el huaico de Puno: su último pedido fue que cuidaran a su bebé de tres meses",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/volvia-a-casa-por-navidad-y-murio-en-el-huaico-de-puno-su-ultimo-pedido-fue-que-cuidaran-a-su-bebe-de-tres-meses/",
-     "fecha": "2026-12-24T18:53:37-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "4fb07e1942",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:52:57-03:00",
-   "notas": [
-    {
-     "titulo": "Nelly Rossinelli llama la atención a los usuarios por sus aderezos del pavo: \"Estoy viendo unos que parecen red velvet\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/nelly-rossinelli-llama-la-atencion-a-los-usuarios-por-sus-aderezos-del-pavo-estoy-viendo-unos-que-parecen-red-velvet/",
-     "fecha": "2026-12-24T18:52:57-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "8e8afa8890",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:52:10-03:00",
-   "notas": [
-    {
-     "titulo": "Caso BNP Paribas: Casación rechazó un planteo para apartar al fiscal Raúl Pleé de una causa por lavado de dinero",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/judiciales/2026/12/24/caso-bnp-paribas-casacion-rechazo-un-planteo-para-apartar-al-fiscal-raul-plee-de-una-causa-por-lavado-de-dinero/",
-     "fecha": "2026-12-24T18:52:10-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "ed0de2229d",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:51:55-03:00",
-   "notas": [
-    {
-     "titulo": "Muere joven que estuvo en la explosión de pirotecnia en la Gustavo A. Madero",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/muere-joven-que-estuvo-en-la-explosion-de-pirotecnia-en-la-gustavo-a-madero/",
-     "fecha": "2026-12-24T18:51:55-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "ca05ce7005",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:50:31-03:00",
-   "notas": [
-    {
-     "titulo": "Mateo Antoni no seguirá en Alianza Lima: zaguero uruguayo se marcha tras conquistar el título nacional",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/deportes/2026/12/24/mateo-antoni-no-seguira-en-alianza-lima-zaguero-uruguayo-se-marcha-tras-conquistar-el-titulo-nacional/",
-     "fecha": "2026-12-24T18:50:31-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "8febfa13fa",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:49:42-03:00",
-   "notas": [
-    {
-     "titulo": "Las inundaciones en Kinsasa ya dejaron al menos 115 muertos en la República Democrática del Congo",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/mundo/2026/12/24/las-inundaciones-en-kinsasa-ya-dejaron-al-menos-115-muertos-en-la-republica-democratica-del-congo/",
-     "fecha": "2026-12-24T18:49:42-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "e38999d0e5",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "lanacion.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:49:13-03:00",
-   "notas": [
-    {
-     "titulo": "El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU.",
-     "medio": "La Nación",
-     "dominio": "lanacion.com.ar",
-     "url": "https://www.lanacion.com.ar/politica/el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrada-sesion-por-el-acuerdo-con-eeuu-nid24122026/",
-     "fecha": "2026-12-24T18:49:13-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "51343e0077",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "pagina12.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:48:27-03:00",
-   "notas": [
-    {
-     "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil",
-     "medio": "Página/12",
-     "dominio": "pagina12.com.ar",
-     "url": "https://www.pagina12.com.ar/2026/12/24/un-boxeador-argentino-atropello-y-mato-a-un-vendedor-ambulante-en-brasil/",
-     "fecha": "2026-12-24T18:48:27-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "2138cd1570",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:46:13-03:00",
-   "notas": [
-    {
-     "titulo": "Cande Molfese se sinceró sobre su vínculo con Tini Stoessel: \"No hablo hace años con ella\"",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/entretenimiento/cande-molfese-se-sincero-sobre-su-vinculo-con-tini-stoessel-no-hablo-hace-anos-con-ella-adAWF6e7vcgP",
-     "fecha": "2026-12-24T18:46:13-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "0154bde81e",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 2,
-   "ultima": "2026-12-24T18:45:33-03:00",
-   "notas": [
-    {
-     "titulo": "Feijóo destaca el \"lúcido y reconfortante\" discurso del rey y su alegato por la concordia",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/24/feijoo-destaca-el-lucido-y-reconfortante-discurso-del-rey-y-su-alegato-por-la-concordia/",
-     "fecha": "2026-12-24T18:30:51-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Feijóo respalda el \"lúcido\" discurso del Rey y destaca su alegato por la concordia: \"Seamos parte de ese gran abrazo\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/feijoo-respalda-el-lucido-discurso-del-rey-y-destaca-su-alegato-por-la-concordia-seamos-parte-de-ese-gran-abrazo/",
-     "fecha": "2026-12-24T18:45:33-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "a10bde6f07",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:45:24-03:00",
-   "notas": [
-    {
-     "titulo": "Cubanos reciben alimentos en una parroquia: \"Esta Navidad comemos gracias a la iglesia\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/cubanos-reciben-alimentos-en-una-parroquia-esta-navidad-comemos-gracias-a-la-iglesia/",
-     "fecha": "2026-12-24T18:45:24-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "3546d60f54",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:44:11-03:00",
-   "notas": [
-    {
-     "titulo": "Kamalia Hewitt, bailarina de los Miami Heat, convulsionó durante un show de medio tiempo por Navidad: el video de sus compañeras que indignó",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/entretenimiento/kamalia-hewitt-bailarina-de-los-miami-heat-convulsiono-durante-un-show-de-medio-tiempo-por-navidad-el-video-de-sus-companeras-que-indigno-aJxpQ7i385eq",
-     "fecha": "2026-12-24T18:44:11-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "72e7a1a4af",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cronista.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:42:23-03:00",
-   "notas": [
-    {
-     "titulo": "China pierde impulso y Argentina enciende una alerta por sus exportaciones: qué sectores pueden sentir el impacto",
-     "medio": "El Cronista",
-     "dominio": "cronista.com",
-     "url": "https://www.cronista.com/economia-politica/china-pierde-impulso-y-argentina-enciende-una-alerta-por-sus-exportaciones-que-sectores-pueden-sentir-el-impacto/",
-     "fecha": "2026-12-24T18:42:23-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "3c06fe04b3",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:39:56-03:00",
-   "notas": [
-    {
-     "titulo": "Charlotte Rampling revela que al inicio de su carrera su agente le pidió operarse los ojos",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/entretenimiento/2026/12/24/charlotte-rampling-revela-que-al-inicio-de-su-carrera-su-agente-le-pidio-operarse-los-ojos/",
-     "fecha": "2026-12-24T18:39:56-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "c1ffd4fe6b",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:37:53-03:00",
-   "notas": [
-    {
-     "titulo": "WhatsApp activa un efecto de copos de nieve por Navidad, cómo enviarlo en tus chats desde Android y iPhone",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/whatsapp-activa-un-efecto-de-copos-de-nieve-por-navidad-como-enviarlo-en-tus-chats-desde-android-y-iphone/",
-     "fecha": "2026-12-24T18:37:53-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "100112c948",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:37:43-03:00",
-   "notas": [
-    {
-     "titulo": "Códigos Free Fire hoy 24 de diciembre de 2026: diamantes, skins y más gratis en Navidad",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/tecno/2026/12/24/codigos-free-fire-hoy-24-de-diciembre-de-2026-diamantes-skins-y-mas-gratis-en-navidad/",
-     "fecha": "2026-12-24T18:37:43-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "5bdabb18ea",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "lanacion.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:33:54-03:00",
-   "notas": [
-    {
-     "titulo": "El primer ministro británico envió un mensaje a los kelpers: dijo que los ayudará para desarrollar los recursos de las Islas",
-     "medio": "La Nación",
-     "dominio": "lanacion.com.ar",
-     "url": "https://www.lanacion.com.ar/el-mundo/el-primer-ministro-britanico-envio-un-mensaje-a-los-kelpers-dijo-que-los-ayudara-para-desarrollar-nid24122026/",
-     "fecha": "2026-12-24T18:33:54-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "bf74d2f19c",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:33:33-03:00",
-   "notas": [
-    {
-     "titulo": "UNAM crea guía para atender diabetes, hipertensión y colesterol alto: esto es lo que debes saber",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/unam-crea-guia-para-atender-diabetes-hipertension-y-colesterol-alto-esto-es-lo-que-debes-saber/",
-     "fecha": "2026-12-24T18:33:33-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "2f5c7183bb",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:33:04-03:00",
-   "notas": [
-    {
-     "titulo": "Daniel Tay, el niño de ‘Elf’, dejó Hollywood por una carrera muy diferente",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/entretenimiento/2026/12/24/daniel-tay-el-nino-de-elf-dejo-hollywood-por-una-carrera-muy-diferente/",
-     "fecha": "2026-12-24T18:33:04-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "10c4166cc0",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "lacapital.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:33:00-03:00",
-   "notas": [
-    {
-     "titulo": "Navidad: balance dispar y un \"leve repunte\" de ventas en las jugueterías de Rosario",
-     "medio": "La Capital",
-     "dominio": "lacapital.com.ar",
-     "url": "https://www.lacapital.com.ar/la-ciudad/navidad-balance-dispar-y-un-leve-repunte-ventas-las-jugueterias-rosario-n10299478.html",
-     "fecha": "2026-12-24T18:33:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "99eb3ed9cf",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cadena3.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:32:13-03:00",
-   "notas": [
-    {
-     "titulo": "Argentinos por el mundo: cómo se vive la Navidad en Rusia",
-     "medio": "Cadena 3",
-     "dominio": "cadena3.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWW5pV2FMbUZnUm1fdU9wWTlXQ1pLVm5MeUxzX1RHQVJ1Yjh3b0lKRG9kLVRsMjA2VjhDVU9zaURpQkFVcEFEUkJuT2MzaWt6NVZ5MXpEdkx5WEk0dUtsVFc3RzhQRy1tUkZlSl8tT0EtcC1rMW5GTzByb2dZdmsxUlZWWFdSUllaVHR3amhueU5hY3psTUJ2ZU1yZmpSRUZFM1dkNjYwak8zVTdGdkxLYlhlMVdOUdIBuwFBVV95cUxNb0tteWJFTDNxRDZXNTFrSUpWR2hVbWgyaFN1Z08wbndEdzhtNHFpUlhsV1RVOEZuQWdWYTRuN0hXOXBkVkxsR2tuYjlOSzVIRW1GeTNSNE41WFh0SFFabjBQRl9KNXhKM0pkWkV1UEotX1JRemVLRDlJSERZMFBfN3U2TmZUVU5VWFpuOHJvaV9ETDZVa1VmV0RUaWM4MWNRamJscFBLZkJqV21JQWlEYm16cFRkVGxpYkFJ?oc=5",
-     "fecha": "2026-12-24T18:32:13-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "ad634c0a40",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:31:29-03:00",
-   "notas": [
-    {
-     "titulo": "El Gobierno suma presión en contra por Malvinas y apuesta a la carta de Vaca Muerta",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/politica/el-gobierno-suma-presion-en-contra-por-malvinas-y-apuesta-a-la-carta-de-vaca-muerta-aZBxP5v01ASC",
-     "fecha": "2026-12-24T18:31:29-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "2d73b88da8",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:31:00-03:00",
-   "notas": [
-    {
-     "titulo": "Moreno valora el mensaje de \"concordia\" de Felipe VI: \"Andalucía contribuirá en este nuevo tiempo a avanzar con unidad\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/moreno-valora-el-mensaje-de-concordia-de-felipe-vi-andalucia-contribuira-en-este-nuevo-tiempo-a-avanzar-con-unidad/",
-     "fecha": "2026-12-24T18:31:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "05987bfd49",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:30:42-03:00",
-   "notas": [
-    {
-     "titulo": "Maíllo critica el \"vacuo\" discurso de Felipe VI con \"ausencia de conciencia social\" y sin \"nombrar la corrupción\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/maillo-critica-el-vacuo-discurso-de-felipe-vi-con-ausencia-de-conciencia-social-y-sin-nombrar-la-corrupcion/",
-     "fecha": "2026-12-24T18:30:42-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "eb65d34e3a",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:30:01-03:00",
-   "notas": [
-    {
-     "titulo": "Grecia Quiroz pone cifra a sus aspiraciones en Michoacán: necesita más de 75 mil firmas",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/grecia-quiroz-pone-cifra-a-sus-aspiraciones-en-michoacan-necesita-mas-de-75-mil-firmas/",
-     "fecha": "2026-12-24T18:30:01-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "020bdae038",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cronista.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:30:00-03:00",
-   "notas": [
-    {
-     "titulo": "Controles de alcoholemia: inhabilitarán la licencia de los conductores que den positivo en Navidad y acumulen más faltas",
-     "medio": "El Cronista",
-     "dominio": "cronista.com",
-     "url": "https://www.cronista.com/informacion-gral/controles-de-alcoholemia-inhabilitaran-la-licencia-de-los-conductores-que-den-positivo-en-navidad-y-acumulen-mas-faltas/",
-     "fecha": "2026-12-24T18:30:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "f36d04021c",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:28:09-03:00",
-   "notas": [
-    {
-     "titulo": "Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/sociedad/cerro-empresa-textil-abastecia-reconocidas-marcas-despidio-empleados_0_qtmvhJPAX6.html",
-     "fecha": "2026-12-24T18:28:09-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "f28b4c2831",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:27:54-03:00",
-   "notas": [
-    {
-     "titulo": "Barcelona de Guayaquil cumplirá microciclo de diez días en Lima que incluye presentación en Noche Crema 2027",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/deportes/2026/12/24/barcelona-de-guayaquil-cumplira-microciclo-de-diez-dias-en-lima-que-incluye-presentacion-en-noche-crema-2027/",
-     "fecha": "2026-12-24T18:27:54-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "ea7771621a",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:27:41-03:00",
-   "notas": [
-    {
-     "titulo": "Basura en las calles durante Navidad y Año Nuevo: Minam exige a municipios garantizar la limpieza pública",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/basura-en-las-calles-durante-navidad-y-ano-nuevo-minam-exige-a-municipios-garantizar-la-limpieza-publica/",
-     "fecha": "2026-12-24T18:27:41-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "b078527c30",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:27:16-03:00",
-   "notas": [
-    {
-     "titulo": "Adiós a las reparaciones oficiales: Apple suma el iPhone XS Max y el 6s Plus a su lista de obsoletos",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/tecno/2026/12/24/adios-a-las-reparaciones-oficiales-apple-suma-el-iphone-xs-max-y-el-6s-plus-a-su-lista-de-obsoletos/",
-     "fecha": "2026-12-24T18:27:16-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "e71ed128b1",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:25:48-03:00",
-   "notas": [
-    {
-     "titulo": "Jackie Nava, primera campeona del CMB, envía un mensaje de fuerza a Mauricio Sulaimán ante sus problemas de salud",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/jackie-nava-primera-campeona-del-cmb-envia-un-mensaje-de-fuerza-a-mauricio-sulaiman-ante-sus-problemas-de-salud/",
-     "fecha": "2026-12-24T18:25:48-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "f3045d5630",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:25:12-03:00",
-   "notas": [
-    {
-     "titulo": "Un cisne rehabilitado que había sufrido problemas de salud a causa de un anzuelo regresó a la naturaleza y se reencontró con su familia: \"Un desenlace maravilloso\"",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/internacional/cisne-rehabilitado-sufrido-problemas-salud-causa-anzuelo-regreso-naturaleza-reencontro-familia-desenlace-maravilloso_0_I2WCOm8RhR.html",
-     "fecha": "2026-12-24T18:25:12-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "efb2e8e02b",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:25:00-03:00",
-   "notas": [
-    {
-     "titulo": "SSC de la CDMX te dice qué hacer si detectas vehículos o personas sospechosas cerca de tu casa en Navidad",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/ssc-de-la-cdmx-te-dice-que-hacer-si-detectas-vehiculos-o-personas-sospechosas-cerca-de-tu-casa-en-navidad/",
-     "fecha": "2026-12-24T18:25:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "5dbc91d659",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "pagina12.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:24:13-03:00",
-   "notas": [
-    {
-     "titulo": "Récord de la educación pública en Córdoba: más de 26.000 inscriptos en la UPC y un boom en el interior",
-     "medio": "Página/12",
-     "dominio": "pagina12.com.ar",
-     "url": "https://www.pagina12.com.ar/2026/12/24/record-de-la-educacion-publica-en-cordoba-mas-de-26000-inscriptos-en-la-upc-y-un-boom-en-el-interior/",
-     "fecha": "2026-12-24T18:24:13-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "9b432f6334",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:23:52-03:00",
-   "notas": [
-    {
-     "titulo": "Municipalidad de Miraflores recuerda que alertó en octubre sobre el peligro en la bajada de Armendáriz y exige a Sedapal una solución definitiva",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/municipalidad-de-miraflores-recuerda-que-alerto-en-octubre-sobre-el-peligro-en-la-bajada-de-armendariz-y-exige-a-sedapal-una-solucion-definitiva/",
-     "fecha": "2026-12-24T18:23:52-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "bd928f64e3",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cadena3.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:22:36-03:00",
-   "notas": [
-    {
-     "titulo": "Cómo se prepara la cena de Nochebuena para unas 4.000 personas en el Costa Serena",
-     "medio": "Cadena 3",
-     "dominio": "cadena3.com",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQmJYWlVxcW1HSUlWUXlSN2lJTXJkZjRKQjRfMDFaM2ZTTUlLZWFhQ1AxdF9zd1FzUDN1OGFjcmp0dXkySFAxeWZfaW4wblJCaUUydU5vTHk4WC01OHVkNWRwVnJFdENPSDc1bFp3OVRxNEw1VTdqN3MzWkFoMW0zWWU5WURBS2dzVjFXWG1uUUZvTUFjV3FJZGlIa0NPaVF3WHZGVmFocnNXTkhKTzNIdXVrOWxrMVNuSmZxUjJUd2N0eDk3TnZFbkgzUHk4TE0xWXhnZzVYSnlyd1NIZUZ5Skt2XzlIcXdtV0x6QzdB?oc=5",
-     "fecha": "2026-12-24T18:22:36-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "0154eac4b3",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "ambito.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 2,
-   "ultima": "2026-12-24T18:21:33-03:00",
-   "notas": [
-    {
-     "titulo": "Dólar hoy: a cuánto cerró este jueves 24 de diciembre",
-     "medio": "Ámbito",
-     "dominio": "ambito.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWN0VV9oM0tOb0JkSW9MVFpaaV9XNkxNeW9ZZEl4MHdZRHd2YW1CM2VTd3QyeXNmT1E4TVZmSkNxQzB3SEs1M3htLVNidGNHVmFWVGd2Rm9MbEZzVFpFQVBaVU4zc29rYTRjZGFla2Rad1JRVmFxNDdJX2c5UjZfYThSMUNhMGZYV1VjcXlwNUdUUdIBlwFBVV95cUxPUl81bGQ0bWs3UGcxZ2I4YVVoc1c1amF4V3drWEdMOTg5TE9CeTdXWFlYS1ZsZW9zcVBGdkowTkFYVTlJLWFlZy1Sa21wSDZtZ1dZdWc4OTFhal82aS1qajFKMDlpcC1MYnIzRFQ2M0RLRVlaZ2JDVjEyY29BT3h1WW54T1pvNW1hTHVkeG5QWE9HbU1COE04?oc=5",
-     "fecha": "2026-12-24T18:21:31-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
-     "medio": "Ámbito",
-     "dominio": "ambito.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV1pqRGY5Z0lUS0FiYW9uWEFpanpDQUNrc2dXVWRxZEhITDR4R2dFOW1KTTRxdnVZaVplWHMxT0lkQjVnaUpHZWt4WUpQOF9nNUFGQzAyVDR2VmhDTTJ2QmFwRmExT0RDTkxCNmd6cHJabjMzOXpKOUpMNUY1dlFGTEdkTHhHUU9fNmlSWkg2Xy1mcEJiVlVIcdIBngFBVV95cUxNMm1kbVBDYkh5Tl9zZ19TRVVkV1BLUWVuc19HbFlxdng3eFFoeGx3MzJ1b3N1WEVQcDNHSlNUamdzenFwWm8tcjJ6OEF5ZDJNSzVWSGFEZ1FvcnJ6VVdMa1JVYWMweG9vUm8zTEFxRjZ5NEFCU0Q5TF8wZmdCTXlTQTh6UEtWeTZWYzNXbjNOanhlRS1SSk5RSzdJYi1iQQ?oc=5",
-     "fecha": "2026-12-24T18:21:33-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "4618dbe32c",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:21:33-03:00",
-   "notas": [
-    {
-     "titulo": "Faustino Oro no se quedará con el Olimpia de Oro y lo donará después del destrato recibido: \"Quizás algún día pueda escuchar el aplauso de los deportistas\"",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/deportes/faustino-oro-donara-olimpia-oro-despues-destrato-recibido-algun-dia-pueda-escuchar-aplauso-deportistas_0_tC5yqnbgS1.html",
-     "fecha": "2026-12-24T18:21:33-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "1b2983c9df",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "lacapital.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:18:00-03:00",
-   "notas": [
-    {
-     "titulo": "Una diplomática guyanesa será la primera mujer en conducir la ONU",
-     "medio": "La Capital",
-     "dominio": "lacapital.com.ar",
-     "url": "https://www.lacapital.com.ar/el-mundo/una-diplomatica-guyanesa-sera-la-primera-mujer-conducir-la-onu-n10299480.html",
-     "fecha": "2026-12-24T18:18:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "62b80ebb43",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:17:56-03:00",
-   "notas": [
-    {
-     "titulo": "El aeropuerto de Birmingham rechaza llevar el nombre de Ozzy Osbourne pese a una masiva petición de sus fans",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/entretenimiento/2026/12/24/el-aeropuerto-de-birmingham-rechaza-llevar-el-nombre-de-ozzy-osbourne-pese-a-una-masiva-peticion-de-sus-fans/",
-     "fecha": "2026-12-24T18:17:56-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "769e3257b8",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:17:55-03:00",
-   "notas": [
-    {
-     "titulo": "Los especiales mensajes para Ángel de Brito tras su despedida de LAM",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/entretenimiento/los-especiales-mensajes-para-angel-de-brito-tras-su-despedida-de-lam-apvfA6l0gwS7",
-     "fecha": "2026-12-24T18:17:55-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "b757309bc0",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:17:34-03:00",
-   "notas": [
-    {
-     "titulo": "Hoy No Circula CDMX y Edomex: una por una las placas que descansan este viernes",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/hoy-no-circula-cdmx-y-edomex-una-por-una-las-placas-que-descansan-este-viernes/",
-     "fecha": "2026-12-24T18:17:34-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "237745de6c",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:17:14-03:00",
-   "notas": [
-    {
-     "titulo": "Incautan 1,319 paquetes de presunta cocaína en Pedernales: arrestan a 7 colombianos, 4 dominicanos y 2 haitianos",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/republica-dominicana/2026/12/24/incautan-1319-paquetes-de-presunta-cocaina-en-pedernales-arrestan-a-7-colombianos-4-dominicanos-y-2-haitianos/",
-     "fecha": "2026-12-24T18:17:14-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "b1d1de2e33",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "ambito.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:16:35-03:00",
-   "notas": [
-    {
-     "titulo": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
-     "medio": "Ámbito",
-     "dominio": "ambito.com",
-     "url": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
-     "fecha": "2026-12-24T18:16:35-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "a900770afb",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:16:33-03:00",
-   "notas": [
-    {
-     "titulo": "Critican incongruencia de Luisa María Alcalde: acudió a clínica privada pese a austeridad del Gobierno",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/critican-incongruencia-de-luisa-maria-alcalde-acudio-a-clinica-privada-pese-a-austeridad-del-gobierno/",
-     "fecha": "2026-12-24T18:16:33-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "32a225a96a",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:16:07-03:00",
-   "notas": [
-    {
-     "titulo": "Pronóstico del estado del tiempo en Chiclayo para el jueves 24 de diciembre",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/pronostico-del-estado-del-tiempo-en-chiclayo-para-el-jueves-24-de-diciembre/",
-     "fecha": "2026-12-24T18:16:07-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "6c13a64f8e",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:15:38-03:00",
-   "notas": [
-    {
-     "titulo": "Redondo lamenta que el Rey no mencione a mujeres asesinadas por violencia machista, \"un problema de máxima relevancia\"",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/redondo-lamenta-que-el-rey-no-mencione-a-mujeres-asesinadas-por-violencia-machista-un-problema-de-maxima-relevancia/",
-     "fecha": "2026-12-24T18:15:38-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "4de3d36136",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:15:23-03:00",
-   "notas": [
-    {
-     "titulo": "Más de 200 familias se resisten a abandonar sus casas ante el avance del mar en Senegal",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/mas-de-200-familias-se-resisten-a-abandonar-sus-casas-ante-el-avance-del-mar-en-senegal/",
-     "fecha": "2026-12-24T18:15:23-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "92437404ba",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:15:02-03:00",
-   "notas": [
-    {
-     "titulo": "Navidad 2026 tendrá parte de la costa peruana cerrada: 38 puertos clausudaros por oleajes anómalos",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/peru/2026/12/24/navidad-2026-tendra-parte-de-la-costa-peruana-cerrada-38-puertos-clausudaros-por-oleajes-anomalos/",
-     "fecha": "2026-12-24T18:15:02-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "8e90338a55",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:14:58-03:00",
-   "notas": [
-    {
-     "titulo": "\"Como un departamento chico en Miami\", revelaron cuánto pagaron por la megaestancia en Mendoza empresarios argentinos y abogados ligados a Peter Thiel",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/sociedad/departamento-chico-miami-revelaron-pagaron-megaestancia-mendoza-empresarios-argentinos-abogados-ligados-peter-thiel_0_6JRavd7ZK7.html",
-     "fecha": "2026-12-24T18:14:58-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "5f97813cd1",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "perfil.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:14:15-03:00",
-   "notas": [
-    {
-     "titulo": "Las primeras imágenes de los festejos de Navidad en distintos países del mundo",
-     "medio": "Perfil",
-     "dominio": "perfil.com",
-     "url": "https://www.perfil.com/sociedad/fotogaleria-las-primeras-imagenes-de-los-festejos-de-navidad-en-distintos-paises-del-mundo-aF6UG1I12EMs",
-     "fecha": "2026-12-24T18:14:15-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "1fdcbce7e5",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "clarin.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:14:09-03:00",
-   "notas": [
-    {
-     "titulo": "Los depósitos privados en dólares superaron los US$ 45.000 millones, el pico más alto desde la convertibilidad",
-     "medio": "Clarín",
-     "dominio": "clarin.com",
-     "url": "https://www.clarin.com/economia/depositos-privados-dolares-superaron-us-45000-millones-pico-alto-convertibilidad_0_kmvM2IcPKh.html",
-     "fecha": "2026-12-24T18:14:09-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "860b3f8832",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:11:48-03:00",
-   "notas": [
-    {
-     "titulo": "Contrato de $1.700 millones para demoliciones tras el terremoto quedó bajo revisión de la Procuraduría: estas son las dudas",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/colombia/2026/12/24/contrato-de-1700-millones-para-demoliciones-tras-el-terremoto-quedo-bajo-revision-de-la-procuraduria-estas-son-las-dudas/",
-     "fecha": "2026-12-24T18:11:48-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "1812c339ea",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "lanacion.com.ar"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:10:13-03:00",
-   "notas": [
-    {
-     "titulo": "¿Qué vas a leer con tu hijo esta noche? La domadora de fantasmas y un hotel navideño con historias mágicas",
-     "medio": "La Nación",
-     "dominio": "lanacion.com.ar",
-     "url": "https://www.lanacion.com.ar/cultura/que-vas-a-leer-con-tu-hijo-esta-noche-la-domadora-de-fantasmas-y-un-hotel-navideno-con-historias-nid24122026/",
-     "fecha": "2026-12-24T18:10:13-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "ad40e0097a",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:10:08-03:00",
-   "notas": [
-    {
-     "titulo": "Ricardo Peralta responde con sarcasmo a los ataques de Un Tal Fredo contra su pareja",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/mexico/2026/12/24/ricardo-peralta-responde-con-sarcasmo-a-los-ataques-de-un-tal-fredo-contra-su-pareja/",
-     "fecha": "2026-12-24T18:10:08-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "2c8f510a34",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "infobae.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:09:43-03:00",
-   "notas": [
-    {
-     "titulo": "Manuel Medrano estrena ‘El Malo’, una fusión de salsa brava y jazz latino para la Feria de Cali",
-     "medio": "Infobae",
-     "dominio": "infobae.com",
-     "url": "https://www.infobae.com/colombia/2026/12/24/manuel-medrano-estrena-el-malo-una-fusion-de-salsa-brava-y-jazz-latino-para-la-feria-de-cali/",
-     "fecha": "2026-12-24T18:09:43-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "04bbd82514",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "ambito.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:08:50-03:00",
-   "notas": [
-    {
-     "titulo": "Javier Milei pasará la Navidad en Olivos y sin agenda oficial",
-     "medio": "Ámbito",
-     "dominio": "ambito.com",
-     "url": "https://www.ambito.com/politica/javier-milei-pasara-la-navidad-olivos-y-agenda-oficial-n6359582",
-     "fecha": "2026-12-24T18:08:50-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "d1eeee0790",
-   "pre_semaforo": "amarillo?",
-   "prioritaria": false,
-   "medios_serios": [
-    "cronista.com"
-   ],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:08:00-03:00",
-   "notas": [
-    {
-     "titulo": "Archaeological discovery: Bronze Age shipwreck off the Mediterranean coast reveals vessels up to 4,700 years old",
-     "medio": "El Cronista",
-     "dominio": "cronista.com",
-     "url": "https://www.cronista.com/en/today/archaeological-discovery-bronze-age-shipwreck-off-the-mediterranean-coast-reveals-vessels-up-to-4700-years-old/",
-     "fecha": "2026-12-24T18:08:00-03:00",
-     "lista_seria": true,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "cf97f56d0f",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 3,
-   "cant_notas": 3,
-   "ultima": "2026-12-24T20:30:04-03:00",
-   "notas": [
-    {
-     "titulo": "Salta y Jujuy denunciaron a Nación por los reiterados cortes de luz",
-     "medio": "Diario Popular",
-     "dominio": "diariopopular.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWtVN3Y2cUViVFZoZ2w1VDR0LWVkcDZQSllCRGQyZXJMNWpNRmIyU2hEX1dtSVluM3lXMk9CRXptOU5MS3V0azlwODExd3gwdnItVnpFNGtmZWRwbmdnU0pUd3BZVllLMnY5TUJ1M05oTVdZc1FyMFFnWGpNWDFybzM2MFFoLVhlMmphUGZTU3BndEhrU3RpWWVmSmlJYnhkcHZVWW9SVGtMQ0NR0gGsAUFVX3lxTE85a1U3djZxRWJUVmhnbDVUNHQtZWRwNlBKWUJEZDJlckw1ak1GYjJTaERfV21JWW4zeVcyT0JFem05TkxLdXRrOXA4MTF3eDB2ci1WekU0a2ZlZHBuZ2dTSlR3cFlWWUsydjlNQnUzTmhNV1lzUXIwUWdYak1YMXJvMzYwUWgtWGUyamFQZlNTcGd0SGtTdGlZZWZKaUlieGRwdlVZb1JUa0xDQ1E?oc=5",
-     "fecha": "2026-12-24T18:44:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Apagón masivo en el NOA: Salta y Jujuy denunciaron a las empresas ante Nación",
-     "medio": "Diario Inforama - Catamarca",
-     "dominio": "inforama.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRVctUjAyMk55cVJpQnEyeGVOX1FEMTdBT0djWG9ubXVqSk5tRFhZN1FKaFJveFVxMHp2alctUEYzaXZRRTNwRHI3emRtVVZxcFF3UTZsWHptR1RpWlBxd2M5cjU4b0Zsb2ZvNEs5M3F5aFBVbUk0VnpIYlJFLXp5VGhxV3VYaGF5bGJWQ19JZ1FoYW9YQkhMMVVla3E4UGlVb0pxd2s5SFJGbXBPTEJieDlEYmNNQkNyak54bE5wNFg?oc=5",
-     "fecha": "2026-12-24T18:44:45-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "Salta y Jujuy denunciaron a Nación por los cortes de luz",
-     "medio": "Impacto Castex",
-     "dominio": "impactocastex.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlItLUdWWl9idDUtOEF3U1hvMm0xc2FUOGwwX0pXVk0tbktZTnRWWTdUWEJxMVlyRHRQSFlVWklYeGxTU3Nqcm9IdENRUEMzQ3cwb29FdTlPWERsTzlPekN6a1B4elFMRDFhTDY1YlNpbUpTNHBfd1VOV0RhR1NYTnlBNVA2NUI1V0hhVk4xM3NSZ1pfSHl5aElvMk9lOWZ0dkE?oc=5",
-     "fecha": "2026-12-24T20:30:04-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "3dab74078b",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 3,
-   "cant_notas": 4,
-   "ultima": "2026-12-24T18:37:17-03:00",
-   "notas": [
-    {
-     "titulo": "El Banco Central frenó su racha compradora, pero las reservas subieron U$S52.978.000.000",
-     "medio": "www.elpaisdiario.com.ar",
-     "dominio": "elpaisdiario.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTRCQ0JpMWVQcVNlUlAxWmlaQUdPNGtXb0wtOXJESHFWMGJjZ1hkeUdzNlRIWWJTMFNUaC0wYVZSdDVDMXZ6ZXdjcXhsWXNicWVfZ0dYZXR6WE5DZlpBZTdEOUZXeEN1NFVySGdGV1R4aXBvV1pxdTl6Zy03WU8xRzdOSmhTc2VNRGJvQXJJS2ZLRDU4V1hnOVg3ZUtmMldwSXJNV05VVzZNMGIwamE2NnJ6UTc5NDZLZ1NHTE9hRzdvaGZz?oc=5",
-     "fecha": "2026-12-24T18:08:27-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "El Banco Central frenó su racha compradora, pero las reservas subieron a 52.978.000.000 de dólares",
-     "medio": "El País Diario",
-     "dominio": "elpaisdiario.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRUdrZ2hOR3RVLWdSeWh2cDVOM0hrTkpERTI2Q1dPNGYzY2otQWhQbk9OancxLWdtYVdCSHRKOC1vWGdQWkUzRGwtcWRBaU00azljeXcxbm1JWllWMTJiMGV4Wnk2Tk1XSk1BQ0JhUWNIcWNDemRPQ0RmVm1TblhjMXM0VmJ0RnBwRy0xRXN0TExqZlZzajRyTG1LUU95cnlDRzhOb2hmWjlrSnlMVU42QzFIM0hwT3BvcUIxU25ITTl2UVpySjFFX09ZMlQ0OExaSTE4?oc=5",
-     "fecha": "2026-12-24T18:08:27-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "El BCRA cortó su racha compradora, pero las reservas tocaron US$52.978 millones",
-     "medio": "El Argentino Diario",
-     "dominio": "elargentino.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOE9jcjMza2d0NE1WMW5CTG05d0ZKQVU5MGw4MVctdG5OT3VlNFJfTWo5dlpUbVlvVGtrd05jeFhVX1pQLVVydnBHQnE5eWFiZzN0T3VmM2N5RFA3Y0I0X1Z2WVhHRWZkNDM2NzIzdWNUYlBBLS1mM2pVYmdNRGdRdXhkTFVCRTVYcnlTSW1iLUFkakZNdkpianJpcko4aVpPbG1UU3RDVklBVzk5aVVCRXhwRlloR28xbi1adHhRZGFtbG8?oc=5",
-     "fecha": "2026-12-24T18:25:15-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "El BCRA frenó su racha compradora en vísperas de Nochebuena, pero las reservas subieron a US$ 52.978 millones",
-     "medio": "HOY ROJAS",
-     "dominio": "hoyrojas.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42YjNSSDJUMEh5c3BTWXYwWDY3dE5PZW5VelhJbmc0YVR6TlJqeUY2ZndheDJWSXVlVTJZbUh0U3lCV3BTR3AtQmhyXzNwelBnOEF2MFpXellFTFpERUs2MWJ1WUNNTXM?oc=5",
-     "fecha": "2026-12-24T18:37:17-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
    "id": "e696a6cb28",
    "pre_semaforo": "naranja?",
    "prioritaria": false,
@@ -10774,35 +9949,6 @@
    ]
   },
   {
-   "id": "b63fe117f1",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 2,
-   "cant_notas": 2,
-   "ultima": "2026-12-24T20:44:26-03:00",
-   "notas": [
-    {
-     "titulo": "El Gobierno pagó millones al FMI y canceló su último vencimiento de deuda de 2026",
-     "medio": "El Liberal",
-     "dominio": "elliberal.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUlPMnQxRjJwTWRVZEFLVF9zdl9hU1FkNG80WjA5d1VFYTZiVHdVTDVRenBKeExwbkF3TlF3djJhbUE1R3d0WlBoa2w4cFpSTXY2czVwdGJnaWZkUEhFUXhlVVFwVWg1OW9iZFFNQk45bXVKWkdPMkhOcEtyWmdMTVRuTk9uTUFhcnN5MlUxdHFYNXViVGJvSm1aOTVQQi1waG5uRmhUZ1VhVHJmY3RzZmMyWkRmbHloR0JIM3k2RGk1eEVSNFZVVmVR0gHTAUFVX3lxTFB1Y1lmdHVzd0xESGpWejgxUHRHUTNRU1lEbUJ1bFlwWE1YbWxXNm0wdzl4R05TZzZBLThTQ3FJTnJWeVBCVG95QUcxUlIyVmg5b1VKaUFKcDlZaDZCaTR1QThJeWp2YjRjYkh4dHFVYVJLLVVfa3l5ZUV3S1RqaUpPb1d5MDA0c0JGbVB6UlBqNWlEZExpWkk4dDlZUGpxOE9TQ2wzM0JRN2h4WExlaXdhRGZ2enVRd3NITzVaQzlBRk51MFBkS0M0dE13NlhOQjRJUDA?oc=5",
-     "fecha": "2026-12-24T18:15:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    },
-    {
-     "titulo": "El Gobierno cerró 2026 al día con el FMI tras pagar US$ 332 millones",
-     "medio": "InfoTec 4.0",
-     "dominio": "infotecrealico.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjV3R0otOUV3QXNOOS1ydFpZbHpWdFRvRk8xenQ1Q0ZNY082QXRQbHgxd0g1WkZYUHpZZUxKREljSjRFZFRXZjJ5NS01TjA3VFB2MTFBcl9samlpUndjdG5FODNGZG1mQ2NwZERvTFM5NVRLcjBvb3YxSzRtM2NBdThPenV2QkZoQmxzNE5fckMya1BXMUtGTkNJYlV0XzNoZ1VhWG5RbDdjZ3cwZV80VkhRd9IBqwFBVV95cUxOZEd5ZzlrWXRFMGVERXZNb3RmVHE0OElrYVNpS0hYNnloZkRTdEZpbDJMWE5fcjFQUlJTck9YT05EZGVvMVZqZmNrd1lSQXQxXzJhcTNQMThTRmlBV2xjUXNpMlpHMGszYTJJTVYwSXd6OGE3TVIyYldqOTJRd254endibUlfbHotUUFOU3hyZEZyOElCNmdOTkRQUFB1UnQxUV90SXdIWTF1eVU?oc=5",
-     "fecha": "2026-12-24T20:44:26-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
    "id": "9f2cbfe870",
    "pre_semaforo": "naranja?",
    "prioritaria": false,
@@ -10832,29 +9978,189 @@
    ]
   },
   {
-   "id": "1db3c6e0f5",
+   "id": "9523cba1db",
    "pre_semaforo": "naranja?",
    "prioritaria": false,
    "medios_serios": [],
    "cant_medios": 2,
    "cant_notas": 2,
-   "ultima": "2026-12-24T18:23:00-03:00",
+   "ultima": "2026-12-24T19:50:09-03:00",
    "notas": [
     {
-     "titulo": "Hamas le respondió a Milei tras afirmar que “todo lo que hace Israel es legítima defensa”",
-     "medio": "Mi 8 - Mar del Plata",
-     "dominio": "mi8.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeE5TdUZHUk5lWjEtZk9iV2djcDhKeTlSOGdfSV9KX1pfRVNMX2gzcG43VXNhaE9nTFZ3ckZxRExLalY0bkNwNVJYZmE1UnpqWmFodWw1bjloUFJ0NDdfcXVMV0pjc0YzQlNFUDZXUWJRNzROVXVSOUIzUUY2ZDgtT0VYNk1SanI0azJYWXBXNVBROUxXdllyc1FVeXdLUUFkQW1YSHdFRTB5cUE?oc=5",
-     "fecha": "2026-12-24T18:21:52-03:00",
+     "titulo": "El mensaje de la Iglesia en Navidad: le pidió a Milei fortalecer el diálogo y buscar consensos",
+     "medio": "La Nueva Mañana",
+     "dominio": "lmdiario.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0NqdzVyaHZnOE5QTU1scDh2SGhqcFJkUUF6WWU3akRkYVVMNExQRDUweGZpR1BSSVpwb1c0SWxRLS1JVUp1RzJITXZ4Mmlzbk1zZWV6bFp3Um02Y2pxV3VwLXM2czRJXy1DbURYVUpfa1dudVVSNnVFR2QtUlpkTWpHOENOYVpWbWNfZFVsU2J3VS15VmN1b2Z6d2cxLURMczVkVE8tc0k4V0E1Sl92TnZ2TkV6Y2RTNE5CaW1n0gG2AUFVX3lxTFAteHNpMFN2VC1mOHdRTDd6c3hXblgxaGI0R0NhXy1xSjZQNjRtZmVvM3FHa2RnTzl6U19RcE12dGdpQ0VuNG4tUG1MSXhpdmQ5aGZXMnJ4TTNjMG5aS3JZaVo1aGlUdDN5YUJRSC1CMkVvblBvdExGVmVsUE1Pa2pyLUY3anVVanpmbXhVejJwdHlRUF9ZenFBSVQ2cjJYcnJEWVAyaFNSTkt0cndtcDBFWjZ2eVRR?oc=5",
+     "fecha": "2026-12-24T19:08:00-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     },
     {
-     "titulo": "La dura respuesta de Hamas a Milei tras afirmar que todo lo que hace Israel es legítima defensa",
-     "medio": "Los Andes",
-     "dominio": "losandes.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY215S2NhYU82bGFrMGlsbFYxSThUa0RGLWlsdzNoWUNrX0NVY25TOEJ5WVRWTEdWVmJUVFNTVEhDelZPVk9EUjh6a3ZFWjVtME9NVTdqNEhGbEo5Vm1PV3d0cFZYRG5kMzFuYXF0TWNIQ19NaVdJbG03QUhWWVVpUnVoOUxHTGw4S3NsWUhsWHdrcmZIVnlHVFRwclkwMlB5bDNvNndUemFZVGFEd09FUTlJUFg2RjVQZ0ozSGRBZnpLMjNObU9rdFh3Yw?oc=5",
-     "fecha": "2026-12-24T18:23:00-03:00",
+     "titulo": "El arzobispo de Mendoza y un fuerte mensaje a Milei por la Navidad: más diálogo y consensos",
+     "medio": "Diario Mendoza",
+     "dominio": "diariomendoza.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTBMa183N3NIZTFfV0FPUFprU2hIMU5oU0tSdnVRNG96czNwNUNtNUlMRlV1YlFMcTB0cGZhaVVvMG41V01CLURlLVQ5UGY4akxiLUV2S3RESDNKZVk2SGRQMm1reTRuM2wwVDdFdjVaUTc0TE9XdnBWT1VpWjdYelp1TThHV1Z3azhYNGk0eGdMczBGcUkxVGFDWnRNM2xiX2xsZGotdDIzN3pKMXEyeFR0XzBBT3VGOFdnb2hR0gHDAUFVX3lxTFA0anJuSGZnR0N3RC1YSy01VkdHSklROVgzbWplT1pkc2pnREtfckVrMXUyai1EdTRXT3VBSnh3aE5VWUJWTG04LTF2ZkNqNzJJYWN2Z2s0dlpaNWp3UDlEQ2dfNXVUcHhDRTl5LVdQMzRkaVNCdk0tZVpfN3FnenpLeU1jVzllZDZNRVhWVTJwX2NoWXI0TmRZcG1mLXRUT1hWdHR5WUc5Q1ZxS1Y5Wm9yUktJZFZaY1lhNFZ0TkJwdGh1aw?oc=5",
+     "fecha": "2026-12-24T19:50:09-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "573becdcf7",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:01:44-03:00",
+   "notas": [
+    {
+     "titulo": "El Gobierno busca cerrar internas antes del comienzo del año electoral",
+     "medio": "lagacetaonline.com.ar",
+     "dominio": "lagacetaonline.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHB4QVNSODY0b1NfbGFNVlpDSkk0UTZjUkhIWExtV29Da2FHYjdlUUNCRXNOd3VZZTd4bjU4SUtueTBBR2NMbERDLWZRdkowUjhIOUVkYzNhcmczRXJnN0kzaWc0N3FGYkZfdUZRNGtMSWsxS1NGRkxyZkNielFIei0zeE0xSkc1ajRfUDd3cWZ2dWRicHZsWVJJbHZ0SmRBMUgwNEd0SVhjTU1nMERZ?oc=5",
+     "fecha": "2026-12-25T07:01:44-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "7675d1e3a8",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:00:00-03:00",
+   "notas": [
+    {
+     "titulo": "Sandra Pettovello avala el Decreto 4257/68 y otorga jubilaciones a mujeres de 52 años",
+     "medio": "Crónica",
+     "dominio": "cronica.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTBKb3A3WVJwZUlDWEZHWWdjdU52MVZRS1h1RVNGTkF6MEc1SnNiazFvN3Bhcl9aRGFMQWEyVUN6ODBNeTNwYWladUJuZjlpQWdaTmdxX0MzR1RpNURENmp6QXZLQVNocDhqRjRmV0V5ZVdPb0JZc2lnZUpDQXNuY09mcHNkREVMaWM0TmNfc3hDRC1UNmNrQXFnVHJ4NFdScjdHNUQyeVAzUnpiQXc?oc=5",
+     "fecha": "2026-12-25T07:00:00-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "fcc4e54f85",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T07:00:00-03:00",
+   "notas": [
+    {
+     "titulo": "Nueva encuesta sobre la satisfacción política de la gestión de Javier Milei: qué piensan los argentinos acerca de la situación del país",
+     "medio": "Radio Mitre",
+     "dominio": "radiomitre.cienradios.com",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNY20xY0ZEV0tWVEpnZFZ6UDgtVHZpNFdPNnVUX2YxNTNPOHVOZUdtUDh4bGZpMFBEMVpyQ1FfUkQ3R1o0c2dRNUVfel9Qb3lGZFhzUzJuZm8wZ2Z5cmFHRTFHMXhQeGItZjNPeURYV3E2Y0kxM1htNmJEeGlpUl9sZWhTWG8wdmdtN0JIV3drSUtWcmZaLUN3ZDlVMjRYU3dmblI5NmVXWmNtZGRBR2xvRFRTeW9qbDJaY3JUcTEyaXVwTVEyY3VNSUJMay1YN2Zhb24tTHJhTEZ2SnpLbVF4VXU5RDhzMWwydi1jUncwOWUza0NTczh0U1FfR3d2eVhkX1llZGpSQUlCUQ?oc=5",
+     "fecha": "2026-12-25T07:00:00-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "4a60b6e8d3",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:40:16-03:00",
+   "notas": [
+    {
+     "titulo": "Milei cierra 2026 con tres frentes diplomáticos abiertos: Reino Unido, Chile y Brasil",
+     "medio": "Diario Neuquino",
+     "dominio": "diarioneuquino.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3p2ZXJRazhOY2pFclRPeFBuQWtFUDc5YUVQYlNGX0FyN1ZUcGk1OGdiVmNvVldGSWVBejdaMS1HY2toRHhIY1dna0tTS3BpbUZqYlBnQjBsSnZzTnlwdjIyVWEzbGFTb0c2WUZVbE1oRElaMW9HM28tNHBNekxfeGNDb0czbklRN0MwREZ2LV85d0hJZUV5LUphVDJWMnVxSE1haS12Ukl3cGhjazNJTjBmc0E?oc=5",
+     "fecha": "2026-12-25T06:40:16-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "e783194db0",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:35:00-03:00",
+   "notas": [
+    {
+     "titulo": "De la “difusión” al compromiso previo: las contradicciones de Milei sobre el tuit de $LIBRA",
+     "medio": "Agencia Noticias Argentinas",
+     "dominio": "noticiasargentinas.com",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTFQxMkhYZVZwR3diTWZrc21XOEU2c1FlLTgwQkNRQjNvZlFvZnE2TFVKY2NCZ05mdEQwX2szdEs5MEl4OGtPWmFaeEhTLXNyaE1wSjBka3ozRFpxMGEwOGx0aXJVejNvUmtUdnZ5Y216LUVscGE3NDJ2VTFTSDk3OUF2QlAwRTRRdDNfZWVPTjlqUUV2WlFaSmdsdi1DVUVRcGZ1ckF2NkVlZVNiaTBQMl9yVXRTamhBMHZxaG1fLUNQdUpMMDNUT3lqWUtBYlllTGNtbGN4QVM4RGlhdHBkTVBlM1I3NFRMS0tuQ1gtWk5ZeDlkZ2hTMjhQMFDSAYsCQVVfeXFMT1A5TWZIcC1Fa1dpRHdFQTdTLXZLazc3V1NZMFZ6NEY4aEJ5NmE3UkpkZjd1Ry1YeDEzemVQRVlzdEtXUFhQVWV0OXBsel9ibE1YVGZnWEhXcjhwTDlrcllxZWFVSVRDY3pNeDRoWFdqckVIODF4LTVldTNkR0gyd3N1VjAxRFhIQnFuNUVhR0thZjFMaGc0X2lRTWYyVlB0QjVqc1RjM0MwZ3V6LTlrVFJ3MkFGajZrQnFmYVdYZ3dURjBoLWxuV0RRc04zS2dZWDZ3bUxmYnBTX2xjM0k5Y2hqdFp6UGJ4MjBmcDFLMno3RGJWWlNaNUxFbDEzck8wX3AyblZwWDR2RGV3?oc=5",
+     "fecha": "2026-12-25T06:35:00-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "031a5bbfeb",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:30:00-03:00",
+   "notas": [
+    {
+     "titulo": "Cuándo cobran los jubilados con DNI de 0 a 9 el primer aumento de 2027",
+     "medio": "Crónica",
+     "dominio": "cronica.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS01kaENiY1RaNjlqbTg3UXdpRWZYazZMVGxBR3R3RjAwTWFJSEFLekJxUUJwUkNEcTJpUDdtY3BTQjRXWXlEdkRicDFjNGVGWno4VFo5TW8xWW1oVzk2d0hKNXRaNmpfQXRVSWoyanQwbzFrZHZKLVhSU09FVGxhaW5LRnM4WFM3NlZwRENwcmVSTy1pREpFUU9mWHZ0VFVKMGlfdVpfS0JHdnc?oc=5",
+     "fecha": "2026-12-25T06:30:00-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "5afe332892",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:30:00-03:00",
+   "notas": [
+    {
+     "titulo": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
+     "medio": "EL PAÍS",
+     "dominio": "elpais.com",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeWREZGxpa091OWwwNUczSC1TcV9iY0R4ZXJQYnJLR0l5aGJlOFRwSFJ2NGFoam1ldnFjWVFmelVidXJXQXIzSUZmc29QLTdOLTdzN3Eyb1E0RUttandPYlRGVzVEV1JTSGZpMDZIcXMtY2g4ZEhsU2VYbjhrQWNHLURPYVJxU1R5bmJ5WWZOYng2Q242UU96SG9Dd3NmMXpJMi11WjlkeUplZk5rSkl3bllYV1hDaG1zdU0zcXRDSENzMTI0SWt3MExjbGNRQkdjdFpZY1dSXzR3MzlTVkNzTVA0bEdqVEYtLVUzR9IBgAJBVV95cUxPZUwySlhnbklFTHRqRXpReGVuWUQySlZiQ0c0U2NqRkRJRXRnWE5rRUI1V2ZDTGlDNThQNzJhbHpuTFVqSzUxU25SMGtibUU4QlBsRksteVVtM2xqSlowUGdLb195MHFJRXZYc0hYZU9ZNW9RQWU3anNkVlNCX2lCbmN4RUZYczJIcGFLbktqbE5xdVBpRThKN2hKcTVxVF9ncGVWdWRBTmM0YVlUWlRtSlZsd3l1TnM3eDBWUGhqeFUtYjBHZHFKd2p6WW9id3pIY3RxQXZsc1h6dEkxU2R1WFZOcWdCNzQ1VFFWTlpNMGNCT2dVMmlSMTFTWnMyazdm?oc=5",
+     "fecha": "2026-12-25T06:30:00-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "5aa92a27a2",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:24:15-03:00",
+   "notas": [
+    {
+     "titulo": "Máximo Kirchner cuestionó al Gobierno de Milei y convocó a la militancia peronista de cara a 2027",
+     "medio": "Diario Neuquino",
+     "dominio": "diarioneuquino.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmpCQmhvU2NxeHV2Q0Mxay1qZUdYQjlDWXkzV1U0b09kaUZfX0l5UFVnd1d6Q0dKclZYNVBDamU2Y1FOVW43UFJfanJOMlBKOGd0UkVDOGIzN002dTY2cTFrdkw4QzN5SG9jWFBUY2IyYVR3UTVSbTRhR09GM0hXbTZoaHI1ODVxbXNfNnk3TDJmc2d1QUQ1UzhZb2xaQ0hSYkJWTkctT3ZaVnhrS2c0VW03WlhPT1NNNS03RVJZdmJQWTI5d3ZB?oc=5",
+     "fecha": "2026-12-25T06:24:15-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     }
@@ -10875,6 +10181,26 @@
      "dominio": "identidadcorrentina.com.ar",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlF1eGlhR2VDSU1SS3ZMUjhwWlFnNXVlUXcySkZLTTBjaVBsdVZCMEpBckIwWGRPeEttanlNcVFpUmIzUW5nRmphLWJpeTBmZWlvZjhva2NucjZfYWhYX3FHSzdXVU1WV2thb1dvSFhrWTNXbi0wWlBwem52VXlsUVE1TEZtbWxMbHQtWlJzVzhlaGpfSjlyV1NSdHZPTTl2Z2FNZFVBSnFMRW55aGtnNlF3?oc=5",
      "fecha": "2026-12-25T06:05:16-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "e0773a9f0c",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T06:00:01-03:00",
+   "notas": [
+    {
+     "titulo": "El Gobierno prepara recorridas por las provincias durante el verano y sumará a los ministros al despliegue electoral",
+     "medio": "TN",
+     "dominio": "tn.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM20xblJ5cGsyQk5NdFI0bWF3dGk3UVNMbjBzVTlyNmU3VHh6LUJnYWV1ZGU4cUFkeEZfbEw2VDNLUU9oR01GdE1VYlRIS2FPc0wtdHhVSE5QZjhQNmhYWFNhbXdqS196ZE1td2FlWjM0cVFWdkhSQXJIclVFSWdHNjRwRE5EZERsTnlwZ2JxM2dONGpLOVE1d3prRHFtSURGMW82N1F5TzdydmNpc2w2SkVnR0dCZ0pJOWF2aXdOT3hVNnhZa0N6Uk1SZ2k1XzZZeFVtQklmajZsX3MyX2N3X3l0MnR4TVlmNGtB0gH_AUFVX3lxTE5mTlhpNnpTWmlMQkxJTV9FMGRyekx2XzMxenlZY1ZmMURMR1IycGJIcDdEQ2llOTl0QXhqMERGeFJZRDBsdWNTTHcyeTRjemN3THlQdXlUZVFxTXY0Y191YnkwSWIyV3F5OXFPRTJZTkNxbjUtT3o0N040VzNKM1JtRTB3cUV4QnlkR0pLS0J4c2g3RXUybmpybGtJR1ROWHhNUGNaSWJqQ0ZzUll2dWVYVWpWcWh1eWdyZXFmaEdpcVYyVzNqdHVpWm1JLWVlNEdzdURHVGsxOWtCbHp6RkVlNW9TR3E4b2FCaWVGVU5yZXBlUzFqcjR1Z1JjZVY1cw?oc=5",
+     "fecha": "2026-12-25T06:00:01-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     }
@@ -10995,6 +10321,26 @@
      "dominio": "prensamercosur.org",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSmd4eUVzaDVzaXhiT21KcFQwQ0RuRElKMVZxX205WHVRby11ZFhVUXRVeks1c2JkSUxlY1Z2NkxsYnJEQXplakJNTGpFMHdvdVY4bTFGWkd2ekJ3bmRBU1o1T29wV0JBV3dMYWxldzVzRVVmQV9fWXRxZ3hyNFNreWRWbDRQWDBLZmdJeXI1WjJxbGpINE85QlBESkUtdGR6X19tcWlsa2dPbDd0OHdOcDNiV05DaFd2ZERYRU5SV0pWdjJFU0JRNjZ4bzFUcUl6bkZPMkFtVQ?oc=5",
      "fecha": "2026-12-25T04:33:01-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "c0919b9d16",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-25T03:57:28-03:00",
+   "notas": [
+    {
+     "titulo": "Milei y la política saludaron por Navidad con llamados a la unidad",
+     "medio": "Informe Digital",
+     "dominio": "informedigital.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjlQMndLbVZnTF9pbWJ6ckdYbFQxWjdMS0xOSFR4dF9KUjdRRDV1QUpCMHJHUlE0bzBwRXlFNy1TRmduYk9xUl9MQ3JVVmZWN0FfRmN4OUM5T00yTjVpM0ttVHEtM1dncFAzYUNYdXh6SWhXeHhXc1o4TXE5WlVfSVJfMEoyUms5Q3NxNFdxQ3dpdC1RZWg4UXZxaWZLQQ?oc=5",
+     "fecha": "2026-12-25T03:57:28-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     }
@@ -11350,6 +10696,26 @@
    ]
   },
   {
+   "id": "b63fe117f1",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-24T20:44:26-03:00",
+   "notas": [
+    {
+     "titulo": "El Gobierno cerró 2026 al día con el FMI tras pagar US$ 332 millones",
+     "medio": "InfoTec 4.0",
+     "dominio": "infotecrealico.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjV3R0otOUV3QXNOOS1ydFpZbHpWdFRvRk8xenQ1Q0ZNY082QXRQbHgxd0g1WkZYUHpZZUxKREljSjRFZFRXZjJ5NS01TjA3VFB2MTFBcl9samlpUndjdG5FODNGZG1mQ2NwZERvTFM5NVRLcjBvb3YxSzRtM2NBdThPenV2QkZoQmxzNE5fckMya1BXMUtGTkNJYlV0XzNoZ1VhWG5RbDdjZ3cwZV80VkhRd9IBqwFBVV95cUxOZEd5ZzlrWXRFMGVERXZNb3RmVHE0OElrYVNpS0hYNnloZkRTdEZpbDJMWE5fcjFQUlJTck9YT05EZGVvMVZqZmNrd1lSQXQxXzJhcTNQMThTRmlBV2xjUXNpMlpHMGszYTJJTVYwSXd6OGE3TVIyYldqOTJRd254endibUlfbHotUUFOU3hyZEZyOElCNmdOTkRQUFB1UnQxUV90SXdIWTF1eVU?oc=5",
+     "fecha": "2026-12-24T20:44:26-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
    "id": "4b4ebd58c1",
    "pre_semaforo": "naranja?",
    "prioritaria": false,
@@ -11364,6 +10730,26 @@
      "dominio": "diarioepoca.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUZ4VE4xM2hOMWllWTJ1d0U5b05keEVfMzhqQ2g0RHA2OEVsWmMtWnlvZDg5RTcza29WTDNKanBKcldwaTJCNmREUF9SMlFIMXFfVmVMcDM0cmJ2U1U2SHVwZ2MxQlQ5ZlZQMzNrbGJFay1zLWtOU1B2Ty1GaUdlRzFWMjlENFZkXzlDb2t3Q1U1d2s3OFRYTXRadnpzU01reXlJbDBhcTNUZW9pMTNabA?oc=5",
      "fecha": "2026-12-24T20:38:42-03:00",
+     "lista_seria": false,
+     "fuente_tipo": "medio"
+    }
+   ]
+  },
+  {
+   "id": "cf97f56d0f",
+   "pre_semaforo": "naranja?",
+   "prioritaria": false,
+   "medios_serios": [],
+   "cant_medios": 1,
+   "cant_notas": 1,
+   "ultima": "2026-12-24T20:30:04-03:00",
+   "notas": [
+    {
+     "titulo": "Salta y Jujuy denunciaron a Nación por los cortes de luz",
+     "medio": "Impacto Castex",
+     "dominio": "impactocastex.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlItLUdWWl9idDUtOEF3U1hvMm0xc2FUOGwwX0pXVk0tbktZTnRWWTdUWEJxMVlyRHRQSFlVWklYeGxTU3Nqcm9IdENRUEMzQ3cwb29FdTlPWERsTzlPekN6a1B4elFMRDFhTDY1YlNpbUpTNHBfd1VOV0RhR1NYTnlBNVA2NUI1V0hhVk4xM3NSZ1pfSHl5aElvMk9lOWZ0dkE?oc=5",
+     "fecha": "2026-12-24T20:30:04-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     }
@@ -11704,426 +11090,6 @@
      "dominio": "losandes.com.ar",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdlROUVQzNVhvcVJrTGtNTGJ0NTYzdkFveFJjb0lvRDFCMzdicEFvSEk4UEFzOTM2aktZM2RFTXpWdklncWhtYzhQSzdldHphV0xYQ0tuNE9oTUJYWnJTX0lNLTdHS09SX01LZHB6REQ2b292ZDlKQnRPSUZBZWQxUUltYk5hY3lpaWZjeVJMR25RaGxjbFVYT0ZSNW5OaUpqYVJtUWVNaUF1LVB0d1ZXMzFMcFpoVXhjLTVlSUNvYkhsYTVG?oc=5",
      "fecha": "2026-12-24T19:07:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "39dbc0c3e5",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:06:15-03:00",
-   "notas": [
-    {
-     "titulo": "Milei no aplicará en enero la suba de impuestos a los combustibles",
-     "medio": "www.examedia.com.ar",
-     "dominio": "examedia.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbU1sOGVOU3UxUDB2MWwwcF9MVERfTl96QS00YjZ5SklpNWFMNjVkTG5OSnF3SHBERDN1TG5lYjNrX3dsLVFEUkVNREotMldUX1VmOTVCU2JRM2NfSFV0OUdaSnUxWUNFbG0tU0JwVGoyRGt1NHJLWU11SVo1bHQ4WXNXQTVMRmVtMkVjRUYtc2NYRlZJTWhuT0otemxObkZhOU1DU1E5MjZoWkk3NFhCQUxPYWtCdw?oc=5",
-     "fecha": "2026-12-24T19:06:15-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "5c9c1b24e4",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:00:10-03:00",
-   "notas": [
-    {
-     "titulo": "El Escenario Móvil de Cultura recorrió más de 7.000 kilómetros -",
-     "medio": "elsolnoticias.com.ar",
-     "dominio": "elsolnoticias.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmxCLVpSdFM3RW5lU3VnbFpFeFFaUVFHaGY0WXI0VXpkX1RQeXBTalV0bTlEMlhCdmpHR3QyaFAxSEplX0JQQmFmQlRtcUx4WTlDVkF0VGlDYlZwXy1XWnhOMDlkdElOODZsOXZKWGFMU056NDcxcF9Tajh6Vy1FQUFKU0FwQTEwSXJ4WFBwQzBmTGh6WFpZ?oc=5",
-     "fecha": "2026-12-24T19:00:10-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "0826150698",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T19:00:00-03:00",
-   "notas": [
-    {
-     "titulo": "El tráiler de El problema de los 3 cuerpos lleva la pelea al futuro",
-     "medio": "Cultura Geek",
-     "dominio": "culturageek.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yS0l5NjdVcE9VUll0OWlqSWFUTXJQMGxNdHA2Y3pPZmU1MWtnOEZPVzYyOXE3SDJpaWFWVTNJU1JVZ3ZzV1lvZGFWdHZodkh5dTdxdEZtTlU2UnpjLUVkOXBLTGpaWjJnQ3pzM1lUd3IyY212?oc=5",
-     "fecha": "2026-12-24T19:00:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "e825f6b57d",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:56:25-03:00",
-   "notas": [
-    {
-     "titulo": "Estadísticas de Revista de revistas : ganadería y agricultura, n. 49 (mar. 1922)",
-     "medio": "BCRA",
-     "dominio": "bibliotecadigital.bcra.gob.ar",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMG8zZTVtbjZyTWJwcG9WZGVNRGdWdXpnbFhSZUZNWExJdG01b1lhaXhSMF9CR0VMMG5iMVNScWpQVDVTdjBsWHJFdnJ6MUdrVW5oaWdBMzNialRKT3FMRzlnUVBqazZueEJESGI4MTZkbk00cklTMm15allsdWUxQWdKRnU2bU85SUJQOVlDR2RBa2FDYVVObFlycw?oc=5",
-     "fecha": "2026-12-24T18:56:25-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "84676b8396",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:47:00-03:00",
-   "notas": [
-    {
-     "titulo": "El riesgo país cerró estable en 792 puntos tras la última rueda semanal",
-     "medio": "Diario UNO",
-     "dominio": "diariouno.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFpWMk5fWlFJMFM0TUJ4eDBEenNzUDM1WTlvaXZCcEVVX2RBMUJYcjdfbzc4eG5NVDhZMnVFQ3BkQWxINUJYUkcwc1N1dHpvVDNkbldQWlpLYjJWVUxHNlJMbkNlOFhCOGtaeDIyOUsycEFpRzNqSkI3TUJMTklZcnRTaEpsVGhLZmZJbEI3X3R6QTVBeGRjMHF2b3R0YlZDS2dMc3FXVW9XSi1QX1ZF0gG0AUFVX3lxTE1qdU5jX0FZUWQ1dVg5bi02bkFiWmFGQzNRUllQWWdvYl9JMWJYanJQRXJ3ekhHWFk1TjY3MFZSclNhR3lYRlFZTjBJa1E0MTFzVFFZMGs2cURmSEszcHAtRWNjWGZTM0ZneS05c0NWWFcxRlcxU09lMmo1MXlxWXlRazRNQm9pbWhwcWkyNkhDejZhVktWdTBjVlJVWWtIMzFCYXd5MEFITGVmamtRU0Zla1RCaA?oc=5",
-     "fecha": "2026-12-24T18:47:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "c9b8da964b",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:46:30-03:00",
-   "notas": [
-    {
-     "titulo": "El mano a mano entre Pedro Rosemblat y Javier Milei tuvo picos de más de 726 mil espectadores",
-     "medio": "Semanario de Junín",
-     "dominio": "semanariodejunin.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONlJ4M0hBWUlRT25rZ0NTaEZuVjY0aER3Tjc1bmJ6WUxSOGRKcjUyekRsbEtQellNZmdLNzlPOUVDOERBZzdGRGtjdm1UZWxfbGFUUmgycm11by1fNVpJRDR3ZWwwYjVtMndRZWdwMHNuREJLZWhyOUd2bXltemhQcHVJUHd2dXYwXzl0ZXpBVS15bE9tNkF6dDRMTGJoRTdNbFM0Uko3dkFfYVNHUDdQelllcExqcHlpcVFTOVNRYUwwY3ZYMWFjajNFWEx3Mlp0dTJJ?oc=5",
-     "fecha": "2026-12-24T18:46:30-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "004a6dc2e3",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:45:02-03:00",
-   "notas": [
-    {
-     "titulo": "El número que miles de estudiantes rionegrinos aprendieron este año en la escuela",
-     "medio": "ANR :: Agencia de Noticias Roca",
-     "dominio": "anroca.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMU5JQjNHZnFsNUYzU2FyTC1uN2UwYzNfdk5jZlFNZXV3RzJmenlaNVd2eS1XanliRFZDSF8yWTB0czhRamdzU202STgtN2hndmloNVc3TUEzSUdvaUpDYTZzV0J0bElvYktNZWlnTkhaa0Zid1ViR01rM1FjQmJlQ1dObUg4cmlIWm83OTdjZTB5Q1I4NlVYR3V6bDU4VHRicmQzNkhPMHpWWm1oQXRBbjQwM1oya1ZNTFVpSXkxU1Q2M0dCdU9TVEMtMVZzLXPSAdQBQVVfeXFMUDB2ZS15MlMyUXlmZTRDQ0czTDFOVW9ua2xMWFYxV0QxcHJtTGtYUnQ2NUxuc3FFeHhMLTk5ZFE5aGd0R0haakRFODN0S1FJcVFoeUNRdDE1ajhPeHBaVExmWFB0NEx3NURpZndnbFVXRjU1cW5JWWhvem5TTFRvVXY4NHZZVnktZ3Y4QzdrRGR0TTZNS3JQU3JMQndMMTdQYlcyd28tcHNyNUJDZng3Q3ItNUlhZ0dncjVWR3diRnRmWW9VN2ZkUGpZRS1QMm11OVc2dnE?oc=5",
-     "fecha": "2026-12-24T18:45:02-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "4dc2dcc3c0",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:32:00-03:00",
-   "notas": [
-    {
-     "titulo": "Argentina Azul postuló a Carlos Traboulsi para las elecciones presidenciales de 2027",
-     "medio": "InfoTec 4.0",
-     "dominio": "infotecrealico.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY2dxdVkzZzJmS284X1FvdlB1Wm5JSngtdF9oWnRxNWFhXzJ6NGFoNV9CNTZqRTJKTFh2Qy1LMElOc05TXzRIcUpOd1ZGWVE1azR5Zk5Ja2E0V1U1b1JwclFEWGxsdFRSQzFqbkZXNkZYNzB4UFhIT0tVMmNBZUM1Yk5IblBSVzJnVDVSSXZOZ1NSOEZkLWN6ekdTMU12VmJoUVRHT0xuMEhuRjU2R1VmNEFHRUZDeU5fTFNYMWJQMkJIY1RH0gG8AUFVX3lxTFBYNU9SWS1rWnA0VTMxYnRKUUVVYXhfTkNkVGJCcjhtSzUzRy1vakZCX2U2by1uZkxUNTBzWVlfWG40M3d5TzZsVnBaN1lDT3dBQjdQR2pNU3ptc0dkbWRIZHlxUHc1QnZfYXR2blh5ZjJuVXVuLVFzd3FMMW1kNTdYZTI5OHVYQS1aUFd1eWFHdzlZSVM4MWlYclVqNGJsVnJ2czJCd0E3eDI3eE1zTUhheDN6cHliRGdacG1O?oc=5",
-     "fecha": "2026-12-24T18:32:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "8dd83ab96f",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:31:33-03:00",
-   "notas": [
-    {
-     "titulo": "Esteban Bullrich expresó su preocupación por Milei: “Debería unir a los argentinos”",
-     "medio": "El Intransigente",
-     "dominio": "elintransigente.com",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOby1aeHptaTRtdHowaVVLM1pGdlBSMUNKSlRkcUVWdWNWeFZwWjRfWXBvWjBfTUFDbHJGYVZRWjFvU1ZFSkg1dlB3LWdodEZXYXkwUjNBVTFsbUxuR05ZcDhBUDdibE9FSEFJbS1NNUZCQThCUEMxXzBHZkpsUmhjUlo1RnpJYlptMUdxZU9pQnFwd3NFQk1jZVowSEFYaFZWSGhTV2Jadzc0a2c?oc=5",
-     "fecha": "2026-12-24T18:31:33-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "da3cb5d8a7",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:31:00-03:00",
-   "notas": [
-    {
-     "titulo": "El BCRA no compró dólares antes de Navidad, pero las reservas marcaron un nuevo récord",
-     "medio": "Diario Mendoza",
-     "dominio": "diariomendoza.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVRDYVRibkg4RHotbEZWOG1jUjZ0OWxfeDVLc0NLNWdkdmx0RGx6MVB1bzNIUFRpOUd5akVlVWpPWjI3NVp5YnhGRkNYUjgwcUhlZkpWbGJOdU01WlhFWUpZUHZXdW44VHFaTFhWRzFvTjFnaVdBRTRMTm9zRWJ1MWxLM1RMa08tYlllaHBaZWpTR0E0RG00TkRDcVhFSXRKQTQ1TWE0dFVQWi14ekF6YXJWQk5iSEN4bjFqbmhYY9IBxAFBVV95cUxOdkNKeTc0NXdrQWZEdGYyQ1pfd0tZRUF3NWZYWlgxLXl0NmQxakZ0MjhZdW9jTm5rRkdHa0RzTkhuM2dDME5nZ2JXbl91OWlDeXlmNTAzZFlmTmxfWUp1NE5vTzlfZ1BEb2JhNE03aERZUGxLbVhKLVc5dXpJMkY3blFVal9BSWl0WXk2VVRFdENPZGtOV3hXTVR5WEQ5VVpJY2dlTUk2TTl0emU0Z3FKWTEzVVBBV2dyb1RoNTdMVXZWYmVH?oc=5",
-     "fecha": "2026-12-24T18:31:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "637f7e214d",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:28:55-03:00",
-   "notas": [
-    {
-     "titulo": "Apagones masivos en el NOA en plena ola de calor: Salta y Jujuy exigieron a Nación sanciones contra Transener",
-     "medio": "Diario Río Negro",
-     "dominio": "rionegro.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWmtXWVdqOFRrZjMwOTY1Z2RvSS1rRWdGei15WUJaWjBfRndOZGhXaWJJY3hCckhIcS1HR2ZXZ04zajBGbWhRQXdDTVBqQWt0WFQzSTg0TFN1Y3kyblh2Sng5TURGTXRJRHVSZWlLanBuWFNWek1hZEYyZ0FUNnA0T1lYNGp5RVJ2VzlnaDllX0s4bklQeVNEWl9lbld1OEpVT09YbXdtd3YyZ3RXNDhCNk9XYUdYX1JVT0dTbE1QNDNYSG9PUnVyUG1DU2t6SktoalFyNW5Pbm5sOVEwdVZSZjMtLXBJSVVQcHfSAfIBQVVfeXFMUG9JNERaeHJYdTExekJmX0puTHNTNUhLQmRmbmRuNy1RQUNvblkzN2VSdEpONTBqZmY5YkI2WkVnaUFjSy1YUlE3SFNleXdrYThVS3NnMEROLWdGZkp5MV9EcWR0b1ZBYThsZTVJRXFxT1ZQaDE2U0cyZkhBQ0p0dkZyYXRkMVhFcVA0RU5MNV9xT1c2R1VhdkZNZHk3by1UZkpJSzJNbjZVT3hyWHpHdk5ZeFU2SFI5OTNDS05fMWRQRXR2dXJBZE43TU1BY19fcUtEZjVSRmRheW5IS3FzN1dKSXJjRmNoQnplN1pmQkxidFE?oc=5",
-     "fecha": "2026-12-24T18:28:55-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "b9b15428ba",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:28:36-03:00",
-   "notas": [
-    {
-     "titulo": "Bullrich encendió la carrera electoral en su saludo navideño: \"2027 salimos con todo\" (mobile)",
-     "medio": "Mnews diario digital",
-     "dominio": "mnews.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObm9JVDdMcmtGODNvZmF2b1NWYlRVUnVCT25oa1BicHBrWkt1dmxXMHh0QWUwV1JzYWRNNFNhWFY1R25UWlQ2blhWWkVtSzhRbDdzRU1Ld0g0eFRVOWE3V0ZqM2tfckViTDZfcDhXQzNfVklHWW9TNTgweFc0YWR2c0pxMG82N0h1Sk41ZlJvTURzM0U0RTRXQUpvb3FSc2tLbF9JcUoxT2lyQzB1cG52M01na1VteXVwLW5jcA?oc=5",
-     "fecha": "2026-12-24T18:28:36-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "a2b2de65dd",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:26:35-03:00",
-   "notas": [
-    {
-     "titulo": "Mendoza, entre las provincias donde más repercute la política nacional: qué dicen las redes sobre Milei y el G",
-     "medio": "Mendoza Today",
-     "dominio": "mendozatoday.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRmtxLUkxWlFrZTVIUUJURTRtZmU4ZDBtRFlwYXZtTUFKZ1NxQmlpUTdZQ0R2eklNRUNBTVBiX1ZNem9IT1FDNEs4U1Q4bzY4c0M2b1pKZ3BKZTU0eHNTWmNCYVVXc29PaFZjVnNVc01Od2NmQnJFUWNTRW5KeTZVZHk0b0Q0YUhkOWxicjNjakZFYlViOHQ5VDZ1TFdhSG9EWGRDY1l3bXJBVTFLZ3N6TlpCam1uVGp2RnVNWDFJYWlsTW16MUc5dTM5V1RSREVpay1tcE5SRG8xZWlBSF9mdDFUYmx0SXU30gHiAUFVX3lxTE9QZEtYUF9zWnZveXI0SFN5Z0JhdGlMa05wek9nOHpZVEdSakwxNVdKTmxxR0ZQN0llR2k0a3NlakE1a3RaTk9fb05IVDJrYzQ1a3NNZWFWRm9zeEppcDN0LUtmeUNwZUFNN2pUM09tMFFUelFudWVBZHJDOGgxVnB1VVBkMHhGUVFGYjJWemlfQWl3em0xYU42eXBlMjlQOXc0TWpxZ3Q0UWpWeWE3dDY5bGJGTUJDM2QxUllOYi1mZEdvck1YVnVzeTF5N09JU1dMOVRPMTJCOFFsY05hdzB5TVE?oc=5",
-     "fecha": "2026-12-24T18:26:35-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "d4ca52f38e",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:26:04-03:00",
-   "notas": [
-    {
-     "titulo": "🇦🇷 ¡Tensión en el Congreso argentino! El presidente Javier Milei se burló de los legisladores de oposición al hacer gestos simulando llorar desde uno de los palcos, luego de que se aprobaran el Presupuesto 2027 y el proyecto ‘Súper RIGI’, que busca incentivar grandes inversiones en el país. La oposición respondió con silbidos, cánticos y reclamos durante la sesión en Buenos Aires, mientras Milei celebraba la aprobación de ambas iniciativas impulsadas por su gobierno. 📹 HONORABLE CÁMARA DE DIPUTADOS DE LA NACIÓN / VIORY #Argentina #JavierMilei #CongresoArgentino #Milenio",
-     "medio": "Facebook",
-     "dominio": "facebook.com",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZG1IdGFTRnFnYmNLSi1FTk1XQWdkVUJQc0JsWTRNU1ZUcm1BMlZ6bEZBUjB1QzNqMTNjMkxoQklsMGdjYkV4UkpCVndva0dGcGF1dldzTUZodFVrcWJFdmRMNE1hMVFOR2lPVHZfLVZrQlBlRXBSUGh5c1pjZWprTno2NVBCTDdlRTVaODZZbVdSNXVCSnNlc2taZlprbFU0TU45SjJBcHV6YkVtYmQ3WDZTLUltc2xFTDBBU0kySGVkQzVVRWp6TjJXdDBPY1dSWHB0bXBYOWJoUGg3eVoxTVR1VTcwa0o3?oc=5",
-     "fecha": "2026-12-24T18:26:04-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "eca59fdfda",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:25:32-03:00",
-   "notas": [
-    {
-     "titulo": "Sindicalistas que impulsan a Gebel marcaron su frontera: “El límite es Milei”",
-     "medio": "El Argentino Diario",
-     "dominio": "elargentino.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNjdmMXBBV0M2MG5Fei1CMVMxRzFfZldSS0FJR3dKM2hLSm5tODdrTTgtdUVYbE1KWUN4RkVFY3MxQkR1dlBCR09LSVgxRmZXeFVzbHlHYWhJZnFvTW1QemZOZkZmaVMxVmoydC1MX1FxdE4zMFZBU0R5cnB6VDA2Tl9kcU5TZUxIS2xab1dDNmVWQ2xlaFQzTTAwaVpDeGpaUjRCX1UyTWEtR3RYSWJ4SEhGZDJrcjhNNjVPZWtRQQ?oc=5",
-     "fecha": "2026-12-24T18:25:32-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "068ef19848",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:25:21-03:00",
-   "notas": [
-    {
-     "titulo": "Fue a los Juegos Olímpicos de Beijing 2008 y ganó un premio Olimpia: quién es el deportista argentino detenido en una causa de narcotráfico",
-     "medio": "TN",
-     "dominio": "tn.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSldJenhyclRzSUx3Qk00UE12bFJCai1idWdxTk5uaVlYNktnaklicHRLZ2R2NzVpMi1pYl9RWmNhamhwZ25wVTl5ZUZfazBDaXZpYUlzRW82OGRpTmZxSVRjRnlvTWM4UkpLeGVDV0ptMjV4bEJMdU1wNzlrWkRpT2hnMWdtbThoWUhUNEpPTVdxQUNSaUE0YVRGV3l0VHlDSW4zQnNQSUFITVhFQWdqNld0TVdUMVBScjRpMlVNUERVWVlyOVViSF8zOTcyUVNJN0RqR0dVYVJVSFpKWmFuTmlVQS0yYkFjOXNjMFlWYkFfWGZvSG9Va2JzZnZVYngtWFo1S2Z0cVhSZk01eDVoQdIBpAJBVV95cUxQdGtoNWtHZllXY2JBNHc2YjZCa3ZrQmdXTjFBUzg0X0Z2VEhZWmhubDA3UkhfUnd0S0UzYW9tRUVGeWM1WHJGWjNKaHFJQ3Y5NWt5VkhPY1dEa1BkT0dmY3RwYnRQNC0zXzRpM1l3aFhEc0tWcVlvRlUxVjgzek92djl2SXlvaDBHVkZNc2lUTXA4RVVCRW5FUHdhaEN1bGlENnpPNU9pYy1IRjF4MTNkejFJQlkxa3JyYktjcU9WTm5DaTEtRmQ1RXk3bHZla3dEaWhOdnRhb2VyX1o2SERZY3RkZ2FMZzVjQVJfdWRNOVdfTU5nUU1qSWo4Ym1oZmhmRl9EdTkwTlk2Z2RjWkE2Rzd3X0gyU05ZTEF3TGxLdnZXTGI3?oc=5",
-     "fecha": "2026-12-24T18:25:21-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "c615a388f2",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:16:58-03:00",
-   "notas": [
-    {
-     "titulo": "El mensaje de Mauricio Macri a Milei para 2027: acompañará las reformas y marcará 'lo que hay que corregir'",
-     "medio": "Mnews diario digital",
-     "dominio": "mnews.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY21Denl1dVd1UUVILUFfZVEwUWs4NERtVnlVYWRXSmVGRGtxR3JSMzFLSTI2SUhaQlRDZEI3djBnOFBFZktmX0h1R042T2dKUU9qTE9jZ0s5bFZqb2VZUUdOS01pWFNUSF9BUmVSNjFHRzFScS1iWXh1OXRhS2l5bW1Jd0lSME85QzFxUzdzem1JMHJUS3B1djdJR3k0cGpSSDBlWE9wUnZxQndLZC1qRlkyNG9USWI5M1JOZ0ZfRTNmSTdWLS1Ibm1EdFN2a3gybE81Q2pFVlVkUQ?oc=5",
-     "fecha": "2026-12-24T18:16:58-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "bd2d3c0389",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:15:00-03:00",
-   "notas": [
-    {
-     "titulo": "La Iglesia le pidió a Milei diálogo y consensos en medio de la disputa por la pobreza",
-     "medio": "LA17",
-     "dominio": "lu17.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFBzRDNfUXAyN1U3VGxUM0lGWk5KcGVLdHlabktkeFhUYXF2eFgyUGVFYXVrajFzenJkSk1ETzNKRllaMVk5TmU0MFIwNVk5dEJITm1pWVoxUHk5eVpwMl8wY2d4aGxmRFppcC0tUUhyblJISTN6LUpiWXgyRC1ocHBGQTB4azRYUWpGNC1GZU9LdVVxaENubVRNcnVwLWhEbGp2VU5FTEFUVXZZYXFsdzZRVHlRd1R5QWs4?oc=5",
-     "fecha": "2026-12-24T18:15:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "c4ed1cad32",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:14:14-03:00",
-   "notas": [
-    {
-     "titulo": "Hamás apuntó contra Javier Milei por sus declaraciones sobre Israel y el conflicto en Gaza",
-     "medio": "Canal26",
-     "dominio": "canal26.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNVMtLUdkc2RUMkZJWXdGbnR5Mk91VndTdTdVcjJOSXpZQVIxYk9LaDd1LUNrcWYzZ3lWZGtjaVVQVVZ2VlFPTDZ5TDd4YlgxSm9lTl91NS1hemN0S1NucFR1SXVBZXVicm52VW5BckNFQWQyR19xZzU2dy1HXzYyeTBCUFUtamE4T1pWYi1QREVQNkxoZWlZMnFUYzh6LTZ5bkdmTXp3WDE3dUtPbmVNbGxUcnVmMkxxTVhaWVdwdXk4T1pGSl9MakdZSFlGWFg1?oc=5",
-     "fecha": "2026-12-24T18:14:14-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "03ed150e01",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:10:00-03:00",
-   "notas": [
-    {
-     "titulo": "Spotify probaría un botón que arma la playlist de un artista completo",
-     "medio": "Cultura Geek",
-     "dominio": "culturageek.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91ZkowRjZEdzByQmlFVTdFSjd2bDhDd0ZiZ08za2NRTEhUeV9pWTRzSkJnSnZLVFNYRmlDcjkxaW1IeGlpX3Q4SEx6RXlzSVl0eHJlSkV1STE2aVp2RWhiTVZucDExc0hyRG9vNlp3?oc=5",
-     "fecha": "2026-12-24T18:10:00-03:00",
-     "lista_seria": false,
-     "fuente_tipo": "medio"
-    }
-   ]
-  },
-  {
-   "id": "163359ca1e",
-   "pre_semaforo": "naranja?",
-   "prioritaria": false,
-   "medios_serios": [],
-   "cant_medios": 1,
-   "cant_notas": 1,
-   "ultima": "2026-12-24T18:08:00-03:00",
-   "notas": [
-    {
-     "titulo": "Argentina saldó US$ 332 millones con el FMI y completó los vencimientos de 2026",
-     "medio": "Vox Populi",
-     "dominio": "voxpopuli.net.ar",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTlLWmNUNEJDWGlsS2ctYUFLWWVjcHdtRjFadldFa1BnaVdmeHN4N3A2OXczVjM1eVcyVXZqbFl2ZGp1cmhiR1RqNEI3QWR2bVBiTFJUbnA2WV9ZamZjUGZfSE85OFZKOWdZMnA5VGdFYW0zN1o5S3Ric0FwRUUzeGhJdWhfOFR0NzI5bG4yT1NjclVSMTBMc0Ezak1wbkVjcHFhYUFGNDRKWEE1X2t2VjdDTQ?oc=5",
-     "fecha": "2026-12-24T18:08:00-03:00",
      "lista_seria": false,
      "fuente_tipo": "medio"
     }

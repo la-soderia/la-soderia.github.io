@@ -1,0 +1,244 @@
+{
+ "edicion": "2026-12-25-15",
+ "hora": "2026-12-25T15:20:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "litoral-inundaciones-atn-19500": {
+   "estado": "ok",
+   "motivos": [
+    "La portada salía cortada en el PNG (la palabra INUNDADAS quedaba fuera de la placa): se cambió por otra candidata más corta, con la consecuencia para la gente al frente y la plata en la placa 2.",
+    "Se reescribieron las placas: el reparto provincia por provincia en la placa 2, qué son los ATN y quién no recibió en la 3, y los desplazados con el reclamo de la UTEP en la 4, con oraciones de hasta 15 palabras.",
+    "Las cifras de evacuados por provincia no coinciden entre medios (Corrientes 750 o 2.660): no se usan; queda solo el total de más de 9.000, confirmado por dos vías.",
+    "Transcripciones revisadas: no suman una voz utilizable."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "$19.500 MILLONES PARA CINCO PROVINCIAS INUNDADAS",
+     "despues": "MÁS DE 9.000 PERSONAS FUERA DE SUS CASAS"
+    }
+   ],
+   "placas_nuevas": [
+    "$19.500 MILLONES PARA CINCO PROVINCIAS INUNDADAS",
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto giró el Gobierno?",
+     "texto": "*El Gobierno nacional repartió $19.500 millones en Aportes del Tesoro Nacional (ATN).* Córdoba recibió $5.000 millones; Formosa, Misiones y Chaco, $4.000 millones cada una; Corrientes, $2.500 millones.",
+     "fuente": "Distribución de Aportes del Tesoro Nacional, diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué son los ATN?",
+     "texto": "*Son fondos que la Casa Rosada reparte a las provincias a discreción.* En 2026 sumaron $235.500 millones para 16 provincias. Misiones encabezó con $37.000 millones. Buenos Aires, La Rioja y Tucumán no recibieron ATN.",
+     "fuente": "Aportes del Tesoro Nacional, último dato disponible de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Cuántos dejaron sus casas?",
+     "texto": "*Más de 9.000 personas dejaron sus casas por las crecidas del Paraná y el Paraguay.* La Unión de Trabajadores y Trabajadoras de la Economía Popular (UTEP) pidió reactivar obras frenadas.",
+     "fuente": "Defensa Civil y centros de monitoreo provinciales; comunicado de la UTEP del 24 de diciembre"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿En tu provincia hay obras para frenar una crecida?",
+     "texto": ""
+    }
+   ],
+   "fotos": {},
+   "copy": "¿Tenés familia en Chaco, Corrientes, Formosa o Misiones? Más de 9.000 personas tuvieron que dejar sus casas por las crecidas del Paraná y el Paraguay, en plena Navidad 🌊\n\nEl Gobierno nacional giró $19.500 millones en Aportes del Tesoro Nacional (ATN) a Córdoba, Formosa, Misiones, Chaco y Corrientes. En todo 2026 los ATN sumaron $235.500 millones y los reparte la Casa Rosada a discreción.\n\nLa UTEP reclamó asistencia inmediata y que se reactiven las obras paralizadas. Te contamos cómo se repartió la plata 👉",
+   "fuentes": [
+    "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/ (el Gobierno nacional distribuyó $19.500 millones en ATN; Córdoba $5.000 millones; Formosa, Misiones y Chaco $4.000 millones cada una; Corrientes $2.500 millones; en 2026 $235.500 millones para 16 provincias; Misiones $37.000 millones; Buenos Aires, La Rioja y Tucumán sin ATN; más de 9.000 personas desplazadas)",
+    "El Destape, Cadena 3, iProfesional y El Argentino Diario titulan el mismo giro de $19.500 millones a cinco provincias (data/crudo.json)",
+    "https://www.swissinfo.ch/spa/m%c3%a1s-de-9%2e000-personas-evacuadas-por-inundaciones-en-argentina-en-v%c3%adsperas-de-la-navidad/92589659 (EFE, 23/12/2026: más de 9.000 personas evacuadas por inundaciones en Argentina en vísperas de la Navidad)",
+    "https://www.eldiarioar.com/politica/utep-advirtio-miles-familias-litoral-pasaran-navidad-evacuadas-casas-inundadas_1_13758735.html (comunicado de la UTEP: asistencia inmediata y reactivación de las obras paralizadas)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+      "cita": "La distribución incluyó $5.000 millones para Córdoba; $4.000 millones para Formosa, Misiones y Chaco, respectivamente; y $2.500 millones para Corrientes."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+      "cita": "El Gobierno nacional distribuyó $19.500 millones en Aportes del Tesoro Nacional (ATN) entre Córdoba, Formosa, Misiones, Chaco y Corrientes"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+      "cita": "Los ATN son transferencias discrecionales que la Casa Rosada asigna a las provincias ante situaciones específicas."
+     },
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+      "cita": "Desde el inicio de 2026 hasta el último dato disponible, el Gobierno envió $235.500 millones en ATN a 16 provincias. No recibieron recursos por esta vía Buenos Aires, La Rioja, Río Negro, San Luis, Santiago del Estero, Tierra del Fuego, Tucumán ni la Ciudad Autónoma de Buenos Aires (CABA). Misiones encabezó el reparto anual, con $37.000 millones"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+      "cita": "Las crecidas de los ríos Paraná y Paraguay y las lluvias de los últimos días mantienen una emergencia por inundaciones en el Litoral argentino, con más de 9.000 personas que debieron dejar sus viviendas en distintas provincias."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/utep-advirtio-miles-familias-litoral-pasaran-navidad-evacuadas-casas-inundadas_1_13758735.html",
+      "cita": "la UTEP, que reclamó asistencia inmediata para las provincias damnificadas, la reactivación de las obras paralizadas y la aprobación urgente de la Ley de Emergencia en Barrios Populares."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+      "cita": "Las crecidas de los ríos Paraná y Paraguay y las lluvias de los últimos días mantienen una emergencia por inundaciones en el Litoral argentino, con más de 9.000 personas que debieron dejar sus viviendas en distintas provincias."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/utep-advirtio-miles-familias-litoral-pasaran-navidad-evacuadas-casas-inundadas_1_13758735.html",
+      "cita": "la UTEP, que reclamó asistencia inmediata para las provincias damnificadas, la reactivación de las obras paralizadas y la aprobación urgente de la Ley de Emergencia en Barrios Populares."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "El reparto de ATN sale de un cable de la agencia NA levantado por varios medios",
+     "resuelta": true,
+     "como": "Lo publican también El Destape, Cadena 3, iProfesional y El Argentino Diario, y Radio Dos Corrientes da para Corrientes $4.500 millones en dos giros de diciembre, que cierra con $2.000 + $2.500 millones."
+    },
+    {
+     "placa": 4,
+     "dato": "Evacuados por provincia distintos entre medios",
+     "resuelta": true,
+     "como": "Se sacaron las cifras por provincia; el total de más de 9.000 lo confirman la nota de Infobae (NA) y el cable de EFE del 23/12."
+    },
+    {
+     "placa": 3,
+     "dato": "Foto de la placa 3 (calle inundada con un mural): no se pudo confirmar la ciudad",
+     "resuelta": true,
+     "como": "Es de la nota de El Ciudadano sobre las familias del Litoral evacuadas y la placa no dice dónde fue tomada."
+    }
+   ]
+  },
+  "noa-apagones-salta-jujuy-transener": {
+   "estado": "ok",
+   "motivos": [
+    "La placa 4 tenía una nota interna (\"todavía no respondió en las notas\"): se reescribió con la respuesta de Transener, la otra parte.",
+    "La placa 3 afirmaba que Transener redujo sus inversiones: es lo que cuestiona la denuncia (un recorte del 25% en las inversiones exigidas a la empresa), y se escribió así.",
+    "La placa 2 suma la fecha dentro de la oración y que fue el segundo apagón en seis días.",
+    "No se encontró respuesta de la Secretaría de Energía en las notas ni en búsquedas propias: no se afirma ni que respondió ni que no.",
+    "Fotos revisadas: la 07 del banco es un montaje de tres fotos y no se usa. Transcripciones revisadas: no suman una voz utilizable.",
+    "Se corrigió con correcciones de texto y no con placas nuevas, para no perder el encuadre de la foto del cierre."
+   ],
+   "correcciones": [
+    {
+     "placa": 2,
+     "antes": "El apagón del miércoles",
+     "despues": "El segundo apagón"
+    },
+    {
+     "placa": 2,
+     "antes": "*El apagón dejó sin luz al 98% de los usuarios de Salta.* Alcanzó al 90% de Jujuy, al 73% de Tucumán y al 42% de Catamarca.",
+     "despues": "*El 98% de los usuarios de Salta quedó sin luz*, el miércoles 23 de diciembre. El corte alcanzó al 90% de Jujuy, 73% de Tucumán y 42% de Catamarca. Fue seis días después de otro apagón similar."
+    },
+    {
+     "placa": 3,
+     "antes": "*Transener redujo 25% sus inversiones previstas para 2025 a 2030, unos $186.319 millones.* Salta y Jujuy dicen que las tarifas no bajaron.",
+     "despues": "*La denuncia apunta a un recorte del 25% en las inversiones exigidas a Transener.* Son $186.319 millones entre 2025 y 2030. Salta y Jujuy dicen que las tarifas no bajaron."
+    },
+    {
+     "placa": 4,
+     "antes": "¿Qué piden las provincias?",
+     "despues": "Reclamo y respuesta"
+    },
+    {
+     "placa": 4,
+     "antes": "*Gustavo Sáenz y Carlos Sadir pidieron una auditoría técnica.* Reclamaron también un plan de contingencia en cinco días hábiles. La Secretaría de Energía todavía no respondió en las notas.",
+     "despues": "*Salta y Jujuy pidieron una auditoría y un plan de contingencia en cinco días hábiles.* La denuncia fue para la secretaria de Energía, María Carmen Tettamanti. Transener dijo que el colapso fue ajeno a sus instalaciones."
+    }
+   ],
+   "fotos": {},
+   "copy": "¿Vivís en Salta, Jujuy, Tucumán o Catamarca? El miércoles 23 de diciembre el 98% de los usuarios de Salta se quedó sin luz, en plena ola de calor y seis días después de otro apagón igual 🔌\n\nLos gobiernos de Gustavo Sáenz y Carlos Sadir denunciaron ante la Secretaría de Energía de la Nación un recorte del 25% en las inversiones exigidas a Transener entre 2025 y 2030, unos $186.319 millones, sin rebaja en las tarifas. Piden una auditoría y un plan de contingencia en cinco días hábiles.\n\nTransener dice que la falla fue ajena a sus instalaciones. Te contamos qué dice la denuncia 👉",
+   "fuentes": [
+    "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html (98% de los usuarios de Salta, 90% de Jujuy, 73% de Tucumán y 42% de Catamarca; seis días después de otro corte; reducción del 25% de las inversiones de Transener entre 2025 y 2030, $186.319 millones; plan de contingencia en cinco días hábiles; denuncia dirigida a María Carmen Tettamanti)",
+    "https://www.clarin.com/politica/provincias-denunciaron-nacion-reiterados-cortes-luz-pedimos-auditoria_0_iuBWORkEa0.html (mismos porcentajes; auditoría técnica; plan de contingencia en cinco días hábiles)",
+    "https://www.clarin.com/energia-y-mineria/apagon-norte-10-provincias-luz-medio-ola-calor-advierten-uso-aire-acondicionado (Transener: origen ajeno a las instalaciones y a su operación)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "Según los registros preliminares consignados en la denuncia, las interrupciones del servicio afectaron al 98% de los usuarios de Salta, al 90% de los de Jujuy, al 73% de los de Tucumán y al 42% de los de Catamarca."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "luego del apagón generalizado que afectó este miércoles a seis provincias del norte argentino, en medio de una ola de calor y apenas seis días después de otro corte de similares características."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "Uno de los principales cuestionamientos de las autoridades provinciales apunta a la reducción del 25% de las inversiones que debía realizar la empresa transportista Transener entre 2025 y 2030, equivalente a $186.319 millones. Según denunciaron, esa disminución no se tradujo en una rebaja de las tarifas que pagan los usuarios."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "Las autoridades provinciales exigieron, además, que en un plazo de cinco días hábiles se elabore un plan de contingencia para afrontar los meses de mayor demanda energética"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "La presentación, dirigida a la secretaria de Energía de la Nación, María Carmen Tettamanti"
+     },
+     {
+      "fuente": "https://www.clarin.com/politica/provincias-denunciaron-nacion-reiterados-cortes-luz-pedimos-auditoria_0_iuBWORkEa0.html",
+      "cita": "En su reclamo Sadir y Sáenz solicitaron una auditoría técnica para determinar responsabilidades de Transener Transnoa y CAMMESA"
+     },
+     {
+      "fuente": "https://www.clarin.com/energia-y-mineria/apagon-norte-10-provincias-luz-medio-ola-calor-advierten-uso-aire-acondicionado",
+      "cita": "Transener la compañía que opera y mantiene las redes de transmisión de energía eléctrica en alta tensión comunicó que se vio \"afectada por este fenómeno cuyo origen es ajeno a las instalaciones y a nuestra operación\"."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "Las autoridades provinciales exigieron, además, que en un plazo de cinco días hábiles se elabore un plan de contingencia para afrontar los meses de mayor demanda energética"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/salta-jujuy-denunciaron-nacion-falta-inversiones-apagones-norte_1_13758715.html",
+      "cita": "La presentación, dirigida a la secretaria de Energía de la Nación, María Carmen Tettamanti"
+     },
+     {
+      "fuente": "https://www.clarin.com/politica/provincias-denunciaron-nacion-reiterados-cortes-luz-pedimos-auditoria_0_iuBWORkEa0.html",
+      "cita": "En su reclamo Sadir y Sáenz solicitaron una auditoría técnica para determinar responsabilidades de Transener Transnoa y CAMMESA"
+     },
+     {
+      "fuente": "https://www.clarin.com/energia-y-mineria/apagon-norte-10-provincias-luz-medio-ola-calor-advierten-uso-aire-acondicionado",
+      "cita": "Transener la compañía que opera y mantiene las redes de transmisión de energía eléctrica en alta tensión comunicó que se vio \"afectada por este fenómeno cuyo origen es ajeno a las instalaciones y a nuestra operación\"."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Los porcentajes son registros preliminares de la denuncia, sin dato de CAMMESA",
+     "resuelta": true,
+     "como": "Coinciden elDiarioAR (NA) y Clarín; la fuente de la placa aclara que son registros preliminares citados en la denuncia."
+    },
+    {
+     "placa": 3,
+     "dato": "Quién recortó las inversiones",
+     "resuelta": true,
+     "como": "Se escribe como lo que cuestiona la denuncia (inversiones exigidas a Transener), sin afirmar que la empresa decidió el recorte."
+    },
+    {
+     "placa": 4,
+     "dato": "Respuesta de la Secretaría de Energía",
+     "resuelta": true,
+     "como": "No aparece en ninguna fuente; se saca la mención y va la respuesta de Transener, citada por Clarín."
+    }
+   ]
+  },
+  "libra-dalbon-pia-compromiso-milei": {
+   "estado": "frenar",
+   "motivos": [
+    "El banco tiene solo 3 fotos distintas para 5 placas (lo frenó control_arte) y no hay reemplazos en el banco."
+   ]
+  }
+ }
+}

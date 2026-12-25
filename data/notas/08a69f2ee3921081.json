@@ -1,0 +1,39 @@
+{
+ "url": "https://www.infobae.com/salud/ciencia/2026/12/25/un-atlas-de-25-millones-de-celulas-tumorales-podria-anticipar-el-riesgo-de-metastasis-en-pacientes-con-cancer-de-pulmon/",
+ "url_final": "https://www.infobae.com/salud/ciencia/2026/12/25/un-atlas-de-25-millones-de-celulas-tumorales-podria-anticipar-el-riesgo-de-metastasis-en-pacientes-con-cancer-de-pulmon/",
+ "titulo": "Un atlas de 2,5 millones de células tumorales podría anticipar el riesgo de metástasis en pacientes con cáncer de pulmón",
+ "bajada": "Investigadores analizaron con IA muestras de 454 pacientes para encontrar indicadores asociados con la evolución de la enfermedad. El modelo también identificó riesgos de recaída que los criterios clínicos habituales no logran detectar",
+ "autor": "Constanza Almirón",
+ "fecha": "2026-12-25T09:00:01Z",
+ "enlaces_oficiales": [],
+ "texto": "Un equipo internacional de investigadores creó un mapa de más de 2,5 millones de células de tumores de pulmón y usó inteligencia artificial para predecir qué pacientes tienen mayor riesgo de desarrollar metástasis, incluso cuando el tumor se encuentra en etapas tempranas. Con 454 pacientes analizados, es uno de los relevamientos más extensos de la oncología pulmonar. Desde hace años, la biología del cáncer viene confirmando una idea que complica los tratamientos: un tumor no es una masa uniforme. Está formado por unidades con comportamientos muy distintos, rodeadas de tejido conectivo, vasos sanguíneos y componentes del sistema inmune, todas en permanente interacción. Esa diversidad interna determina en gran medida si un tumor se expande hacia otros órganos y qué tan bien responde a las terapias. Trasladar ese conocimiento a la práctica clínica había sido difícil porque faltaban conjuntos de datos lo suficientemente grandes que combinaran perfiles celulares detallados con historias clínicas completas. Investigadores de la Universidad Ludwig Maximilian de Múnich (LMU), el Hospital Universitario Charité de Berlín y el Instituto de Berlín para los Fundamentos del Aprendizaje y los Datos (BIFOLD) de la Universidad Técnica de Berlín publicaron un estudio en la revista Nature Cancer que da un paso concreto para cerrar esa brecha. El trabajo describe la construcción de un atlas integral de células individuales del cáncer de pulmón, denominado LuCaS+, y su conexión con los resultados clínicos de los pacientes mediante modelos de aprendizaje automático. El atlas capturó la actividad genética de más de 2,5 millones de células tumorales La herramienta central del estudio es la secuenciación de ARN de célula única, una técnica que permite leer qué genes están activos en cada célula por separado, como si fuera posible abrir cada libro de una biblioteca y ver exactamente qué páginas están siendo leídas en ese momento. A diferencia de los análisis tradicionales, que promedian la actividad genética de miles de células a la vez y pierden la variabilidad individual, esta tecnología distingue subpoblaciones con características muy distintas dentro de un mismo tumor. “Con la ayuda de esta técnica, pudimos leer la actividad de más de 2.000 genes por núcleo celular a partir de muestras de tejido archivadas y, así, aprovechar historias clínicas con seguimientos prolongados”, explicó el profesor Frederick Klauschen, director del Instituto de Patología de la LMU, según el comunicado de prensa institucional. El resultado fue un mapa con miles de grupos celulares clasificados según su perfil genético y su vínculo con la evolución clínica de cada paciente. Para procesar esa escala de información, los algoritmos entrenados con aprendizaje automático resultaron indispensables: sin esa capacidad de cálculo, los patrones habrían sido invisibles. El modelo identifica pacientes en riesgo antes de que aparezcan las metástasis Uno de los hallazgos más relevantes es la capacidad del modelo de determinar qué tan probable es que las células de cada grupo tumoral migren hacia otros órganos como el hígado, el cerebro o los huesos. Ese proceso, conocido como metástasis, es responsable de la mayoría de las muertes por cáncer, y detectar ese riesgo antes de que ocurra es uno de los desafíos más urgentes de la oncología. El atlas LuCaS+ permite identificar, entre quienes tienen tumores en etapas tempranas, a aquellos con mayor riesgo de que la enfermedad se propague. Se trata de pacientes que, según los criterios habituales, no recibirían tratamiento complementario tras la cirugía. Los métodos convencionales, basados en el tamaño del tumor y en si el cáncer alcanzó los ganglios linfáticos, pequeñas estructuras del sistema inmune distribuidas por el cuerpo, no logran detectar ese riesgo con la misma precisión. Los resultados fueron validados en un grupo independiente de pacientes, paso metodológico esencial para confirmar que los patrones identificados no son exclusivos del conjunto original estudiado. “Cuando se trabaja con millones de células, los métodos de evaluación clásicos llegan a sus límites”, señaló el profesor Klaus-Robert Müller, director de BIFOLD y profesor de la Universidad Técnica de Berlín, según el comunicado de prensa. “Nuestros métodos de aprendizaje automático, en cambio, reconocen incluso las diferencias más pequeñas entre tipos celulares individuales. Esto hace posible vincular esos patrones directamente con los resultados clínicos de los respectivos pacientes”, afirmó Müller. El entorno del tumor mejora la predicción y abre posibilidades de tratamiento En una segunda etapa, el equipo incorporó al modelo el microambiente tumoral: el conjunto de células que rodean e interactúan con el tumor. Ese entorno no es pasivo; regula activamente el comportamiento de las células cancerosas, puede escudarlas del sistema inmune del paciente o, por el contrario, facilitar su eliminación. Al combinar la capacidad de propagación de las células tumorales con las características específicas de su entorno, los investigadores desarrollaron un modelo predictivo que supera a los parámetros tradicionales en su capacidad de anticipar la evolución clínica de la enfermedad. El modelo identificó pacientes con mayor riesgo de recaída del que indicarían las evaluaciones convencionales y, a la vez, pacientes con un pronóstico más favorable de lo esperado. Al mismo tiempo, mostró cuáles interacciones concretas entre el tumor y su entorno influyen en el curso de la enfermedad. El atlas está disponible de forma libre para la comunidad científica. “El objetivo es derivar nuevos enfoques terapéuticos y estrategias de tratamiento, que luego deberán probarse en cultivos celulares y modelos animales”, afirmó el doctor Simon Schallenberg, del Charité, según el comunicado de prensa institucional. El cáncer de pulmón es una de las principales causas de muerte por cáncer en el mundo, y la heterogeneidad celular que describe LuCaS+ es, según se detalla en el estudio, uno de los factores centrales que explican por qué los tratamientos actuales no funcionan igual en todos los pacientes.",
+ "foto_mayor": {
+  "url": "https://www.infobae.com/resizer/v2/RQDZYXDE5VEB5H74QC7O2JOYAM.png?auth=c57a957167726d7f7f248f31304d446986e9fc4b94e8cd0c08802c8866a28b94",
+  "epigrafe": "",
+  "tam": [
+   2752,
+   1536
+  ],
+  "portada_a_sangre": true,
+  "portada_con_foto_arriba": true
+ },
+ "fotos": [
+  {
+   "url": "https://www.infobae.com/resizer/v2/RQDZYXDE5VEB5H74QC7O2JOYAM.png?auth=c57a957167726d7f7f248f31304d446986e9fc4b94e8cd0c08802c8866a28b94",
+   "epigrafe": "",
+   "tam": [
+    2752,
+    1536
+   ]
+  },
+  {
+   "url": "https://www.infobae.com/resizer/v2/NCYGYV4JW5CQHKEULJMKQU6MZU.png?auth=31eb621d6ad5fda030d6c893a4efe3120a76cc8178216c9c9a07fd3dd89a360f",
+   "epigrafe": "",
+   "tam": [
+    255,
+    60
+   ]
+  }
+ ],
+ "bajada_el": "2026-12-25T09:08:50+00:00"
+}

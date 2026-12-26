@@ -317,6 +317,86 @@
      1090,
      613
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/03.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-24",
+    "nota_url": "https://www.lanacion.com.ar/politica/el-diputado-paulon-insistira-con-el-juicio-politico-a-milei-tras-las-nuevas-declaraciones-sobre-nid24122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2588,
+     1724
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/02.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-24",
+    "nota_url": "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5",
+    "que_muestra": "Milei habló sobre el caso $LIBRA en una entrevista con Pedro Rosemblat. | NA (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/04.jpg",
+    "medio": "inforama",
+    "fecha": "2026-12-25",
+    "nota_url": "https://inforama.com.ar/politica/2026/12/25/caso-libra-que-cambio-en-la-version-de-milei-sobre-su-posteo/",
+    "que_muestra": "Mauricio Novelli junto a Javier Milei. Foto de archivo. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/09.jpg",
+    "medio": "Infonews",
+    "fecha": "2026-12-25",
+    "nota_url": "https://infonews.com/amplian-el-pedido-de-juicio-politico-contra-milei-por-libra.html",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1090,
+     613
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/07.jpg",
+    "medio": "Diario Río Negro",
+    "fecha": "2026-12-23",
+    "nota_url": "https://www.rionegro.com.ar/politica/libra-javier-milei-admitio-que-se-comprometio-con-hayden-davis-y-mauricio-novelli-para-impulsar-la-cripto-4847384/",
+    "que_muestra": "Imagen de Javier Milei prometió que cumplirá con las leyes de financiamiento universitario y de discapacidad en 2027 (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1800,
+     1013
+    ]
    }
   ],
   "banco": [
@@ -480,37 +560,39 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "“ME COMPROMETÍ A HACER UN POSTEO”"
+    "foto": 5,
+    "titulo": "“ME COMPROMETÍ|A HACER|UN POSTEO”"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dijo Milei?",
-    "texto": "*Javier Milei, presidente de la Nación, se comprometió a publicar el posteo de $Libra.* Nombró a Hayden Davis y a Mauricio Novelli. Lo dijo en Gelatina el 23 de diciembre.",
-    "fuente": "Gelatina, entrevista del 23 de diciembre de 2026",
-    "foto": 2
+    "texto": "*Javier Milei, presidente de la Nación, dijo que se comprometió a postear $Libra.* Fue en la entrevista de Pedro Rosemblat en Gelatina, el 23 de diciembre. Nombró a Hayden Davis y a Mauricio Novelli.",
+    "fuente": "Gelatina, entrevista de Pedro Rosemblat del 23 de diciembre de 2026",
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué había dicho antes?",
-    "texto": "*Milei dijo en TN que vio el proyecto cuando ya era público.* Fue el 17 de febrero de 2025. El peritaje de la Policía Federal concluyó que el código del contrato no lo era.",
-    "fuente": "Expediente de la causa $LIBRA, peritaje de la Policía Federal Argentina",
-    "foto": 3
+    "texto": "*Milei había dicho que lo difundió por su interés en la tecnología.* Fue en TN, el 17 de febrero de 2025. El peritaje de la Policía Federal concluyó que el código del contrato no era público.",
+    "fuente": "Expediente de la causa $Libra, peritaje de la Policía Federal Argentina",
+    "foto": 7,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dice la Justicia?",
-    "texto": "*El juez Marcelo Martínez de Giorgi sobreseyó a Milei.* Fue el 23 de octubre. Milei negó haber cobrado y dijo que no hubo delito.",
-    "fuente": "Juzgado Criminal y Correccional Federal, causa $LIBRA",
-    "foto": 4,
+    "texto": "*El juez federal Marcelo Martínez de Giorgi sobreseyó a Milei*, el 23 de octubre. La Procuraduría de Investigaciones Administrativas (PIA) apeló y todavía no está firme. Milei negó haber cobrado por el posteo.",
+    "fuente": "Juzgado Criminal y Correccional Federal, causa $Libra",
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Qué más hace falta saber del posteo?",
+    "titulo": "¿Quién le pasó a Milei el contrato de $Libra?",
     "texto": "",
-    "foto": 1,
-    "foto_alto": 820
+    "foto_alto": 820,
+    "foto": 9
    }
   ]
  },
@@ -812,6 +894,86 @@
     "fecha": "2026-12-25",
     "que_muestra": "Foto de la nota (2000x1126 px; automática, revisar que sea del hecho)",
     "nota_url": "https://elciudadanoweb.com/nacion-transfirio-19-500-millones-de-pesos-a-cinco-provincias-afectadas-por-las-inundaciones/",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1126
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/04.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-25",
+    "nota_url": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     5000,
+     3327
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/02.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-26",
+    "nota_url": "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-peronismo-exige-que-el-gobierno-reparta-12-billones-de-los-atn-entre-las-provincias-azbGA6w5AIGu",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1312,
+     735
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/10.jpg",
+    "medio": "Canal 26",
+    "fecha": "2026-12-26",
+    "nota_url": "https://www.canal26.com/economia/2026/12/26/el-gobierno-giro-19500-millones-en-atn-a-cinco-provincias-afectadas-por-las-inundaciones/",
+    "que_muestra": "Clorinda (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1672,
+     941
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/03.jpg",
+    "medio": "El Ciudadano",
+    "fecha": "2026-12-26",
+    "nota_url": "https://elciudadanoweb.com/inundaciones-por-el-nino-union-por-la-patria-exige-que-el-gobierno-libere-12-billones-en-atn-para-asistir-a-las-provincias-afectadas/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/06.jpg",
+    "medio": "El Ciudadano",
+    "fecha": "2026-12-25",
+    "nota_url": "https://elciudadanoweb.com/nacion-transfirio-19-500-millones-de-pesos-a-cinco-provincias-afectadas-por-las-inundaciones/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
     "foco": [
      0.5,
      0.4
@@ -1156,35 +1318,38 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "$19.500 MILLONES PARA CINCO PROVINCIAS INUNDADAS"
+    "foto": 5,
+    "titulo": "FORMOSA RECIBIÓ|ATN POR|PRIMERA VEZ|CON MILEI"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué giró Nación?",
-    "texto": "*Nación giró $19.500 millones en Aportes del Tesoro Nacional (ATN) a cinco provincias inundadas.* Fue el 22 de diciembre. Córdoba recibió $5.000 millones.",
-    "fuente": "Politikon Chaco, seguimiento de ATN",
-    "foto": 2
+    "texto": "*Nación giró $19.500 millones en Aportes del Tesoro Nacional (ATN)*, el 22 de diciembre. Fueron para Córdoba, Formosa, Misiones, Chaco y Corrientes. La consultora Politikon Chaco presupone que fue por las inundaciones.",
+    "fuente": "Politikon Chaco, seguimiento de los ATN",
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Quién cobró por primera vez?",
-    "texto": "*Formosa recibió ATN por primera vez desde que Javier Milei asumió.* Recibió $4.000 millones.",
-    "fuente": "Politikon Chaco, seguimiento de ATN",
-    "foto": 3
+    "texto": "*Formosa recibió $4.000 millones*, su primer ATN desde que asumió Javier Milei. Ocho distritos todavía no recibieron ATN este año, entre ellos la provincia de Buenos Aires.",
+    "fuente": "Politikon Chaco, seguimiento de los ATN",
+    "foto": 7
    },
    {
     "layout": "texto",
-    "titulo": "¿Cuánto hay en el fondo?",
-    "texto": "*El Fondo de ATN tenía $2,39 billones al cierre de octubre.* Hay pedidos sin curso por $202.000 millones.",
-    "fuente": "Informe de gestión de la Jefatura de Gabinete ante el Senado",
-    "foto": 4
+    "titulo": "¿Y el fondo?",
+    "texto": "*El fondo de ATN tenía $2,39 billones*, a fines de octubre. Lo informó Diego Santilli, jefe de Gabinete. Hay $202.000 millones en pedidos de provincias “sin curso”. Unión por la Patria pide repartir la mitad.",
+    "fuente": "Informe de gestión del jefe de Gabinete ante el Senado",
+    "foto": 8,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
     "titulo": "¿Cómo se decide a qué provincia le toca un ATN?",
     "texto": "",
-    "foto": 1
+    "foto_alto": 820,
+    "foto": 9
    }
   ]
  },
@@ -1271,6 +1436,86 @@
     "tam": [
      1280,
      720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/04.jpg",
+    "medio": "Filo News",
+    "fecha": "2026-12-26",
+    "nota_url": "https://www.filo.news/noticia/2026/12/26/encuesta-el-66-de-los-argentinos-esta-insatisfecho-con-el-rumbo-del-pais-y-el-61-desaprueba-la-gestion-de-milei",
+    "que_muestra": "Encuesta: el 66% de los argentinos está insatisfecho con el rumbo del país y el 61% desaprueba la gestión de Milei (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1986,
+     1323
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/03.jpg",
+    "medio": "Casa Rosada",
+    "fecha": "",
+    "nota_url": "https://www.casarosada.gob.ar/informacion/actividad-oficial/9-noticias/51402-a-112-anos-del-fallecimiento-del-procer-julio-argentino-roca",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1940,
+     1293
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/06.jpg",
+    "medio": "entremediosweb",
+    "fecha": "2026-12-26",
+    "nota_url": "https://entremediosweb.com/encuesta-de-san-andres-dos-de-cada-tres-argentinos-estan-disconformes-con-el-rumbo-del-pais-y-el-61-desaprueba-a-milei/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/02.jpg",
+    "medio": "Casa Rosada",
+    "fecha": "",
+    "nota_url": "https://www.casarosada.gob.ar/slider-principal/51475-cadena-nacional-del-presidente-javier-milei-22-de-diciembre-2026",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/07.jpg",
+    "medio": "El Destape",
+    "fecha": "2026-12-25",
+    "nota_url": "https://www.eldestapeweb.com/politica/peor-encuesta-milei-navidad-66-argentinos-esta-insatisfecho-rumbo-pais-20261225172807",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1600,
+     900
     ]
    }
   ],
@@ -1381,37 +1626,38 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "2 DE CADA 3 ARGENTINOS, INSATISFECHOS CON EL RUMBO"
+    "foto": 5,
+    "titulo": "EL 61%|DESAPRUEBA LA|GESTIÓN DE MILEI|"
    },
    {
     "layout": "texto",
     "titulo": "¿Quién midió?",
-    "texto": "*La Universidad de San Andrés hizo 1.010 encuestas online.* Fue entre el 3 y el 10 de diciembre. Las dirige Diego Reynoso.",
+    "texto": "*La Universidad de San Andrés hizo 1.010 encuestas online.* Fueron entre el 3 y el 10 de diciembre. El estudio lo dirige Diego Reynoso. El margen de error es de unos 3,15 puntos.",
     "fuente": "Universidad de San Andrés, encuesta ESPOP de diciembre de 2026",
-    "foto": 2
+    "foto": 6
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dijeron?",
-    "texto": "*El 66% está insatisfecho con la marcha del país y el 31% satisfecho.* El 35% aprueba la gestión de Javier Milei y el 61% la desaprueba.",
+    "texto": "*El 61% desaprueba la gestión de Javier Milei y el 35% la aprueba.* El 66% está insatisfecho con la marcha del país. El 52% dice que su situación personal empeoró.",
     "fuente": "Universidad de San Andrés, encuesta ESPOP de diciembre de 2026",
-    "foto": 3,
+    "foto": 7,
     "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué les preocupa?",
-    "texto": "*La falta de trabajo encabeza las preocupaciones, con 39%.* Los bajos salarios suman 38%. La pobreza sumó seis puntos desde noviembre.",
+    "texto": "*La falta de trabajo encabeza las preocupaciones, con 39%.* Siguen los bajos salarios (38%) y la pobreza (35%). Al 36% no le alcanzan los ingresos del hogar.",
     "fuente": "Universidad de San Andrés, encuesta ESPOP de diciembre de 2026",
-    "foto": 4,
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Qué es lo que más te preocupa a vos?",
+    "titulo": "¿A vos te alcanza la plata a fin de mes?",
     "texto": "",
-    "foto": 1
+    "foto_alto": 820,
+    "foto": 9
    }
   ]
  }

@@ -1,0 +1,370 @@
+{
+ "edicion": "2026-12-26-15",
+ "hora": "2026-12-26T15:31:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "ley-ludopatia-google-apuestas-online": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables en el banco: la portada es un montaje de ocho caras de famosos, tres fotos son de banco de imágenes (un celular con Google, apuestas con una camiseta de Estados Unidos) y otra es de un medio chileno con casas de apuestas de Chile. Quedan solo dos fotos reales (celulares con apuestas y un aviso con Emiliano Martínez) para cinco placas.",
+    "Error de dibujo en el borrador: el título de la portada salía cortado (ONLINE quedaba afuera).",
+    "Los datos (ley 27.834, artículo 8, plazos de 120 días, revocación de certificaciones de Google Ads) se confirmaron en Infobae, La Nación, Parlamentario y Microjuris; el tema puede volver con fotos propias."
+   ]
+  },
+  "libra-dalbon-pia-compromiso-milei": {
+   "estado": "ok",
+   "motivos": [
+    "Portada cortada en el borrador (POSTEO quedaba afuera): se partió en renglones para que entre entera.",
+    "Placas reescritas para cumplir 15 palabras por oración y la fecha fuera de la negrita; se sumó con quién habló Milei (Pedro Rosemblat) y que el sobreseimiento no está firme porque la Procuraduría de Investigaciones Administrativas (PIA) apeló.",
+    "Fotos cambiadas: la placa 3 era una composición de dos selfies y la misma selfie con Hayden Davis se repetía en la 4; ahora cinco fotos distintas y solo dos del mismo set de la entrevista.",
+    "Segunda opinión de portada: la elegida (9) sigue siendo la mejor; ninguna candidata le saca 2 puntos.",
+    "Sin transcripciones de video: el relevamiento audiovisual terminó con 0 videos; las frases salen del texto de Infobae, Perfil y El Ciudadano, que coinciden."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "“ME COMPROMETÍ A HACER UN POSTEO”",
+     "despues": "“ME COMPROMETÍ|A HACER|UN POSTEO”"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo Milei?",
+     "texto": "*Javier Milei, presidente de la Nación, dijo que se comprometió a postear $Libra.* Fue en la entrevista de Pedro Rosemblat en Gelatina, el 23 de diciembre. Nombró a Hayden Davis y a Mauricio Novelli.",
+     "fuente": "Gelatina, entrevista de Pedro Rosemblat del 23 de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué había dicho antes?",
+     "texto": "*Milei había dicho que lo difundió por su interés en la tecnología.* Fue en TN, el 17 de febrero de 2025. El peritaje de la Policía Federal concluyó que el código del contrato no era público.",
+     "fuente": "Expediente de la causa $Libra, peritaje de la Policía Federal Argentina"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dice la Justicia?",
+     "texto": "*El juez federal Marcelo Martínez de Giorgi sobreseyó a Milei*, el 23 de octubre. La Procuraduría de Investigaciones Administrativas (PIA) apeló y todavía no está firme. Milei negó haber cobrado por el posteo.",
+     "fuente": "Juzgado Criminal y Correccional Federal, causa $Libra"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Quién le pasó a Milei el contrato de $Libra?",
+     "texto": "",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/03.jpg",
+    "2": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/02.jpg",
+    "3": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/04.jpg",
+    "4": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/09.jpg",
+    "5": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/07.jpg"
+   },
+   "copy": "“Yo me comprometí a hacer un posteo y lo hice”. Javier Milei lo dijo el 23 de diciembre en la entrevista de Pedro Rosemblat en Gelatina, y nombró a Hayden Davis y Mauricio Novelli, impulsores de $Libra. En febrero de 2025 había dicho que lo difundió por su interés en la tecnología. Milei negó haber cobrado y dijo que no hubo delito. El juez federal Marcelo Martínez de Giorgi lo sobreseyó el 23 de octubre, pero la Procuraduría de Investigaciones Administrativas (PIA) apeló y el sobreseimiento no está firme. El lunes 28, el diputado Esteban Paulón (Provincias Unidas) amplía el pedido de juicio político con estas declaraciones. ¿Quién le pasó el contrato? Te leemos.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/ (“Yo me comprometí a hacer un posteo y lo hice”; Davis y Novelli; peritaje de la Policía Federal; TN 17 de febrero de 2025; Paulón presenta el lunes 28 de diciembre)",
+    "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5 (entrevista con Pedro Rosemblat en Gelatina; sobreseimiento del 23 de octubre de 2026; apelación y recurso de queja de la PIA)",
+    "https://elciudadanoweb.com/caso-libra-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-tras-sus-nuevas-declaraciones/ (entrevista del miércoles 23 de diciembre; el sobreseimiento aún no se encuentra firme)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/",
+      "cita": "“Yo me comprometí a hacer un posteo y lo hice”, afirmó Milei."
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://elciudadanoweb.com/caso-libra-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-tras-sus-nuevas-declaraciones/",
+      "cita": "El nuevo capítulo se originó a partir de una entrevista que el Presidente concedió el miércoles 23 de diciembre a Pedro Rosemblat, en el canal de streaming Gelatina."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/",
+      "cita": "Consultado sobre las personas con quienes había acordado esa difusión, mencionó a Hayden Davis, a Mauricio Novelli y a otros participantes de la iniciativa."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5",
+      "cita": "\" Por mi fanatismo por la cuestión tecnológica lo difundí, pero difundí como difundí cientos de cosas, que en cuanto las veo, digo, yo tuiteo \", había explicado en una entrevista con Jonatan Viale en TN ."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/",
+      "cita": "El 17 de febrero de 2025, en una entrevista con Jonatan Viale en TN, dijo que había dado visibilidad a la iniciativa al enterarse de su aparición. Según la información incorporada al expediente judicial, un peritaje de la Policía Federal concluyó que el código del contrato no estaba disponible públicamente al momento de la publicación de Milei."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5",
+      "cita": "el juez federal Marcelo Martínez de Giorgi dispusiera, el 23 de octubre de 2026, el sobreseimiento de Milei, Karina Milei y otros nueve imputados"
+     },
+     {
+      "fuente": "https://elciudadanoweb.com/caso-libra-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-tras-sus-nuevas-declaraciones/",
+      "cita": "Por ese motivo, el sobreseimiento del Presidente y de los demás imputados aún no se encuentra firme."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/",
+      "cita": "El Presidente también negó haber recibido dinero por aquella publicación y aseguró que nadie de su entorno cobró por el mensaje."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "La frase de la portada recorta la cita textual (“Yo me comprometí a hacer un posteo y lo hice”)",
+     "resuelta": true,
+     "como": "El recorte no cambia el sentido; la cita completa va en el copy."
+    },
+    {
+     "placa": 4,
+     "dato": "El borrador daba el sobreseimiento como cerrado",
+     "resuelta": true,
+     "como": "Se agregó que la PIA apeló y que no está firme, como dicen Perfil y El Ciudadano."
+    },
+    {
+     "placa": 5,
+     "dato": "La pregunta del cierre podía sugerir algo que la causa no probó",
+     "resuelta": true,
+     "como": "Es la pregunta que Milei no respondió según Maximiliano Ferraro (Infobae) y en la entrevista dijo no recordar cómo obtuvo la información; no afirma nada."
+    }
+   ]
+  },
+  "ingresos-formales-ganadores-perdedores-2023-2026": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos utilizables en el banco: la foto de la placa 3 es un montaje hecho con IA (la cara de Milei sobre una calle con un jubilado taxista y un repartidor), la portada es una recorrida de Diego Santilli y Jorge Macri ajena al tema y otra es Milei en un lanzamiento de Tesla. Quedan tres fotos reales (el balcón de la Casa Rosada, un edificio en venta y el gabinete) para cinco placas, sin ninguna de empleados públicos, de la ANSES o de familias con Asignación Universal por Hijo (AUH).",
+    "Error de dibujo en el borrador: el título de la portada salía cortado.",
+    "Los datos del informe de Nadin Argañaraz coinciden con la nota completa de Infobae; falta además la voz del Gobierno sobre la caída del salario de los estatales nacionales."
+   ]
+  },
+  "atn-inundaciones-19500-millones-fondo-2-39-billones": {
+   "estado": "ok",
+   "motivos": [
+    "Portada cambiada por la segunda opinión: “FORMOSA RECIBIÓ ATN POR PRIMERA VEZ CON MILEI” (9 contra 6 de la elegida, que además daba por hecho que el giro fue por las inundaciones, algo que Politikon Chaco solo presupone). Partida en renglones para que no se corte.",
+    "El giro de $19.500 millones se confirmó en tres medios (Ámbito, Perfil con la agencia Noticias Argentinas y Economis) que citan el seguimiento de Politikon Chaco; las placas dicen que el vínculo con las inundaciones es una presunción de la consultora.",
+    "El saldo de $2,39 billones se confirmó por otra vía, en la nota de Perfil sobre el primer informe de gestión de Diego Santilli ($2.391.044 millones al 31 de octubre); se suma la voz oficial con su nombre y cargo.",
+    "Fotos cambiadas: la portada no tenía cara y había una foto de Milei en el G20 y otra de la entrevista de Gelatina, ajenas al tema; ahora son todas de las inundaciones del Litoral y del diputado Germán Martínez, autor del proyecto.",
+    "Sin transcripciones de video (0 videos en el relevamiento audiovisual)."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "$19.500 MILLONES PARA CINCO PROVINCIAS INUNDADAS",
+     "despues": "FORMOSA RECIBIÓ|ATN POR|PRIMERA VEZ|CON MILEI"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué giró Nación?",
+     "texto": "*Nación giró $19.500 millones en Aportes del Tesoro Nacional (ATN)*, el 22 de diciembre. Fueron para Córdoba, Formosa, Misiones, Chaco y Corrientes. La consultora Politikon Chaco presupone que fue por las inundaciones.",
+     "fuente": "Politikon Chaco, seguimiento de los ATN"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Quién cobró por primera vez?",
+     "texto": "*Formosa recibió $4.000 millones*, su primer ATN desde que asumió Javier Milei. Ocho distritos todavía no recibieron ATN este año, entre ellos la provincia de Buenos Aires.",
+     "fuente": "Politikon Chaco, seguimiento de los ATN"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y el fondo?",
+     "texto": "*El fondo de ATN tenía $2,39 billones*, a fines de octubre. Lo informó Diego Santilli, jefe de Gabinete. Hay $202.000 millones en pedidos de provincias “sin curso”. Unión por la Patria pide repartir la mitad.",
+     "fuente": "Informe de gestión del jefe de Gabinete ante el Senado"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Cómo se decide a qué provincia le toca un ATN?",
+     "texto": "",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/04.jpg",
+    "2": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/02.jpg",
+    "3": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/10.jpg",
+    "4": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/03.jpg",
+    "5": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/06.jpg"
+   },
+   "copy": "¿Tenés familia en el Litoral? Formosa recibió $4.000 millones en Aportes del Tesoro Nacional (ATN), su primer giro desde que asumió Javier Milei, en un reparto de $19.500 millones del 22 de diciembre a Córdoba, Formosa, Misiones, Chaco y Corrientes. La consultora Politikon Chaco presupone que fue por las inundaciones. Mientras tanto, el fondo de ATN tenía $2,39 billones a fines de octubre, según el informe de gestión de Diego Santilli, jefe de Gabinete, con $202.000 millones en pedidos de provincias “sin curso”. Unión por la Patria pide repartir la mitad. ¿Cómo se decide a quién le toca?",
+   "fuentes": [
+    "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741 ($19.500 millones; Córdoba $5.000 millones; Formosa, Misiones y Chaco $4.000 millones; Corrientes $2.500 millones; primer desembolso para Formosa desde que Milei asumió; ocho distritos sin partidas en 2026, entre ellos Buenos Aires)",
+    "https://www.perfil.com/politica/formosa-rompio-el-cero-con-milei-recibio-atn-por-primera-vez-en-un-reparto-de-19.500-millones-aRuK36Q3Pcfa (giro del martes 22 de diciembre de 2026; Politikon Chaco: “lo que hace presuponer que los envíos se dieron en el marco de esa emergencia”)",
+    "https://economis.com.ar/la-emergencia-hidrica-acelero-los-envios-de-atn/ (el 22 de diciembre Nación envió $19.500 millones en ATN a cinco provincias)",
+    "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-peronismo-exige-que-el-gobierno-reparta-12-billones-de-los-atn-entre-las-provincias-azbGA6w5AIGu (saldo de 2,39 billones al cierre de octubre según el informe de gestión de Diego Santilli; pedidos por 202.000 millones “sin curso”; Unión por la Patria pide distribuir el 50%)",
+    "https://perfil.com/politica/discapacidad-universidades-malvinas-y-las-partidas-discrecionales-a-provincias-que-responde-santilli-en-su-primer-informe-de-gestion-a4wym9B6IW4a (el fondo de ATN llegó a $2.391.044 millones al 31 de octubre de 2026, en el primer informe de gestión de Diego Santilli)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.perfil.com/politica/formosa-rompio-el-cero-con-milei-recibio-atn-por-primera-vez-en-un-reparto-de-19.500-millones-aRuK36Q3Pcfa",
+      "cita": "Desde la llegada de Javier Milei a la Presidencia, Formosa no había cobrado un solo peso de Aportes del Tesoro Nacional (ATN). Ese cero se rompió el martes 22 de diciembre de 2026"
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741",
+      "cita": "Los destinatarios fueron Córdoba, por $5.000 millones; Formosa, Misiones y Chaco, por $4.000 millones cada una; y Corrientes, por $2.500 millones."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/formosa-rompio-el-cero-con-milei-recibio-atn-por-primera-vez-en-un-reparto-de-19.500-millones-aRuK36Q3Pcfa",
+      "cita": "Desde Politikón Chaco advirtieron que “se trata de provincias afectadas por inundaciones, lo que hace presuponer que los envíos se dieron en el marco de esa emergencia”."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741",
+      "cita": "se trató del primer desembolso de este tipo para Formosa desde que Javier Milei asumió la presidencia. En lo que va de 2026, a ocho distritos todavía no se le giraron partidas: La Rioja, Buenos Aires, Tierra del Fuego, Río Negro, Santiago del Estero, San Luis, ciudad de Buenos Aires y Tucumán."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-peronismo-exige-que-el-gobierno-reparta-12-billones-de-los-atn-entre-las-provincias-azbGA6w5AIGu",
+      "cita": "Según el informe de gestión que el jefe de Gabinete, Diego Santilli , presentó ante el Senado, al cierre de octubre el saldo del fondo era de 2,39 billones de pesos"
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-peronismo-exige-que-el-gobierno-reparta-12-billones-de-los-atn-entre-las-provincias-azbGA6w5AIGu",
+      "cita": "En el mismo informe del jefe de Gabinete figuran pedidos de asistencia por emergencias hídricas y climáticas por 202.000 millones de pesos que el Gobierno mantiene \"sin curso\" ."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-peronismo-exige-que-el-gobierno-reparta-12-billones-de-los-atn-entre-las-provincias-azbGA6w5AIGu",
+      "cita": "presentaron un proyecto de resolución que le pide al Poder Ejecutivo distribuir de forma urgente el 50% de los recursos acumulados y no distribuidos del Fondo de Aportes del Tesoro Nacional (ATN)"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "El giro sale de un solo seguimiento (Politikon Chaco) y no hay comunicado oficial",
+     "resuelta": true,
+     "como": "Coinciden Ámbito, Perfil-Noticias Argentinas y Economis con el mismo desglose; la placa nombra a la consultora y dice que el vínculo con las inundaciones es su presunción."
+    },
+    {
+     "placa": 4,
+     "dato": "Los $2,39 billones salían del proyecto de la oposición",
+     "resuelta": true,
+     "como": "Se confirmaron en otra nota de Perfil sobre el informe de gestión de Santilli ($2.391.044 millones al 31 de octubre)."
+    },
+    {
+     "placa": 2,
+     "dato": "Cifras de evacuados distintas entre medios (9.000, 10.000, 2.000 familias)",
+     "resuelta": true,
+     "como": "Se sacaron de las placas y del copy."
+    }
+   ]
+  },
+  "encuesta-udesa-espop-diciembre-2026": {
+   "estado": "ok",
+   "motivos": [
+    "Portada cambiada por la segunda opinión: “EL 61% DESAPRUEBA LA GESTIÓN DE MILEI” (9 contra 7: nombre propio y cara posible). Partida en renglones para que no se corte.",
+    "Placas reescritas: se sumó el margen de error de la ficha técnica (3,15 puntos) y el dato de ingresos de los hogares; la placa de intención de voto se pasó al copy para dejar 3 interiores.",
+    "Fotos cambiadas para que la portada tenga cara y no se repita el mismo plano.",
+    "Datos chequeados contra la nota completa de Perfil con la ficha técnica de la Encuesta de Satisfacción Política y Opinión Pública (ESPOP) de la Universidad de San Andrés. Sin transcripciones de video."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "2 DE CADA 3 ARGENTINOS, INSATISFECHOS CON EL RUMBO",
+     "despues": "EL 61%|DESAPRUEBA LA|GESTIÓN DE MILEI|"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Quién midió?",
+     "texto": "*La Universidad de San Andrés hizo 1.010 encuestas online.* Fueron entre el 3 y el 10 de diciembre. El estudio lo dirige Diego Reynoso. El margen de error es de unos 3,15 puntos.",
+     "fuente": "Universidad de San Andrés, encuesta ESPOP de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijeron?",
+     "texto": "*El 61% desaprueba la gestión de Javier Milei y el 35% la aprueba.* El 66% está insatisfecho con la marcha del país. El 52% dice que su situación personal empeoró.",
+     "fuente": "Universidad de San Andrés, encuesta ESPOP de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué les preocupa?",
+     "texto": "*La falta de trabajo encabeza las preocupaciones, con 39%.* Siguen los bajos salarios (38%) y la pobreza (35%). Al 36% no le alcanzan los ingresos del hogar.",
+     "fuente": "Universidad de San Andrés, encuesta ESPOP de diciembre de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿A vos te alcanza la plata a fin de mes?",
+     "texto": "",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/04.jpg",
+    "2": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/03.jpg",
+    "3": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/06.jpg",
+    "4": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/02.jpg",
+    "5": "carruseles/fotos/2026-12-26-15/banco/encuesta-udesa-espop-diciembre-2026/07.jpg"
+   },
+   "copy": "¿Te preocupa conseguir trabajo? Es la primera preocupación en la encuesta de diciembre de la Universidad de San Andrés, con 39% de menciones, seguida por los bajos salarios (38%). El 61% desaprueba la gestión de Javier Milei y el 35% la aprueba. El 66% está insatisfecho con la marcha del país y al 36% no le alcanzan los ingresos del hogar. Para 2027, el peronismo suma 26% y La Libertad Avanza 25%, un empate técnico. Son 1.010 encuestas online hechas entre el 3 y el 10 de diciembre, con un margen de unos 3,15 puntos.",
+   "fuentes": [
+    "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K (ESPOP de diciembre de la Universidad de San Andrés: 1.010 encuestas online entre el 3 y el 10 de diciembre de 2026, dirigida por Diego Reynoso, intervalo de +/- 3,15 puntos; 61% desaprueba y 35% aprueba; 66% insatisfecho; 52% dice que su situación empeoró; falta de trabajo 39%, bajos salarios 38%, pobreza 35%; 36% no le alcanzan los ingresos; peronismo 26% y La Libertad Avanza 25%)"
+   ],
+   "respaldo": {
+    "1": [
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "En cuanto a la gestión de Javier Milei, el 35% aprueba su gobierno y el 61% lo desaprueba, sin cambios significativos desde abril, según el informe."
+     }
+    ],
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "Entre el 3 y el 10 de diciembre de 2026 se recolectaron 1.010 encuestas online a personas de 18 años o más, conectadas a internet, en Argentina."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "realizado por su Laboratorio de Observación de la Opinión Pública (LOOP) y dirigido por Diego Reynoso"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "El intervalo de credibilidad, de 95%, es de aproximadamente +/- 3,15 puntos porcentuales."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "En cuanto a la gestión de Javier Milei, el 35% aprueba su gobierno y el 61% lo desaprueba"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "El 66% está insatisfecho con la marcha general de las cosas en el país y el 31% se declara satisfecho"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "En el plano personal, el 52% señala que su situación empeoró y el 13% que mejoró."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "La falta de trabajo encabeza las preocupaciones, con 39% de menciones, seguida por los bajos salarios (38%), la pobreza (35%) y la corrupción (27%)."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+      "cita": "Otro 36% afirma que no le alcanzan: el 21% tuvo que endeudarse y el 15% debe usar ahorros o recortar gastos."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "No mezclar el 66% (marcha del país) con el 61% (gestión de Milei)",
+     "resuelta": true,
+     "como": "Van en oraciones separadas, cada una con lo que mide."
+    },
+    {
+     "placa": 2,
+     "dato": "Es una encuesta online (personas conectadas a internet)",
+     "resuelta": true,
+     "como": "La placa dice que son encuestas online y suma el margen de error de la ficha técnica."
+    }
+   ]
+  }
+ }
+}

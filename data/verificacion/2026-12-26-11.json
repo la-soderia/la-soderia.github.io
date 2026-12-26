@@ -1,0 +1,275 @@
+{
+ "edicion": "2026-12-26-11",
+ "hora": "2026-12-26T11:27:37-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "pauny-tractores-las-varillas": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene solo 2 fotos para 5 placas (ya lo frenó el control de fotos) y no se encontraron otras de la planta de Las Varillas.",
+    "Además, la placa 4 daba como un hecho “35 tractores el año pasado y 140 hace tres años”, que es una frase de Lucas Sarmiento (UOM San Francisco), y la placa 2 decía que los operarios vendieron los tractores cuando los vendió la empresa."
+   ]
+  },
+  "milei-mensaje-navidad-inflacion-final": {
+   "estado": "ok",
+   "motivos": [
+    "Portada cambiada por una variante de la candidata “MILEI HABLÓ DE “FINAL” Y EL INDEC MIDIÓ 31,9%” (9 contra 7 en la segunda opinión), con la frase completa de Milei: lo nombra y deja al final el dato que pesa más (31,9% en doce meses). La elegida ocupaba cinco renglones.",
+    "La foto de portada era de otro acto, con Jorge Macri y otras personas y sin Milei: se cambió por la de Milei en el Salón Blanco de Casa Rosada, del banco (04). La foto de la placa 4 estaba pixelada: se cambió por un primer plano de Milei (02).",
+    "Cifras del INDEC confirmadas por búsqueda propia (varios medios del 15/12 con el informe): 1,5% en noviembre, 28,3% en once meses, 31,9% interanual y 3,5% en vivienda, agua, electricidad y gas. La placa 3 suma el 31,9% que promete la portada y que es el dato más bajo del año, para no omitir contexto.",
+    "La cita de Milei está en las cuatro notas y en el video de La Nación (minuto 0:19). La frase sobre los homicidios va solo en el copy, con la aclaración de que no dio cifras (Infobae y Perfil).",
+    "Sin transcripciones nuevas útiles: el video de La Nación confirma la cita (minuto 0:19); el de Infobae no se pudo bajar."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "“INEVITABLE FINAL” PARA LA INFLACIÓN Y 28,3% EN ONCE MESES",
+     "despues": "MILEI HABLÓ DE “INEVITABLE FINAL” Y EL INDEC MIDIÓ 31,9%"
+    }
+   ],
+   "placas_nuevas": [
+    "“INEVITABLE FINAL” PARA LA INFLACIÓN Y 28,3% EN ONCE MESES",
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo Milei?",
+     "texto": "*Javier Milei, presidente de la Nación, habló de la inflación en su mensaje de Navidad.* Dijo que “cae y se acerca a su inevitable final”."
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué midió el INDEC?",
+     "texto": "*El Instituto Nacional de Estadística y Censos (INDEC) midió 1,5% de inflación en noviembre.* Es el dato mensual más bajo de 2026. En los últimos doce meses, los precios subieron 31,9%.",
+     "fuente": "INDEC, índice de precios al consumidor de noviembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Dónde subió más?",
+     "texto": "*Vivienda, agua, electricidad y gas subieron 3,5% en noviembre.* Alimentos y bebidas casi no variaron, con 0,1%. En once meses, la inflación suma 28,3%.",
+     "fuente": "INDEC, índice de precios al consumidor de noviembre de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Cómo viene tu bolsillo para empezar 2027?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-26-11/banco/milei-mensaje-navidad-inflacion-final/04.jpg",
+    "4": "carruseles/fotos/2026-12-26-11/banco/milei-mensaje-navidad-inflacion-final/02.jpg"
+   },
+   "copy": "¿Sentís que la plata te rinde más que hace un año? 🛒\n\nEn su mensaje de Navidad, grabado en la Quinta de Olivos, Javier Milei dijo que la inflación “cae y se acerca a su inevitable final”.\n\nEl Instituto Nacional de Estadística y Censos (INDEC) midió 1,5% en noviembre, el dato mensual más bajo de 2026. Pero en los últimos doce meses los precios subieron 31,9%, y en lo que va del año suman 28,3%. Lo que más aumentó en noviembre fue vivienda, agua, electricidad y gas, con 3,5%.\n\nEn el mismo video, Milei habló de la “tasa más baja de homicidios desde que se tiene registro”, sin dar cifras ni período.\n\n¿Cómo viene tu bolsillo para empezar 2027? Contanos en comentarios 👇",
+   "fuentes": [
+    "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/ (1,5% en noviembre, 2,2% en octubre, 28,3% en once meses, 31,9% en doce meses, 0,1% alimentos, 3,5% vivienda)",
+    "https://www.forbesargentina.com/money/la-inflacion-desplomo-15-noviembre-registro-su-menor-nivel-ano-n104645 (INDEC: 1,5% en noviembre, el menor nivel de 2026)",
+    "https://www.noticiasnqn.com.ar/noticias/2026/12/15/364807-la-inflacion-de-noviembre-a-nivel-nacional-fue-del-1_5por_ciento-y-acumulo-28_3por_ciento-en-2026 (1,5% y 28,3% en 2026)",
+    "https://buenosairesherald.com/economics/inflation-drops-to-1-5-in-november-matching-milei-era-low (1,5% en noviembre)",
+    "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/ (cita textual del mensaje; homicidios sin cifras)",
+    "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/ (cita textual; video de La Nación, minuto 0:19)",
+    "https://www.perfil.com/politica/navidad-milei-aseguro-que-la-inflacion-se-acerca-a-su-final-y-prometio-el-ano-mas-importante-de-la-historia-aJmg92U9z7v7 (grabado en Olivos; homicidios sin cifras)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
+      "cita": "“Su enorme esfuerzo y entrega por este país hoy nos permite ver muchos resultados. La inflación cae y se acerca a su inevitable final”."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/",
+      "cita": "Destacó que “la inflación cae y se acerca a su inevitable final”"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+      "cita": "el Instituto Nacional de Estadística y Censos (INDEC) informara que los precios subieron 1,5% en noviembre, frente al 2,2% de octubre. Es la cifra mensual más baja de 2026"
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+      "cita": "la inflación acumuló 28,3% en los primeros once meses del año y 31,9% en los últimos doce."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+      "cita": "Los alimentos y las bebidas no alcohólicas casi no variaron (0,1%), mientras que la mayor suba se dio en vivienda, agua, electricidad, gas y otros combustibles (3,5%)."
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+      "cita": "la inflación acumuló 28,3% en los primeros once meses del año y 31,9% en los últimos doce."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+      "cita": "Los alimentos y las bebidas no alcohólicas casi no variaron (0,1%), mientras que la mayor suba se dio en vivienda, agua, electricidad, gas y otros combustibles (3,5%)."
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
+      "cita": "Milei definió el próximo período como “el año más importante de la historia” del país"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Las cifras del INDEC salían de una sola nota (El Cronista)",
+     "resuelta": true,
+     "como": "Confirmadas con búsqueda propia en varios medios que publicaron el informe del 15/12 (Forbes, Noticias NQN, Buenos Aires Herald)."
+    },
+    {
+     "placa": 2,
+     "dato": "La placa 2 usa un cuadro del video del mensaje",
+     "resuelta": true,
+     "como": "Se deja: es el momento del mensaje, se ve nítido en el PNG y no tiene forma de frame (720x1280)."
+    }
+   ]
+  },
+  "rio-janeiro-tasa-turistica-2027": {
+   "estado": "ok",
+   "motivos": [
+    "Portada cambiada por la candidata “SIETE DÍAS EN RÍO, 128 REALES DE TASA” (8 en la curaduría): la elegida coincidía con el tema de los colectivos del 25/12 solo por las palabras “cobrar” y “reales”, y el control de repetidos la frenaba. Es otro tema, y la nueva dice lo que paga un turista en una semana, que la placa 3 explica.",
+    "La foto de la placa 2 era la cancha de River en Buenos Aires: se cambió por una vista aérea del Cristo Redentor y la bahía (06). La placa de servicio repetía la foto de portada: lleva la vista aérea de la playa (02), y la placa 3 pasa a la costa de Río (07).",
+    "La multa de 950 reales sale solo de Perfil y no se confirmó en la prensa brasileña: se sacó del servicio y se reemplazó por dónde se cobra, que está en las tres notas.",
+    "Montos, descuentos, exenciones (menores de 12 años y residentes del estado de Río) y la Ley 9.817 del 23/12 confirmados en la prensa brasileña. La vigencia a los 90 días de la publicación (23 de marzo de 2027) coincide en Perfil, Infobae y Ámbito.",
+    "La placa 2 suma lo que pagan los brasileños de otros estados (10 reales), para que el lector compare."
+   ],
+   "placas_nuevas": [
+    "RÍO DE JANEIRO COBRARÁ 20 REALES POR DÍA",
+    {
+     "layout": "texto",
+     "titulo": "¿Qué cambia en Río?",
+     "texto": "*Eduardo Cavaliere, intendente de Río de Janeiro, promulgó la Ley 9.817.* Crea una tasa de 20 reales por día para los turistas extranjeros. Los brasileños de otros estados pagan 10.",
+     "fuente": "Ley 9.817 de la Municipalidad de Río de Janeiro, Diario Oficial del 23 de diciembre"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto vas a pagar?",
+     "texto": "*Siete días en Río suman 128 reales, unos 22 dólares.* Son 20 reales por día los primeros cuatro. El quinto, 18; el sexto y el séptimo, 15.",
+     "fuente": "Ley 9.817 de la Municipalidad de Río de Janeiro"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Desde cuándo rige?",
+     "texto": "*La tasa empieza después del Carnaval.* Rige desde el 23 de marzo de 2027. No alcanza a quienes viajen en enero y febrero.",
+     "fuente": "Ley 9.817 de la Municipalidad de Río de Janeiro"
+    },
+    {
+     "layout": "servicio",
+     "titulo": "Si viajás a Río",
+     "items": [
+      {
+       "rotulo": "Cuánto",
+       "texto": "20 reales por día, hasta 128 reales por estadía"
+      },
+      {
+       "rotulo": "Quiénes no pagan",
+       "texto": "Menores de 12 años y residentes del estado de Río de Janeiro"
+      },
+      {
+       "rotulo": "Dónde se cobra",
+       "texto": "Hoteles, posadas, hostels, alquileres temporarios y cruceros"
+      }
+     ]
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-26-11/banco/rio-janeiro-tasa-turistica-2027/06.jpg",
+    "3": "carruseles/fotos/2026-12-26-11/banco/rio-janeiro-tasa-turistica-2027/07.jpg",
+    "5": "carruseles/fotos/2026-12-26-11/banco/rio-janeiro-tasa-turistica-2027/02.jpg"
+   },
+   "copy": "¿Pensás veranear en Brasil? 🏖️ Mirá esto antes de armar el presupuesto.\n\nEduardo Cavaliere, intendente de Río de Janeiro, promulgó la Ley 9.817, que crea una tasa turística de 20 reales por día para los extranjeros. Los brasileños de otros estados pagan la mitad.\n\nSe cobra hasta siete días por estadía, con descuento desde el quinto día. Una semana en Río suma 128 reales, unos 22 dólares por persona. Alcanza a hoteles, posadas, hostels, alquileres temporarios (también los de plataformas) y cruceros.\n\nRige desde el 23 de marzo de 2027, así que no toca a quienes viajen en enero y febrero. No pagan los menores de 12 años ni los residentes del estado de Río. Todavía no se informó cómo se va a cobrar.\n\n¿Ya tenés pensado viajar a Brasil este año? 👇",
+   "fuentes": [
+    "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58 (Ley 9.817; 20 reales por día; 10 reales; 18 y 15 reales; 128 reales, unos 22 dólares; 23 de marzo de 2027; menores de 12 años)",
+    "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/ (20 reales diarios; 10 reales; 90 días después de la publicación; tope de siete días)",
+    "https://www.ambito.com/informacion-general/vacaciones-brasil-2027-cuanto-deberan-pagar-los-argentinos-la-nueva-tasa-turistica-rio-janeiro-n6359750 (20, 18 y 15 reales; 128 reales; hoteles, hostales, posadas y cruceros)",
+    "https://www.panrotas.com.br/mercado/destinos/2026/12/rio-de-janeiro-sanciona-lei-que-institui-taxa-de-turismo-de-ate-r-20-por-dia_234706.html (Lei 9.817 publicada el 23/12/2026; exentos residentes del estado y menores de 12 años)",
+    "https://www.legisweb.com.br/legislacao/?id=506856 (Lei 9.817 de 23/12/2026)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "El intendente carioca, Eduardo Cavaliere, promulgó sin vetos la Ley 9.817, que establece un cobro diario de 20 reales, unos 3,50 dólares, para los visitantes que viven en el exterior, y de 10 reales para los brasileños que residen en otros estados del país."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "El cobro será de 20 reales por persona por día durante los primeros cuatro días de estadía. El quinto día, el monto baja un 10%, a 18 reales, y el sexto y el séptimo, un 25%, a 15 reales."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "un turista extranjero que se quede siete días o más pagará en total 128 reales, unos 22 dólares."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "La norma se publicó el miércoles 23 en el Diario Oficial del municipio y empezará a regir el 23 de marzo de 2027, pocos días antes de Semana Santa."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "La tasa empezará a regir después de la temporada alta de verano y del Carnaval, por lo que no alcanzará a quienes viajen en enero y febrero."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "Quedarán exentos los habitantes del estado de Río de Janeiro, tanto brasileños como extranjeros que viven allí, y los menores de 12 años de cualquier nacionalidad."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "La tasa alcanzará a quienes se alojen en hoteles, posadas, hostels y alquileres temporarios, incluidos los que se reservan a través de plataformas digitales, y también a los pasajeros de cruceros"
+     }
+    ],
+    "6": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+      "cita": "Quedarán exentos los habitantes del estado de Río de Janeiro, tanto brasileños como extranjeros que viven allí, y los menores de 12 años de cualquier nacionalidad."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 5,
+     "dato": "Multa de 950 reales (solo Perfil)",
+     "resuelta": true,
+     "como": "Se sacó del servicio."
+    },
+    {
+     "placa": 4,
+     "dato": "Fecha de inicio: Perfil dice 23 de marzo; Infobae y Ámbito, 90 días después de la publicación",
+     "resuelta": true,
+     "como": "La ley se publicó el 23/12/2026 (Panrotas, LegisWeb): 90 días después es el 23 de marzo de 2027."
+    },
+    {
+     "placa": 2,
+     "dato": "Fotos 06 y 07 sin el hecho",
+     "resuelta": true,
+     "como": "Muestran la ciudad donde rige la tasa, que es el lugar de la noticia; ninguna se presenta como otro hecho."
+    }
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "RÍO DE JANEIRO COBRARÁ 20 REALES POR DÍA",
+     "despues": "SIETE DÍAS EN RÍO, 128 REALES DE TASA"
+    }
+   ]
+  },
+  "paso-cuatro-provincias-sin-primarias-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene cuatro fotos útiles para cinco placas. La quinta es un surfista en una ola (Wikimedia, de otra Santa Cruz), y una foto repetida por la verificación sale con el mismo encuadre y la frena el control de arte.",
+    "Además, la portada y la placa 2 decían que son cuatro las provincias sin PASO en 2027. Es falso: Infobae cuenta diez que nunca las tuvieron y cinco que las derogaron. Las cuatro son las que las suspendieron o eliminaron para 2027, y así habría que escribirlo si vuelve con más fotos."
+   ]
+  },
+  "tasas-boleta-luz-fallo-morteros": {
+   "estado": "frenar",
+   "motivos": [
+    "Error de dibujo: el título de la portada sale cortado (la palabra LUZ queda fuera de la placa).",
+    "Fotos: el banco no tiene fotos de la cooperativa de Morteros, del juez ni del lugar. Solo hay tres de Luis Caputo, una de una boleta y una de un hombre en un atril que no se puede confirmar que sea Caputo. No alcanzan cinco fotos distintas, y una repetida la frena el control de arte."
+   ]
+  }
+ }
+}

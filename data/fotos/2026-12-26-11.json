@@ -229,6 +229,38 @@
      1600,
      900
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-11/banco/milei-mensaje-navidad-inflacion-final/04.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-25",
+    "nota_url": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/",
+    "que_muestra": "Cadena nacional del presidente Javier Milei (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     3601,
+     2400
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-11/banco/milei-mensaje-navidad-inflacion-final/02.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-25",
+    "nota_url": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1433,
+     806
+    ]
    }
   ],
   "banco": [
@@ -538,8 +570,8 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "“INEVITABLE FINAL” PARA LA INFLACIÓN Y 28,3% EN ONCE MESES"
+    "foto": 5,
+    "titulo": "MILEI HABLÓ DE “INEVITABLE FINAL” Y EL INDEC MIDIÓ 31,9%"
    },
    {
     "layout": "texto",
@@ -550,16 +582,17 @@
    {
     "layout": "texto",
     "titulo": "¿Qué midió el INDEC?",
-    "texto": "*El Instituto Nacional de Estadística y Censos (INDEC) midió 1,5% de inflación en noviembre.* En octubre fue 2,2%. En los primeros once meses de 2026 suma 28,3%.",
+    "texto": "*El Instituto Nacional de Estadística y Censos (INDEC) midió 1,5% de inflación en noviembre.* Es el dato mensual más bajo de 2026. En los últimos doce meses, los precios subieron 31,9%.",
     "fuente": "INDEC, índice de precios al consumidor de noviembre de 2026",
     "foto": 3
    },
    {
     "layout": "texto",
     "titulo": "¿Dónde subió más?",
-    "texto": "*Vivienda, agua, electricidad y gas subieron 3,5% en noviembre.* Alimentos y bebidas casi no variaron, con 0,1%.",
+    "texto": "*Vivienda, agua, electricidad y gas subieron 3,5% en noviembre.* Alimentos y bebidas casi no variaron, con 0,1%. En once meses, la inflación suma 28,3%.",
     "fuente": "INDEC, índice de precios al consumidor de noviembre de 2026",
-    "foto": 4
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
@@ -652,6 +685,54 @@
     "tam": [
      2000,
      1500
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-11/banco/rio-janeiro-tasa-turistica-2027/06.jpg",
+    "medio": "Cfin",
+    "fecha": "2026-12-26",
+    "nota_url": "https://www.cfin.com.ar/turismo/rio-de-janeiro-tasa-turistica-argentinos-2027/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-11/banco/rio-janeiro-tasa-turistica-2027/07.jpg",
+    "medio": "Alerta Digital",
+    "fecha": "2026-12-26",
+    "nota_url": "https://www.alertadigital.ar/noticias/2026/12/26/186834-vacaciones-2027-en-brasil-rio-de-janeiro-cobrara-un-nuevo-impuesto-a-los-turistas-argentinos",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     800
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-11/banco/rio-janeiro-tasa-turistica-2027/02.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-25",
+    "nota_url": "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     4000,
+     2667
     ]
    }
   ],
@@ -831,21 +912,23 @@
    {
     "layout": "portada",
     "foto": 0,
-    "titulo": "RÍO DE JANEIRO COBRARÁ 20 REALES POR DÍA"
+    "titulo": "SIETE DÍAS EN RÍO, 128 REALES DE TASA"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué cambia en Río?",
-    "texto": "*Eduardo Cavaliere, intendente de Río de Janeiro, promulgó la Ley 9.817.* Crea una tasa turística diaria de 20 reales para los extranjeros.",
+    "texto": "*Eduardo Cavaliere, intendente de Río de Janeiro, promulgó la Ley 9.817.* Crea una tasa de 20 reales por día para los turistas extranjeros. Los brasileños de otros estados pagan 10.",
     "fuente": "Ley 9.817 de la Municipalidad de Río de Janeiro, Diario Oficial del 23 de diciembre",
-    "foto": 1
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Cuánto vas a pagar?",
     "texto": "*Siete días en Río suman 128 reales, unos 22 dólares.* Son 20 reales por día los primeros cuatro. El quinto, 18; el sexto y el séptimo, 15.",
     "fuente": "Ley 9.817 de la Municipalidad de Río de Janeiro",
-    "foto": 2
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
@@ -868,11 +951,11 @@
       "texto": "Menores de 12 años y residentes del estado de Río de Janeiro"
      },
      {
-      "rotulo": "Si no pagás",
-      "texto": "Multa de 950 reales; el pago no es condición para entrar a la ciudad"
+      "rotulo": "Dónde se cobra",
+      "texto": "Hoteles, posadas, hostels, alquileres temporarios y cruceros"
      }
     ],
-    "foto": 4
+    "foto": 7
    }
   ]
  },

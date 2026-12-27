@@ -83,6 +83,70 @@
      1200,
      675
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-27-15/banco/inundaciones-karina-milei-corrientes-evacuados/03.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-27",
+    "nota_url": "https://www.cronista.com/economia-politica/karina-milei-viajo-a-corrientes-por-las-inundaciones-y-el-gobernador-confirmo-que-ya-hay-2000-evacuados/",
+    "que_muestra": "Karina Milei (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     853
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-27-15/banco/inundaciones-karina-milei-corrientes-evacuados/01.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-27",
+    "nota_url": "https://www.perfil.com/politica/karina-milei-ya-llego-a-corrientes-en-medio-de-las-inundaciones-junto-a-una-comitiva-de-ministros-apGdl2h22ssi",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-27-15/banco/inundaciones-karina-milei-corrientes-evacuados/05.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-27",
+    "nota_url": "https://www.perfil.com/nea/karina-milei-llego-a-corrientes-y-el-gobernador-anuncio-que-nacion-financiara-defensas-en-paso-de-la-patria-itati-y-capital-ant1F6z1ezWP",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1098,
+     738
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-27-15/banco/inundaciones-karina-milei-corrientes-evacuados/09.jpg",
+    "medio": "Puntal",
+    "fecha": "2026-12-27",
+    "nota_url": "https://www.puntal.com.ar/karina-milei/karina-milei-llego-corrientes-monitorear-las-zonas-inundadas-n270663",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
    }
   ],
   "banco": [
@@ -247,32 +311,33 @@
    {
     "layout": "texto",
     "titulo": "¿Qué pasó en Corrientes?",
-    "texto": "*El Paraná llegó a 8,80 metros en Paso de la Patria.* El nivel de evacuación es de 7 metros. Cerca del 80% de la localidad quedó bajo el agua.",
-    "fuente": "Prefectura Naval Argentina, parte del 27 de diciembre",
-    "foto": 2
+    "texto": "*El Paraná marcó 8,80 metros en Paso de la Patria*, el domingo 27 de diciembre. El nivel de evacuación es de 7 metros. Cerca del 80% del pueblo quedó bajo el agua.",
+    "fuente": "Prefectura Naval Argentina y estimaciones oficiales de Corrientes",
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué defensa estaba proyectada?",
-    "texto": "*La defensa costera medía entre 8 y 8,5 metros.* El río ya había llegado a 8,70. Lo dijo Juan Pablo Valdés, gobernador de Corrientes.",
-    "fuente": "Declaraciones de Juan Pablo Valdés, gobernador de Corrientes",
-    "foto": 3,
+    "titulo": "¿Y la defensa?",
+    "texto": "*El proyecto de defensa costera llegaba a 8,5 metros.* El río ya marcó 8,70. “Si la defensa hubiese estado terminada, le hubiese pasado por arriba el agua”, dijo Juan Pablo Valdés, gobernador de Corrientes.",
+    "fuente": "Juan Pablo Valdés, gobernador de Corrientes, en el Comité de Emergencias",
+    "foto": 6,
     "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué dijo el Gobierno?",
-    "texto": "*Alejandra Monteoliva, ministra de Seguridad, dijo que la coordinación con las provincias empezó en mayo.* Agregó que faltan semanas muy duras para los pobladores.",
-    "fuente": "Conferencia de Alejandra Monteoliva en el aeropuerto de Corrientes",
-    "foto": 4,
+    "texto": "*Alejandra Monteoliva, ministra de Seguridad, dijo que la coordinación empezó en mayo.* De 24 obras hídricas iniciadas desde 2023, solo una se terminó. Quince fueron canceladas o suspendidas.",
+    "fuente": "Alejandra Monteoliva en Corrientes; datos oficiales de obras hídricas relevados por Chequeado",
+    "foto": 7,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Qué obras de defensa necesita el Litoral antes del próximo Niño?",
+    "titulo": "¿Quién tendría que pagar las defensas contra el río?",
     "texto": "",
-    "foto": 1,
-    "foto_alto": 820
+    "foto_alto": 720,
+    "foto": 8
    }
   ]
  },

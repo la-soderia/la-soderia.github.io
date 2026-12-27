@@ -33,6 +33,14 @@ SALEN = 3  # carruseles que salen en el aviso (de las 5 ideas, los 3 primeros ok
 RAW = "https://raw.githubusercontent.com/la-soderia/la-soderia.github.io/main/carruseles"
 
 
+def vista(png, jpg):
+    """Versión liviana de la placa para que el mail la muestre rápido; el PNG original queda para bajar."""
+    from PIL import Image
+    with Image.open(png) as im:
+        im = im.convert("RGB")
+        im.resize((540, round(im.height * 540 / im.width)), Image.LANCZOS).save(jpg, quality=82)
+
+
 def borrador(ed, eid):
     """Copia las placas de salida/carruseles/<id>/ a carruseles/<id>/borrador/ (con nombre c<n>-placa<k>.png)."""
     origen = RAIZ / "salida" / "carruseles" / eid
@@ -64,7 +72,7 @@ def main(args):
     origen = RAIZ / "salida" / "carruseles" / eid
     destino = RAIZ / "carruseles" / eid
     destino.mkdir(parents=True, exist_ok=True)
-    for viejo in list(destino.glob("*.png")) + list(destino.glob("*.zip")):
+    for viejo in list(destino.glob("*.png")) + list(destino.glob("*.jpg")) + list(destino.glob("*.zip")):
         viejo.unlink()  # sin restos de una corrida anterior
     dia, hora = fecha_hora(ed)
     titulo = os.environ.get("AVISO_TITULO") or ed.get("titulo_aviso") or f"Carruseles de las {hora} h · {DIAS[dia.weekday()]} {dia.day}/{dia.month}"
@@ -122,7 +130,9 @@ def main(args):
             nombre = f"{n}-{s}-placa-{m}.png"
             shutil.copy(p, destino / nombre)
             v = int(time.time())  # evita que GitHub muestre una versión vieja guardada en caché
-            imgs.append(f'<a href="{RAW}/{eid}/{nombre}?v={v}"><img src="{RAW}/{eid}/{nombre}?v={v}" width="270" alt="Placa {m}"></a>')
+            mini = nombre[:-4] + ".jpg"
+            vista(p, destino / mini)
+            imgs.append(f'<a href="{RAW}/{eid}/{nombre}?v={v}"><img src="{RAW}/{eid}/{mini}?v={v}" width="270" alt="Placa {m}"></a>')
             total += 1
         md.append(" ".join(imgs) + "\n")
         paq = origen / f"c{n}-illustrator.zip"

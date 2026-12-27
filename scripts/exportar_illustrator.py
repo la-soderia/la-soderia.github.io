@@ -318,6 +318,89 @@ def renglones(t, tam, ancho, negra=True):
     return sum(max(1, -(-len(par.replace("*", "")) // por)) for par in str(t).replace("\r", "|").replace("\n", "|").split("|"))  # cada salto de línea es un renglón más
 
 
+# --- Punteos (pedido de J, 27/12/2026): cada oración del texto va en su propio punteo, sin puntos y seguido -----------
+SANGRIA, AIRE_PUNTEO = 42, 20  # px entre el margen y el texto del punteo, y entre un punteo y el siguiente
+ABREVIATURAS = ("art.", "arts.", "dr.", "dra.", "sr.", "sra.", "gral.", "ing.", "lic.", "prof.", "nro.", "núm.", "av.", "vs.", "ee.", "aprox.", "pág.", "inc.")
+_LETRAS = {}
+
+
+def oraciones(t):
+    """Parte el texto en oraciones y conserva los *resaltados*. No corta dentro de comillas o paréntesis ni en
+    abreviaturas, iniciales o números (8.70)."""
+    t = " ".join(str(t or "").split())
+    out, act, negrita, dentro = [], "", False, 0
+    for i, c in enumerate(t):
+        if c == "*":
+            negrita = not negrita
+        elif c in "“«(":
+            dentro += 1
+        elif c in "”»)":
+            dentro = max(0, dentro - 1)
+        elif c == " " and not dentro:
+            previo = act.replace("*", "")
+            resto = t[i + 1:].lstrip("*“«(¿¡\"")
+            ult = previo.split(" ")[-1].lower().lstrip("(“«")
+            inicial = len(ult) == 2 and ult[0].isalpha() and ult[1] == "."
+            if (previo.rstrip("”»)\"")[-1:] in (".", "!", "?") and resto[:1] and (resto[0].isupper() or resto[0].isdigit())
+                    and ult not in ABREVIATURAS and not inicial):
+                out.append(act + ("*" if negrita else ""))
+                act = "*" if negrita else ""
+                continue
+        act += c
+    out.append(act)
+    return [o for o in (S.sin_punto(x) for x in out) if o.replace("*", "").strip()]
+
+
+def ancho_texto(palabra, tam, negrita):
+    """Ancho en px con la Right Grotesk real si está (en GitHub); si no, una estimación."""
+    clave = (tam, negrita)
+    if clave not in _LETRAS:
+        _LETRAS[clave] = None
+        try:
+            from PIL import ImageFont
+            for n in (("Bold", "CompactBlack") if negrita else ("Medium",)):
+                f = S.P.FUENTES_DIR / f"RightGrotesk-{n}.otf"
+                if f.exists():
+                    _LETRAS[clave] = ImageFont.truetype(str(f), tam)
+                    break
+        except (ImportError, OSError):
+            pass
+    letra = _LETRAS[clave]
+    return letra.getlength(palabra) if letra else len(palabra) * tam * 0.47
+
+
+def renglones_medidos(t, tam, ancho):
+    n, x, negrita = 1, 0, False
+    for palabra in str(t).split(" "):
+        w = 0
+        for k, trozo in enumerate(palabra.split("*")):
+            negrita = negrita != bool(k)
+            w += ancho_texto(trozo, tam, negrita)
+        esp = ancho_texto(" ", tam, negrita)
+        if x and x + esp + w > ancho * 0.985:  # un margen chico, para no quedarse corto
+            n, x = n + 1, w
+        else:
+            x += (esp if x else 0) + w
+    return n
+
+
+def punteado(x, y, w, t, tam, inter=1.3):
+    """Texto en punteos: un cuadrado celeste pálido por oración. Con una sola oración va corrido, sin punteo.
+    Devuelve (elementos, alto)."""
+    ors = oraciones(t)
+    if len(ors) < 2:
+        alto = int(tam * inter * renglones(t, tam, w, negra=False)) + 20
+        return ([txt(x, y, w, alto, t, tam, V["blanco"], V["blanco"], inter=inter, resaltado_negrita=True)] if ors else []), alto
+    els, y0, lado = [], y, round(tam * 0.36)
+    for o in ors:
+        h = int(tam * inter * renglones_medidos(o, tam, w - SANGRIA))
+        els.append(dict(tipo="rect", capa="TEXTOS", x=x, y=round(y + tam * inter / 2 - lado / 2), w=lado, h=lado, color=V["palido"], nombre="punteo"))
+        # la caja lleva un renglón de más: no se ve, y evita que se achique o se corte la letra
+        els.append(txt(x + SANGRIA, y, w - SANGRIA, h + int(tam * inter), o, tam, V["blanco"], V["blanco"], inter=inter, resaltado_negrita=True))
+        y += h + AIRE_PUNTEO
+    return els, y - AIRE_PUNTEO - y0 + 20
+
+
 def elementos_v(s, fotos, arte):
     """Diseño de Soda desde el 2/12/2026, aprendido del carrusel de Micaela García tal como lo publicó la redacción:
     todas las placas con la foto a sangre en blanco y negro, trama de semitono y velo oscuro; el texto encima;
@@ -357,7 +440,7 @@ def elementos_v(s, fotos, arte):
         lineas = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
         n_tit = sum(renglones(x, 96, 900) for x in lineas)
         alto = (96 * n_tit + 45 if lineas else 0) + (alto_rotulo(s["rotulo"], 36) + 45 if s.get("rotulo") else 0) \
-            + int(40 * 1.3 * renglones(s.get("texto", ""), 40, 910, negra=False)) + 30
+            + punteado(85, 0, 910, s.get("texto", ""), 40)[1] + 10
         franja = bool(s.get("foto_franja") and fs)
         foco, zona = None, "arriba"
         if fs and not franja:
@@ -396,8 +479,7 @@ def elementos_v(s, fotos, arte):
         if s.get("rotulo"):
             out.append(rotulo(85, y, s["rotulo"], 36, V["blanco"], V["celeste"], V["azul"]))
             y += alto_rotulo(s["rotulo"], 36) + 45
-        fin = (H - alto_franja - 20) if franja else 1170
-        out.append(txt(85, y, 910, fin - y, s.get("texto", ""), 40, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
+        out += punteado(85, y, 910, s.get("texto", ""), 40)[0]
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "preguntas":
@@ -412,9 +494,9 @@ def elementos_v(s, fotos, arte):
             if sec.get("rotulo"):
                 out.append(rotulo(85, y, sec["rotulo"], 34, V["blanco"], V["celeste"], V["azul"]))
                 y += alto_rotulo(sec["rotulo"], 34) + 35
-            r = renglones(sec.get("texto", ""), 34, 910, negra=False)
-            out.append(txt(85, y, 910, int(34 * 1.3 * r) + 20, sec.get("texto", ""), 34, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
-            y += int(34 * 1.3 * r) + 55
+            els, alto = punteado(85, y, 910, sec.get("texto", ""), 34)
+            out += els
+            y += alto + 35
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))
         out.append(dict(tipo="flechas", archivo="flechas-blancas.svg", x=880, y=1195, h=100))
     elif L == "cronologia":
@@ -508,7 +590,6 @@ def elementos_v(s, fotos, arte):
         num = str(s.get("numero", "")).strip()
         tit = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
         n_tit = sum(renglones(x, 84, 900) for x in tit)
-        r = renglones(s.get("texto", ""), 40, 900, negra=False)
         lado = 230 if len(num) <= 1 else 120 * len(num) + 60
         y = 100
         cuerpo = []
@@ -521,8 +602,9 @@ def elementos_v(s, fotos, arte):
             cuerpo.append(txt(85, y, 910, 84 * n_tit + 20, "\r".join(tit), 84, V["palido"], V["palido"], negra=True, mayus=True, inter=0.95, nombre="título ítem"))
             y += int(84 * 0.95 * n_tit) + 50
         if s.get("texto"):
-            cuerpo.append(txt(85, y, 910, int(40 * 1.3 * r) + 20, s["texto"], 40, V["blanco"], V["blanco"], inter=1.3, resaltado_negrita=True))
-            y += int(40 * 1.3 * r) + 20
+            els, alto = punteado(85, y, 910, s["texto"], 40)
+            cuerpo += els
+            y += alto
         fondo_sin_caras(out, fs, arte, s, y, opacidad=72)
         out += cuerpo
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))

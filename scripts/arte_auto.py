@@ -442,7 +442,8 @@ def main(a):
         casos = banco_fotos.casos_del_tema(t)
         if casos:
             print(f"  {t['id']}: caso(s) {', '.join(c['id'] for c in casos)}; busco fotos de archivo")
-        if casos or banco_fotos.anios_de_historia(t):
+        pedidas = t.get("wikimedia") or []  # consultas puntuales que trae la edición (fotos históricas, 28/12/2026)
+        if casos or pedidas or banco_fotos.anios_de_historia(t):
             for fu in banco_fotos.notas_de_archivo(t, casos):
                 nuevas = 0
                 for cands, epigrafe in imagenes_de(fu["url"]):
@@ -450,7 +451,7 @@ def main(a):
                         break
                     nuevas += al_banco(cands, fu.get("medio", ""), (fu.get("fecha") or "")[:10], fu["url"], fu.get("epigrafe") or epigrafe,
                                        archivo=True, extra={"anio": fu.get("anio"), "caso": fu.get("caso", "")}, tope=MAX_BANCO + MAX_ARCHIVO)
-            for consulta, anio in [c for c in banco_fotos.consultas_wikimedia_archivo(t, casos) if banco_fotos.es_persona(c[0])]:
+            for consulta, anio in [(x, None) for x in pedidas] + [c for c in banco_fotos.consultas_wikimedia_archivo(t, casos) if banco_fotos.es_persona(c[0])]:
                 try:
                     hallazgos = banco_fotos.wikimedia_archivo(consulta)
                 except Exception as e:

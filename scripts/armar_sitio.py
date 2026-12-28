@@ -311,7 +311,7 @@ def seccion_edicion(ed, home=False, cand=None, crudo_notas=None):
 def _seccion_edicion(ed, home=False, crudo_notas=None, agenda_html=""):
     claves = "".join(
         f'<li><p>{e(c.get("texto"))}</p><p class="cf">' + " · ".join(link(f.get("url"), e(f.get("medio"))) for f in c.get("fuentes") or []) + "</p></li>"
-        for c in ed.get("claves") or [])
+        for c in [{"texto": x} if isinstance(x, str) else x for x in (ed.get("claves") or [])])
     pc = "".join(f'''<article class="tema chk"><div class="meta"><span class="pill mid">🟡 Parcial</span></div><h3>{e(p.get("titulo"))}</h3><p>{e(p.get("resumen"))}</p>{f'<div class="alert"><span class="lbl">Qué falta</span><p>{e(p["falta"])}</p></div>' if p.get("falta") else ""}{f'<details><summary>Fuentes ({len(p["fuentes"])})</summary><ul class="fu">{fuentes(p["fuentes"])}</ul></details>' if p.get("fuentes") else ""}</article>''' for p in ed.get("para_chequear") or [])
     out = ""
     ideas = [t for t in (ed.get("temas") or []) if t.get("idea_carrusel")]

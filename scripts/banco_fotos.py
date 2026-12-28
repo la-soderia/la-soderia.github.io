@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-UA_API = "SodaMotorFotos/1.0 (medio periodistico argentino; banco de fotos para carruseles)"
+UA_API = "SodaMotorFotos/1.0 (https://github.com/la-soderia/la-soderia.github.io; medio periodistico argentino; banco de fotos para carruseles)"
 MAX_NOTAS_TEMA = 14
 STOP = set("""de la el los las un una unos unas y o e en a al del por para con sin que se su sus es lo como mas ya no si sobre tras ante entre
 hasta desde hoy este esta estos estas fue son ser ha han hay cuando donde quien ademas tambien segun sera tiene tienen hace hacer
@@ -125,7 +125,7 @@ def wikimedia(nombre, lado_min=1080, limite=12):
     """Fotos de Wikimedia Commons (archivos) para `nombre`: lista de dicts con url, tam, licencia y descripción."""
     q = urllib.parse.urlencode({
         "action": "query", "generator": "search", "gsrsearch": nombre, "gsrnamespace": 6, "gsrlimit": limite,
-        "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "format": "json"})
+        "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1920, "format": "json"})
     req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA_API})
     with urllib.request.urlopen(req, timeout=25) as r:
         d = json.loads(r.read().decode("utf-8"))
@@ -139,7 +139,7 @@ def wikimedia(nombre, lado_min=1080, limite=12):
 
         def val(k):
             return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (em.get(k) or {}).get("value", ""))).strip()
-        salida.append({"url": ii["url"].split("?")[0], "tam": [w, h], "licencia": val("LicenseShortName"),
+        salida.append({"url": ((ii.get("thumburl") if w > 1920 else None) or ii["url"]).split("?")[0], "tam": [w, h], "licencia": val("LicenseShortName"),
                        "titulo": pag.get("title", ""), "fecha": val("DateTimeOriginal") or val("DateTime"),
                        "descripcion": val("ImageDescription") or val("ObjectName") or pag.get("title", ""),
                        "autor": val("Artist")[:80], "pagina": ii.get("descriptionurl", "")})

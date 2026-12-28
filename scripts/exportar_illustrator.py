@@ -576,9 +576,9 @@ def elementos_v(s, fotos, arte):
             cuerpo.append(txt(80, y, 920, tr * 0.95, str(fi.get("real", "")), tr, V["blanco"], V["blanco"], negra=True, mayus=True, inter=0.9, nombre="real"))
             y += int(tr * 0.95) + (50 if sola else (40 if len(filas) == 2 else 26))
         if s.get("texto"):
-            r = renglones(s["texto"], 38, 860, negra=False)
-            cuerpo.append(txt(85, y, 860, int(38 * 1.3 * r) + 20, s["texto"], 38, V["blanco"], V["palido"], inter=1.3, resaltado_negrita=True))
-            y += int(38 * 1.3 * r) + 20
+            els, alto = punteado(85, y, 910, s["texto"], 38)
+            cuerpo += els
+            y += alto
         fondo_sin_caras(out, fs, arte, s, y, opacidad=72)
         out += cuerpo
         out.append(dict(tipo="logo", archivo=LOGO_BLANCO, x=0, y=1255, h=50, centrado=True))

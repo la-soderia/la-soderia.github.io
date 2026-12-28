@@ -21,6 +21,7 @@ import json
 import shutil
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -49,7 +50,11 @@ FOCO_1, FOCO_2 = [0.5, 0.4], [0.2, 0.3]  # encuadre normal y encuadre distinto p
 
 
 def bajar(url, timeout=25):
-    req = urllib.request.Request(url, headers=UA)
+    cab = UA
+    if urllib.parse.urlsplit(url).netloc.endswith("wikimedia.org"):  # Wikimedia pide identificarse y no apurarse (28/12/2026: 429)
+        cab = {"User-Agent": banco_fotos.UA_API}
+        time.sleep(1.5)
+    req = urllib.request.Request(url, headers=cab)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read(), r.geturl()
 
@@ -347,7 +352,7 @@ def slides_de(ic, n_fotos=0):
         cierre = {"layout": "cierre", "foto": None, "titulo": limpiar(preg) + "?", "texto": limpiar(resto) or "Contanos en comentarios"}
     # Lista numerada: hasta 10 ítems, uno por placa (J, 14/12/2026; en Corta los carruseles de 11 a 20 placas de un ítem
     # por placa rinden 1,9 veces la mediana). El resto sigue con 3 placas interiores, la regla de la redacción.
-    tope = MAX_ITEMS if placas and all(isinstance(p, dict) and p.get("layout") == "item" for p in placas) else 3
+    tope = MAX_ITEMS if ic.get("largo") or (placas and all(isinstance(p, dict) and p.get("layout") == "item" for p in placas)) else 3  # "largo": pedido de la redacción con más desarrollo
     for p in placas[:tope]:
         if isinstance(p, dict):
             sl.append(dict(p, foto=None))
@@ -457,7 +462,7 @@ def main(a):
                 except Exception as e:
                     print(f"  Wikimedia no respondió para {consulta}: {e}")
                     continue
-                for w in hallazgos[:MAX_POR_NOMBRE_WIKI]:
+                for w in hallazgos[:4 if consulta in pedidas else MAX_POR_NOMBRE_WIKI]:
                     al_banco([w["url"]], "Wikimedia Commons", w.get("fecha", "")[:10], w["pagina"], w["descripcion"], archivo=True,
                              extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": consulta, "anio": w.get("anio"),
                                     "caso": casos[0]["id"] if casos else ""}, tope=MAX_BANCO + MAX_ARCHIVO)

@@ -434,7 +434,9 @@ def main(args):
             paq = RAIZ / "salida" / "illustrator" / eid / f"c{n}"
             exportar_illustrator.main([str(archivo), t["id"], str(paq)])
             datos = json.loads((paq / "referencia" / "datos.json").read_text(encoding="utf-8"))
-            hechos = vista_previa.png_chrome(datos, paq, out, chrome, FUENTES_DIR, f"c{n}-placa")
+            # data/edicion.json solo se dibuja para el borrador; lo que se manda sale de salida/edicion_verificada.json
+            hechos = vista_previa.png_chrome(datos, paq, out, chrome, FUENTES_DIR, f"c{n}-placa",
+                                             estricto=archivo.resolve() != (RAIZ / "data" / "edicion.json").resolve())
             n_png += hechos
             for f in (paq / "referencia").glob("placa-*.png"):
                 f.unlink()

@@ -206,10 +206,11 @@ def _captura(chrome, html_path, png):
                    capture_output=True, text=True, timeout=120)
 
 
-def fotos_visibles(elems, paq, tmp, css, chrome, png, i):
+def fotos_visibles(elems, paq, tmp, css, chrome, png, i, estricto=True):
     """Control en código (2/12/2026, edición de las 21: salieron placas con la foto tapada por la textura).
     Dibuja la placa sin sus fotos y la compara con la final dentro del recuadro de cada foto. Si casi no cambia,
-    la foto no se ve: corta todo, para que nunca salga un mail con placas sin foto."""
+    la foto no se ve: corta todo, para que nunca salga un mail con placas sin foto. En el borrador (estricto=False), que no
+    manda nada, solo avisa: si corta, se pierden las fotos bajadas y no hay con qué verificar (28/12/2026)."""
     fotos = [e for e in elems if e["tipo"] == "foto"]
     if not fotos:
         return
@@ -229,10 +230,13 @@ def fotos_visibles(elems, paq, tmp, css, chrome, png, i):
         caja = (max(0, int(e["x"])), max(0, int(e["y"])), min(W, int(e["x"] + e["w"])), min(H, int(e["y"] + e["h"])))
         dif = ImageStat.Stat(ImageChops.difference(a.crop(caja), b.crop(caja))).mean[0]
         if dif < 6:
-            raise SystemExit(f"FOTO TAPADA en {png.name}: la foto {e.get('archivo', '')} no se ve (diferencia {dif:.1f}). No se manda nada.")
+            aviso = f"FOTO TAPADA en {png.name}: la foto {e.get('archivo', '')} no se ve (diferencia {dif:.1f})."
+            if estricto:
+                raise SystemExit(aviso + " No se manda nada.")
+            print(aviso + " Borrador: hay que cambiarla en la verificación.")
 
 
-def png_chrome(datos, paq, out, chrome, fuentes_dir, prefijo):
+def png_chrome(datos, paq, out, chrome, fuentes_dir, prefijo, estricto=True):
     """Placas PNG con Chrome (lo usa el workflow de GitHub). Devuelve la cantidad de PNG."""
     tmp = Path(tempfile.mkdtemp())
     css = css_fuentes(fuentes_dir) + "*{margin:0;padding:0}body{width:1080px;height:1350px;overflow:hidden}"
@@ -247,7 +251,7 @@ def png_chrome(datos, paq, out, chrome, fuentes_dir, prefijo):
                        capture_output=True, text=True, timeout=120)
         if png.exists():
             n += 1
-            fotos_visibles(p["elementos"], paq, tmp, css, chrome, png, i)
+            fotos_visibles(p["elementos"], paq, tmp, css, chrome, png, i, estricto)
         else:
             print(f"Falló {png.name}")
     shutil.rmtree(tmp, ignore_errors=True)

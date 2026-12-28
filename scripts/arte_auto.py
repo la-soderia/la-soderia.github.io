@@ -22,6 +22,7 @@ import shutil
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -49,14 +50,30 @@ MAX_ITEMS = 10       # placas interiores de una lista numerada (diseño "item")
 FOCO_1, FOCO_2 = [0.5, 0.4], [0.2, 0.3]  # encuadre normal y encuadre distinto para repetir una foto una vez
 
 
+ESPERA_WIKI = [300]  # segundos que se pueden esperar en total cuando Wikimedia pide bajar el ritmo (429)
+
+
 def bajar(url, timeout=25):
     cab = UA
-    if urllib.parse.urlsplit(url).netloc.endswith("wikimedia.org"):  # Wikimedia pide identificarse y no apurarse (28/12/2026: 429)
+    wiki = urllib.parse.urlsplit(url).netloc.endswith("wikimedia.org")
+    if wiki:  # Wikimedia pide identificarse y no apurarse (28/12/2026: 429)
         cab = {"User-Agent": banco_fotos.UA_API}
         time.sleep(1.5)
     req = urllib.request.Request(url, headers=cab)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read(), r.geturl()
+    while True:
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read(), r.geturl()
+        except urllib.error.HTTPError as e:
+            if not wiki:
+                raise
+            pide = str(e.headers.get("Retry-After") or "")
+            espera = max(5, int(pide)) if pide.isdigit() else 30
+            print(f"  Wikimedia respondió {e.code} (pide esperar {pide or 'sin dato'}): {url[-70:]}")
+            if e.code != 429 or espera > ESPERA_WIKI[0]:
+                raise
+            ESPERA_WIKI[0] -= espera
+            time.sleep(espera)
 
 
 def _imagenes_ld(nodo, salida):
@@ -414,6 +431,18 @@ def main(a):
             print(f"  {t['id']}: banco {tam[0]}x{tam[1]} de {medio}{' (archivo)' if archivo else ''}")
             return True
 
+        # Fotos históricas que pide la edición ("wikimedia": lista de consultas): primero, para que no las deje afuera el tope
+        pedidas = t.get("wikimedia")
+        for consulta in pedidas or []:
+            try:
+                hallazgos = banco_fotos.wikimedia_archivo(consulta)  # coincidencia estricta de la frase
+            except Exception as e:
+                print(f"  Wikimedia no respondió para {consulta}: {e}")
+                continue
+            n = sum(al_banco([w["url"]], "Wikimedia Commons", w.get("fecha", "")[:10], w["pagina"], w["descripcion"], archivo=True,
+                             extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": consulta, "anio": w.get("anio")}) for w in hallazgos[:4])
+            print(f"  Wikimedia, {consulta}: {len(hallazgos)} encontradas, {n} al banco")
+
         # notas fuente, otras notas del mismo tema (medios serios y sitios oficiales de provincias) y fotos oficiales del Gobierno
         notas = [{"url": f.get("url", ""), "medio": f.get("medio", ""), "fecha": (f.get("fecha") or "")[:10]} for f in t.get("fuentes") or []]
         urls_vistas = {n["url"] for n in notas}
@@ -433,7 +462,7 @@ def main(a):
                 nuevas += al_banco(cands, fu["medio"], fu["fecha"], u, epigrafe,
                                    extra={"buscador": True, "titulo_nota": fu.get("titulo", "")} if fu.get("buscador") else None)
         # Wikimedia Commons con el nombre propio central del tema: retratos, edificios, lugares (de archivo, a criterio del verificador)
-        for nombre in [n for n in banco_fotos.nombres_propios(t) if banco_fotos.es_persona(n)]:
+        for nombre in [n for n in banco_fotos.nombres_propios(t) if banco_fotos.es_persona(n) and pedidas is None]:
             try:
                 hallazgos = banco_fotos.wikimedia_archivo(nombre)  # coincidencia estricta del nombre
             except Exception as e:
@@ -447,8 +476,7 @@ def main(a):
         casos = banco_fotos.casos_del_tema(t)
         if casos:
             print(f"  {t['id']}: caso(s) {', '.join(c['id'] for c in casos)}; busco fotos de archivo")
-        pedidas = t.get("wikimedia") or []  # consultas puntuales que trae la edición (fotos históricas, 28/12/2026)
-        if casos or pedidas or banco_fotos.anios_de_historia(t):
+        if casos or (pedidas is None and banco_fotos.anios_de_historia(t)):
             for fu in banco_fotos.notas_de_archivo(t, casos):
                 nuevas = 0
                 for cands, epigrafe in imagenes_de(fu["url"]):
@@ -456,13 +484,13 @@ def main(a):
                         break
                     nuevas += al_banco(cands, fu.get("medio", ""), (fu.get("fecha") or "")[:10], fu["url"], fu.get("epigrafe") or epigrafe,
                                        archivo=True, extra={"anio": fu.get("anio"), "caso": fu.get("caso", "")}, tope=MAX_BANCO + MAX_ARCHIVO)
-            for consulta, anio in [(x, None) for x in pedidas] + [c for c in banco_fotos.consultas_wikimedia_archivo(t, casos) if banco_fotos.es_persona(c[0])]:
+            for consulta, anio in [c for c in banco_fotos.consultas_wikimedia_archivo(t, casos) if banco_fotos.es_persona(c[0])]:
                 try:
                     hallazgos = banco_fotos.wikimedia_archivo(consulta)
                 except Exception as e:
                     print(f"  Wikimedia no respondió para {consulta}: {e}")
                     continue
-                for w in hallazgos[:4 if consulta in pedidas else MAX_POR_NOMBRE_WIKI]:
+                for w in hallazgos[:MAX_POR_NOMBRE_WIKI]:
                     al_banco([w["url"]], "Wikimedia Commons", w.get("fecha", "")[:10], w["pagina"], w["descripcion"], archivo=True,
                              extra={"licencia": w["licencia"], "autor": w["autor"], "busqueda": consulta, "anio": w.get("anio"),
                                     "caso": casos[0]["id"] if casos else ""}, tope=MAX_BANCO + MAX_ARCHIVO)

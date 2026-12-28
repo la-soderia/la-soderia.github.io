@@ -1,0 +1,94 @@
+{
+ "edicion": "2026-12-28-11",
+ "hora": "2026-12-28T08:44:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "cuba-historia-eeuu-bombardeo-la-habana": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos de los hechos históricos: el banco de la edición y el resto del repo no tienen ninguna foto de 1898, de la Enmienda Platt (1901), de Bahía de Cochinos (1961) ni del embargo (1962); la búsqueda de Wikimedia de la curaduría no bajó ninguna. Cada ítem de la lista necesita su foto.",
+    "Error de dibujo y fotos ajenas en el borrador: la portada es el Papa León XIV en la misa de Nochebuena; las placas de 1898 y 2026 llevan de fondo la captura del posteo de Donald Trump (captura de texto, y repetida); la placa de 1961 lleva a Trump y la de 1962 un montaje de Trump con Miguel Díaz-Canel.",
+    "Para que salga hace falta bajar al banco fotos de archivo reales (Wikimedia Commons: el acorazado Maine, la base de Guantánamo, Playa Girón, John F. Kennedy firmando el embargo) y volver a verificar."
+   ]
+  },
+  "eeuu-libertad-a-cambio-venezuela-irak": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos de los hechos históricos: el banco no tiene ninguna foto de Puerto Rico en 1898 ni de Guatemala en 1954 (Jacobo Árbenz, United Fruit); la búsqueda de Wikimedia de la curaduría no bajó ninguna. Cada ítem de la lista necesita su foto.",
+    "Fotos ajenas en el borrador: la placa de Puerto Rico lleva de fondo la captura del posteo de Trump; la de Guatemala, una calle de La Habana de noche; la de Irak, aviones en una pista sin identificar; la de Venezuela, Díaz-Canel y Raúl Castro en 2019; la portada es un montaje de Trump con Díaz-Canel.",
+    "Para que salga hace falta bajar fotos de archivo reales (Nelson Miles en Puerto Rico, Árbenz, la invasión de Irak) y volver a verificar."
+   ]
+  },
+  "cuba-malvinas-argentina-milei-1982": {
+   "estado": "ok",
+   "motivos": [
+    "Se cambió «combustible y misiles» por «apoyo logístico y material militar»: el combustible no aparece en ninguna fuente consultada; la inteligencia, la logística y el material militar están en los documentos desclasificados del National Security Archive y en la declaración de Alexander Haig del 30 de abril de 1982.",
+    "La cita de Milei se copió textual («apoyar la liberación del pueblo cubano», no «la liberación de Cuba») y se sumó su cargo. «Horas antes» pasó a «un día antes»: el mensaje es del domingo 27 y el bombardeo, del lunes 28.",
+    "Fotos: la placa 4 llevaba el retrato de una mujer sin relación con el tema (marcada como posible foto de banco de imágenes); va Javier Milei con Marco Rubio. La placa 3 lleva ahora a Alexander Haig con Leopoldo Galtieri en la Casa Rosada (la mediación «neutral»), y la placa 2, la bandera argentina izada en Puerto Argentino en 1982 en lugar de una foto coloreada de soldados.",
+    "Sin transcripciones útiles: el único video del relevamiento audiovisual no tiene voz del tema."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué hizo Cuba en 1982?",
+     "texto": "*Fidel Castro pidió a los Países No Alineados que apoyaran a la Argentina.* Recibió en La Habana a Nicanor Costa Méndez, canciller de la dictadura militar.",
+     "fuente": "Carta de Fidel Castro a los No Alineados, mayo de 1982, y reunión de La Habana, junio de 1982"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y Estados Unidos?",
+     "texto": "*Le dio inteligencia, apoyo logístico y material militar a Gran Bretaña.* En público se mostraba neutral. El 30 de abril de 1982 anunció su apoyo. También sancionó a la Argentina.",
+     "fuente": "National Security Archive y Departamento de Estado de EE.UU., documentos desclasificados"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo Milei?",
+     "texto": "*Javier Milei, presidente de la Nación, escribió que “apoyar la liberación del pueblo cubano” es “una obligación moral”.* Lo publicó un día antes del bombardeo. En octubre, la Argentina votó en Naciones Unidas contra levantar el embargo.",
+     "fuente": "Mensaje de Javier Milei del 27 de diciembre y Asamblea General de Naciones Unidas"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Con quién tendría que estar hoy la Argentina?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-28-11/banco/cuba-malvinas-argentina-milei-1982/08.jpg",
+    "3": "carruseles/fotos/2026-12-28-11/banco/cuba-malvinas-argentina-milei-1982/03.jpg",
+    "4": "carruseles/fotos/2026-12-28-11/banco/cuba-malvinas-argentina-milei-1982/14.jpg"
+   },
+   "copy": "¿Sabías que Cuba apoyó a la Argentina en Malvinas? 🇦🇷\n\nEn mayo de 1982, Fidel Castro presidía el Movimiento de Países No Alineados y les pidió a sus jefes de Estado que respaldaran a la Argentina. En junio recibió en La Habana a Nicanor Costa Méndez, canciller de la dictadura militar.\n\nEstados Unidos se mostraba neutral mientras Alexander Haig, su secretario de Estado, mediaba entre Londres y Buenos Aires. Los documentos desclasificados muestran que desde el principio le dio a Gran Bretaña inteligencia y apoyo logístico. El 30 de abril de 1982 anunció su respaldo oficial a los británicos y sanciones contra la Argentina.\n\nCuarenta y cuatro años después, el domingo 27 de diciembre, el presidente Javier Milei escribió que “apoyar la liberación del pueblo cubano de la tiranía comunista” es “una obligación moral” y ofreció la ayuda de la Argentina. Al día siguiente, Estados Unidos bombardeó el puerto de La Habana.\n\nEn octubre, la Argentina ya había votado en Naciones Unidas contra levantar el embargo a Cuba, un cambio respecto de la posición que el país sostuvo durante décadas.\n\n¿Con quién tendría que estar hoy la Argentina? Te leemos 👇",
+   "fuentes": [
+    "https://www.scielo.br/j/eh/a/vXgsxvVqvQgq6mbbyLnCBLF/?lang=en (carta de Fidel Castro a los jefes de Estado de los No Alineados, mayo de 1982)",
+    "https://www.csmonitor.com/1982/0604/060419.html (reunión de cancilleres No Alineados en La Habana con discurso de Nicanor Costa Méndez, junio de 1982)",
+    "https://www.a24.com/mundo/guerra-malvinas-los-aliados-y-los-enemigos-la-argentina-el-conflicto-n1005863 (Costa Méndez en Cuba con Fidel Castro en 1982)",
+    "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB374/ (apoyo de inteligencia y logístico de EE.UU. a Gran Bretaña; anuncio formal el 30 de abril de 1982)",
+    "https://history.state.gov/historicaldocuments/frus1981-88v13/d196 (30 de abril de 1982: Haig suspende créditos a la Argentina y anuncia apoyo material a Gran Bretaña)",
+    "https://www.ambito.com/politica/en-plena-tension-eeuu-javier-milei-cargo-contra-cuba-y-aseguro-merece-vivir-libertad-n6360067 (mensaje de Milei del 27 de diciembre; voto argentino en la ONU de octubre de 2026)",
+    "https://www.infobae.com/america/agencias/2026/12/28/hegseth-asegura-que-el-ataque-contra-la-habana-destruyo-armamento-ofensivo/ (ataque contra La Habana el lunes 28 de diciembre)",
+    "https://www.lanacion.com.ar/estados-unidos/que-se-sabe-del-ataque-de-estados-unidos-en-cuba-y-a-que-objetivos-apunto-en-la-habana-nid28122026/ (bombardeo del 28 de diciembre al puerto de La Habana)"
+   ],
+   "respaldo": {
+    "2": [
+     {"fuente": "https://www.scielo.br/j/eh/a/vXgsxvVqvQgq6mbbyLnCBLF/?lang=en", "cita": "In a letter to the heads of state of the Non-Aligned Movement in May 1982, Fidel Castro urged them to back Argentina in the Falklands/Malvinas War"},
+     {"fuente": "https://www.a24.com/mundo/guerra-malvinas-los-aliados-y-los-enemigos-la-argentina-el-conflicto-n1005863", "cita": "Nicanor Costa Méndez, canciller argentino en 1982, en Cuba, con Fidel Castro"}
+    ],
+    "3": [
+     {"fuente": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB374/", "cita": "the U.S. did not formally announce support for the U.K. until April 30, but Washington sided with the British from the beginning, providing substantial logistical and intelligence support"},
+     {"fuente": "https://history.state.gov/historicaldocuments/frus1981-88v13/d196", "cita": "The President has also directed that the United States will respond positively for requests to materiel support for British forces"},
+     {"fuente": "https://history.state.gov/historicaldocuments/frus1981-88v13/d196", "cita": "Haig signed a determination suspending Export-Import Bank credits to Argentina"}
+    ],
+    "4": [
+     {"fuente": "https://www.ambito.com/politica/en-plena-tension-eeuu-javier-milei-cargo-contra-cuba-y-aseguro-merece-vivir-libertad-n6360067", "cita": "“Apoyar la liberación del pueblo cubano de la tiranía comunista que lo oprime desde hace casi 70 años constituye una obligación moral para todos los hombres y mujeres de bien del mundo”"},
+     {"fuente": "https://www.ambito.com/politica/en-plena-tension-eeuu-javier-milei-cargo-contra-cuba-y-aseguro-merece-vivir-libertad-n6360067", "cita": "En octubre de 2026, la Argentina votó en contra de una resolución de la Asamblea General de las Naciones Unidas que reclamaba el levantamiento del embargo económico, comercial y financiero impuesto por Estados Unidos a Cuba."},
+     {"fuente": "https://www.infobae.com/america/agencias/2026/12/28/hegseth-asegura-que-el-ataque-contra-la-habana-destruyo-armamento-ofensivo/", "cita": "El jefe del Pentágono, Pete Hegseth, aseguró que el \"ataque de precisión\" lanzado contra La Habana este lunes alcanzó un \"astillero naval\""}
+    ]
+   },
+   "dudas": [
+    {"placa": 3, "dato": "«combustible» y «misiles» entregados a Gran Bretaña", "resuelta": true, "como": "no aparecen en las fuentes consultadas con esas palabras; se reescribió como inteligencia, apoyo logístico y material militar, que dicen el National Security Archive y la declaración de Haig"},
+    {"placa": 4, "dato": "«horas antes del bombardeo»", "resuelta": true, "como": "el mensaje es del domingo 27 y el ataque del lunes 28; se puso «un día antes»"},
+    {"placa": 2, "dato": "dónde y cuándo recibió Castro a Costa Méndez", "resuelta": true, "como": "reunión de cancilleres de los No Alineados en La Habana, del 31 de mayo a principios de junio de 1982 (Christian Science Monitor y documento de la ONU); la carta de Castro es de mayo, por eso se corrigió la fuente de la placa"}
+   ]
+  }
+ }
+}

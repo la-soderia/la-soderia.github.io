@@ -121,11 +121,10 @@ def es_persona(nombre):
     return 2 <= len(palabras) <= 4 and not NO_PERSONA.search(n) and all(p[0].isupper() for p in palabras if len(p) > 3)
 
 
-def wikimedia(nombre, lado_min=1080, limite=12, filtro=""):
-    """Fotos de Wikimedia Commons (archivos) para `nombre`: lista de dicts con url, tam, licencia y descripción.
-    `filtro` agrega condiciones del buscador de Commons (SOLO_FOTOS), para que los primeros resultados no sean PDF ni fotos chicas."""
+def wikimedia(nombre, lado_min=1080, limite=12):
+    """Fotos de Wikimedia Commons (archivos) para `nombre`: lista de dicts con url, tam, licencia y descripción."""
     q = urllib.parse.urlencode({
-        "action": "query", "generator": "search", "gsrsearch": (nombre + " " + filtro).strip(), "gsrnamespace": 6, "gsrlimit": limite,
+        "action": "query", "generator": "search", "gsrsearch": nombre, "gsrnamespace": 6, "gsrlimit": limite,
         "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1920, "format": "json"})
     req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA_API})
     with urllib.request.urlopen(req, timeout=25) as r:
@@ -337,16 +336,13 @@ def consultas_wikimedia_archivo(t, casos):
     return list(dict.fromkeys(q))
 
 
-SOLO_FOTOS = "filemime:jpeg filew:>1079 fileh:>1079"
-
-
-def wikimedia_archivo(consulta, limite=12, filtro=""):
+def wikimedia_archivo(consulta, limite=12):
     """Wikimedia Commons con coincidencia estricta: solo las fotos cuyo título o descripción contienen la frase de la consulta tal cual
     (sin el año), así "Micaela García" no trae a "García" con otra Micaela de fotógrafa en los créditos. Suma "anio" (de la fecha o del título)."""
     frase = " ".join(re.findall(r"[a-z0-9]+", norm(RE_ANIO.sub(" ", consulta))))
     anio = anio_de(consulta)
     salida = []
-    for w in wikimedia(consulta, limite=limite, filtro=filtro):
+    for w in wikimedia(consulta, limite=limite):
         texto = " ".join(re.findall(r"[a-z0-9]+", norm(w["titulo"] + " " + w["descripcion"])))
         if not frase or frase not in texto:
             continue

@@ -434,8 +434,14 @@ def main(a):
         # Fotos históricas que pide la edición ("wikimedia": lista de consultas): primero, para que no las deje afuera el tope
         pedidas = t.get("wikimedia")
         for consulta in pedidas or []:
+            if consulta.startswith("File:"):  # un archivo puntual de Commons, ya elegido por su nombre exacto
+                nombre = urllib.parse.quote(consulta[5:].strip().replace(" ", "_"))
+                base, pag = f"https://commons.wikimedia.org/wiki/Special:FilePath/{nombre}", f"https://commons.wikimedia.org/wiki/File:{nombre}"
+                ok = any(al_banco([u], "Wikimedia Commons", "", pag, consulta[5:].rsplit(".", 1)[0], archivo=True) for u in (base + "?width=1920", base))
+                print(f"  Wikimedia, {consulta}: {'al banco' if ok else 'no se pudo bajar'}")
+                continue
             try:
-                hallazgos = banco_fotos.wikimedia_archivo(consulta, limite=40, filtro=banco_fotos.SOLO_FOTOS)  # coincidencia estricta de la frase
+                hallazgos = banco_fotos.wikimedia_archivo(consulta, limite=50)  # coincidencia estricta de la frase
             except Exception as e:
                 print(f"  Wikimedia no respondió para {consulta}: {e}")
                 continue

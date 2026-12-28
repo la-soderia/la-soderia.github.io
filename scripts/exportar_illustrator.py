@@ -318,17 +318,35 @@ def renglones(t, tam, ancho, negra=True):
     return sum(max(1, -(-len(par.replace("*", "")) // por)) for par in str(t).replace("\r", "|").replace("\n", "|").split("|"))  # cada salto de línea es un renglón más
 
 
+_NEGRA = {}
+
+
+def ancho_negra(t, tam):
+    """Ancho en px de un texto en mayúsculas con la fuente negra de los títulos (la real en GitHub); si no está, una estimación."""
+    if tam not in _NEGRA:
+        _NEGRA[tam] = None
+        try:
+            from PIL import ImageFont
+            f = S.P.FUENTES_DIR / "RightGrotesk-CompactBlack.otf"
+            if f.exists():
+                _NEGRA[tam] = ImageFont.truetype(str(f), tam)
+        except (ImportError, OSError):
+            pass
+    t = str(t).replace("*", "").upper()
+    return _NEGRA[tam].getlength(t) if _NEGRA[tam] else len(t) * tam * 0.47
+
+
 def renglones_por_palabra(t, tam, ancho):
     """Renglones de un texto en la fuente negra, cortando entre palabras. Si una palabra sola no entra, devuelve 99."""
-    n, x = 1, 0
+    n, linea = 1, ""
     for palabra in str(t).replace("*", "").split():
-        w = len(palabra) * tam * 0.47
-        if w > ancho:
+        if ancho_negra(palabra, tam) > ancho * 0.985:
             return 99
-        if x and x + tam * 0.47 + w > ancho:
-            n, x = n + 1, w
+        junta = (linea + " " + palabra).strip()
+        if linea and ancho_negra(junta, tam) > ancho * 0.985:
+            n, linea = n + 1, palabra
         else:
-            x += (tam * 0.47 if x else 0) + w
+            linea = junta
     return n
 
 
@@ -583,11 +601,12 @@ def elementos_v(s, fotos, arte):
                 cuerpo.append(rotulo(85, y, fi["que"], tq, V["blanco"], V["celeste"], V["azul"], nombre="qué"))
                 y += alto_rotulo(fi["que"], tq) + 18
             prom = str(fi.get("prometido", "")).replace("*", "")
-            cuerpo.append(txt(85, y, 910, tp * 1.05, prom, tp, V["palido"], V["palido"], negra=True, mayus=True, inter=1.0, nombre="prometido"))
+            t_prom = min(tp, int(910 / (0.50 * max(1, len(prom)))))  # el dibujo achica lo que no entra en un renglón: acá, para que el tachado coincida
+            cuerpo.append(txt(85, y, 910, t_prom * 1.05, prom, t_prom, V["palido"], V["palido"], negra=True, mayus=True, inter=1.0, nombre="prometido"))
             if fi.get("tachar", True):  # "tachar": False cuando lo dicho se cumplió y lo que importa es qué más pasó
-                cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=77, y=int(y + tp * 0.5), w=min(910, int(len(prom) * tp * 0.34) + 16),
-                                   h=max(6, tp // 12), color=V["celeste"], nombre="tachado"))
-            y += int(tp * 1.05) + 6
+                cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=77, y=int(y + t_prom * 0.5), w=min(926, int(ancho_negra(prom, t_prom)) + 16),
+                                   h=max(6, t_prom // 12), color=V["celeste"], nombre="tachado"))
+            y += int(t_prom * 1.05) + 6
             # un resultado con palabras ("Toda la isla") puede ocupar dos renglones: se achica hasta que entre y corre lo de abajo
             real, t_real = str(fi.get("real", "")), tr
             while sola and t_real > 90 and (renglones_por_palabra(real, t_real, 920) > 2 or renglones_por_palabra(real, t_real, 920) * t_real * 0.95 > 330):
@@ -657,7 +676,8 @@ def elementos_v(s, fotos, arte):
         cita = str(s.get("titulo", "")).strip()
         if cita and cita[0] not in "“\"«":
             cita = "“" + cita + "”"
-        r = renglones(cita, 74, 860)
+        r = renglones_por_palabra(cita, 74, 880)  # medido: con una estimación por letras, el último renglón podía quedar cortado
+        r = renglones(cita, 74, 860) if r == 99 else r
         alto = int(74 * 1.0 * r) + 40 + 110
         foco, zona = ubicar(fs[0], [("abajo", 1170 - alto - 20, 1190), ("arriba", 80, 110 + alto + 20)]) if fs else (None, "abajo")
         zona = zona or "abajo"

@@ -1,0 +1,151 @@
+{
+ "edicion": "2026-12-28-11b",
+ "hora": "2026-12-28T11:30:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "libra-corte-suprema-recurso-hecho-nuevo": {
+   "estado": "ok",
+   "motivos": [
+    "Se cambiaron todas las fotos. La portada era un montaje con Moria Casán, la placa 3 una ilustración hecha con IA de Mario Pergolini (dice «Contenido de IA») y la placa 4 un montaje de Milei y Rosemblat. Fotos nuevas: portada, Milei en la entrevista (La Nación, 24/12, banco de la edición 2026-12-26-15); placa 2, la cadena nacional del 22 de diciembre (Casa Rosada); placa 3, Milei y Rosemblat en la Casa Rosada (Clarín); placa 4, la selfie de Milei con Hayden Davis (Ámbito); cierre, Javier y Karina Milei (La Nación, 9/12, edición 2026-12-10-15).",
+    "Se sacó la frase de Guillermo Francos ante el Congreso: solo aparece a través del escrito de los inversores y no se confirmó por otra vía. La voz del Gobierno es la del propio Milei.",
+    "Portada cambiada por una candidata más fuerte («$LIBRA, SOBRESEÍDOS EN 24 HORAS», escrita «en un día» para que la lea el control). La anterior daba por hecho que la Corte ya decide, y la Corte todavía no tiene el caso.",
+    "La frase de Milei se confirmó en el video de la entrevista que subió Infobae (transcripción automática) y en dos notas."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "$LIBRA, LA CORTE DECIDE SI *REABRE*",
+     "despues": "$LIBRA, *SOBRESEÍDOS* EN UN DÍA"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pidieron?",
+     "texto": "*Los inversores de $Libra presentaron recursos para que la Corte Suprema reabra la causa.* El juez Marcelo Martínez De Giorgi sobreseyó a Javier Milei el 23 de octubre. Fue un día después del pedido del fiscal Eduardo Taiano.",
+     "fuente": "Recursos extraordinarios de los inversores ante la Cámara Federal de Casación Penal"
+    },
+    {
+     "layout": "cita",
+     "titulo": "*Yo me comprometí a hacer un posteo y lo hice*",
+     "nombre": "Javier Milei",
+     "cargo": "Presidente de la Nación, en la entrevista con Pedro Rosemblat del 23 de diciembre"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Por qué importa?",
+     "texto": "*Milei reconoció que se comprometió al posteo tras hablar con Hayden Davis y Mauricio Novelli.* Los dos impulsaron la criptomoneda. Para los inversores, eso no se investigó. La Corte todavía no decidió si trata los recursos.",
+     "fuente": "Recursos extraordinarios de los inversores ante la Cámara Federal de Casación Penal"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Debería la Corte Suprema reabrir la causa $Libra?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/03.jpg",
+    "2": "carruseles/fotos/2026-12-28-11b/banco/libra-corte-suprema-recurso-hecho-nuevo/07.jpg",
+    "3": "carruseles/fotos/2026-12-28-11b/libra-corte-suprema-recurso-hecho-nuevo-2.jpg",
+    "4": "carruseles/fotos/2026-12-28-11b/banco/libra-corte-suprema-recurso-hecho-nuevo/01.jpg",
+    "5": "carruseles/fotos/2026-12-10-15/libra-pia-pide-reabrir-causa-1.jpg"
+   },
+   "copy": "¿Seguís la causa $Libra? El juez Marcelo Martínez De Giorgi sobreseyó a Javier Milei, a Karina Milei y al resto de los acusados el 23 de octubre, un día después de que el fiscal Eduardo Taiano lo pidiera.\n\nAhora los inversores Martín Romeo, Sviatlana Krasutskaya y Vladislav Lapchenko presentaron recursos para que la Corte Suprema anule su exclusión como querellantes y reabra la causa. Sumaron como hecho nuevo una frase del propio Presidente en la entrevista con Pedro Rosemblat del 23 de diciembre, “Yo me comprometí a hacer un posteo y lo hice”.\n\nMilei contó que asumió ese compromiso después de hablar con Hayden Davis y Mauricio Novelli. Para los inversores, el origen del posteo presidencial no se investigó antes de cerrar la causa. La Corte todavía no decidió si trata los recursos.\n\n¿Qué pensás? Te leemos en comentarios 👇",
+   "fuentes": [
+    "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017 (recursos extraordinarios de Romeo, Krasutskaya y Lapchenko; sobreseimiento del 23 de octubre de 2026 al día siguiente del pedido del fiscal; Milei se comprometió tras hablar con Davis y Novelli)",
+    "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/ (Juzgado Federal N° 8 de Marcelo Martínez De Giorgi; resolución firmada 24 horas después del pedido del fiscal Eduardo Taiano; la Corte deberá resolver si admite los recursos)",
+    "https://cdn.jwplayer.com/videos/nnHFqpG9-HeIT2Id1.mp4 (video de la entrevista en Infobae: «yo me comprometí a hacer un posteo y lo hice»; «cuando yo hablé con esta gente, con Davis, con Novelli»)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/",
+      "cita": "Inversores de la criptomoneda $LIBRA presentaron recursos extraordinarios federales y adhirieron formalmente a los planteos del fiscal general ante la Cámara de Casación, Javier Augusto De Luca, con el objetivo de que la Corte Suprema de Justicia de la Nación intervenga, anule sus exclusiones como querellantes y reabra la investigación."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/",
+      "cita": "el Juzgado Federal N° 8, a cargo de Marcelo Martínez De Giorgi, dictó el sobreseimiento de todos los acusados el 23 de octubre de 2026. En aquella resolución de 60 páginas, firmada apenas 24 horas después del pedido del fiscal Eduardo Taiano"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017",
+      "cita": "Recordó que el 22 de octubre de 2026 el fiscal de primera instancia postuló el sobreseimiento de todos los imputados y que al día siguiente el juzgado dictó una resolución de 60 páginas que alcanzó, entre otros, al Presidente, Karina Milei, Mauricio Novelli, Manuel Terrones Godoy y Hayden Davis."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/",
+      "cita": "“Yo me comprometí a hacer un posteo y lo hice”, dijo Milei."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017",
+      "cita": "la entrevista que el presidente Javier Milei concedió a Pedro Rosemblat en la Casa Rosada, transmitida en vivo el 23 de diciembre"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017",
+      "cita": "El escrito sostiene que el propio Presidente reconoció que la publicación que hizo el 14 de febrero de 2025 sobre $LIBRA respondió a un compromiso que había asumido luego de hablar con Hayden Mark Davis y Mauricio Gaspar Novelli, entre otros."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/",
+      "cita": "asumió un compromiso previo con los desarrolladores de la criptomoneda Hayden Davis y Mauricio Novelli para realizar la publicación en su cuenta oficial de la red social X"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017",
+      "cita": "El recurso sostiene que el compromiso reconocido por Milei está directamente relacionado con el origen de la publicación que impulsó la difusión de la criptomoneda y que ese aspecto no fue debidamente investigado antes de disponer los sobreseimientos."
+     },
+     {
+      "fuente": "https://www.infobae.com/judiciales/2026/12/27/los-inversores-de-libra-denunciaron-ante-la-corte-suprema-como-hecho-nuevo-la-declaracion-de-milei-sobre-la-criptomoneda/",
+      "cita": "La Corte Suprema de Justicia de la Nación deberá resolver ahora si admite los recursos extraordinarios federales."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "Guillermo Francos, entonces jefe de Gabinete, habría dicho ante el Congreso que el posteo fue espontáneo y sin coordinación",
+     "resuelta": true,
+     "como": "Solo aparece a través del escrito de los inversores y no se encontró en otra fuente; se sacó de la placa."
+    },
+    {
+     "placa": 1,
+     "dato": "La portada decía que la Corte decide si reabre, pero los recursos se presentaron ante la Cámara de Casación y la Corte todavía no los trata",
+     "resuelta": true,
+     "como": "Se cambió la portada por otra candidata y la placa 4 dice que la Corte todavía no decidió."
+    },
+    {
+     "placa": 3,
+     "dato": "La transcripción automática dice «comprometía»",
+     "resuelta": true,
+     "como": "Infobae, Ámbito y El Ciudadano la escriben «comprometí»; se mantiene así."
+    }
+   ]
+  },
+  "inundaciones-fondo-hidrico-informe-fuerza-suma": {
+   "estado": "frenar",
+   "motivos": [
+    "Error de dibujo: en la portada se corta la última línea del título («OBRAS»)",
+    "Soda ya mandó este tema el 26/12 (ATN a las provincias inundadas y el Fondo Hídrico)"
+   ]
+  },
+  "hantavirus-neuquen-segundo-caso-moquehue": {
+   "estado": "frenar",
+   "motivos": [
+    "Fotos ajenas al hecho: un retrato de José de San Martín, la alcaldía de San Martín (El Salvador), una iglesia de Pau (Francia) y un detenido de otra noticia",
+    "En el banco hay solo tres fotos reales del tema (dos hospitales y una vista de San Martín de los Andes); no alcanzan para cinco placas sin repetir más de una"
+   ]
+  },
+  "pami-retiro-medicamentos-enero-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de fotos: la placa 5 no tiene foto y el banco tiene solo tres"
+   ]
+  },
+  "ezeiza-policias-ciudad-detenidos-disparos-auto": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de fotos: tres fotos distintas para cinco placas y el banco no tiene más"
+   ]
+  }
+ }
+}

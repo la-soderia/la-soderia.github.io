@@ -83,6 +83,64 @@
      1200,
      666
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/libra-dalbon-pia-compromiso-milei/03.jpg",
+    "medio": "",
+    "fecha": "",
+    "nota_url": "",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": null
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-28-11b/banco/libra-corte-suprema-recurso-hecho-nuevo/07.jpg",
+    "medio": "Casa Rosada",
+    "fecha": "",
+    "nota_url": "https://www.casarosada.gob.ar/slider-principal/51475-cadena-nacional-del-presidente-javier-milei-22-de-diciembre-2026",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-28-11b/banco/libra-corte-suprema-recurso-hecho-nuevo/01.jpg",
+    "medio": "Ámbito",
+    "fecha": "2026-12-27",
+    "nota_url": "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-10-15/libra-pia-pide-reabrir-causa-1.jpg",
+    "medio": "",
+    "fecha": "",
+    "nota_url": "",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": null
    }
   ],
   "banco": [
@@ -236,36 +294,37 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "$LIBRA, LA CORTE DECIDE SI *REABRE*"
+    "foto": 5,
+    "titulo": "$LIBRA, *SOBRESEÍDOS* EN UN DÍA"
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué piden a la Corte?",
-    "texto": "*Los inversores de $Libra piden que la Corte Suprema anule su exclusión como querellantes.* Quieren reabrir la causa que cerró el sobreseimiento del 23 de octubre. La Corte todavía no decidió si admite los recursos.",
-    "fuente": "Recursos extraordinarios federales de los inversores de $Libra",
-    "foto": 2
+    "titulo": "¿Qué pidieron?",
+    "texto": "*Los inversores de $Libra presentaron recursos para que la Corte Suprema reabra la causa.* El juez Marcelo Martínez De Giorgi sobreseyó a Javier Milei el 23 de octubre. Fue un día después del pedido del fiscal Eduardo Taiano.",
+    "fuente": "Recursos extraordinarios de los inversores ante la Cámara Federal de Casación Penal",
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "cita",
     "titulo": "*Yo me comprometí a hacer un posteo y lo hice*",
     "nombre": "Javier Milei",
     "cargo": "Presidente de la Nación, en la entrevista con Pedro Rosemblat del 23 de diciembre",
-    "foto": 3
+    "foto": 1
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué dijo el Gobierno?",
-    "texto": "*Guillermo Francos, entonces jefe de Gabinete, dijo ante el Congreso que el posteo fue espontáneo.* Dijo también que no hubo coordinación. Los inversores señalan la contradicción con la frase de Javier Milei.",
-    "fuente": "Recursos extraordinarios federales de los inversores de $Libra",
-    "foto": 4,
+    "titulo": "¿Por qué importa?",
+    "texto": "*Milei reconoció que se comprometió al posteo tras hablar con Hayden Davis y Mauricio Novelli.* Los dos impulsaron la criptomoneda. Para los inversores, eso no se investigó. La Corte todavía no decidió si trata los recursos.",
+    "fuente": "Recursos extraordinarios de los inversores ante la Cámara Federal de Casación Penal",
+    "foto": 7,
     "foto_franja": true
    },
    {
     "layout": "cierre",
     "titulo": "¿Debería la Corte Suprema reabrir la causa $Libra?",
     "texto": "",
-    "foto": 1
+    "foto": 8
    }
   ]
  },

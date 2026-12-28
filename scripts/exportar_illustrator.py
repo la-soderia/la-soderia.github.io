@@ -318,6 +318,20 @@ def renglones(t, tam, ancho, negra=True):
     return sum(max(1, -(-len(par.replace("*", "")) // por)) for par in str(t).replace("\r", "|").replace("\n", "|").split("|"))  # cada salto de línea es un renglón más
 
 
+def renglones_por_palabra(t, tam, ancho):
+    """Renglones de un texto en la fuente negra, cortando entre palabras. Si una palabra sola no entra, devuelve 99."""
+    n, x = 1, 0
+    for palabra in str(t).replace("*", "").split():
+        w = len(palabra) * tam * 0.47
+        if w > ancho:
+            return 99
+        if x and x + tam * 0.47 + w > ancho:
+            n, x = n + 1, w
+        else:
+            x += (tam * 0.47 if x else 0) + w
+    return n
+
+
 # --- Punteos (pedido de J, 27/12/2026): cada oración del texto va en su propio punteo, sin puntos y seguido -----------
 SANGRIA, AIRE_PUNTEO = 42, 20  # px entre el margen y el texto del punteo, y entre un punteo y el siguiente
 ABREVIATURAS = ("art.", "arts.", "dr.", "dra.", "sr.", "sra.", "gral.", "ing.", "lic.", "prof.", "nro.", "núm.", "av.", "vs.", "ee.", "aprox.", "pág.", "inc.")
@@ -570,11 +584,17 @@ def elementos_v(s, fotos, arte):
                 y += alto_rotulo(fi["que"], tq) + 18
             prom = str(fi.get("prometido", "")).replace("*", "")
             cuerpo.append(txt(85, y, 910, tp * 1.05, prom, tp, V["palido"], V["palido"], negra=True, mayus=True, inter=1.0, nombre="prometido"))
-            cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=77, y=int(y + tp * 0.5), w=min(910, int(len(prom) * tp * 0.34) + 16),
-                               h=max(6, tp // 12), color=V["celeste"], nombre="tachado"))
+            if fi.get("tachar", True):  # "tachar": False cuando lo dicho se cumplió y lo que importa es qué más pasó
+                cuerpo.append(dict(tipo="rect", capa="TEXTOS", x=77, y=int(y + tp * 0.5), w=min(910, int(len(prom) * tp * 0.34) + 16),
+                                   h=max(6, tp // 12), color=V["celeste"], nombre="tachado"))
             y += int(tp * 1.05) + 6
-            cuerpo.append(txt(80, y, 920, tr * 0.95, str(fi.get("real", "")), tr, V["blanco"], V["blanco"], negra=True, mayus=True, inter=0.9, nombre="real"))
-            y += int(tr * 0.95) + (50 if sola else (40 if len(filas) == 2 else 26))
+            # un resultado con palabras ("Toda la isla") puede ocupar dos renglones: se achica hasta que entre y corre lo de abajo
+            real, t_real = str(fi.get("real", "")), tr
+            while sola and t_real > 90 and (renglones_por_palabra(real, t_real, 920) > 2 or renglones_por_palabra(real, t_real, 920) * t_real * 0.95 > 330):
+                t_real -= 10
+            alto_real = (renglones_por_palabra(real, t_real, 920) if sola else 1) * t_real * 0.95
+            cuerpo.append(txt(80, y, 920, alto_real, real, t_real, V["blanco"], V["blanco"], negra=True, mayus=True, inter=0.9, nombre="real"))
+            y += int(alto_real) + (50 if sola else (40 if len(filas) == 2 else 26))
         if s.get("texto"):
             els, alto = punteado(85, y, 910, s["texto"], 38)
             cuerpo += els

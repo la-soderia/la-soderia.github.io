@@ -435,7 +435,7 @@ def main(a):
         pedidas = t.get("wikimedia")
         for consulta in pedidas or []:
             try:
-                hallazgos = banco_fotos.wikimedia_archivo(consulta)  # coincidencia estricta de la frase
+                hallazgos = banco_fotos.wikimedia_archivo(consulta, limite=40, filtro=banco_fotos.SOLO_FOTOS)  # coincidencia estricta de la frase
             except Exception as e:
                 print(f"  Wikimedia no respondió para {consulta}: {e}")
                 continue

@@ -90,7 +90,7 @@ def caja_de(slide):
     L = slide.get("layout", "texto")
     if L in ("portada", "cierre"):
         return (W, slide.get("foto_alto") or H)
-    if L == "texto" and slide.get("foto_franja"):
+    if L in ("texto", "item", "promesa") and slide.get("foto_franja"):
         return (W, FRANJA)
     return (W, H)
 
@@ -99,7 +99,7 @@ def limite_de(slide):
     """Cuánto puede agrandarse la foto principal: 1,1 si se ve limpia (portada, titular, cifra, cierre);
     1,5 si va de fondo bajo el velo oscuro y la trama (texto, preguntas, cronología)."""
     L = slide.get("layout", "texto")
-    if L == "texto" and slide.get("foto_franja"):
+    if L in ("texto", "item", "promesa") and slide.get("foto_franja"):
         return ESCALA_MAX
     return ESCALA_FONDO if L in ("texto", "preguntas", "cronologia", "promesa", "chequeo", "servicio", "item") or (L == "cierre" and slide.get("cita")) else ESCALA_MAX
 

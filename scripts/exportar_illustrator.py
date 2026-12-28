@@ -289,7 +289,7 @@ def fondo_sin_caras(out, fs, arte, s, y_fin, opacidad=70):
     if not fs:
         return fondo_foto(out, fs, arte, s, opacidad=opacidad)
     foco, zona = ubicar(fs[0], [("texto", 80, y_fin + 20)])
-    if zona:
+    if zona and not s.get("foto_franja"):  # "foto_franja": la foto debajo del texto aunque no haya caras (un cartel que tiene que leerse)
         return fondo_foto(out, fs, arte, s, opacidad=opacidad, foco=foco)
     luto = es_luto(arte)
     yf = min(int(y_fin) + 50, H - 300)
@@ -594,7 +594,7 @@ def elementos_v(s, fotos, arte):
         y = 100
         if s.get("titulo"):
             cuerpo.append(rotulo(85, y, s["titulo"], 54, V["azul"], V["blanco"], V["celeste"], negra=True, nombre="título"))
-            y += alto_rotulo(s["titulo"], 54) + (90 if sola else 50)
+            y += alto_rotulo(s["titulo"], 54) + (54 if sola else 50)
         for fi in filas:
             if fi.get("que"):
                 tq = 32 if sola else 28
@@ -628,7 +628,7 @@ def elementos_v(s, fotos, arte):
         # blanco con sombra celeste (como el veredicto del chequeo), el título en celeste pálido y el texto en blanco.
         num = str(s.get("numero", "")).strip()
         tit = [x.strip() for x in str(s.get("titulo", "")).split("|") if x.strip()]
-        n_tit = sum(renglones(x, 84, 900) for x in tit)
+        n_tit = sum(renglones(x, 84, 900) if renglones_por_palabra(x, 84, 910) == 99 else renglones_por_palabra(x, 84, 910) for x in tit)
         lado = 230 if len(num) <= 1 else 120 * len(num) + 60
         y = 100
         cuerpo = []
@@ -747,8 +747,9 @@ def elementos_v(s, fotos, arte):
             fondo_foto(out, fs, arte, s, opacidad=45, foco=foco)
         out.append(dict(tipo="rect", capa="TEXTOS", x=134, y=534 + dy, w=840, h=290, color=V["celeste"], nombre="sombra pregunta"))
         out.append(dict(tipo="rect", capa="TEXTOS", x=120, y=520 + dy, w=840, h=290, color=V["palido"], nombre="caja pregunta"))
-        out.append(txt(150, 555 + dy, 780, 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
-                       50, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center", inter=1.05))
+        solo = not s.get("texto")  # sin llamado debajo, la pregunta va más grande y al medio de la caja
+        out.append(txt(150, (545 if solo else 555) + dy, 780, 240 if solo else 150, S.sin_punto(s.get("titulo", "")) if not str(s.get("titulo", "")).endswith("?") else s.get("titulo", ""),
+                       66 if solo else 50, V["tinta"], V["tinta"], v="center", negra=True, mayus=True, alin="center", inter=1.05))
         if s.get("texto"):
             out.append(txt(150, 715 + dy, 780, 70, "*" + S.sin_punto(s["texto"]).replace("*", "") + "*", 40, V["celeste"], V["celeste"],
                            v="center", alin="center", resaltado_negrita=True))

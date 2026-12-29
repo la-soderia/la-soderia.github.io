@@ -1,0 +1,292 @@
+{
+ "edicion": "2026-12-29-15",
+ "hora": "2026-12-29T15:35:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "fondo-hidrico-obras-inundaciones-litoral": {
+   "estado": "ok",
+   "motivos": [
+    "La portada se cortaba en el borrador (la palabra UNA quedaba fuera de la placa): se acortó para que entre.",
+    "Se cambió la foto de portada por la de Karina Milei sobrevolando la zona inundada (El Cronista), que muestra el hecho y una cara.",
+    "La foto de la placa 2 era un cuadro vertical de video con el logo de LN+; se cambió por la de vecinos en el agua (La Nación).",
+    "Se completaron las placas: la 2 suma las 15 obras canceladas o suspendidas, la 3 los evacuados y la 4 lo que respondió el Gobierno sobre obras terminadas, para que el lector compare.",
+    "Sin transcripciones: el relevamiento audiovisual no encontró videos para este tema."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "DE 24 OBRAS CONTRA INUNDACIONES, SE TERMINÓ *UNA*",
+     "despues": "DE 24 OBRAS, SE TERMINÓ *UNA*"
+    },
+    {
+     "placa": 2,
+     "antes": "*El fondo recaudó $375.400 millones y pagó obras por $116.000 millones.* Es el período de 2024 a mayo de 2026. De 24 obras iniciadas desde 2023, una se terminó.",
+     "despues": "*El fondo recaudó $375.400 millones entre 2024 y mayo de 2026.* Pagó obras por $116.000 millones. De 24 obras iniciadas desde 2023, una se terminó y 15 fueron canceladas o suspendidas."
+    },
+    {
+     "placa": 3,
+     "antes": "*En junio, más de $290.000 millones del fondo estaban en Letras del Tesoro.* El 22 de diciembre la Nación giró $19.500 millones a cinco provincias.",
+     "despues": "*Más de $290.000 millones del fondo estaban en Letras del Tesoro en junio.* El 22 de diciembre la Nación giró $19.500 millones a cinco provincias. Más de 10.000 personas dejaron sus casas en el Litoral."
+    },
+    {
+     "placa": 4,
+     "antes": "*La Casa Rosada informó que destinó $75.500 millones en 2026 a las provincias.* Justificó el Decreto 1515/2026 en reducir la burocracia. El decreto eliminó nueve de las once áreas del Instituto Nacional del Agua.",
+     "despues": "*La Casa Rosada dijo que destinó $75.500 millones en 2026 a las provincias.* Dijo que terminó obras en Entre Ríos, Misiones y Formosa. El Decreto 1515/2026 eliminó nueve de once áreas del Instituto Nacional del Agua."
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-29-15/banco/fondo-hidrico-obras-inundaciones-litoral/09.jpg",
+    "2": "carruseles/fotos/2026-12-29-15/banco/fondo-hidrico-obras-inundaciones-litoral/06.jpg"
+   },
+   "copy": "De 24 obras hídricas iniciadas desde 2023, se terminó una. Otras 15 fueron canceladas o suspendidas.\n\nEl Fondo Hídrico se financia con el 4,31% del impuesto a los combustibles. Entre 2024 y mayo de 2026 recaudó $375.400 millones y pagó obras por $116.000 millones. En junio tenía más de $290.000 millones en Letras del Tesoro.\n\nMientras tanto, más de 10.000 personas dejaron sus casas en el Litoral. El 22 de diciembre la Nación giró $19.500 millones a cinco provincias. Ese mismo día se publicó el Decreto 1515/2026, que le sacó nueve de sus once áreas de gestión al Instituto Nacional del Agua (INA), el organismo que pronostica las crecidas.\n\nLa Casa Rosada informó que destinó $75.500 millones en 2026 a las provincias afectadas por El Niño, aseguró que terminó obras hídricas en Entre Ríos, Misiones y Formosa y justificó el decreto en la necesidad de reducir la burocracia.\n\nPasáselo a quien tenga familia en el Litoral.",
+   "fuentes": [
+    "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS (el fondo recaudó 375.400 millones entre 2024 y mayo de 2026 y pagó obras por 116.000 millones; más de 290.000 millones en Letras del Tesoro; de 24 obras, una terminada y 15 canceladas o suspendidas; 4,31% del impuesto a los combustibles; 19.500 millones a cinco provincias)",
+    "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html (comunicado del Gobierno: $75.500 millones en 2026; obras terminadas en Entre Ríos, Misiones y Formosa; decreto 1515 del 22 de diciembre; el INA perdió nueve de sus once áreas; más de 10.000 personas dejaron sus hogares)",
+    "https://www.perfil.com/sociedad/inundaciones-reclaman-reactivar-15-obras-paralizadas-y-apuntan-al-destino-de-340.000-millones-aLPYU5h2CfSF (informe de Fuerza Suma: 13 obras rescindidas y dos neutralizadas, una terminada; Decreto 1515/2026 del 22 de diciembre; 290.676 millones en Letras del Tesoro al 1 de junio de 2026)",
+    "https://chequeado.com/el-explicador/desde-2023-se-iniciaron-24-obras-hidricas-pero-mas-de-la-mitad-fueron-canceladas-o-suspendidas-y-solo-1-se-termino/ (búsqueda propia: de 24 obras, 15 canceladas o suspendidas y 1 terminada; 375.400 millones recaudados y 116.000 millones pagados, con datos oficiales)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS",
+      "cita": "Según información oficial, entre 2024 y mayo de 2026 el fondo recaudó 375.400 millones de pesos, pero solo pagó obras por 116.000 millones."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS",
+      "cita": "De 24 obras hídricas iniciadas desde 2023, solo una se terminó y 15 fueron canceladas o suspendidas."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS",
+      "cita": "Según información oficial, entre 2024 y mayo de 2026 el fondo recaudó 375.400 millones de pesos, pero solo pagó obras por 116.000 millones."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS",
+      "cita": "De 24 obras hídricas iniciadas desde 2023, solo una se terminó y 15 fueron canceladas o suspendidas."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS",
+      "cita": "En junio de este año, además, tenía más de 290.000 millones invertidos en Letras del Tesoro."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "El 22 de diciembre giró $19.500 millones a cinco provincias."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "Más de 10.000 personas dejaron sus hogares en el Litoral."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/politica/limosnas-el-gobierno-bonaerense-cuestiono-el-giro-de-atn-de-nacion-a-las-provincias-inundadas-ae9T33N9iAwS",
+      "cita": "En junio de este año, además, tenía más de 290.000 millones invertidos en Letras del Tesoro."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "El 22 de diciembre giró $19.500 millones a cinco provincias."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "Más de 10.000 personas dejaron sus hogares en el Litoral."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "Después de la visita, el Gobierno informó en un comunicado que destinó $75.500 millones en 2026 a las provincias afectadas por El Niño"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "El Gobierno aseguró este domingo que finalizó obras hídricas en Entre Ríos, Misiones y Formosa, y que tiene otras en ejecución en Santa Fe y Buenos Aires."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "El 22 de diciembre, el mismo día del giro a las provincias, se publicó el decreto 1515, que reorganizó el Ministerio de Economía. El Instituto Nacional del Agua, que pronostica las crecidas, perdió nueve de sus once áreas de gestión."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/inundaciones-reclaman-reactivar-15-obras-paralizadas-y-apuntan-al-destino-de-340.000-millones-aLPYU5h2CfSF",
+      "cita": "El documento apunta contra el Decreto 1515/2026, firmado el 22 de diciembre, al que atribuye la eliminación de nueve de las once áreas de gestión del organismo."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "Después de la visita, el Gobierno informó en un comunicado que destinó $75.500 millones en 2026 a las provincias afectadas por El Niño"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "El Gobierno aseguró este domingo que finalizó obras hídricas en Entre Ríos, Misiones y Formosa, y que tiene otras en ejecución en Santa Fe y Buenos Aires."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/politica/karina-milei-viajo-corrientes-obras-prometidas-monto-fondos-emergencia-repartir_1_13760778.html",
+      "cita": "El 22 de diciembre, el mismo día del giro a las provincias, se publicó el decreto 1515, que reorganizó el Ministerio de Economía. El Instituto Nacional del Agua, que pronostica las crecidas, perdió nueve de sus once áreas de gestión."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/inundaciones-reclaman-reactivar-15-obras-paralizadas-y-apuntan-al-destino-de-340.000-millones-aLPYU5h2CfSF",
+      "cita": "El documento apunta contra el Decreto 1515/2026, firmado el 22 de diciembre, al que atribuye la eliminación de nueve de las once áreas de gestión del organismo."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Las 24 obras están contadas desde 2023 e incluyen contratos anteriores a diciembre de 2023",
+     "resuelta": true,
+     "como": "La placa dice 'iniciadas desde 2023', tal cual la fuente oficial, sin atribuir los inicios a esta gestión."
+    },
+    {
+     "placa": 1,
+     "dato": "El Gobierno dice que terminó obras hídricas en Entre Ríos, Misiones y Formosa, lo que podría chocar con 'se terminó una'",
+     "resuelta": true,
+     "como": "La portada habla de las 24 obras del fondo según los datos oficiales; la respuesta del Gobierno se suma en la placa 4 para que el lector compare."
+    },
+    {
+     "placa": 2,
+     "dato": "Las cifras del fondo cambian según la fuente (Fuerza Suma da 611.667 y 140.971 millones en pesos de 2026; Katopodis, 500.000 millones)",
+     "resuelta": true,
+     "como": "Se usan solo las cifras de los datos oficiales (375.400 y 116.000 millones), que coinciden en Perfil, elDiarioAR y Chequeado."
+    },
+    {
+     "placa": 4,
+     "dato": "La Izquierda Diario nombra el decreto como 1522/26",
+     "resuelta": true,
+     "como": "Perfil, elDiarioAR y Rio Times lo nombran Decreto 1515/2026 del 22 de diciembre; se deja 1515/2026."
+    }
+   ]
+  },
+  "pami-retiro-medicamentos-dni-enero-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "La portada no tiene una foto real que entre en alta: la elegida es un render del cartel del PAMI, pixelado al agrandarse, y las fotos reales de farmacias del banco (La Capital, El Zonda) son chicas para ir a sangre.",
+    "La placa 3 lleva una imagen hecha con IA (farmacia con cartel 'Aquí trabajamos con PAMI'), la 4 una foto de un padrón electoral y la 5 una foto de banco de imágenes; el banco no alcanza para reemplazarlas todas sin repetir.",
+    "La portada se cortaba en el borrador (la palabra ENERO quedaba fuera de la placa).",
+    "Los porcentajes de cobertura y la fecha del 30 de junio de 2027 salen de una sola redacción (La Capital, copiada por El Ciudadano): si se rehace, no van.",
+    "Si la redacción lo pide con 'Crear carrusel', conviene sumar fotos de farmacias con el cartel del PAMI y de jubilados en la farmacia."
+   ]
+  },
+  "milkaut-noa-cierre-tambo-catamarca": {
+   "estado": "frenar",
+   "motivos": [
+    "Faltan fotos: el banco tiene una sola escena del tambo de Los Altos (el cartel de la entrada, en cuatro copias que cuentan como la misma foto) y dos fotos genéricas de salas de ordeñe que no son de Milkaut del NOA.",
+    "La portada se cortaba en el borrador (el número 30 quedaba fuera de la placa)."
+   ]
+  },
+  "cuba-vuelos-espacio-aereo-recomendaciones": {
+   "estado": "ok",
+   "motivos": [
+    "El tema venía con una sola fuente: la recomendación de la agencia europea hasta el 4 de enero, la suspensión de American Airlines y la de los sobrevuelos de Lufthansa se confirmaron con búsqueda propia (Air Journal, Aerospace Global News y la página de la agencia).",
+    "Se sacó Air Europa: Perfil dice que primero iba a volar y después canceló, y Air Journal cuenta lo contrario.",
+    "Se cambió la placa 4 por el ángulo argentino (qué pasa con los vuelos desde Buenos Aires y la escala en Miami), que faltaba.",
+    "Se cambiaron fotos: la placa 2 tenía un avión de Copa Airlines pixelado y la 3 un funcionario de Estados Unidos en la ONU con un mapa, de otro hecho. Van el aeropuerto de La Habana, aviones de American Airlines y pasajeros en un aeropuerto.",
+    "Sin transcripciones: el relevamiento audiovisual no encontró videos para este tema."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué recomendó Europa?",
+     "texto": "*Europa recomendó no sobrevolar Cuba.* Lo pidió la Agencia de la Unión Europea para la Seguridad Aérea. Rige hasta el 4 de enero de 2027, por el riesgo de los sistemas antiaéreos.",
+     "fuente": "Agencia de la Unión Europea para la Seguridad Aérea, boletín de zonas de conflicto sobre Cuba"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué hicieron las aerolíneas?",
+     "texto": "*American Airlines canceló sus operaciones hacia y desde Cuba.* Lo hizo tras la restricción de la Administración Federal de Aviación de Estados Unidos. Lufthansa dejó de sobrevolar la isla.",
+     "fuente": "Administración Federal de Aviación de Estados Unidos, American Airlines y Lufthansa"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y desde la Argentina?",
+     "texto": "*Las restricciones no implican una suspensión general de los vuelos entre Buenos Aires y Cuba.* Miami es escala de muchos argentinos que viajan al Caribe. Ahí los cambios de ruta pueden afectar itinerarios y escalas."
+    },
+    {
+     "layout": "servicio",
+     "titulo": "Qué podés hacer",
+     "items": [
+      {
+       "rotulo": "Antes de viajar",
+       "texto": "Consultá con tu aerolínea si tu ruta cruza el espacio aéreo cubano."
+      },
+      {
+       "rotulo": "Si hacés escala en Miami",
+       "texto": "Revisá horarios y escalas antes de salir."
+      },
+      {
+       "rotulo": "Hasta cuándo",
+       "texto": "La recomendación europea rige hasta el 4 de enero de 2027."
+      }
+     ]
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2026-12-29-15/banco/cuba-vuelos-espacio-aereo-recomendaciones/01.jpg",
+    "3": "carruseles/fotos/2026-12-29-15/banco/cuba-vuelos-espacio-aereo-recomendaciones/03.jpg",
+    "4": "carruseles/fotos/2026-12-29-15/banco/cuba-vuelos-espacio-aereo-recomendaciones/08.jpg"
+   },
+   "copy": "Después del ataque de Estados Unidos a La Habana, la Agencia de la Unión Europea para la Seguridad Aérea recomendó no sobrevolar Cuba hasta el 4 de enero de 2027. American Airlines canceló sus operaciones hacia y desde la isla y Lufthansa dejó de sobrevolarla.\n\nLas restricciones no implican una suspensión general de los vuelos entre Buenos Aires y Cuba. Pero Miami es la escala de muchos argentinos que viajan al Caribe, y cualquier cambio de ruta puede mover horarios y escalas.\n\n¿Viajás en estos días? Consultá con tu aerolínea antes de ir al aeropuerto.",
+   "fuentes": [
+    "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr (recomendación de la agencia europea hasta el 4 de enero de 2027; aviso a pilotos de la Administración Federal de Aviación; American Airlines canceló operaciones hacia y desde Cuba; Lufthansa suspendió los sobrevuelos; sin suspensión general de vuelos entre Buenos Aires y Cuba; Miami como escala)",
+    "https://www.air-journal.fr/en/2026-12-29-us-strikes-on-cuba-the-faa-has-banned-flights-over-the-island-whilst-easa-recommends-avoiding-the-area-until-4-january-5285972.html (búsqueda propia: la agencia europea recomienda evitar Cuba hasta el 4 de enero; la FAA prohibió sobrevolar la isla)",
+    "https://aerospaceglobalnews.com/news/cuba-airspace-restrictions-caribbean-flights/ (búsqueda propia: American Airlines suspendió sus servicios a Cuba)",
+    "https://www.easa.europa.eu/en/domains/air-operations/czibs (boletín de zonas de conflicto de la agencia europea sobre Cuba, vigente hasta el 4 de enero de 2027)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "El organismo europeo había recomendado evitar los vuelos sobre el espacio aéreo de Cuba hasta el 4 de enero de 2027."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "la EASA señaló que \"la presencia y el posible uso de una amplia variedad de armas y sistemas de defensa antiaérea\""
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "American Airlines: canceló operaciones hacia y desde Cuba luego de las restricciones dispuestas por la autoridad aeronáutica estadounidense."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "Lufthansa: suspendió los sobrevuelos sobre el espacio aéreo cubano como medida preventiva."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "La principal distinción es que las restricciones aéreas por el ataque de Estados Unidos a Cuba no implican una suspensión general de los vuelos entre Buenos Aires y ese destino."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "Miami es uno de los principales puntos de conexión para los argentinos que viajan a Estados Unidos y el Caribe, por lo que cualquier modificación de las rutas aéreas puede repercutir en los itinerarios y las escalas."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/ataque-de-estados-unidos-a-cuba-que-pasa-con-los-vuelos-a-miami-y-el-caribe-y-que-deben-saber-los-argentinos-acUPf9o7u0gr",
+      "cita": "El organismo europeo había recomendado evitar los vuelos sobre el espacio aéreo de Cuba hasta el 4 de enero de 2027."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Air Europa: Perfil dice que primero mantuvo los vuelos y después los canceló; Air Journal dice que primero canceló y después volvió atrás",
+     "resuelta": true,
+     "como": "Se sacó Air Europa de las placas y del copy."
+    },
+    {
+     "placa": 2,
+     "dato": "El tema llegó con una sola fuente seria",
+     "resuelta": true,
+     "como": "La recomendación hasta el 4 de enero, la restricción de la FAA, American Airlines y Lufthansa se confirmaron con búsqueda propia en otras redacciones y en la página de la agencia europea."
+    }
+   ]
+  },
+  "casas-particulares-salarios-enero-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "Faltan fotos: el banco tiene una sola foto, marcada como posible foto de banco de imágenes, y las placas 2, 4 y 5 no tienen foto (ya lo había frenado el control de arte)."
+   ]
+  }
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "edicion": "2026-12-29-11",
+ "hora": "2026-12-29T11:45:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "pobreza-caba-18-4-tercer-trimestre": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: el banco tiene 3 fotos para 5 placas y solo se admite repetir una (ya lo frenó control_arte.py).",
+    "El relevamiento audiovisual terminó (LISTO.json): encontró 1 video en las notas de la edición y no transcribió ninguno."
+   ]
+  },
+  "milei-mar-a-lago-ataque-cuba": {
+   "estado": "ok",
+   "motivos": [
+    "La placa 2 decía que Milei «fue a la cena»: la cena del Escudo de las Américas en Mar-a-Lago es el martes 29 a la noche (hora de Florida), así que todavía no ocurrió. Se reescribió con «va a la cena» y se sumó el hecho que faltaba, el ataque de Estados Unidos a instalaciones militares en La Habana en la madrugada del lunes 28.",
+    "La cita de Milei se confirmó en Clarín y en varias agencias: la escribió en X el domingo 27 de diciembre, antes del ataque. Se agregó la fecha al rótulo.",
+    "La placa 4 decía que Cuba respaldó el reclamo por Malvinas como si fuera un hecho puntual: se reescribió con «históricamente», como lo dice Clarín.",
+    "Fotos: la portada era Myriam Bregman en la protesta frente a Cancillería y no mostraba al protagonista; se cambió por un primer plano de Milei (La Nación). La placa 2 tenía un retrato recortado y pixelado (945x945); se cambió por el avión presidencial en el que viajó (La Nación). La cita va sobre Milei con Trump (Infobae).",
+    "Segunda opinión de portada: la elegida (8) y «MILEI RESPALDÓ EL ATAQUE A CUBA» (9) quedaron a menos de 2 puntos; se deja la elegida.",
+    "Sin transcripciones de video para este tema."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué hizo Milei?",
+     "texto": "*Javier Milei viajó a Palm Beach* el lunes 28. Esa madrugada, Estados Unidos atacó instalaciones militares en La Habana. Va a la cena del Escudo de las Américas. La ofrece Donald Trump, presidente de Estados Unidos."
+    },
+    {
+     "layout": "cita",
+     "titulo": "El pueblo cubano merece vivir en libertad. Y desde la República Argentina estamos dispuestos a ayudarlo a recuperarla",
+     "nombre": "Javier Milei",
+     "cargo": "Presidente de la Nación, en X, el domingo 27 de diciembre"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué votó antes la Argentina?",
+     "texto": "*La Argentina votó en Naciones Unidas contra levantar el embargo a Cuba.* Fue en octubre de 2025, junto a Estados Unidos e Israel. Cuba respaldó históricamente el reclamo argentino por Malvinas.",
+     "fuente": "Asamblea General de Naciones Unidas, votación sobre el embargo a Cuba de octubre de 2025"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿La Argentina debe apoyar el ataque a Cuba?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-29-11/banco/milei-mar-a-lago-ataque-cuba/10.jpg",
+    "2": "carruseles/fotos/2026-12-29-11/banco/milei-mar-a-lago-ataque-cuba/02.jpg",
+    "3": "carruseles/fotos/2026-12-29-11/banco/milei-mar-a-lago-ataque-cuba/07.jpg",
+    "4": "carruseles/fotos/2026-12-29-11/banco/milei-mar-a-lago-ataque-cuba/19.jpg",
+    "5": "carruseles/fotos/2026-12-29-11/banco/milei-mar-a-lago-ataque-cuba/05.jpg"
+   },
+   "copy": "Estados Unidos atacó instalaciones militares en La Habana y, horas después, Javier Milei viajó a Mar-a-Lago para la cena del Escudo de las Américas que ofrece Donald Trump. El domingo ya había escrito en X que “el pueblo cubano merece vivir en libertad” y que la Argentina está “dispuesta a ayudarlo a recuperarla”. En octubre de 2025, la Argentina votó por primera vez en Naciones Unidas contra levantar el embargo a Cuba, junto a Estados Unidos e Israel. Cuba respaldó históricamente el reclamo argentino por Malvinas. ¿Qué papel tiene que jugar la Argentina?",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/ (Milei partió el lunes 28 de diciembre a las 23 hacia Palm Beach con el canciller Pablo Quirno; cena ofrecida por Trump en Mar-a-Lago)",
+    "https://www.lanacion.com.ar/politica/el-ataque-de-estados-unidos-a-cuba-divide-a-la-politica-argentina-nid28122026/ (ataque de Estados Unidos a La Habana en la madrugada del lunes 28)",
+    "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html (cita textual de Milei; voto de octubre de 2025 contra el embargo junto a Estados Unidos e Israel; Cuba y Malvinas)",
+    "https://www.mdzol.com/politica/2026/12/27/javier-milei-respaldo-a-estados-unidos-y-reclamo-la-liberacion-de-cuba-el-pueblo-merece-vivir-en-libertad-2004904.html (posteo en X del domingo 27 de diciembre)",
+    "https://www.lagaceta.com.ar/nota/1168923/politica/milei-vuelve-maralago-para-cena-trump-lideres-region.html (la cena es el martes 29 de diciembre)",
+    "https://batimes.com.ar/news/latin-america/argentina-backs-us-embargo-on-cuba-breaking-with-decades-of-policy.phtml (primera vez que la Argentina vota contra levantar el embargo, octubre de 2025)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/",
+      "cita": "el presidente Javier Milei iniciará esta noche su viaje número 21 a los Estados Unidos para asistir a una nueva convocatoria de Donald Trump"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/",
+      "cita": "Horas después de producido el ataque de los Estados Unidos a instalaciones militares de Cuba en La Habana, desde el Gobierno confirmaron el viaje del Presidente, quien partirá a las 23 hacia Palm Beach acompañado por el canciller Pablo Quirno."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-ataque-de-estados-unidos-a-cuba-divide-a-la-politica-argentina-nid28122026/",
+      "cita": "Estados Unidos bombardeó esta madrugada el puerto de La Habana"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/",
+      "cita": "la cena bautizada “Shield of the Americas Leaders’ Dinner”, ofrecida por Trump en Mar-a-Lago"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html",
+      "cita": "“El pueblo cubano merece vivir en libertad. Y desde la República Argentina estamos dispuestos a ayudarlo a recuperarla” escribió."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html",
+      "cita": "En octubre de 2025 la Argentina cambió formalmente su posición y votó contra la resolución que reclamaba el levantamiento del embargo. De ese modo acompañó a Estados Unidos e Israel"
+     },
+     {
+      "fuente": "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html",
+      "cita": "Cuba fue históricamente uno de los países que respaldó el reclamo de soberanía argentino sobre las Islas Malvinas en el Comité de Descolonización de Naciones Unidas"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "«Fue a la cena»: la cena todavía no ocurrió",
+     "resuelta": true,
+     "como": "se reescribió como «Va a la cena»; La Gaceta y La Nación dan la cena para el martes 29"
+    },
+    {
+     "placa": 2,
+     "dato": "Número de viaje a Estados Unidos (21 en La Nación, 22 en Clarín)",
+     "resuelta": true,
+     "como": "se sacó el número de la placa y del copy"
+    },
+    {
+     "placa": 4,
+     "dato": "En octubre de 2025 votaron en contra siete países, no solo tres",
+     "resuelta": true,
+     "como": "la placa dice «junto a Estados Unidos e Israel», sin decir que fueron los únicos, como lo escribe Clarín"
+    }
+   ]
+  },
+  "confianza-gobierno-di-tella-diciembre": {
+   "estado": "ok",
+   "motivos": [
+    "Datos confirmados contra la nota completa de La Nación y La Política Online. Se sumó la escala del índice (de 0 a 5), sin la cual 1,94 no se entiende, y el promedio de la gestión (2,31, su registro más bajo).",
+    "Fotos: la placa 2 era una pintura o imagen generada de Milei con el Congreso (dataconurbano) y el cierre era una captura de video de la entrevista de Gelatina; se cambiaron por fotos reales del banco (Milei en El Cronista, Milei con su equipo en La Política Online, Milei y Karina Milei en el Congreso en Economis y Clarín).",
+    "Segunda opinión de portada: «LA CONFIANZA CAYÓ, PERO LOS JÓVENES SIGUEN ARRIBA» (9) le gana por 2 a la elegida (7): junta los dos datos que chocan y le habla a la audiencia de Soda. Se cambió.",
+    "Se buscó una respuesta del Gobierno al índice de diciembre y no apareció; no se agrega."
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "LA CONFIANZA EN EL GOBIERNO CAYÓ *21,3%* EN UN AÑO",
+     "despues": "LA CONFIANZA CAYÓ, PERO LOS *JÓVENES* SIGUEN ARRIBA"
+    }
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué midió Di Tella?",
+     "texto": "*El Índice de Confianza en el Gobierno marcó 1,94 puntos en diciembre.* La escala va de 0 a 5. Cayó 4,7% en el mes y 21,3% en un año. Lo mide la Universidad Torcuato Di Tella.",
+     "fuente": "Universidad Torcuato Di Tella, Índice de Confianza en el Gobierno de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué cayó más?",
+     "texto": "*La preocupación por el interés general bajó 9,2% y quedó en 1,45 puntos.* Los cinco componentes bajaron frente a noviembre. El promedio de la gestión de Milei cayó a 2,31, su registro más bajo.",
+     "fuente": "Universidad Torcuato Di Tella, Índice de Confianza en el Gobierno de diciembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y los jóvenes?",
+     "texto": "*El grupo de 18 a 29 años tuvo el índice más alto, con 2,39 puntos.* Subió 7,1% frente a noviembre. Los mayores de 50 marcaron 1,92 y los de 30 a 49, 1,86.",
+     "fuente": "Universidad Torcuato Di Tella, Índice de Confianza en el Gobierno de diciembre de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Vos confiás en el Gobierno más que tus viejos?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-29-11/banco/confianza-gobierno-di-tella-diciembre/04.jpg",
+    "2": "carruseles/fotos/2026-12-29-11/banco/confianza-gobierno-di-tella-diciembre/02.jpg",
+    "3": "carruseles/fotos/2026-12-29-11/banco/confianza-gobierno-di-tella-diciembre/03.jpg",
+    "4": "carruseles/fotos/2026-12-29-11/banco/confianza-gobierno-di-tella-diciembre/07.jpg",
+    "5": "carruseles/fotos/2026-12-29-11/banco/confianza-gobierno-di-tella-diciembre/05.jpg"
+   },
+   "copy": "La confianza en el Gobierno cayó 4,7% en diciembre y 21,3% en un año, según el Índice de Confianza en el Gobierno de la Universidad Torcuato Di Tella. Marcó 1,94 puntos en una escala de 0 a 5. Pero entre quienes tienen de 18 a 29 años el índice subió 7,1% y llegó a 2,39, el más alto de todas las edades. Lo que más cayó fue la preocupación por el interés general, 9,2%. Pasáselo a quien discute de política en la mesa familiar.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/ (1,94 puntos; 4,7%; 21,3%; desde 2001; componentes 9,2% y 1,45; honestidad 2,37; 18 a 29 años con 2,39 y 7,1%; mayores de 50 con 1,92; 30 a 49 con 1,86; promedio de la gestión 2,31)",
+    "https://www.lapoliticaonline.com/politica/la-confianza-en-el-gobierno-de-milei-cayo-mas-del-20-en-el-ano/ (escala de 0 a 5: la Di Tella lo calcula entre 0 y 5 puntos)",
+    "https://www.infobae.com/politica/2026/11/23/la-confianza-en-el-gobierno-aumento-41-en-noviembre-y-registro-su-segunda-mejora-mensual-consecutiva-segun-la-universidad-di-tella/ (escala de 0 a 5)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/",
+      "cita": "El Índice de Confianza en el Gobierno (ICG) que la Universidad Torcuato Di Tella elabora mensualmente desde 2001 fue de 1,94 puntos en diciembre, lo que representa una caída del 4,7% con respecto al mes anterior."
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/",
+      "cita": "la confianza cayó un 21,3% en términos interanuales"
+     },
+     {
+      "fuente": "https://www.lapoliticaonline.com/politica/la-confianza-en-el-gobierno-de-milei-cayo-mas-del-20-en-el-ano/",
+      "cita": "la Di Tella lo calcula entre 0 y 5 puntos"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/",
+      "cita": "“preocupación por el interés general” en 1,45 puntos, con el número más bajo, un descenso del 9,2%"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/",
+      "cita": "En diciembre, los cinco componentes del ICG disminuyeron respecto de noviembre"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/",
+      "cita": "el promedio del ICG durante la gestión Milei descendió a 2,31 puntos, su registro más bajo"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/el-indice-de-confianza-en-el-gobierno-de-la-universidad-di-tella-cayo-un-47-en-diciembre-nid28122026/",
+      "cita": "El segmento de personas de entre 18 y 29 años registró nuevamente en diciembre el nivel más elevado del ICG, con 2,39 puntos y una suba del 7,1%. En tanto, le siguen el grupo de mayores de 50 años con 1,92 puntos y el segmento de entre 30 y 49 años, que se ubicó en 1,86 puntos."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 1,
+     "dato": "«Siguen arriba»: los jóvenes no superan la mitad de la escala",
+     "resuelta": true,
+     "como": "«arriba» compara con las otras edades, como dice La Nación («el nivel más elevado del ICG»); la placa 2 da la escala de 0 a 5"
+    },
+    {
+     "placa": 3,
+     "dato": "Festejo del Gobierno por la suba de noviembre (solo La Política Online)",
+     "resuelta": true,
+     "como": "no se confirmó por otra vía y no se usa"
+    }
+   ]
+  },
+  "cgt-pettovello-reunion-martes": {
+   "estado": "frenar",
+   "motivos": [
+    "No tiene idea de carrusel en esta edición."
+   ]
+  },
+  "villarruel-no-sere-vice-milei-reeleccion": {
+   "estado": "ok",
+   "motivos": [
+    "Las citas se confirmaron en la nota completa de El Cronista y en La Política Online («yo no voy a ser vicepresidente con él nuevamente»). «No lo sé, no lo sé» figura solo en El Cronista: se dejó «No lo sé», que está en las tres notas.",
+    "Se sumó el nombre del programa (“Cara a Cara”, de Crónica) y que fue su primera entrevista en dos años y medio, y se reescribió la placa de Milei con lo que dijo en la entrevista con Pedro Rosemblat (que ella lo traicionó y que se equivocó al elegirla), confirmado en El Cronista, Cadena 3 y El Destape.",
+    "Fotos: la portada era una captura del video de la entrevista; se cambió por un retrato de Villarruel de Wikimedia Commons. La placa 2 llevaba una reunión con familiares de rehenes con banderas de Israel, ajena al tema; se cambió por un primer plano de Villarruel (Elonce). La placa 4 tenía la cara de Villarruel cortada; se cambió por Milei, que es el sujeto de esa placa.",
+    "El video de La Política Online no se transcribió (sin transcripciones para este tema).",
+    "Cierre reescrito para que sea de este tema."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dijo Villarruel?",
+     "texto": "*Victoria Villarruel, vicepresidenta de la Nación, descartó volver a acompañar a Javier Milei.* Lo dijo el lunes 28 de diciembre en “Cara a Cara”, el streaming de Crónica. Fue su primera entrevista en dos años y medio."
+    },
+    {
+     "layout": "cita",
+     "titulo": "Lo que más me duele es la sensación de profunda desesperanza que siento que tienen los argentinos",
+     "nombre": "Victoria Villarruel",
+     "cargo": "Vicepresidenta de la Nación, en “Cara a Cara”, de Crónica"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y la reelección?",
+     "texto": "*Sobre un segundo mandato de Milei, Villarruel respondió “No lo sé”.* Y agregó “Yo no voy a ser vicepresidente con él nuevamente”. Milei dijo antes que ella lo traicionó y que se equivocó al elegirla."
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Quién querés que sea la próxima vice?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-29-11/banco/villarruel-no-sere-vice-milei-reeleccion/13.jpg",
+    "2": "carruseles/fotos/2026-12-29-11/banco/villarruel-no-sere-vice-milei-reeleccion/11.jpg",
+    "3": "carruseles/fotos/2026-12-29-11/banco/villarruel-no-sere-vice-milei-reeleccion/14.jpg",
+    "4": "carruseles/fotos/2026-12-29-11/banco/villarruel-no-sere-vice-milei-reeleccion/18.jpg",
+    "5": "carruseles/fotos/2026-12-29-11/banco/villarruel-no-sere-vice-milei-reeleccion/15.jpg"
+   },
+   "copy": "“Yo no voy a ser vicepresidente con él nuevamente”. Victoria Villarruel dio su primera entrevista en dos años y medio y descartó volver a acompañar a Javier Milei. Lo dijo en “Cara a Cara”, el streaming de Crónica. Sobre si Milei puede ser reelecto, respondió “No lo sé”. Días antes, en la entrevista con Pedro Rosemblat, Milei había dicho que ella lo traicionó y que se equivocó al elegirla. Villarruel también habló de la “profunda desesperanza” que siente en los argentinos y dijo que no cree “en las alianzas de rodillas”.",
+   "fuentes": [
+    "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/ (citas textuales; primera entrevista en dos años y medio; streaming de Crónica)",
+    "https://www.lapoliticaonline.com/politica/villarruel-puso-en-duda-la-reeleccion-de-milei-no-lo-se-no-es-una-preocupacion-que-me-aqueja/ (cita «yo no voy a ser vicepresidente con él nuevamente»)",
+    "https://www.ambito.com/politica/victoria-villarruel-cuestiono-javier-milei-la-desesperanza-es-lo-que-mas-me-duele-n6360440 (programa “Cara a Cara”, del streaming de Crónica; lunes 28 de diciembre)",
+    "http://www.eldestapeweb.com/politica/milei-volvio-acusar-traicion-villarruel-admitio-error-formula-elogio-bullrich-absolutamente-20261223200928 (Milei dijo que Villarruel lo traicionó y admitió un error en la fórmula)",
+    "https://www.cadena3.com/noticia/politica-y-economia/milei-aseguro-que-villarruel-lo-traiciono-y-respaldo-a-bullrich-como-candidata-a-vicepresidenta_624451 (Milei aseguró que Villarruel lo traicionó)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/",
+      "cita": "En una entrevista con el streaming de Crónica, la primera que concede en dos años y medio, evitó anticipar si será candidata en 2027, pero tomó distancia de cualquier posibilidad de volver a acompañar al Presidente."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/victoria-villarruel-cuestiono-javier-milei-la-desesperanza-es-lo-que-mas-me-duele-n6360440",
+      "cita": "afirmó en diálogo con el programa \"Cara a Cara\", del streaming de Crónica"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/",
+      "cita": "“Lo que más me duele es la sensación de profunda desesperanza que siento que tienen los argentinos”, afirmó."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/",
+      "cita": "Consultada sobre si Milei está en condiciones de conseguir un segundo mandato, Villarruel respondió: “No lo sé, no lo sé”."
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/",
+      "cita": "“Es una preocupación que a mí no me aqueja, porque yo no voy a ser vicepresidente con él nuevamente”."
+     },
+     {
+      "fuente": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/",
+      "cita": "La entrevista llegó después de que Milei, en la entrevista con Pedro Rosenblat, calificara de “traición” el comportamiento de su vicepresidenta y reconociera que se había equivocado al elegirla para integrar la fórmula presidencial."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "«No lo sé, no lo sé» aparece textual solo en El Cronista",
+     "resuelta": true,
+     "como": "se dejó «No lo sé», que coincide en El Cronista, La Política Online y Ámbito"
+    },
+    {
+     "placa": 2,
+     "dato": "Ámbito transcribe la frase como «no voy a volver a ser vicepresidenta con él»",
+     "resuelta": true,
+     "como": "se usa la versión que coincide textual en El Cronista y La Política Online; el video no se pudo transcribir"
+    }
+   ]
+  },
+  "colegios-privados-cuotas-marzo-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "No tiene idea de carrusel en esta edición."
+   ]
+  },
+  "boleto-colectivo-subte-caba-enero-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "No tiene idea de carrusel en esta edición."
+   ]
+  },
+  "consumo-supermercados-mayoristas-octubre-indec": {
+   "estado": "frenar",
+   "motivos": [
+    "Sin fotos suficientes: la placa 4 no tiene foto y el banco tiene 2 fotos para 5 placas (ya lo frenó control_arte.py); las del banco son de ventas navideñas en Paraná y una posible foto de banco de imágenes."
+   ]
+  },
+  "chubut-lla-torres-acuerdo-intervencion": {
+   "estado": "frenar",
+   "motivos": [
+    "No tiene idea de carrusel en esta edición."
+   ]
+  }
+ }
+}

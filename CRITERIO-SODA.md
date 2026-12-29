@@ -94,5 +94,6 @@ Para los 2 o 3 temas con más potencial, un objeto con
 - `copy`, con el texto del posteo que abre con preguntas a quien vive el tema.
 - `audiovisual`, que indica la foto de fondo, la foto del responsable y los videos o capturas que suman (la declaración original, el documento oficial).
 - `a_chequear`, con lo que hay que confirmar antes de publicar.
+- `alcance`, con el motivo por el que circularía y a quién se lo mandaría un lector (ver "Alcance" en `CURADURIA.md`). Es interno.
 
 Todo lo que se afirme tiene que estar 🟢 o figurar en `a_chequear`; el tono filoso nunca reemplaza al dato.

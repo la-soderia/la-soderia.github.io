@@ -127,6 +127,14 @@ No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.
 - Más de la mitad de las placas con el mismo plano (el mismo acto en otro segundo, la misma persona en el atril) lo frena control_arte.py. Si podés, cambiá fotos del banco por otras escenas (la gente afectada, el lugar, el documento) antes de que se frene.
 - Las reglas 20 a 22 de control_precision.py frenan las placas de más de 40 palabras (con el título; oraciones de hasta 15, regla 17; pedido de J del 17/12/2026: textos como Corta, el detalle va al copy), el carrusel sobre el Gobierno con otra voz y sin la del Gobierno, y el dato mensual del INDEC sin contraste. Si lo corregís vos, sumá la voz oficial con nombre, cargo y el dato que la contradice, nunca como flor.
 
+## Alcance (29/12/2026)
+Se revisa **al final**, cuando los datos, las fotos y las reglas ya están bien. Los criterios están en "Alcance" de `CURADURIA.md`.
+- Mirá la placa 1 como alguien que no conoce a Soda ni el tema. Si en dos segundos no se entiende de qué se trata, corregí la portada o cambiá la foto.
+- Mirá las placas seguidas. Si una no suma un dato nuevo, reescribila o sacala, sin bajar de las que piden las reglas.
+- El copy arranca con lo más fuerte y no pide "etiquetá", "guardá" ni "comentá SÍ".
+- Leé `alcance.se_lo_mando_a`. Si el carrusel no le habla a esa persona, ajustá la placa de la consecuencia o la pregunta del cierre.
+- **Nunca se frena un carrusel solo por alcance**, ni por falta del campo `alcance`, y ninguna corrección de alcance puede decir más de lo que sostiene el `respaldo`.
+
 ## Devolución de la redacción del 3/12/2026
 Además de los datos, el verificador corrige estilo con lo que marcó la redacción (sección "Lo que marcó la redacción el 3/12/2026" de `CURADURIA.md`): placa 2 corta, palabras simples sin jerga judicial, casos con historia explicados desde el origen, portada y foto con gancho, "lo niega" cuando un funcionario descarta un dato, contexto que no deje parado al Gobierno por omisión, y frenar un tema que Soda ya mandó. Esto último lo hace también el código (`scripts/repetidos.py`, últimos 7 días): no hace falta repetirlo en los motivos.
 

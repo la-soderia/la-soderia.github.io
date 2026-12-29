@@ -158,6 +158,39 @@ J pidió estudiar de lleno el Instagram de Corta. Se leyeron los 2.285 carrusele
 - **Portada afirmativa.** La pregunta va adentro, como título de sección; en la portada rinde 0,94.
 - El horario del día no cambia el rendimiento (de 20 a 23 h, 1,04). Sábado y domingo rinden 1,3.
 
+## Alcance: qué hace que un carrusel le llegue a quien no sigue a Soda (29/12/2026)
+La redacción pasó una guía sobre cómo los algoritmos deciden qué se muestra. Acá está lo que sirve para Soda, adaptado a Instagram. **El orden es siempre el mismo: primero que sea verdad, después que importe, después que circule.** El alcance ayuda a elegir entre temas ya chequeados y a contarlos mejor; nunca agranda un dato, no salva un 🟡 y no saca de la edición un tema de derechos, universidad o juventud.
+
+**Qué mira Instagram.** Su director, Adam Mosseri, nombró tres señales (enero de 2025), que son el tiempo que la gente se queda, los me gusta y los envíos por mensaje directo. Los envíos pesan más para llegar a gente que no sigue la cuenta. Por eso la pregunta central es "¿a quién se lo mandarían?".
+
+**Buscar.** En `data/candidatos.json` cada grupo trae `medios_3h` (medios distintos que publicaron en las últimas 3 horas) y `en_alza`. Un tema en alza se mira primero, porque la conversación está abierta. Es una pista automática, igual que el pre-semáforo. El dólar también aparece en alza y sigue sin ir. Que todos hablen de algo no lo confirma.
+
+**Elegir y ordenar las 5 ideas.** Como salen las 3 primeras que pasan la verificación, el orden importa. Entre temas parejos en relevancia, chequeo y fotos, va más arriba el que responde que sí a más de estas cuatro preguntas.
+1. **¿Se entiende en dos segundos?** Portada y foto juntas dicen de qué se trata.
+2. **¿Alguien se lo mandaría a otra persona?** Se puede completar la frase "se lo mando a… porque…" con alguien concreto (quien alquila, quien cursa, quien discute de esto en la familia).
+3. **¿Sirve para guardar?** Tiene un dato, una cronología, una explicación o un trámite al que se vuelve.
+4. **¿Lo entiende quien no sigue la política?** Sin nombres de comisiones, internas ni siglas para entrar.
+
+**Variar el motivo.** Cada idea circula por una razón principal, y las 5 no pueden tener todas la misma.
+- `en_caliente`: el tema se discute hoy. Hecho seco, consecuencia y lo que dijo cada parte. Vence rápido, así que va arriba.
+- `para_guardar`: explica algo que se va a consultar después. Diseños `preguntas`, `cronologia`, `item` o `servicio`.
+- `prueba`: muestra el documento, la cifra oficial o la frase textual. Diseños `promesa`, `chequeo` o `cita`.
+
+Entre las 3 primeras tiene que haber al menos dos motivos distintos, si el material chequeado del día lo permite. No se fuerza.
+
+**Contar.**
+- De lo chico a lo grande. Se parte del caso preciso y la portada lo dice de modo que lo entienda alguien de afuera del tema.
+- Cada placa da una razón para pasar a la siguiente, con un dato nuevo. Si una placa se puede sacar sin que se note, se saca.
+- Se discute la decisión y el hecho, nunca la persona. El enojo barato trae ocultamientos y denuncias, además de romper la regla de no insultar.
+- El copy arranca con lo más fuerte, porque Instagram corta el texto. En uno de cada tres carruseles, como mucho, puede cerrar invitando a mandárselo a alguien concreto ("Pasáselo a quien renueva alquiler en marzo"). Nunca "etiquetá a tres amigos", "guardá este post" ni "comentá SÍ".
+- Los formatos se gastan. No repetir la fórmula de portada ni la secuencia de diseños de la edición anterior (`data/edicion.json`). De una cuenta ajena se toma el mecanismo, nunca el aspecto ni el texto.
+
+**Qué se anota.** Cada `idea_carrusel` lleva `"alcance": {"motivo": "en_caliente" | "para_guardar" | "prueba", "se_lo_mando_a": "a quién y por qué, en una línea"}`. Es interno, no va a las placas ni al copy. Si no se puede completar `se_lo_mando_a` con alguien concreto, conviene revisar el ángulo o bajar la idea en el orden.
+
+**Lo que no se toma de la guía.**
+- Las páginas cargadas de texto. En Soda mandan las placas livianas de hasta 40 palabras (regla 20).
+- Sus números (los minutos de prueba, el 1% de guardados, los techos de vistas por tipo de tema). No traen fuente y varios hablan de X. No se usan como metas ni se citan en un carrusel.
+
 ## Citas de video y fotos de archivo (desde el 2/12/2026)
 **Citas de video.** Las mejores citas de un hecho (lo que dijo la familia después de un fallo, lo que dijo un ministro en una conferencia) muchas veces están en un video y no en el texto de la nota. Cuando cambia `data/edicion.json`, el workflow `audiovisual.yml` busca los videos de las notas fuente de los 5 temas (YouTube, `<video>`, VideoObject), baja solo el audio, lo transcribe con whisper.cpp en español y deja `data/transcripciones/<id_edicion>/<tema_id>.json`. Cada video trae `url`, `medio` (el de la nota donde estaba), `canal`, `duracion_s`, `texto` (segmentos con segundo y `minuto`) y `citas` (frases completas con su minuto).
 - Termina unos 15 minutos después de la edición, antes de la verificación. El que escribe la edición puede no tenerlas todavía: en `idea_carrusel.audiovisual` conviene anotar qué video de la nota vale la pena escuchar, y el verificador suma la cita.

@@ -11,6 +11,10 @@ sus notas, y las de otros medios que las nombran en el título, se miran en una
 ventana de 72 h, no pasan por los filtros de ruido ni de exterior, cuentan como
 fuente primaria (pre-semáforo verde?) y van primeras en candidatos.json.
 
+Señal "en alza": medios_3h cuenta los medios distintos que publicaron sobre el grupo en las últimas 3 horas, y
+en_alza es true si son 3 o más y al menos la mitad de los que lo cubren. Es una pista para la curaduría
+(CURADURIA.md, "Alcance"); no cambia el orden, el pre-semáforo ni descarta nada.
+
 Uso: python3 scripts/prefiltro.py [horas=24]
 """
 import json, re, sys, unicodedata, datetime as dt
@@ -20,6 +24,8 @@ BASE = Path(__file__).resolve().parent.parent
 HORAS = int(sys.argv[1]) if len(sys.argv) > 1 else 24
 AR = dt.timezone(dt.timedelta(hours=-3))
 HORAS_PRIORITARIAS = 72
+HORAS_ALZA = 3
+MIN_MEDIOS_ALZA = 3
 
 # Ruido: si el título matchea y no hay una palabra "salvadora", se descarta.
 RUIDO = r"""
@@ -60,6 +66,21 @@ def prioritarias():
 
 def es_prioritaria(n, dominios, patron):
     return n.get("dominio") in dominios or bool(patron and patron.search(norm(n["titulo"])))
+
+
+def medios_recientes(notas, ahora):
+    """Medios distintos con una nota del grupo en las últimas HORAS_ALZA horas (sin fechas futuras ni ilegibles)."""
+    desde, medios = ahora - dt.timedelta(hours=HORAS_ALZA), set()
+    for n in notas:
+        try:
+            f = dt.datetime.fromisoformat(n.get("fecha") or "")
+        except ValueError:
+            continue
+        if f.tzinfo is None:
+            f = f.replace(tzinfo=AR)
+        if desde <= f <= ahora:
+            medios.add(n["dominio"])
+    return len(medios)
 
 
 def main():
@@ -110,6 +131,7 @@ def main():
         oficial = any(n.get("fuente_tipo") == "oficial" for n in ns)
         prioritaria = any(n["_pri"] for n in ns)
         dominios = sorted({n["dominio"] for n in ns})
+        recientes = medios_recientes(ns, ahora)
         if len(serios) >= 2 or oficial or prioritaria:
             pre = "verde?"
         elif len(serios) == 1:
@@ -123,6 +145,8 @@ def main():
             "medios_serios": serios,
             "cant_medios": len(dominios),
             "cant_notas": len(ns),
+            "medios_3h": recientes,
+            "en_alza": recientes >= MIN_MEDIOS_ALZA and recientes * 2 >= len(dominios),
             "ultima": ns[0]["fecha"],
             "notas": [{k: n.get(k) for k in ("titulo", "medio", "dominio", "url", "fecha", "lista_seria", "fuente_tipo")}
                       for n in sorted(ns, key=lambda n: (not n.get("lista_seria"), n["fecha"]))[:8]],
@@ -133,7 +157,7 @@ def main():
     (BASE / "data/candidatos.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     print(f"ventana {len(notas)} | ruido {fuera['ruido']} | exterior {fuera['exterior']} | grupos {len(out)} | "
           f"multi-medio {sum(1 for g in out if g['cant_medios'] >= 2)} | "
-          f"prioritarios {sum(1 for g in out if g['prioritaria'])}")
+          f"prioritarios {sum(1 for g in out if g['prioritaria'])} | en alza {sum(1 for g in out if g['en_alza'])}")
 
 
 if __name__ == "__main__":

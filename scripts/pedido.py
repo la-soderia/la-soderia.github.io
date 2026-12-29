@@ -7,7 +7,8 @@ De ahí en más sigue el camino de siempre: fotos y borrador, verificador indepe
 
 Uso:
   ISSUE_CUERPO="pedido: 2026-12-29-11/tema-tal" python3 scripts/pedido.py <número de issue>
-Imprime la ruta del pedido. Sale con código 1 y el motivo en stderr si el pedido no se entiende.
+Imprime la ruta del pedido. Sale con código 1 y el motivo en stderr si el pedido no se entiende, y con
+código 2 si ese mismo carrusel ya está pedido y en marcha.
 """
 import copy
 import json
@@ -38,9 +39,24 @@ def armar(cuerpo, numero, raiz=RAIZ):
             "titulo_aviso": f"Carrusel pedido · {portada}", "generado": ed.get("generado", ""), "claves": [], "temas": [tema]}
 
 
+def en_curso(ped, raiz=RAIZ):
+    """Número del pedido anterior del mismo tema que todavía no tiene verificación, o None."""
+    for p in sorted((raiz / "data" / "pedidos").glob("*.json")):
+        otro = json.loads(p.read_text(encoding="utf-8"))
+        a, b = otro.get("pedido") or {}, ped["pedido"]
+        if (a.get("edicion"), a.get("tema")) == (b["edicion"], b["tema"]) and a.get("issue") != b["issue"] \
+                and not (raiz / "data" / "verificacion" / p.name).exists():
+            return a.get("issue")
+    return None
+
+
 def main(a):
     try:
         ped = armar(os.environ.get("ISSUE_CUERPO", ""), a[0])
+        previo = en_curso(ped)
+        if previo:
+            print(f"ese carrusel ya está pedido y en marcha (#{previo}); llega un solo mail", file=sys.stderr)
+            return 2
     except (ValueError, IndexError) as ex:
         print(str(ex), file=sys.stderr)
         return 1

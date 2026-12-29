@@ -19,6 +19,7 @@ permissions:
 
 jobs:
   recibir:
+    concurrency: {group: pedido-recibir, cancel-in-progress: false}  # de a uno, para reconocer los repetidos
     if: github.event_name == 'issues' && github.event.issue.user.login == 'la-soderia' && startsWith(github.event.issue.title, 'Carrusel pedido')
     runs-on: ubuntu-latest
     steps:
@@ -28,13 +29,18 @@ jobs:
             scripts
             data/ediciones
             data/pedidos
+            data/verificacion
       - name: Armar el pedido y mandar a hacer el borrador
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_CUERPO: ${{ github.event.issue.body }}
           NUMERO: ${{ github.event.issue.number }}
         run: |
-          if ! ruta=$(python3 scripts/pedido.py "$NUMERO" 2>motivo.txt); then
+          rc=0; ruta=$(python3 scripts/pedido.py "$NUMERO" 2>motivo.txt) || rc=$?
+          if [ "$rc" = 2 ]; then  # el mismo carrusel, pedido dos veces
+            gh issue close "$NUMERO" -R "$GITHUB_REPOSITORY" --comment "Pedido repetido: $(cat motivo.txt)."
+            exit 0
+          elif [ "$rc" != 0 ]; then
             gh issue comment "$NUMERO" -R "$GITHUB_REPOSITORY" --body "No se pudo armar el pedido: $(cat motivo.txt)."
             exit 1
           fi
@@ -66,7 +72,8 @@ jobs:
           ANTES: ${{ github.event.before }}
           DESPUES: ${{ github.event.after }}
         run: |
-          cambios=$(git diff --name-only --diff-filter=AM "$ANTES" "$DESPUES" -- data/pedidos data/verificacion)
+          # la verificación cuenta solo cuando es nueva: si se vuelve a escribir, no sale un segundo mail
+          cambios=$(git diff --name-only --diff-filter=AM "$ANTES" "$DESPUES" -- data/pedidos; git diff --name-only --diff-filter=A "$ANTES" "$DESPUES" -- data/verificacion)
           ids=$(echo "$cambios" | sed -nE 's#^data/(pedidos|verificacion)/([0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{2}[a-z]?-p[0-9]+)\.json$#\2#p' | sort -u)
           for id in $ids; do
             ped="data/pedidos/$id.json"

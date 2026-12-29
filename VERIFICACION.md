@@ -117,6 +117,9 @@ No se toca nada más del repo: ni la edición, ni el arte, ni las reglas.
 - En todo el carrusel se repite como mucho UNA foto. La misma toma bajada de dos medios, en otro tamaño o con otro recorte, cuenta como la misma (control_arte.py la reconoce con `huella_foto.py`). Ficha Limpia salió con dos escenas en cinco placas y no puede volver a pasar.
 - Si el banco no alcanza, buscar más fotos (otras notas del tema, Casa Rosada, Congreso, Legislaturas, Wikimedia) antes de repetir; si igual no alcanza, se frena con ese motivo.
 
+## Fotos en temas de pobreza (29/12/2026)
+- Como mucho una foto de una villa por carrusel. Si el banco trae más, cambiarlas por escuelas, edificios de barrio, comercios o plazas, y si no hay, pedirlas a Wikimedia. Ver "Pobreza no es sinónimo de villa" en `CURADURIA.md`.
+
 ## Fotos marcadas "POSIBLE FOTO DE BANCO DE IMÁGENES" (3/12/2026)
 - arte_auto.py junta notas de muchos medios (Bing Noticias) y un clasificador (clasificar_fotos.py) marca las fotos que parecen de banco de imágenes, renders o ilustraciones. Las casi seguras ya no entran; las dudosas llegan con esa marca en "que_muestra".
 - Mirá cada foto marcada. Si no muestra el hecho, la persona o el lugar de la noticia (un negocio genérico, una jeringa, unas llaves, una persona posando), cambiala por otra del banco. Si no queda ninguna real para esa placa, frená el carrusel con ese motivo.

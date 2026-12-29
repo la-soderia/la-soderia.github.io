@@ -1,0 +1,92 @@
+{
+ "edicion": "2026-12-29-11b-p90",
+ "hora": "2026-12-29T15:55:45-03:00",
+ "verificador": "Claude, a pedido de la redacción en el chat; la misma sesión escribió y revisó, sin verificador independiente",
+ "carruseles": {
+  "pobreza-caba-18-4-tercer-trimestre": {
+   "estado": "ok",
+   "motivos": [
+    "Versión rehecha a pedido de la redacción: dimensiona el 31% y no ilustra la pobreza solo con villas.",
+    "Se descartó comparar los 178.000 chicos con la población de las villas: el relevamiento disponible deja afuera la 1-11-14.",
+    "Fotos de lugares de la Ciudad, sin personas reconocibles."
+   ],
+   "correcciones": [],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto es 31%?",
+     "texto": "*En un aula de 25 chicos, serían unos 8.* En la Ciudad son 178.000. Alcanzan para llenar dos canchas de River y sobran.",
+     "fuente": "IDECBA, informe de pobreza del tercer trimestre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Pasa solo en las villas?",
+     "texto": "*No. La pobreza se mide por ingresos, en cualquier barrio.* En noviembre, una familia de cuatro con casa propia necesitó $1.724.709 para no ser pobre. La clase media arrancaba en $2.743.340.",
+     "fuente": "IDECBA, informe de canastas de noviembre de 2026"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Por qué subió?",
+     "texto": "*Los ingresos de las familias crecieron menos que las canastas.* Un año antes, los chicos pobres eran el 26,6%. Un hogar pobre necesita en promedio $492.519 más por mes para salir.",
+     "fuente": "IDECBA, informe de pobreza del tercer trimestre de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Se nota en tu barrio que hay familias que no llegan?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-29-11b-p90/banco/pobreza-caba-18-4-tercer-trimestre/01.jpg",
+    "2": "carruseles/fotos/2026-12-29-11b-p90/banco/pobreza-caba-18-4-tercer-trimestre/03.jpg",
+    "3": "carruseles/fotos/2026-12-29-11b-p90/banco/pobreza-caba-18-4-tercer-trimestre/05.jpg",
+    "4": "carruseles/fotos/2026-12-29-11b-p90/banco/pobreza-caba-18-4-tercer-trimestre/09.jpg",
+    "5": "carruseles/fotos/2026-12-29-11b-p90/banco/pobreza-caba-18-4-tercer-trimestre/15.jpg"
+   },
+   "copy": "En un aula de 25 chicos, unos 8 viven en un hogar pobre. Eso significa el 31% que midió el Instituto de Estadística y Censos de la Ciudad de Buenos Aires (IDECBA) en el tercer trimestre de 2026.\n\nSon unos 178.000 chicos de hasta 17 años, suficientes para llenar dos canchas de River y que queden miles afuera. La pobreza se mide por ingresos. En noviembre, una familia de cuatro con casa propia y menos de $1.724.709 por mes era pobre, en cualquier barrio.\n\nUn año antes, los chicos pobres eran el 26,6%. El IDECBA lo atribuyó a que los ingresos de las familias crecieron menos que las canastas.\n\n¿Se nota en tu barrio? Contanos.",
+   "fuentes": [
+    "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443 (31% de los menores de hasta 17 años; 178.000 chicos; 26,6% un año antes; $492.519 por mes)",
+    "https://www.nueva-ciudad.com.ar/notas/202612/58687-en-caba-una-familia-tipo-necesito-274-millones-en-noviembre-para-ser-clase-media.html (noviembre: línea de pobreza de $1.724.709 y piso de clase media de $2.743.340 para una familia de cuatro, propietaria)",
+    "https://www.elgrafico.com.ar/articulo/1053/86992/monumental-asi-quedo-la-nueva-capacidad-del-estadio-de-river (Monumental: 85.018 espectadores; dos llenos son 170.036)",
+    "Cálculo propio: 31% de un aula de 25 chicos es 7,75, unos 8"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+      "cita": "el 31% de los menores de hasta 17 años vive en hogares pobres. Son aproximadamente 178.000 chicos, frente al 26,6% registrado durante el tercer trimestre de 2025."
+     },
+     {
+      "fuente": "https://www.elgrafico.com.ar/articulo/1053/86992/monumental-asi-quedo-la-nueva-capacidad-del-estadio-de-river",
+      "cita": "el aforo definitivo trepó a 85.018 espectadores"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.nueva-ciudad.com.ar/notas/202612/58687-en-caba-una-familia-tipo-necesito-274-millones-en-noviembre-para-ser-clase-media.html",
+      "cita": "Una familia tipo de cuatro integrantes que vive en la Ciudad de Buenos Aires necesitó ingresos mensuales de al menos $2.743.340,74 durante noviembre para ser considerada de clase media"
+     },
+     {
+      "fuente": "https://www.nueva-ciudad.com.ar/notas/202612/58687-en-caba-una-familia-tipo-necesito-274-millones-en-noviembre-para-ser-clase-media.html",
+      "cita": "la línea de pobreza quedó en $1.724.709,18"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+      "cita": "atribuyó la evolución del indicador al rezago de los ingresos familiares frente al aumento del costo de las canastas de consumo"
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+      "cita": "En promedio, un hogar pobre necesita $492.519 adicionales por mes para superar la línea"
+     },
+     {
+      "fuente": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+      "cita": "el 31% de los menores de hasta 17 años vive en hogares pobres. Son aproximadamente 178.000 chicos, frente al 26,6% registrado durante el tercer trimestre de 2025."
+     }
+    ]
+   },
+   "dudas": []
+  }
+ }
+}

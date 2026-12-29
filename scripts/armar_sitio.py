@@ -4,7 +4,7 @@
 Usa data/edicion.json (o data/edicion-prueba.json si no existe) y data/candidatos.json.
 Uso: python3 scripts/armar_sitio.py
 """
-import json, os, re, html, datetime as dt
+import json, os, re, html, urllib.parse, datetime as dt
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -93,6 +93,8 @@ details summary:focus-visible,a:focus-visible,button:focus-visible{outline:2px s
 .verbtn[open]>summary{background:var(--tag);color:var(--fg);border:1px solid var(--line)}
 .verbtn>.ideaobj,.verbtn>.idea{margin-top:10px}
 @media (prefers-reduced-motion:reduce){.verbtn>summary,.verbtn>summary::before{transition:none}}
+.pedir{display:inline-flex;align-items:center;width:max-content;max-width:100%;min-height:42px;padding:9px 18px;border-radius:8px;border:2px solid var(--brand);color:var(--fg);font-size:.9rem;font-weight:700;text-decoration:none}
+.pedir:hover{background:var(--soft)}
 .idealink{font-size:.82rem}.idealink a{text-decoration:none;font-weight:600}
 .claves.compactas{gap:0}
 .claves.compactas li{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:7px 2px;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
@@ -301,6 +303,19 @@ def auto_periodistas(excluir, crudo_notas):
     return out
 
 
+def boton_pedido(ed, t):
+    """Botón que pide el carrusel de una idea: abre un issue ya escrito en GitHub (sin claves en el sitio). Lo recibe
+    .github/workflows/pedido.yml, que solo atiende a la cuenta de la redacción."""
+    ic = t.get("idea_carrusel")
+    if not (isinstance(ic, dict) and ic.get("portada") and ed.get("id") and (BASE / "data" / "ediciones" / f"{ed['id']}.json").exists()):
+        return ""
+    portada = " ".join(ic["portada"].replace("*", "").replace("|", " ").split())
+    q = urllib.parse.urlencode({"title": f"Carrusel pedido · {portada}",
+                                "body": f"Tocá el botón verde para confirmar. El carrusel llega por mail cuando esté listo.\n\npedido: {ed['id']}/{t['id']}"},
+                               quote_via=urllib.parse.quote)
+    return f'<a class="pedir" href="https://github.com/la-soderia/la-soderia.github.io/issues/new?{e(q)}" target="_blank" rel="noopener">Crear carrusel</a>'
+
+
 def seccion_edicion(ed, home=False, cand=None, crudo_notas=None):
     aviso = ""
     if ed.get("tipo") == "hipotetica":
@@ -323,7 +338,7 @@ def _seccion_edicion(ed, home=False, crudo_notas=None, agenda_html=""):
                 cab = f'<span class="sec">{e(i.get("formato", ""))} · {e(t.get("seccion", ""))}</span><h3>{rojo(i.get("portada") or t.get("titulo"))}</h3><p class="pq">{rojo(i.get("enfoque", ""))}</p>'
             else:
                 cab = f'<h3>{e(t.get("titulo"))}</h3>'
-            items += f'<article class="tema ideaficha" id="idea-{e(t["id"])}">{cab}<details class="verbtn"><summary><span class="abrir">Ver placas, copy y material</span><span class="cerrar">Ocultar placas</span></summary>{idea(i)}</details><p class="idealink"><a href="#{e(t["id"])}">Ir al tema chequeado ↓</a></p></article>'
+            items += f'<article class="tema ideaficha" id="idea-{e(t["id"])}">{cab}<details class="verbtn"><summary><span class="abrir">Ver placas, copy y material</span><span class="cerrar">Ocultar placas</span></summary>{idea(i)}</details>{boton_pedido(ed, t)}<p class="idealink"><a href="#{e(t["id"])}">Ir al tema chequeado ↓</a></p></article>'
         out += f'<section class="panel s-rojo"><div class="phead"><h2 class="chip rojo">Ideas para carruseles</h2><span class="pside">{len(ideas)} propuestas de esta edición</span></div><div class="temas">{items}</div></section>\n'
     if claves:
         out += f'<section class="panel s-azul"><div class="phead"><h2 class="chip azul">Lo que tenés que saber</h2><span class="pside">Claves de la edición</span></div><ol class="claves compactas">{claves}</ol></section>\n'

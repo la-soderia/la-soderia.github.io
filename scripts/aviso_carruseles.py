@@ -94,6 +94,7 @@ def main(args):
         if ver and not motivos:
             ok.append(t)
     sale = ok[:SALEN]
+    esperados = min(SALEN, len(temas)) if ed.get("pedido") else SALEN  # un pedido del sitio trae un solo carrusel
     descartadas = len(temas) - len(sale)
     md = []
     if not ver:
@@ -107,8 +108,8 @@ def main(args):
             md.append(f"@la-soderia, **No salió ningún carrusel de la edición `{eid}`.** Ninguno pasó el control. Sin placas.\n")
         else:
             md.append(f"@la-soderia, placas de la edición `{eid}`. Para bajar un PNG, tocalo y guardalo.\n")
-        if len(sale) < SALEN:  # solo acá se explica por qué faltan
-            md.append(f"**Faltan {SALEN - len(sale)} carruseles para llegar a {SALEN}.** Se frenaron estos:\n")
+        if len(sale) < esperados:  # solo acá se explica por qué faltan
+            md.append("**El motivo.**\n" if ed.get("pedido") else f"**Faltan {SALEN - len(sale)} carruseles para llegar a {SALEN}.** Se frenaron estos:\n")
             for t in temas:
                 if t not in sale and motivos_de[t.get("id")]:
                     md.append(f"- **No salió: {limpiar(t.get('titulo', ''))}.** " + "; ".join(m.rstrip(".") for m in motivos_de[t.get("id")]) + ".")

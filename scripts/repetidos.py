@@ -114,6 +114,8 @@ def enviados(hasta=None, dias=DIAS, salvo=None):
             continue
         arch = RAIZ / "data" / "ediciones" / f"{eid}.json"
         if not arch.exists():
+            arch = RAIZ / "data" / "pedidos" / f"{eid}.json"  # carrusel pedido desde el sitio
+        if not arch.exists():
             continue
         ed = json.loads(arch.read_text(encoding="utf-8"))
         temas = [t for t in ed.get("temas", []) if (t.get("idea_carrusel") or {}).get("portada")][:5]

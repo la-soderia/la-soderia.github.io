@@ -145,3 +145,11 @@ Viene del error de senadores ("sin registro", "nadie lo puede probar") y del man
 - **Frases absolutas o de inexistencia** ("sin registro", "nadie puede probar", "nunca", "el único"): o una fuente lo dice con esas palabras (y va en el respaldo) o se reescribe. La regla 15 lo frena.
 - **Si un dato contradice el ángulo del carrusel, se cambia el ángulo.** Jamás se fuerza ni se tapa un dato para que cierre.
 - El respaldo es para chequear. Las correcciones a las placas siguen el estilo de Soda, simples y directas.
+
+## Pedidos del sitio (29/12/2026)
+La redacción puede pedir el carrusel de cualquier idea con el botón "Crear carrusel" del sitio. El pedido es una edición especial de un solo carrusel, `data/pedidos/<id>.json`, con id `<edición>-p<número>` (por ejemplo `2026-12-29-11-p89`). Se verifica igual que los demás, con tres diferencias.
+- Se lee `data/pedidos/<id>.json` en lugar de `data/edicion.json`. El arte está en `data/fotos/<id>.json`, el borrador en `carruseles/<id>/borrador/` y las transcripciones, si hay, en la edición de origen (`pedido.edicion`). No se espera la marca `LISTO.json`.
+- **La redacción ya eligió este tema, así que hay que hacer todo lo posible para que salga.** Si faltan fotos o las del banco no sirven, el verificador suma al tema del pedido el campo `"wikimedia"`, una lista de 4 a 8 consultas para Wikimedia Commons (lugares, edificios, instituciones o personas que se nombran en las placas, con palabras que aparezcan en el título de la foto) o archivos puntuales (`"File:Nombre exacto.jpg"`). Sube solo ese cambio con el mensaje "Pedido <id>: más fotos", GitHub baja las fotos y dibuja un borrador nuevo, y se vuelve a mirar. Se puede hacer hasta 3 veces.
+- Las fotos tienen que ser reales y del lugar o de las personas del tema. Nunca se identifica como pobre, víctima o acusada a una persona reconocible que no lo es, ni se muestran chicos reconocibles en un tema de pobreza o delito.
+
+La verificación va en `data/verificacion/<id>.json`, con el formato de siempre, y dispara el aviso. Si después de los tres intentos no hay arreglo, va "frenar" con el motivo escrito para que la redacción entienda qué falta.

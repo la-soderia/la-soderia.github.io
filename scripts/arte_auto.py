@@ -393,7 +393,9 @@ def main(a):
         viejo = arte.get(t["id"])
         if isinstance(viejo, dict) and viejo.get("estilo") == "vertigo" and viejo.get("slides"):
             # el arte hecho a mano no se toca; el automático frenado se reintenta (puede haber más fotos disponibles)
-            if not (viejo.get("auto") and viejo.get("frenado")):
+            # y el de un pedido del sitio se rehace si el verificador sumó consultas de fotos ("wikimedia")
+            mas_fotos = bool(ed.get("pedido")) and t.get("wikimedia") != viejo.get("wikimedia")
+            if not (viejo.get("auto") and (viejo.get("frenado") or mas_fotos)):
                 continue
         ic = t["idea_carrusel"]
         carpeta = RAIZ / "carruseles" / "fotos" / eid
@@ -561,6 +563,8 @@ def main(a):
         texto_tema = " ".join([t.get("titulo", ""), t.get("resumen", "")])
         nuevo = {"estilo": "vertigo", "auto": True, "etiqueta": ic.get("etiqueta") or t.get("seccion", ""),
                  "fotos": fotos, "banco": banco, "slides": slides}
+        if pedidas is not None:
+            nuevo["wikimedia"] = pedidas
         if ic.get("luto") is True or (ic.get("luto") is None and CRIMEN.search(t.get("titulo", ""))
                                        and not NO_LUTO.search(texto_tema)):
             nuevo["fondo"] = "negro"

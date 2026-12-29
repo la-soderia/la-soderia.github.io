@@ -1,0 +1,79 @@
+name: Pedido de carrusel (botón del sitio)
+
+# El botón "Crear carrusel" de cada idea abre un issue ya escrito. Solo cuentan los que abre la cuenta la-soderia:
+# el repo es público y cualquiera puede abrir un issue.
+#   issue nuevo                          -> arma data/pedidos/<id>.json y pide el borrador a carruseles.yml
+#   el verificador cambia el pedido      -> borrador de nuevo (sumó consultas de fotos)
+#   el verificador deja su verificación  -> placas finales y aviso por mail
+on:
+  issues:
+    types: [opened]
+  push:
+    branches: [main]
+    paths: ["data/pedidos/*.json", "data/verificacion/*-p[0-9]*.json"]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  recibir:
+    if: github.event_name == 'issues' && github.event.issue.user.login == 'la-soderia' && startsWith(github.event.issue.title, 'Carrusel pedido')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            data/ediciones
+            data/pedidos
+      - name: Armar el pedido y mandar a hacer el borrador
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_CUERPO: ${{ github.event.issue.body }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          if ! ruta=$(python3 scripts/pedido.py "$NUMERO" 2>motivo.txt); then
+            gh issue comment "$NUMERO" -R "$GITHUB_REPOSITORY" --body "No se pudo armar el pedido: $(cat motivo.txt)."
+            exit 1
+          fi
+          rm -f motivo.txt
+          git config user.name "carruseles-bot"
+          git config user.email "carruseles-bot@users.noreply.github.com"
+          git add --sparse "$ruta"
+          git commit -q -m "Pedido de carrusel #$NUMERO"
+          subido=0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && subido=1 && break; sleep 5; done
+          [ "$subido" = 1 ]
+          gh workflow run carruseles.yml -R "$GITHUB_REPOSITORY" --ref main -f edicion="$ruta" -f sin_aviso=true
+          gh issue comment "$NUMERO" -R "$GITHUB_REPOSITORY" --body "Pedido recibido. Se buscan las fotos, se arman las placas y lo revisa el verificador; el carrusel llega por mail cuando esté listo."
+
+  seguir:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            data/pedidos
+            data/verificacion
+      - name: Borrador de nuevo o aviso final
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANTES: ${{ github.event.before }}
+          DESPUES: ${{ github.event.after }}
+        run: |
+          cambios=$(git diff --name-only --diff-filter=AM "$ANTES" "$DESPUES" -- data/pedidos data/verificacion)
+          ids=$(echo "$cambios" | sed -nE 's#^data/(pedidos|verificacion)/([0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{2}[a-z]?-p[0-9]+)\.json$#\2#p' | sort -u)
+          for id in $ids; do
+            ped="data/pedidos/$id.json"
+            [ -f "$ped" ] || continue
+            if [ -f "data/verificacion/$id.json" ]; then
+              gh workflow run carruseles.yml -R "$GITHUB_REPOSITORY" --ref main -f edicion="$ped" -f forzar=true
+            else
+              gh workflow run carruseles.yml -R "$GITHUB_REPOSITORY" --ref main -f edicion="$ped" -f sin_aviso=true
+            fi
+          done

@@ -83,6 +83,86 @@
      2560,
      1706
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/adorni-inhibicion-bienes-evasion/08.jpg",
+    "medio": "La Política Online",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.lapoliticaonline.com/judiciales/lopez-biscayart-pidio-la-inhibicion-de-bi/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2560,
+     1582
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/adorni-inhibicion-bienes-evasion/02.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.lanacion.com.ar/politica/el-juez-lopez-biscayart-dicto-la-inhibicion-general-de-bienes-de-adorni-y-su-mujer-y-les-prohibio-nid29122026/",
+    "que_muestra": "El juez Javier López Biscayart (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/adorni-inhibicion-bienes-evasion/11.jpg",
+    "medio": "Diario UNO",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.diariouno.com.ar/politica/la-justicia-le-inhibio-los-bienes-manuel-adorni-y-le-prohibio-salir-del-pais-presunta-evasion-tributaria-n1630552",
+    "que_muestra": "Manuel Adorni y su esposa enfrentan una inhibición de bienes y la prohibición de salida del país. (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/adorni-inhibicion-bienes-evasion/13.jpg",
+    "medio": "El Intransigente",
+    "fecha": "2026-12-29",
+    "nota_url": "https://elintransigente.com/2026/12/29/justicia-inhibio-bienes-manuel-adorni-bettina-angeletti-no-podran-salir-pais/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/adorni-inhibicion-bienes-evasion/07.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.cronista.com/economia-politica/ordenan-la-inhibicion-general-de-los-bienes-de-manuel-adorni-y-le-prohiben-salir-del-pais/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2560,
+     1706
+    ]
    }
   ],
   "banco": [
@@ -306,35 +386,37 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
+    "foto": 5,
     "titulo": "ADORNI NO PUEDE *SALIR DEL PAÍS*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué decidió el juez?",
-    "texto": "*El juez Javier López Biscayart inhibió los bienes de Manuel Adorni.* También los de su mujer, Bettina Angeletti. Les prohibió salir del país el martes 29 de diciembre.",
+    "texto": "*El juez Javier López Biscayart inhibió los bienes de Manuel Adorni, exjefe de Gabinete.* También le prohibió salir del país, el martes 29 de diciembre. Las dos medidas alcanzan a su mujer, Bettina Angeletti.",
     "fuente": "Juzgado Nacional en lo Penal Económico N.° 7",
-    "foto": 2
+    "foto": 6,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿De qué los acusan?",
-    "texto": "*Adorni y Angeletti están imputados por presunta evasión tributaria.* Es delito si lo evadido supera los 100 millones de pesos. La Dirección General Impositiva (DGI) tiene 120 días para calcularlo.",
-    "fuente": "Juzgado Nacional en lo Penal Económico N.° 7",
-    "foto": 3
+    "texto": "*La fiscal (en lo Penal Económico) Gabriela Ruiz Morales los imputó por presunta evasión tributaria.* Sostiene que ocultaron ingresos al fisco con datos falsos. Es delito si lo evadido supera los 100 millones de pesos.",
+    "fuente": "Imputación de la fiscal Ruiz Morales y Régimen Penal Tributario",
+    "foto": 7
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué explicó Adorni?",
-    "texto": "*Adorni rectificó sus declaraciones juradas e incorporó más de 523.000 dólares que no había declarado.* Atribuyó el dinero a ahorros e inversiones en Bitcoin previas a su cargo. El fiscal Gerardo Pollicita no pudo refutar esa versión.",
-    "fuente": "Causa por presunta evasión y dictamen del fiscal Gerardo Pollicita",
-    "foto": 4
+    "titulo": "¿Qué dijo Adorni?",
+    "texto": "*Adorni rectificó sus declaraciones juradas y sumó más de 523.000 dólares no declarados.* Dijo que eran ahorros y ganancias en Bitcoin previas a su cargo. Su defensa admitió que los guardaron fuera del sistema bancario.",
+    "fuente": "Descargo de Adorni en la causa por enriquecimiento ilícito",
+    "foto": 8,
+    "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Cuánto dirá la DGI que se evadió?",
+    "titulo": "¿Cuánto dirá el fisco que dejó de pagar Adorni?",
     "texto": "",
-    "foto": 1
+    "foto": 9
    }
   ]
  },
@@ -421,6 +503,86 @@
     "tam": [
      1360,
      910
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/secundaria-bonaerense-materias-pendientes/06.jpg",
+    "medio": "LA NACION",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.lanacion.com.ar/sociedad/se-aprobo-la-reforma-del-sistema-de-aprobacion-del-secundario-en-la-provincia-nid29122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2000,
+     1333
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/secundaria-bonaerense-materias-pendientes/07.jpg",
+    "medio": "LA NACION",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.lanacion.com.ar/sociedad/se-aprobo-la-reforma-del-sistema-de-aprobacion-del-secundario-en-la-provincia-nid29122026/",
+    "que_muestra": "Flavia Terigi, la directora general de Cultura y Educación bonaerense (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1360,
+     910
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/secundaria-bonaerense-materias-pendientes/03.jpg",
+    "medio": "zonales",
+    "fecha": "2026-12-30",
+    "nota_url": "https://zonales.com/vuelve-cambiar-secundaria-bonaerense-cuantas-materias-adeudar-2027/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     675
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/secundaria-bonaerense-materias-pendientes/02.jpg",
+    "medio": "La 100",
+    "fecha": "2026-12-29",
+    "nota_url": "https://la100.cienradios.com/sociedad/aprobaron-cambios-a-la-escuela-secundaria-en-la-provincia-de-buenos-aires-que-cambia-con-la-repitencia-y-las-materias/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     900
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/secundaria-bonaerense-materias-pendientes/04.jpg",
+    "medio": "Todo Provincial",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.todoprovincial.com/sin-repitencia-tradicional-pero-con-limite-como-sera-el-nuevo-regimen-academico-de-la-educacion-secundaria/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     799
     ]
    }
   ],
@@ -555,36 +717,37 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
+    "foto": 5,
     "titulo": "5 PREVIAS Y *A RECURSAR TODAS*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué cambió?",
-    "texto": "*El Consejo General de Cultura y Educación bonaerense reformó el régimen de la secundaria.* Aprobó la reforma por siete votos contra dos el martes 29 de diciembre.",
-    "fuente": "Consejo General de Cultura y Educación de la Provincia de Buenos Aires",
-    "foto": 2
+    "texto": "*La provincia de Buenos Aires limitó las previas en la secundaria.* Lo aprobó el Consejo General de Cultura y Educación, el martes 29 de diciembre. La impulsó Flavia Terigi, directora general de Cultura y Educación.",
+    "fuente": "Consejo General de Cultura y Educación bonaerense",
+    "foto": 6
    },
    {
     "layout": "texto",
-    "titulo": "¿Cuántas previas se pueden llevar?",
-    "texto": "*Quien adeude cinco materias o más recursará todas las desaprobadas.* En las técnicas el límite es de seis. Conserva las que aprobó. Rige desde 2028.",
-    "fuente": "Consejo General de Cultura y Educación de la Provincia de Buenos Aires",
-    "foto": 3
+    "titulo": "¿Hasta cuántas previas?",
+    "texto": "*Quien deba cinco materias o más tendrá que recursar todas las desaprobadas.* En las escuelas técnicas, el límite es de seis. Con siete previas, se recursan las siete y se conservan las aprobadas. Rige desde 2028.",
+    "fuente": "Consejo General de Cultura y Educación bonaerense, reforma del régimen académico",
+    "foto": 7,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Cuándo se rinden?",
-    "texto": "*Las previas de años anteriores se rinden ante comisiones evaluadoras de cada escuela.* Funcionan en marzo, agosto y diciembre.",
-    "fuente": "Consejo General de Cultura y Educación de la Provincia de Buenos Aires",
-    "foto": 4
+    "texto": "*Las previas de años anteriores se rinden ante comisiones evaluadoras de cada escuela.* Funcionan en marzo, agosto y diciembre. En 2027, quien deba hasta cuatro podrá rendirlas tras el receso invernal.",
+    "fuente": "Consejo General de Cultura y Educación bonaerense, reforma del régimen académico",
+    "foto": 8
    },
    {
     "layout": "cierre",
-    "titulo": "¿Tu escuela está lista para las recursadas?",
+    "foto_alto": 820,
+    "titulo": "¿Tu escuela tiene lugar y docentes para las recursadas?",
     "texto": "",
-    "foto": 1,
-    "foto_alto": 820
+    "foto": 9
    }
   ]
  },
@@ -671,6 +834,86 @@
     "tam": [
      1300,
      730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/lla-chubut-treffinger-intervencion/03.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.cronista.com/economia-politica/los-acuerdos-electorales-de-karina-milei-con-los-gobernadores-desatan-una-rebelion-dentro-de-lla/",
+    "que_muestra": "NACHO TORRES SANTILLI (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2048,
+     1362
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/lla-chubut-treffinger-intervencion/06.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.perfil.com/politica/antes-que-a-los-propios-la-casa-rosada-eligio-a-ignacio-torres-intervino-lla-chubut-para-cerrar-el-pacto-ao3vw8D4AKf3",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/lla-chubut-treffinger-intervencion/04.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.cronista.com/economia-politica/los-acuerdos-electorales-de-karina-milei-con-los-gobernadores-desatan-una-rebelion-dentro-de-lla/",
+    "que_muestra": "gobernadores (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1920,
+     1080
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/lla-chubut-treffinger-intervencion/05.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.perfil.com/politica/se-cruzo-un-limite-un-diputado-de-la-libertad-avanza-acuso-a-karina-milei-de-traicionarlo-por-un-acuerdo-con-ignacio-torres-aCKZz1C9PQcO",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-11/banco/lla-chubut-treffinger-intervencion/01.jpg",
+    "medio": "El Cronista",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.cronista.com/economia-politica/los-acuerdos-electorales-de-karina-milei-con-los-gobernadores-desatan-una-rebelion-dentro-de-lla/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     2602,
+     1464
     ]
    }
   ],
@@ -759,37 +1002,37 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
-    "titulo": "LLA INTERVINO CHUBUT Y *DESPLAZÓ A TREFFINGER*"
+    "foto": 5,
+    "titulo": "LLA GANÓ CHUBUT Y *RESIGNA LA GOBERNACIÓN*"
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué pasó en Chubut?",
-    "texto": "*La Libertad Avanza (LLA) intervino su partido en Chubut y desplazó al diputado César Treffinger.* Se resolvió el domingo 27 de diciembre.",
-    "fuente": "La Libertad Avanza, intervención del partido en Chubut",
-    "foto": 2
-   },
-   {
-    "layout": "texto",
-    "titulo": "¿Por qué lo desplazaron?",
-    "texto": "*Treffinger se negó a bajar su candidatura a gobernador.* Afirmó que le ofrecieron una banca de senador nacional. LLA no competirá contra Ignacio Torres el 21 de marzo.",
-    "fuente": "Carta pública de César Treffinger, cuatro páginas",
-    "foto": 3,
+    "titulo": "¿Qué pasó?",
+    "texto": "*La Libertad Avanza (LLA) no enfrentará en marzo a Ignacio Torres, gobernador de Chubut.* A cambio, Torres respaldará la reelección de Javier Milei en octubre. LLA fue la más votada en Chubut en 2025 y Torres salió tercero.",
+    "fuente": "Acuerdo electoral de LLA con Ignacio Torres; legislativas 2025",
+    "foto": 6,
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "¿Quién ganó en 2025?",
-    "texto": "*LLA ganó Chubut en octubre de 2025 con 28,24%.* Despierta Chubut, el espacio de Torres, quedó tercero con 20,09%.",
-    "fuente": "Elecciones legislativas de octubre de 2025 en Chubut",
-    "foto": 4,
+    "titulo": "¿Y Treffinger?",
+    "texto": "*LLA intervino su partido en Chubut y desplazó al diputado nacional César Treffinger.* Lo resolvió el domingo 27 de diciembre. Treffinger se negó a bajar su candidatura a gobernador.",
+    "fuente": "La Libertad Avanza, intervención del partido en Chubut",
+    "foto": 7
+   },
+   {
+    "layout": "texto",
+    "titulo": "¿Qué dijo cada uno?",
+    "texto": "*Treffinger escribió que le ofrecieron “una candidatura a la banca de senador nacional”.* Karina Milei, secretaria general de la Presidencia, negoció el acuerdo. No le respondió en público.",
+    "fuente": "Carta “Roma sí paga traidores” de César Treffinger",
+    "foto": 8,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Quién decide a quién votás en 2027?",
+    "titulo": "¿Quién decide a quién podés votar en marzo?",
     "texto": "",
-    "foto": 1
+    "foto": 9
    }
   ]
  },

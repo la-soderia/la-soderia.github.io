@@ -83,6 +83,38 @@
      1200,
      675
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-15/banco/paritarias-estatales-sin-oferta/08.jpg",
+    "medio": "Agencia Noticias Argentinas",
+    "fecha": "2026-12-30",
+    "nota_url": "https://noticiasargentinas.com/politica/sin-oferta-oficial--la-paritaria-estatal-paso-a-cuarto-intermedio-y-ate-anticipo-un-2027-conflictivo_a6b3529aecef1413a96f065ee",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1242,
+     742
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-15/banco/paritarias-estatales-sin-oferta/05.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-30",
+    "nota_url": "https://www.perfil.com/politica/la-paritaria-estatal-paso-a-un-cuarto-intermedio-y-ate-anticipa-un-2027-conflictivo-aiZfx2X2P6lV",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
    }
   ],
   "banco": [
@@ -235,32 +267,33 @@
    {
     "layout": "texto",
     "titulo": "¿Qué pasó?",
-    "texto": "*El Gobierno asistió a la paritaria estatal sin una oferta salarial.* La reunión virtual terminó diez minutos después de empezar. Pasó a cuarto intermedio, sin fecha. Fue el miércoles 30 de diciembre.",
-    "fuente": "Reunión paritaria de la Administración Pública Nacional",
-    "foto": 2
+    "texto": "*El Gobierno fue a la paritaria estatal sin oferta salarial*, el miércoles 30 de diciembre. La reunión fue virtual y duró diez minutos. Quedó en pausa sin fecha. El oficialismo dijo que seguiría en febrero.",
+    "fuente": "Paritaria de la Administración Pública Nacional",
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué pidió ATE?",
-    "texto": "*La Asociación Trabajadores del Estado (ATE) pidió una suma fija de $500.000.* También reclamó aumentos por encima de la inflación. El pedido no fue tratado.",
+    "texto": "*La Asociación Trabajadores del Estado (ATE) pidió una suma fija de $500.000.* También reclamó aumentos por encima de la inflación. El pedido ni siquiera se trató. Su secretario general, Rodolfo Aguiar, anticipó protestas.",
     "fuente": "Asociación Trabajadores del Estado (ATE)",
-    "foto": 3,
+    "foto": 6,
     "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Cuánto perdieron?",
-    "texto": "*Según el índice del Frente de Sindicatos Unidos (FreSU), cada estatal perdió $18.404.056.* Es la pérdida desde que Javier Milei asumió. El índice usa datos del Instituto Nacional de Estadística y Censos (INDEC).",
-    "fuente": "Frente de Sindicatos Unidos (FreSU), índice con datos del Instituto Nacional de Estadística y Censos (INDEC)",
+    "texto": "*En 2026, los aumentos estatales sumaron 25%.* La inflación de enero a noviembre llegó a 28,3%. Entre noviembre de 2023 y febrero de 2026, el salario estatal real cayó 37,2%.",
+    "fuente": "Instituto Argentino de Análisis Fiscal (IARAF); INDEC, índice de precios al consumidor",
     "foto": 4,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Se puede negociar un salario sin una oferta?",
+    "titulo": "¿Se puede negociar un sueldo sin una oferta?",
     "texto": "",
-    "foto": 1,
-    "foto_alto": 820
+    "foto_alto": 820,
+    "foto": 1
    }
   ]
  },
@@ -347,6 +380,22 @@
     "tam": [
      992,
      790
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-15/banco/alvite-condena-arresto-domiciliario-armand/04.jpg",
+    "medio": "El Ciudadano",
+    "fecha": "2026-12-28",
+    "nota_url": "https://elciudadanoweb.com/condenaron-a-la-toretto-a-10-anos-de-prision-por-atropellar-y-matar-a-walter-armand/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1280,
+     720
     ]
    }
   ],
@@ -494,31 +543,33 @@
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué decidió el tribunal?",
-    "texto": "*El Tribunal Oral en lo Criminal N.° 2 de La Plata condenó a Felicitas Alvite.* Le dio 10 años por homicidio simple con dolo eventual. La condena no está firme.",
+    "titulo": "La condena",
+    "texto": "*Felicitas Alvite fue condenada a 10 años de prisión*, el lunes 28 de diciembre. La condenó el Tribunal Oral en lo Criminal N.° 2 de La Plata. Asumió el riesgo de matar, según los jueces. No está firme.",
     "fuente": "Tribunal Oral en lo Criminal N.° 2 de La Plata, sentencia",
-    "foto": 2
+    "foto": 5,
+    "foto_franja": true
    },
    {
     "layout": "texto",
     "titulo": "¿Qué pasó en 2024?",
-    "texto": "*Alvite chocó al motociclista Walter Armand.* Fue el 12 de abril de 2024. Los jueces consideraron probado que cruzó seis semáforos en rojo.",
+    "texto": "*Alvite chocó y mató al motociclista Walter Armand*, el 12 de abril de 2024. Los jueces dieron por probada una picada con Valentina Velázquez. Alvite cruzó seis semáforos en rojo. Armand tenía luz verde.",
     "fuente": "Tribunal Oral en lo Criminal N.° 2 de La Plata, sentencia",
     "foto": 3,
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "¿Por qué sigue en su casa?",
-    "texto": "*El tribunal mantuvo el arresto domiciliario con tobillera.* El juez Claudio Bernard dijo que las acusadoras no pidieron una medida más grave. Ahora la familia y el fiscal piden la cárcel.",
+    "titulo": "¿Por qué sigue en casa?",
+    "texto": "*El tribunal mantuvo su arresto domiciliario, ahora con tobillera.* Claudio Bernard, presidente del tribunal, dijo que la fiscalía y la familia no pidieron cárcel. Ahora el fiscal Martín Chiorazzi y la familia la piden.",
     "fuente": "Tribunal Oral en lo Criminal N.° 2 de La Plata, sentencia",
     "foto": 4,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Una condena de 10 años puede cumplirse en casa?",
-    "texto": "",
+    "cita": true,
+    "titulo": "“No cambia la realidad porque *Walter no está*”",
+    "texto": "Lo dijo Milton Armand, hermano de Walter, después del veredicto.",
     "foto": 1
    }
   ],
@@ -1035,6 +1086,38 @@
      1200,
      674
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-15/banco/afa-casacion-rechazo-recursos-tapia-toviggino/04.jpg",
+    "medio": "La Unión Digital",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.launion.digital/politica/evasion-aportes-afa-casacion-confirmo-procesamientos-tapia-toviggino-n248807",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1440,
+     810
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-30-15/banco/afa-casacion-rechazo-recursos-tapia-toviggino/01.jpg",
+    "medio": "Perfil",
+    "fecha": "2026-12-29",
+    "nota_url": "https://www.perfil.com/politica/casacion-rechazo-diez-recursos-y-dejo-firmes-los-procesamientos-de-tapia-y-toviggino-ax9i48Q9cKYD",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1300,
+     730
+    ]
    }
   ],
   "banco": [
@@ -1201,34 +1284,34 @@
    {
     "layout": "portada",
     "foto": 0,
-    "titulo": "TAPIA Y TOVIGGINO, *SIGUEN PROCESADOS*"
+    "titulo": "TAPIA Y TOVIGGINO, *PROCESADOS*"
    },
    {
     "layout": "texto",
     "titulo": "¿Qué decidió Casación?",
-    "texto": "*La Cámara Federal de Casación Penal rechazó diez recursos.* Dejó firmes los procesamientos de Claudio Tapia y Pablo Toviggino. Fue el 29 de diciembre.",
+    "texto": "*La Cámara (Federal) de Casación (Penal) rechazó diez recursos.* Fue el martes 29 de diciembre. Así quedaron firmes los procesamientos de Claudio Tapia y Pablo Toviggino. Un procesamiento no es una condena.",
     "fuente": "Cámara Federal de Casación Penal, Sala I",
     "foto": 2
    },
    {
     "layout": "texto",
     "titulo": "¿Qué investigan?",
-    "texto": "*Investigan presuntas retenciones indebidas de impuestos y aportes en la Asociación del Fútbol Argentino (AFA).* El monto superaría los $19.000 millones. La denuncia es de la Agencia de Recaudación y Control Aduanero (ARCA).",
-    "fuente": "Cámara Federal de Casación Penal, Sala I",
-    "foto": 3,
+    "texto": "*Investigan si la Asociación del Fútbol Argentino (AFA) retuvo impuestos y aportes sin depositarlos.* El monto superaría los $19.000 millones. Denunció la Agencia de Recaudación y Control Aduanero (ARCA).",
+    "fuente": "Cámara Federal de Casación Penal, Sala I; denuncia de ARCA",
+    "foto": 5,
     "foto_franja": true
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué tiene Toviggino?",
-    "texto": "*Pablo Toviggino, tesorero de la AFA, tiene un embargo de $350 millones.* También tiene prohibido salir del país. No hay condena.",
-    "fuente": "Cámara Nacional de Apelaciones en lo Penal Económico, Sala A",
-    "foto": 4,
+    "titulo": "¿Qué sigue?",
+    "texto": "*Toviggino, tesorero de la AFA, tiene un embargo de $350 millones.* No puede salir del país sin permiso del juzgado. Tapia, presidente de la AFA, también sigue procesado. La causa se encamina al juicio oral.",
+    "fuente": "Cámara Nacional de Apelaciones en lo Penal Económico, Sala A; Cámara Federal de Casación Penal, Sala I",
+    "foto": 6,
     "foto_franja": true
    },
    {
     "layout": "cierre",
-    "titulo": "¿Cuánto tarda en llegar a juicio la causa AFA?",
+    "titulo": "¿Tapia tiene que seguir al frente de la AFA mientras está procesado?",
     "texto": "",
     "foto": 1
    }

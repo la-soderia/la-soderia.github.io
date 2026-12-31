@@ -1,0 +1,241 @@
+{
+ "edicion": "2026-12-31-11",
+ "hora": "2026-12-31T11:33:31-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "estatuto-periodista-cautelar": {
+   "estado": "frenar",
+   "motivos": [
+    "La foto de la placa 5 es un montaje (la redacción de un diario con un volante del SiPreBA pegado encima) y no se puede usar.",
+    "El banco tiene solo tres fotos utilizables del tema (Congreso, Mar del Plata y Plaza de Mayo); las demás son de otras noticias (motos policiales, un choque, valijas, un cartel de alquiler). Con tres escenas no se cubren cinco placas sin repetir más de una foto."
+   ]
+  },
+  "ciudadania-por-inversion-decreto-1531": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de fotos: la placa 4 no tiene foto y hay solo dos fotos distintas para cinco placas."
+   ]
+  },
+  "ola-de-calor-norte-muertes": {
+   "estado": "ok",
+   "motivos": [
+    "Se sacó la placa de Salta: las notas dicen seis muertes y el ministro de Salud salteño, Federico Mangione, habría hablado de cuatro y desmentido a los medios nacionales; ante la duda, el dato no va.",
+    "Se sumó la aclaración de que el registro del SAME no equivale a 34 muertes por golpe de calor.",
+    "La placa 4 tenía un mapa satelital ilustrado; se cambió por la foto de un río del norte lleno de gente refrescándose.",
+    "Las transcripciones del tema no trajeron videos."
+   ],
+   "placas_nuevas": [
+    "34 MUERTES EN CUATRO DÍAS *EN JUJUY*",
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pasó en Jujuy?",
+     "texto": "*En Jujuy murieron 34 mayores de 60 años en cuatro días.* Fue del 24 al 27 de diciembre. En esos días de 2025 fueron seis. Lo registró el Servicio de Asistencia Médica de Emergencia (SAME).",
+     "fuente": "Servicio de Asistencia Médica de Emergencia (SAME) de Jujuy"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Quiénes eran?",
+     "texto": "*Varios vivían solos y los hallaron muertos en sus casas.* Muchos tenían diabetes, hipertensión o patologías cardiovasculares. Lo explicó Pablo Jure, director provincial del SAME.",
+     "fuente": "Servicio de Asistencia Médica de Emergencia (SAME) de Jujuy"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Fue el calor?",
+     "texto": "*Jure vinculó el aumento con las temperaturas extremas.* El dato del SAME no equivale necesariamente a 34 certificados por golpe de calor. Todavía no existe un balance nacional que lo determine.",
+     "fuente": "Servicio de Asistencia Médica de Emergencia (SAME) de Jujuy"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Quién cuida a los mayores que viven solos cuando sube la temperatura?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "4": "carruseles/fotos/2026-12-31-11/banco/ola-de-calor-norte-muertes/07.jpg"
+   },
+   "copy": "En Jujuy murieron 34 personas mayores de 60 años entre el 24 y el 27 de diciembre, en plena ola de calor. En esos mismos días de 2025, el Servicio de Asistencia Médica de Emergencia (SAME) había registrado seis. Varios vivían solos y los encontraron sin vida en sus casas; muchos tenían diabetes, hipertensión o problemas cardiovasculares. Pablo Jure, director provincial del SAME, vinculó el aumento con las temperaturas extremas, aunque todavía no existe un balance nacional que diga cuántas muertes fueron por golpe de calor. ¿Tenés un abuelo o una abuela que vive sola? Pasale esto a quien la cuida.",
+   "fuentes": [
+    "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html (34 muertes de mayores de 60 años entre el 24 y el 27 de diciembre; seis en el mismo período de 2025; Pablo Jure, director provincial del SAME)",
+    "https://www.todojujuy.com/jujuy/calor-extremo-jujuy-34-adultos-mayores-murieron-cuatro-dias-y-el-same-no-registra-antecedentes-similares-n300709 (34 adultos mayores murieron en cuatro días, SAME de Jujuy)",
+    "https://www.rionegro.com.ar/sociedad/ola-de-calor-en-jujuy-el-same-registro-34-muertes-entre-el-24-y-el-27-de-diciembre-que-explico-el-gobierno-4852122/ (el SAME registró 34 muertes entre el 24 y el 27 de diciembre)",
+    "https://elmonterizo.com/salta-confirmo-4-muertos-por-calor-extremo-y-salio-a-desmentir-a-los-medios-nacionales (cifra de Salta en discusión; se sacó)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "Según informó Pablo Jure, director provincial del SAME, entre el 24 y el 27 de diciembre murieron 34 personas mayores de 60 años. Durante el mismo período de 2025 se habían contabilizado seis fallecimientos"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "el Servicio de Asistencia Médica de Emergencia (SAME) contabilizó 34 fallecimientos de personas mayores de 60 años en apenas cuatro días"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "Según informó Pablo Jure, director provincial del SAME, entre el 24 y el 27 de diciembre murieron 34 personas mayores de 60 años. Durante el mismo período de 2025 se habían contabilizado seis fallecimientos"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "el Servicio de Asistencia Médica de Emergencia (SAME) contabilizó 34 fallecimientos de personas mayores de 60 años en apenas cuatro días"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "explicó que muchas de las víctimas padecían enfermedades crónicas, como diabetes, hipertensión o patologías cardiovasculares. También señaló que varias personas vivían solas y fueron encontradas sin vida en sus domicilios."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "explicó que muchas de las víctimas padecían enfermedades crónicas, como diabetes, hipertensión o patologías cardiovasculares. También señaló que varias personas vivían solas y fueron encontradas sin vida en sus domicilios."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "El funcionario vinculó el aumento con las condiciones climáticas extremas"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "No equivale necesariamente a 34 certificados de defunción que establezcan el golpe de calor como causa directa."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "todavía no existe un balance epidemiológico nacional que permita determinar cuántos de esos fallecimientos tuvieron como causa directa un golpe de calor"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "El funcionario vinculó el aumento con las condiciones climáticas extremas"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "No equivale necesariamente a 34 certificados de defunción que establezcan el golpe de calor como causa directa."
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/medio-ambiente/ola-calor-norte-argentino-hay-40-muertos-vinculan-temperaturas-extremas_1_13766857.html",
+      "cita": "todavía no existe un balance epidemiológico nacional que permita determinar cuántos de esos fallecimientos tuvieron como causa directa un golpe de calor"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Seis muertes en Salta informadas por el ministro Federico Mangione",
+     "resuelta": true,
+     "como": "Un medio salteño dice que el ministro confirmó cuatro y desmintió a los medios nacionales; se sacó la placa de Salta."
+    },
+    {
+     "placa": 2,
+     "dato": "Total de 40 o 37 muertes en el norte según el medio",
+     "resuelta": true,
+     "como": "Se usa solo el dato de Jujuy (34), que coincide en elDiarioAR, TodoJujuy y Río Negro."
+    }
+   ]
+  },
+  "salario-minimo-enero-2027": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de fotos: hay solo tres fotos distintas para cinco placas y son de otras noticias (una escuela de música de San Juan, obras en Las Albahacas)."
+   ]
+  },
+  "hantavirus-alerta-epidemiologica": {
+   "estado": "ok",
+   "motivos": [
+    "Las cinco fotos del borrador eran de otras noticias (una sala de juicio, una entrevista radial, la calle de un crimen en Neuquén, una tormenta en Chile); el banco de hoy no tenía ninguna del tema. Se cambiaron por fotos de las notas del mismo brote en Neuquén (bancos del 25/12 y del 28/12): un laboratorio, el operativo sanitario de Neuquén, un equipo de campo con trajes de protección, el traslado del paciente en avión sanitario y el hospital de Zapala. No se usó la foto de un ratón del banco porque parece de banco de imágenes y no del colilargo.",
+    "Las dos notas fuente son el mismo texto; las cifras se confirmaron con otros medios que citan el Boletín Epidemiológico Nacional de la semana 50.",
+    "Se cambió la pregunta del cierre por una de este tema y la portada por «ALERTA POR HANTAVIRUS, SIETE MUERTES EN LA TEMPORADA», que suma la alerta, que es la noticia del día."
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2026-12-25-11/banco/hantavirus-neuquen-joven-terapia/03.jpg",
+    "2": "carruseles/fotos/2026-12-25-11/banco/hantavirus-neuquen-joven-terapia/10.jpg",
+    "3": "carruseles/fotos/2026-12-25-11/banco/hantavirus-neuquen-joven-terapia/14.jpg",
+    "4": "carruseles/fotos/2026-12-25-11/banco/hantavirus-neuquen-joven-terapia/11.jpg",
+    "5": "carruseles/fotos/2026-12-28-11b/banco/hantavirus-neuquen-segundo-caso-moquehue/01.jpg"
+   },
+   "copy": "Siete muertes y 20 casos confirmados de hantavirus en lo que va de la temporada 2026-2027. El Ministerio de Salud emitió una alerta epidemiológica por tres casos nuevos del virus Andes, que puede contagiarse entre personas. Se detectaron en la ciudad de Santa Fe y en Neuquén; uno es un joven de 19 años que había viajado a San Martín de los Andes. Si vas a una cabaña o a un lugar que estuvo cerrado, Salud recomienda ventilar antes de entrar, limpiar en húmedo y guardar bien los alimentos.",
+   "fuentes": [
+    "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html (alerta epidemiológica; tres casos nuevos; 20 casos confirmados, siete fallecimientos, letalidad del 35%; joven de 19 años)",
+    "https://www.lanueva.com/nota/2026-12-29-7-12-0-hantavirus-confirman-tres-casos-de-virus-andes-y-alertan-por-transmision-entre-personas (tres casos de virus Andes; 20 casos y siete muertes en la temporada, Boletín Epidemiológico Nacional semana 50)",
+    "https://www.canal12misiones.com/nacionales/hantavirus-2 (tres nuevos casos y riesgo de transmisión entre personas)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "El Ministerio de Salud de la Nación emitió una alerta epidemiológica tras confirmar tres nuevos casos de hantavirus asociados al virus Andes"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "los diagnósticos recientes se registraron en la ciudad de Santa Fe -en una paciente con residencia habitual en Chubut, que mantiene 11 contactos en aislamiento y control- y en Neuquén, donde se notificaron un joven de 19 años domiciliado en la Ciudad de Buenos Aires que había viajado a San Martín de los Andes"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "En lo que va de la temporada 2026-2027, Argentina acumula 20 casos confirmados de hantavirosis y siete fallecimientos (una letalidad del 35%)"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "el virus Andes —junto con la variante Buenos Aires— puede contagiarse de persona a persona"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "El Ministerio de Salud de la Nación emitió una alerta epidemiológica tras confirmar tres nuevos casos de hantavirus asociados al virus Andes"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "los diagnósticos recientes se registraron en la ciudad de Santa Fe -en una paciente con residencia habitual en Chubut, que mantiene 11 contactos en aislamiento y control- y en Neuquén, donde se notificaron un joven de 19 años domiciliado en la Ciudad de Buenos Aires que había viajado a San Martín de los Andes"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "En lo que va de la temporada 2026-2027, Argentina acumula 20 casos confirmados de hantavirosis y siete fallecimientos (una letalidad del 35%)"
+     },
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "el virus Andes —junto con la variante Buenos Aires— puede contagiarse de persona a persona"
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.eldiarioar.com/sociedad/confirman-tres-nuevos-casos-hantavirus-argentina-salud-emitio-alerta-epidemiologica_1_13766963.html",
+      "cita": "se recomiendan ventilación previa, limpieza húmeda y resguardo de alimentos en espacios cerrados"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "20 casos y siete muertes: un documento de la Sociedad Argentina de Pediatría daba las mismas cifras para el pico de diciembre de 2025",
+     "resuelta": true,
+     "como": "elDiarioAR, La Nueva y Canal 12 Misiones atribuyen las cifras a la temporada 2026-2027 en el Boletín Epidemiológico Nacional de la semana 50."
+    },
+    {
+     "placa": 0,
+     "dato": "Las dos notas fuente tienen el mismo texto",
+     "resuelta": true,
+     "como": "Se confirmó con otros medios que citan el boletín."
+    }
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "HANTAVIRUS, *CON 20 CASOS Y SIETE MUERTES*",
+     "despues": "ALERTA POR HANTAVIRUS, *SIETE MUERTES EN LA TEMPORADA*"
+    },
+    {
+     "placa": 2,
+     "antes": "Aparecieron en Santa Fe y en Neuquén. Uno tiene 19 años y viajó a San Martín de los Andes.",
+     "despues": "Se detectaron en Santa Fe y en Neuquén. Uno es un joven de 19 años que viajó a San Martín de los Andes."
+    },
+    {
+     "placa": 5,
+     "antes": "¿Sabés cómo ventilar un lugar cerrado antes de entrar?",
+     "despues": "¿Ventilás la cabaña antes de entrar cuando te vas de vacaciones?"
+    }
+   ]
+  }
+ }
+}

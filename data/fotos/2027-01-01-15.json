@@ -793,6 +793,83 @@
      1280,
      854
     ]
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/01.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-31",
+    "nota_url": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1156,
+     852
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/04.jpg",
+    "medio": "Diario Río Negro",
+    "fecha": "2026-12-31",
+    "nota_url": "https://www.rionegro.com.ar/politica/javier-milei-y-un-reformismo-basado-en-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso-4855496/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/02.jpg",
+    "medio": "Casa Rosada",
+    "fecha": "",
+    "nota_url": "https://www.casarosada.gob.ar/slider-principal/51479-discurso-del-presidente-javier-milei-en-la-cumbre-del-escudo-de-las-americas-en-florida",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1200,
+     801
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/05.jpg",
+    "medio": "Diario Río Negro",
+    "fecha": "2026-12-31",
+    "nota_url": "https://www.rionegro.com.ar/politica/javier-milei-y-un-reformismo-basado-en-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso-4855496/",
+    "que_muestra": "Imagen de &quot;Una cómplice adentro&quot;: la frase de Javier Milei tras el mensaje de Victoria Villarruel en Año Nuevo (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1920,
+     1080
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-23-11/banco/presupuesto-2027-universidades-diputados/04.jpg",
+    "medio": "",
+    "fecha": "",
+    "nota_url": "",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": null
    }
   ],
   "banco": [
@@ -884,38 +961,38 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
+    "foto": 5,
     "titulo": "124 DNU EN TRES AÑOS",
     "foto_alto": 900
    },
    {
     "layout": "texto",
-    "titulo": "¿Qué midió el informe?",
-    "texto": "*Javier Milei firmó 124 decretos de necesidad y urgencia (DNU).* Lo hizo entre diciembre de 2023 y diciembre de 2026. El Congreso sancionó 104 leyes.",
+    "titulo": "124 contra 104",
+    "texto": "*Javier Milei firmó 124 decretos de necesidad y urgencia (DNU) en tres años.* El Congreso sancionó 104 leyes. Es la proporción más baja desde 1994. En cantidad total, Néstor Kirchner, Alberto Fernández y Eduardo Duhalde firmaron más.",
     "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral",
-    "foto": 2
+    "foto": 6
    },
    {
     "layout": "texto",
-    "titulo": "¿Quién los controló?",
-    "texto": "*De 236 decretos que ingresaron a la Comisión Bicameral Permanente, solo nueve obtuvieron dictamen.* Diputados y el Senado invalidaron seis normas del Poder Ejecutivo.",
+    "titulo": "¿Qué cambió por decreto?",
+    "texto": "*El DNU 274/2024 cambió la fórmula de las jubilaciones.* El DNU 1483/2026 modificó la Ley de Educación Nacional. El DNU 656/2024 amplió el presupuesto del Sistema de Inteligencia Nacional.",
     "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral",
-    "foto": 3
-   },
-   {
-    "layout": "texto",
-    "titulo": "Lo que aclara el informe",
-    "texto": "*Muchas leyes incluyen varias iniciativas.* Los autores atribuyen el uso intensivo de DNU a la crisis inicial. También citan la minoría de Milei en ambas cámaras.",
-    "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral",
-    "foto": 4,
+    "foto": 7,
     "foto_franja": true
+   },
+   {
+    "layout": "texto",
+    "titulo": "¿Y el Congreso?",
+    "texto": "*Diputados y el Senado invalidaron seis normas del Poder Ejecutivo, entre ellas ese DNU.* No había pasado desde la Ley 26.122, de 2006. De 236 decretos enviados a control, solo nueve tuvieron dictamen.",
+    "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral",
+    "foto": 8
    },
    {
     "layout": "cierre",
     "titulo": "¿Cuánto del rumbo del país querés que se defina por decreto?",
     "texto": "",
-    "foto": 1,
-    "foto_alto": 820
+    "foto_alto": 820,
+    "foto": 9
    }
   ]
  },
@@ -1007,6 +1084,83 @@
     ],
     "es_archivo": true,
     "anio": 1971
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/03.jpg",
+    "medio": "Infobae",
+    "fecha": "2026-12-31",
+    "nota_url": "https://www.infobae.com/politica/2026/12/31/federico-pinedo-renuncio-como-sherpa-argentino-ante-el-g20/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     3024,
+     2016
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/01.jpg",
+    "medio": "La Nación",
+    "fecha": "2026-12-31",
+    "nota_url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1360,
+     910
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/04.jpg",
+    "medio": "Plan B Noticias",
+    "fecha": "2027-01-01",
+    "nota_url": "https://www.planbnoticias.com.ar/index.php/2027/01/01/federico-pinedo-renuncio-como-sherpa-argentino-ante-el-g20-en-medio-de-tensiones-en-cancilleria/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     1021,
+     720
+    ]
+   },
+   {
+    "archivo": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/11.jpg",
+    "medio": "",
+    "fecha": "",
+    "nota_url": "",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": null
+   },
+   {
+    "archivo": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/02.jpg",
+    "medio": "El Intransigente",
+    "fecha": "2026-12-31",
+    "nota_url": "https://elintransigente.com/2026/12/31/federico-pinedo-renuncio-representacion-argentina-g20-luego-tres-anos/",
+    "que_muestra": "Foto elegida del banco (elegida por el verificador)",
+    "foco": [
+     0.5,
+     0.4
+    ],
+    "color": true,
+    "tam": [
+     4497,
+     4160
+    ]
    }
   ],
   "banco": [
@@ -1126,35 +1280,37 @@
   "slides": [
    {
     "layout": "portada",
-    "foto": 0,
+    "foto": 5,
     "titulo": "PINEDO DEJÓ EL G20"
    },
    {
     "layout": "texto",
     "titulo": "¿Quién se fue?",
-    "texto": "*Federico Pinedo, exsenador nacional, renunció como representante argentino (sherpa) ante el G20.* Ocupaba el cargo desde febrero de 2024.",
+    "texto": "*Federico Pinedo, exsenador nacional, renunció como sherpa argentino ante el G20.* Lo anunció el jueves 31 de diciembre. El sherpa prepara las cumbres y lleva las negociaciones previas. Ocupaba el cargo desde febrero de 2024.",
     "fuente": "Carta de renuncia de Federico Pinedo a Pablo Quirno",
-    "foto": 2
+    "foto": 6
    },
    {
     "layout": "texto",
-    "titulo": "¿Por qué lo dejó?",
-    "texto": "*Pinedo escribió que cerró una etapa tras el G20 de Miami.* Su mandato estaba prorrogado hasta el 9 de diciembre de 2027.",
-    "fuente": "Carta de renuncia de Federico Pinedo a Pablo Quirno",
-    "foto": 3
+    "titulo": "¿Por qué se fue?",
+    "texto": "*Pinedo escribió que cerró una etapa tras el G20 de Miami.* La cumbre fue dos semanas antes de su renuncia. Podía seguir un año más. Su mandato estaba prorrogado hasta el 9 de diciembre de 2027.",
+    "fuente": "Carta de renuncia de Federico Pinedo; Resolución 60/2026 de Cancillería",
+    "foto": 7,
+    "foto_franja": true
    },
    {
     "layout": "cita",
     "titulo": "Enorme trabajo y compromiso como sherpa argentino en el G20",
     "nombre": "Pablo Quirno",
-    "cargo": "Canciller de la Nación, en X, sobre la salida de Pinedo",
-    "foto": 4
+    "cargo": "Canciller de la Nación, en un comunicado sobre la salida de Pinedo",
+    "foto": 8
    },
    {
     "layout": "cierre",
     "titulo": "¿Quién va a representar a la Argentina en el G20 ahora?",
     "texto": "",
-    "foto": 1
+    "foto_alto": 820,
+    "foto": 9
    }
   ]
  }

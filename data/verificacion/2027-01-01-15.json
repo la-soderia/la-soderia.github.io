@@ -1,0 +1,412 @@
+{
+ "edicion": "2027-01-01-15",
+ "hora": "2027-01-01T15:29:17-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "aumentos-enero-2027-amba": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de arte: las placas 2, 3 y 4 no tienen foto y el banco trae una sola."
+   ]
+  },
+  "adorni-venta-departamento-parque-chacabuco": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó este tema el 30/12 y el código lo frena (repetidos.py, últimos 7 días). Queda revisado y corregido por si la redacción lo pide como edición especial.",
+    "Sin videos en la marca audiovisual (0 transcriptos); se siguió con las notas.",
+    "Cambio de fotos: la de la placa 3 era el retrato de otro hombre (columnista de Diario UNO), no de Adorni, y la de la placa 2 estaba ampliada y borrosa.",
+    "Se sumó a dónde fue la plata de la hipoteca (casa en el country Indio Cuá, según la investigación), el abogado con nombre y el plazo de la fiscal."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pidió?",
+     "texto": "*Manuel Adorni, exjefe de Gabinete, pidió permiso para vender su departamento de Parque Chacabuco.* Se lo pidió al juez Javier López Biscayart (en lo Penal Económico). Tiene sus bienes inhibidos. Está imputado por presunta evasión tributaria, sin condena.",
+     "fuente": "Causa por presunta evasión tributaria, Juzgado en lo Penal Económico"
+    },
+    {
+     "layout": "texto",
+     "titulo": "US$100.000 de hipoteca",
+     "texto": "*El departamento de avenida Asamblea 1132 se hipotecó en noviembre de 2024 por US$100.000.* Según la investigación, con esa plata compraron una casa en el country Indio Cuá.",
+     "fuente": "Causa por presunta evasión tributaria, Juzgado en lo Penal Económico"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué dice su defensa?",
+     "texto": "*Matías Ledesma, abogado de Adorni, dice que la venta se acordó antes de la inhibición.* Necesita la plata para cancelar la hipoteca. El juez le dio tres días hábiles a la fiscal Gabriela Ruiz Morales.",
+     "fuente": "Presentación de la defensa de Adorni ante el Juzgado en lo Penal Económico"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Tiene que poder vender Adorni un departamento inhibido?",
+     "texto": "",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "2": "carruseles/fotos/2027-01-01-15/banco/adorni-venta-departamento-parque-chacabuco/06.jpg",
+    "3": "carruseles/fotos/2027-01-01-15/banco/adorni-venta-departamento-parque-chacabuco/05.jpg"
+   },
+   "copy": "Manuel Adorni, exjefe de Gabinete, le pidió al juez Javier López Biscayart permiso para vender su departamento de Parque Chacabuco. Tiene los bienes inhibidos y está imputado junto a su esposa, Bettina Angeletti, por presunta evasión tributaria; no hay condena.\n\nEl departamento de avenida Asamblea 1132 se hipotecó en noviembre de 2024 por US$100.000 y, según la investigación, con esa plata la pareja compró una casa en el country Indio Cuá, en Exaltación de la Cruz. Su abogado, Matías Ledesma, dice que la venta se acordó antes de la inhibición y que necesita la plata para cancelar la hipoteca.\n\nLa fiscal Gabriela Ruiz Morales tiene tres días hábiles para opinar y después resuelve el juez. ¿Vos lo autorizarías?",
+   "fuentes": [
+    "https://www.ambito.com/politica/adorni-pidio-autorizacion-judicial-vender-un-departamento-y-cancelar-una-hipoteca-el-juez-analizara-el-planteo-el-lunes-n6361585 (departamento de avenida Asamblea 1132, hipoteca de US$100.000 en noviembre de 2024, tasa del 11% anual)",
+    "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o (abogado Matías Ledesma; la fiscal Ruiz Morales tiene tres días hábiles para pronunciarse; inhibición general de bienes)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o",
+      "cita": "El exjefe de Gabinete Manuel Adorni solicitó autorización a la Justicia para vender un departamento ubicado en el barrio porteño de Parque Chacabuco"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o",
+      "cita": "ante el juez en lo Penal Económico Javier López Biscayart, luego de que el magistrado dispusiera la inhibición general de los bienes de Adorni y de su esposa"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o",
+      "cita": "Las medidas se tomaron en el marco de la causa en la que ambos fueron imputados por presunta evasión impositiva"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/politica/adorni-pidio-autorizacion-judicial-vender-un-departamento-y-cancelar-una-hipoteca-el-juez-analizara-el-planteo-el-lunes-n6361585",
+      "cita": "en noviembre de 2024, el departamento fue hipotecado por u$s100.000"
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o",
+      "cita": "Según la investigación, ese dinero fue utilizado por la pareja p ara comprar una casa en el country Indio Cuá"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o",
+      "cita": "El planteo fue presentado por su abogado, Matías Ledesma"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/adorni-pidio-autorizacion-judicial-vender-un-departamento-y-cancelar-una-hipoteca-el-juez-analizara-el-planteo-el-lunes-n6361585",
+      "cita": "El argumento de su defensa es que la compraventa ya estaba acordada antes de que se dictara la inhibición general de bienes y que necesita el dinero para cancelar una deuda hipotecaria."
+     },
+     {
+      "fuente": "https://www.perfil.com/politica/adorni-pidio-permiso-a-la-justicia-para-vender-su-departamento-y-saldar-una-deuda-hipotecaria-avmqS7V85a4o",
+      "cita": "el magistrado le dio intervención a la fiscal Ruiz Morales, quien deberá pronunciarse sobre la solicitud en un plazo de tres días hábiles"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "El pago de US$30.000 en abril es 'según trascendió' / 'habría'",
+     "resuelta": true,
+     "como": "No va en las placas."
+    },
+    {
+     "placa": 1,
+     "dato": "La Nación titula que la fiscal quiere indagar a Adorni; no hay nota completa",
+     "resuelta": true,
+     "como": "No va."
+    }
+   ]
+  },
+  "fondo-hidrico-amparo-entre-rios": {
+   "estado": "frenar",
+   "motivos": [
+    "Soda ya mandó este tema el 29/12 y el código lo frena (repetidos.py, últimos 7 días). Queda revisado y corregido por si la redacción lo pide como edición especial.",
+    "La noticia (el amparo) pasa a la placa 2 y se reordenan las placas.",
+    "Cifras: $258.000 millones en Letras y $34.922 millones a la vista son las del Ministerio de Economía al Congreso (6 de abril de 2026); los $340.000 millones con 85,5% en Letras de La Política Online son de un relevamiento del CEPA al 1 de junio. No se contradicen; la placa aclara la fecha.",
+    "Cambio de fotos: la portada era Milei saludando desde un auto (otro hecho) y el cierre tapaba la cara de Bahillo; van fotos de la inundación y Bahillo queda en la placa del amparo."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Qué pasó?",
+     "texto": "*Juan José Bahillo, diputado provincial peronista de Entre Ríos, presentó un amparo colectivo.* Es contra el Ministerio de Economía (de la Nación). Lo acompaña Isa Castagnino, intendenta de Victoria. Piden usar el Fondo Hídrico en obras contra inundaciones.",
+     "fuente": "Expediente 17548/2026, Juzgado Federal de Gualeguaychú"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué es el Fondo Hídrico?",
+     "texto": "*Lo creó el Decreto 1381 en 2001.* Recibe el 4,31% del impuesto a los combustibles. La norma lo destina a obras hídricas. Mientras no se usa, va a plazo fijo en un banco oficial.",
+     "fuente": "Decreto 1381/2001"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y la plata?",
+     "texto": "*Economía informó al Congreso $258.000 millones del Fondo en Letras del Tesoro.* Otros $34.922 millones estaban a la vista, en abril de 2026. Según el amparo, Gualeguaychú, Paraná y Concordia no tienen ninguna obra con dinero del Fondo.",
+     "fuente": "Ministerio de Economía, informe al Congreso con datos a abril de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿En tu ciudad hay obras contra las inundaciones?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2027-01-01-15/banco/fondo-hidrico-amparo-entre-rios/03.jpg",
+    "2": "carruseles/fotos/2027-01-01-15/banco/fondo-hidrico-amparo-entre-rios/04.jpg",
+    "3": "carruseles/fotos/2027-01-01-15/banco/fondo-hidrico-amparo-entre-rios/01.jpg",
+    "4": "carruseles/fotos/2027-01-01-15/banco/fondo-hidrico-amparo-entre-rios/11.jpg",
+    "5": "carruseles/fotos/2027-01-01-15/banco/fondo-hidrico-amparo-entre-rios/06.jpg"
+   },
+   "copy": "La plata para obras contra las inundaciones estaba en Letras del Tesoro. Con datos de abril de 2026, el Ministerio de Economía le informó al Congreso que el Fondo Hídrico tenía $258.000 millones en Letras y otros $34.922 millones a la vista.\n\nEl Fondo recibe el 4,31% del impuesto a los combustibles y la norma lo destina a obras y servicios hídricos. Juan José Bahillo, diputado provincial peronista, e Isa Castagnino, intendenta de Victoria, presentaron un amparo colectivo en el Juzgado Federal de Gualeguaychú para que esa plata se use en obras en Entre Ríos, que está en emergencia hídrica desde el 26 de agosto.\n\nPasáselo a quien vive en el Litoral.",
+   "fuentes": [
+    "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981 ($258.000 millones en Letras del Tesoro y $34.922 millones a la vista, datos de abril de 2026; Decreto 1381/01; 4,31% del impuesto a los combustibles; expediente 17548/2026)",
+    "https://www.lapoliticaonline.com/politica/piden-a-la-justicia-que-obligue-a-milei-a-usar-el-fondo-hidrico-en-obras-contra-las-inundaciones/ (amparo colectivo encabezado por Bahillo; 4,31% del impuesto a los combustibles)",
+    "https://chequeado.com/el-explicador/el-gobierno-de-milei-subejecuto-260-mil-para-obras-hidricas-y-los-destino-a-comprar-deuda/ (contexto del Fondo Hídrico en Letras)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981",
+      "cita": "El amparo colectivo fue impulsado por el diputado provincial y precandidato a gobernador del PJ, Juan José Bahillo, y por la intendenta de Victoria, Isa Castagnino."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981",
+      "cita": "La causa, contra el Ministerio de Economía, tramita en el Juzgado Federal de Gualeguaychú y busca que ese dinero se use en obras en Entre Ríos"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981",
+      "cita": "El Fondo Hídrico existe desde 2001, cuando lo creó el Decreto 1381/01, y recibe el 4,31% del impuesto a los combustibles. La legislación destina el dinero a obras y servicios hídricos"
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981",
+      "cita": "Mientras no se usa, tiene que esperar en un plazo fijo de un banco oficial, hasta un año."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981",
+      "cita": "Los números salen del propio Ministerio de Economía, que los informó al Congreso con datos a abril de 2026: además de los $258.000 millones en LECAP, había otros $34.922 millones a la vista."
+     },
+     {
+      "fuente": "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981",
+      "cita": "no tienen ninguna obra con dinero del Fondo. Ahí aparecen Gualeguaychú, Gualeguay, La Paz, Victoria, Concepción del Uruguay, Paraná y Concordia"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 4,
+     "dato": "Cifras distintas entre medios ($258.000 millones contra $340.000 millones)",
+     "resuelta": true,
+     "como": "Son dos fechas distintas (abril, dato oficial al Congreso; junio, relevamiento del CEPA). Va el dato oficial con su fecha."
+    },
+    {
+     "placa": 2,
+     "dato": "'PJ' sin desarrollar",
+     "resuelta": true,
+     "como": "Se escribió 'diputado provincial peronista'."
+    },
+    {
+     "placa": 4,
+     "dato": "Falta la respuesta del Ministerio de Economía",
+     "resuelta": true,
+     "como": "No hay cita de los demandantes en las placas; el dato de la placa es del propio Ministerio."
+    }
+   ]
+  },
+  "dnu-mas-que-leyes-milei": {
+   "estado": "ok",
+   "motivos": [
+    "El informe del Observatorio de la Universidad Austral lo publicaron también Perfil y El Litoral con las mismas cifras (124 DNU, 104 leyes, 236 decretos en la Comisión Bicameral).",
+    "Portada: se mantiene '124 DNU EN TRES AÑOS'. '124 DNU Y 104 LEYES' rinde más en la segunda opinión (el choque en un golpe), pero el control la lee como sigla y la frena; la redacción puede cambiarla a mano.",
+    "Se sumó qué cambió por decreto (jubilaciones, Ley de Educación Nacional, inteligencia) y el contexto del informe (cuarto en cantidad total, detrás de Néstor Kirchner, Alberto Fernández y Eduardo Duhalde).",
+    "Fotos: el banco trae solo 5 y la del cierre era Milei en un lanzamiento de Tesla; se cambió por el recinto de Diputados (sesión del Presupuesto 2027, banco de la edición del 23/12), que va en la pregunta y no se confunde con la votación que anuló los decretos. La placa 3 queda con Milei en una cumbre con Trump: es un retrato suyo en otro acto; la redacción puede cambiarla."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "124 contra 104",
+     "texto": "*Javier Milei firmó 124 decretos de necesidad y urgencia (DNU) en tres años.* El Congreso sancionó 104 leyes. Es la proporción más baja desde 1994. En cantidad total, Néstor Kirchner, Alberto Fernández y Eduardo Duhalde firmaron más.",
+     "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Qué cambió por decreto?",
+     "texto": "*El DNU 274/2024 cambió la fórmula de las jubilaciones.* El DNU 1483/2026 modificó la Ley de Educación Nacional. El DNU 656/2024 amplió el presupuesto del Sistema de Inteligencia Nacional.",
+     "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y el Congreso?",
+     "texto": "*Diputados y el Senado invalidaron seis normas del Poder Ejecutivo, entre ellas ese DNU.* No había pasado desde la Ley 26.122, de 2006. De 236 decretos enviados a control, solo nueve tuvieron dictamen.",
+     "fuente": "Observatorio de Decretos Sujetos a Control Legislativo (ODCL), Universidad Austral"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Cuánto del rumbo del país querés que se defina por decreto?",
+     "texto": "",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/01.jpg",
+    "2": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/04.jpg",
+    "3": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/02.jpg",
+    "4": "carruseles/fotos/2027-01-01-15/banco/dnu-mas-que-leyes-milei/05.jpg",
+    "5": "carruseles/fotos/2026-12-23-11/banco/presupuesto-2027-universidades-diputados/04.jpg"
+   },
+   "copy": "Javier Milei firmó 124 decretos de necesidad y urgencia en tres años, y el Congreso sancionó 104 leyes. Es la proporción más baja desde 1994 en la serie del informe del Observatorio de Decretos Sujetos a Control Legislativo de la Universidad Austral.\n\nPor DNU cambió la fórmula de las jubilaciones, se modificó la Ley de Educación Nacional y se amplió el presupuesto de inteligencia. De 236 decretos que llegaron a la Comisión Bicameral, solo nueve tuvieron dictamen, aunque por primera vez desde 2006 las dos cámaras invalidaron seis normas del Ejecutivo.\n\nEl informe aclara que muchas leyes juntan varias iniciativas y que, en cantidad total, Néstor Kirchner, Alberto Fernández y Eduardo Duhalde firmaron más DNU.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/ (124 DNU y 104 leyes; 236 decretos, solo nueve con dictamen; seis normas invalidadas; DNU 274/2024, 1483/2026 y 656/2024; Ley 26.122 de 2006)",
+    "https://www.perfil.com/politica/milei-firmo-mas-dnu-que-las-leyes-que-sanciono-el-congreso-124-decretos-contra-104-akX1X4x1LXvB (124 DNU contra 104 leyes, informe del ODCL)",
+    "https://www.ellitoral.com/politica/javiermilei-dnu-congreso-universidadaustral-poderejecutivo-leyes-congresodelanacion_0_YtuyeipwZl.html (236 decretos en la Comisión Bicameral; ambas cámaras invalidaron decretos por primera vez desde la Ley 26.122)",
+    "https://www.austral.edu.ar/en/derecho/observatorio-de-decretos-sujetos-a-control-legislativo-odcl/ (el Observatorio de la Facultad de Derecho de la Universidad Austral)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "El presidente Javier Milei dictó 124 decretos de necesidad y urgencia (DNU) entre el 10 de diciembre de 2023 y el 9 de diciembre de 2026, una cifra que superó las 104 leyes sancionadas por el Congreso en el mismo período."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "la proporción cae a 0,84 leyes por decreto, la más baja de la serie"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "Encabeza la lista Néstor Kirchner, con 238 decretos entre mayo de 2003 y diciembre de 2007, seguido por Alberto Fernández, con 179 en sus cuatro años de mandato, y Eduardo Duhalde, con 154"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "En materia previsional figura el DNU 274/2024, que modificó la fórmula de movilidad jubilatoria."
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "el DNU 1483/2026, que introdujo modificaciones en la Ley de Educación Nacional"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "el DNU 656/2024, que amplió el presupuesto del Sistema de Inteligencia Nacional"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "durante la gestión de Milei, Diputados y el Senado invalidaron de manera conjunta seis normas del Poder Ejecutivo, algo que no había ocurrido antes bajo ese marco legal"
+     },
+     {
+      "fuente": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+      "cita": "De los 236 decretos ingresados a la Comisión Bicameral durante la gestión de Milei, solo nueve obtuvieron dictamen"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Una sola nota completa (Infobae) y semáforo amarillo en la edición",
+     "resuelta": true,
+     "como": "Perfil y El Litoral publicaron el mismo informe con las mismas cifras; el informe es la fuente primaria y las cifras coinciden."
+    },
+    {
+     "placa": 2,
+     "dato": "La comparación DNU contra leyes puede exagerar",
+     "resuelta": true,
+     "como": "La placa suma que en cantidad total tres presidentes firmaron más y el copy, que muchas leyes juntan varias iniciativas."
+    }
+   ]
+  },
+  "pinedo-renuncia-sherpa-g20": {
+   "estado": "ok",
+   "motivos": [
+    "Sin videos en la marca audiovisual (0 transcriptos); se siguió con las notas.",
+    "Cambio de fotos: las de las placas 3 y 4 eran de Federico Pinedo el abuelo (Wikimedia, 1971), un homónimo. La placa 3 lleva otro retrato de Pinedo (Plan B) y la cita, Milei en la cumbre del G20 de Miami (Canal 26, banco de la edición del 26/12); el cierre lleva el retrato de Pinedo arriba para no taparle la cara.",
+    "La cita de Pablo Quirno salió de un comunicado, no de X: se corrigió el cargo.",
+    "Se explica qué hace un sherpa y se suma la fecha de la renuncia. Las versiones anónimas sobre la pelea con Quirno no van."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Quién se fue?",
+     "texto": "*Federico Pinedo, exsenador nacional, renunció como sherpa argentino ante el G20.* Lo anunció el jueves 31 de diciembre. El sherpa prepara las cumbres y lleva las negociaciones previas. Ocupaba el cargo desde febrero de 2024.",
+     "fuente": "Carta de renuncia de Federico Pinedo a Pablo Quirno"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Por qué se fue?",
+     "texto": "*Pinedo escribió que cerró una etapa tras el G20 de Miami.* La cumbre fue dos semanas antes de su renuncia. Podía seguir un año más. Su mandato estaba prorrogado hasta el 9 de diciembre de 2027.",
+     "fuente": "Carta de renuncia de Federico Pinedo; Resolución 60/2026 de Cancillería"
+    },
+    {
+     "layout": "cita",
+     "titulo": "Enorme trabajo y compromiso como sherpa argentino en el G20",
+     "nombre": "Pablo Quirno",
+     "cargo": "Canciller de la Nación, en un comunicado sobre la salida de Pinedo"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Quién va a representar a la Argentina en el G20 ahora?",
+     "texto": "",
+     "foto_alto": 820
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/03.jpg",
+    "2": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/01.jpg",
+    "3": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/04.jpg",
+    "4": "carruseles/fotos/2026-12-26-15/banco/atn-inundaciones-19500-millones-fondo-2-39-billones/11.jpg",
+    "5": "carruseles/fotos/2027-01-01-15/banco/pinedo-renuncia-sherpa-g20/02.jpg"
+   },
+   "copy": "Federico Pinedo renunció como sherpa de la Argentina ante el G20, el representante que prepara las cumbres y negocia antes de que lleguen los presidentes. Ocupaba el cargo desde febrero de 2024 y su mandato estaba prorrogado hasta el 9 de diciembre de 2027.\n\nEn su carta al canciller Pablo Quirno dijo que cerró una etapa después de la cumbre de Miami, que fue dos semanas antes. Quirno le agradeció su “enorme trabajo y compromiso”. El Gobierno todavía no anunció quién lo reemplaza, y en 2027 el G20 lo preside el Reino Unido.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/ (renuncia; cargo desde febrero de 2024; mandato prorrogado hasta el 9 de diciembre de 2027; podía extender un año; dos semanas después de la cumbre de Miami; cita de Quirno en un comunicado)",
+    "https://www.perfil.com/internacional/federico-pinedo-dejo-su-cargo-como-representante-argentino-ante-el-g20-aD8gd5Z0l4Uc (Resolución 60/2026; carta del jueves 31 de diciembre; el Gobierno no anunció reemplazo; presidencia del Reino Unido en 2027)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "cita": "presentó este jueves su renuncia como sherpa de la Argentina ante el G-20, cargo que desempeñaba desde febrero de 2024"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "cita": "un sherpa es el representante del Gobierno encargado de preparar las cumbres y liderar las negociaciones previas"
+     },
+     {
+      "fuente": "https://www.perfil.com/internacional/federico-pinedo-dejo-su-cargo-como-representante-argentino-ante-el-g20-aD8gd5Z0l4Uc",
+      "cita": "La decisión fue formalizada el jueves 31 de diciembre mediante una carta dirigida al canciller Pablo Quirno"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "cita": "El exsenador vinculó su salida al cierre de una etapa de gestión"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "cita": "Pinedo podía todavía extender un año su misión. Su mandato había sido prorrogado hasta el 9 de diciembre de 2027. La salida de Pinedo se produce apenas dos semanas después de la última cumbre de líderes del G20 celebrada en Miami."
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "cita": "El propio canciller Pablo Quirno expresó en un comunicado su agradecimiento por su “enorme trabajo y compromiso como sherpa argentino en el G20”."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/internacional/federico-pinedo-dejo-su-cargo-como-representante-argentino-ante-el-g20-aD8gd5Z0l4Uc",
+      "cita": "Hasta el momento, el Gobierno no anunció quién reemplazará al exsenador al frente de la Unidad G20."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Versiones de que Quirno lo corrió (La Política Online, fuentes anónimas en Perfil y La Nación)",
+     "resuelta": true,
+     "como": "No van: son versiones sin fuente identificada; la placa cuenta lo que dijo Pinedo en su carta."
+    },
+    {
+     "placa": 4,
+     "dato": "La cita figuraba 'en X'",
+     "resuelta": true,
+     "como": "La Nación dice que fue en un comunicado; se corrigió."
+    }
+   ]
+  }
+ }
+}

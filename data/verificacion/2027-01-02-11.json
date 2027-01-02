@@ -1,0 +1,256 @@
+{
+ "edicion": "2027-01-02-11",
+ "hora": "2027-01-02T11:50:00-03:00",
+ "verificador": "Claude Opus, verificación independiente",
+ "carruseles": {
+  "milei-hipocritas-empleo-reforma-laboral": {
+   "estado": "frenar",
+   "motivos": [
+    "Error de dibujo: en la portada el título sale cortado (la última palabra queda fuera de la placa).",
+    "Faltan fotos: el banco tiene 4 fotos, todas retratos de Milei; una es un montaje (Milei con la banda junto a una captura del streaming, placa 3) y la de las placas 1 y 4 es de un acto en el exterior, con banderas de Ecuador y El Salvador. No alcanzan 5 placas sin repetir ni sin el mismo plano.",
+    "Datos sin confirmar: el tema está en amarillo; no se confirmaron los 50.000 asalariados menos ni que los 100.000 coincidan con los inscriptos en el régimen de menores contribuciones."
+   ]
+  },
+  "sturzenegger-aaci-archivo": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de arte: las placas 2, 3 y 4 no tienen foto y el banco tiene una sola foto (de otro acto, de Karina Milei).",
+    "El archivo de la causa y el dictamen del fiscal Carlos Rívolo los publicó un solo medio (elDiarioAR); falta una segunda fuente o el documento."
+   ]
+  },
+  "retenciones-baja-decreto-423-2026": {
+   "estado": "frenar",
+   "motivos": [
+    "Lo frenó el control de arte: las placas 2, 3 y 4 no tienen foto y el banco tiene una sola foto, marcada como posible foto de banco de imágenes (no muestra el hecho)."
+   ]
+  },
+  "senadores-dietas-13-millones": {
+   "estado": "ok",
+   "motivos": [
+    "La portada elegida salía cortada en la placa (faltaba «POR MES»); se reescribió más corta, «DIETA DEL SENADO, *$13.115.760*», con la misma cifra.",
+    "Se sacó el acumulado de 6,96%: La Nación dice 6,96% y Perfil y Ámbito, 6,98%.",
+    "La brecha con Diputados (dieta de unos $6,9 millones) pasó al copy.",
+    "Se aclaró que quienes rechazan el aumento igual lo cobran y tienen que donarlo.",
+    "Fotos: la portada mostraba a senadores de La Libertad Avanza festejando otra votación, que se podía leer como un festejo del aumento; va el senador Luis Juez en su banca (la foto principal de la nota de La Nación) y la del festejo pasa al cierre. Villarruel queda en la placa que la nombra y la placa 4 lleva el recinto con las galerías."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "¿Cuánto cobran?",
+     "texto": "*Los senadores nacionales cobran $13.115.760 brutos con el aumento de diciembre.* Lo reciben en enero de 2027. Es el último tramo de la paritaria del personal del Congreso.",
+     "fuente": "Paritaria legislativa de 2026 (UPCN, ATE y APL)"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Cómo se actualizan?",
+     "texto": "*Las dietas suben solas con cada aumento del personal legislativo.* Lo votó el pleno del Senado en abril de 2024. Así lo recordó Victoria Villarruel, vicepresidenta. El último aumento fue de 1,5%, en diciembre.",
+     "fuente": "Paritaria legislativa de 2026 (UPCN, ATE y APL)"
+    },
+    {
+     "layout": "texto",
+     "titulo": "¿Y los que no lo quieren?",
+     "texto": "*La Libertad Avanza y la Unión Cívica Radical (UCR) rechazaron las subas.* Lo anunciaron en marzo de 2026. Pero el Senado no las descuenta. Quien no las quiere tiene que donarlas después de cobrarlas.",
+     "fuente": "Bloques de La Libertad Avanza y la UCR, marzo de 2026"
+    },
+    {
+     "layout": "cierre",
+     "titulo": "¿Cuánto creés que debería cobrar la política?",
+     "texto": ""
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2027-01-02-11/banco/senadores-dietas-13-millones/03.jpg",
+    "2": "carruseles/fotos/2027-01-02-11/banco/senadores-dietas-13-millones/10.jpg",
+    "3": "carruseles/fotos/2027-01-02-11/banco/senadores-dietas-13-millones/02.jpg",
+    "4": "carruseles/fotos/2027-01-02-11/banco/senadores-dietas-13-millones/06.jpg",
+    "5": "carruseles/fotos/2027-01-02-11/banco/senadores-dietas-13-millones/01.jpg"
+   },
+   "copy": "Los senadores nacionales cobran $13.115.760 brutos este mes. Las dietas del Senado suben solas con cada paritaria del personal del Congreso, con el sistema que la Cámara alta votó en abril de 2024. La Libertad Avanza y la Unión Cívica Radical (UCR) rechazaron las subas, pero el Senado no las descuenta y quien no las quiere tiene que donarlas. En la Cámara de Diputados, donde los aumentos los decide su presidente, Martín Menem, la dieta ronda los $6,9 millones brutos. ¿Cuánto creés que debería cobrar la política?",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/ ($13.115.760 en bruto; aumentos de 1,9%, 1,8%, 1,6% y 1,5%; sistema aprobado en abril de 2024; Villarruel; LLA y UCR en marzo de 2026)",
+    "https://www.perfil.com/politica/nuevo-aumento-en-las-dietas-este-mes-los-senadores-nacionales-empiezan-a-cobrar-mas-de-13-millones-de-pesos-en-bruto-arkCX1i9maoE (diputado, 6,9 millones de pesos brutos; diferencia de 5 millones)",
+    "https://www.ambito.com/politica/los-senadores-cobraran-13-millones-una-suba-la-paritaria-legislativa-las-escalas-y-la-brecha-diputados-n6361737 (diputado, $6,9 millones brutos; brecha de $5,1 millones; Martín Menem)",
+    "https://www.iprofesional.com/politica/463510-los-senadores-cobraran-mas-de-13-millones-desde-diciembre-y-asi-se-calcula-su-nueva-dieta ($13.115.760 brutos; 13,1 millones)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "con el aumento de diciembre que se cobrará este mes, los legisladores llegarán a percibir exactamente $13.115.760 en bruto"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "La suba corresponde al último tramo del acuerdo salarial firmado en agosto de 2026 entre las autoridades de ambas cámaras del Congreso y los gremios que representan a los trabajadores parlamentarios"
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "se trasladó automáticamente a las dietas de los senadores por el mecanismo que vincula sus ingresos con los salarios del personal"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "Villarruel aclaró esta tarde que el acuerdo original de 2024 fue motorizado por el pleno en el recinto del Senado"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "El incremento aplicado en diciembre fue del 1,5%"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "En marzo de 2026, los bloques de La Libertad Avanza y la UCR comunicaron que no aceptarían las subas"
+     },
+     {
+      "fuente": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "cita": "los aumentos se incorporan a las liquidaciones y los legisladores que no desean quedarse con ese dinero deben donarlo una vez percibido"
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 3,
+     "dato": "Acumulado de 6,96% (La Nación) contra 6,98% (Perfil y Ámbito)",
+     "resuelta": true,
+     "como": "Se sacó el acumulado y se dejó solo el último aumento, de 1,5%."
+    },
+    {
+     "placa": 2,
+     "dato": "Fecha del acuerdo: agosto (La Nación) o septiembre (Perfil y Ámbito)",
+     "resuelta": true,
+     "como": "Se sacó el mes del acuerdo de la placa y de la fuente."
+    },
+    {
+     "placa": 2,
+     "dato": "No todos los senadores cobran $13.115.760 (algunos donan o renunciaron)",
+     "resuelta": true,
+     "como": "La placa dice lo que cobran con el aumento y la placa 4 explica que quien lo rechaza tiene que donarlo."
+    }
+   ],
+   "correcciones": [
+    {
+     "placa": 1,
+     "antes": "EL SENADO COBRA *$13.115.760* POR MES",
+     "despues": "DIETA DEL SENADO, *$13.115.760*"
+    }
+   ]
+  },
+  "femicidio-san-javier-2027": {
+   "estado": "ok",
+   "motivos": [
+    "Fotos cambiadas: la portada era de San Javier de Loncomilla (Chile), la placa 3 de una escuela de Texas y la placa 2 de un festival de verano; van la costanera de la ciudad de Santa Fe, el patrullero de la Policía de Santa Fe del operativo y una marcha con el cartel «Basta de matarnos».",
+    "No se usó la foto de la pareja (A24) ni el nombre de la víctima.",
+    "Se sumó quién investiga y con qué carátula (el fiscal Alejandro Benítez, del Ministerio Público de la Acusación, femicidio seguido de suicidio) y se aclaró que la tasa de Santa Fe es la del informe de MuMaLá (otro informe ubica primero a Santiago del Estero).",
+    "La placa 4 lleva una foto de público en la ciudad de Santa Fe (Página/12), de espaldas y sin nadie reconocible, porque el banco no tiene otra foto de Santa Fe que no se repita; la redacción puede cambiarla."
+   ],
+   "placas_nuevas": [
+    {
+     "layout": "texto",
+     "titulo": "Primer femicidio de 2027",
+     "texto": "*Una adolescente de 17 años fue asesinada en San Javier, Santa Fe.* Pasó el 1 de enero, de madrugada. El fiscal Alejandro Benítez investiga un femicidio seguido de suicidio. Es del Ministerio Público de la Acusación.",
+     "fuente": "Ministerio Público de la Acusación de Santa Fe"
+    },
+    {
+     "layout": "texto",
+     "titulo": "Un femicidio cada 29 horas",
+     "texto": "*El observatorio de Mujeres de la Matria Latinoamericana (MuMaLá) contó 308 femicidios en 2026.* Su corte fue el 30 de diciembre. Es un crimen cada 29 horas.",
+     "fuente": "MuMaLá, Observatorio Mujeres, Disidencias y Derechos"
+    },
+    {
+     "layout": "texto",
+     "titulo": "Santa Fe, la tasa más alta",
+     "texto": "*Santa Fe cerró 2026 con la tasa más alta del país.* Lo dice el informe de MuMaLá. Fueron 2,6 femicidios cada 100.000 mujeres. En la provincia, 73% de las víctimas conocía a su agresor.",
+     "fuente": "MuMaLá, Observatorio Mujeres, Disidencias y Derechos"
+    },
+    {
+     "layout": "servicio",
+     "titulo": "Si necesitás ayuda",
+     "items": [
+      {
+       "rotulo": "Línea 144",
+       "texto": "Atiende las 24 horas, todos los días, de forma gratuita y confidencial."
+      },
+      {
+       "rotulo": "Peligro inmediato",
+       "texto": "Llamá al 911."
+      }
+     ]
+    }
+   ],
+   "fotos": {
+    "1": "carruseles/fotos/2027-01-02-11/banco/femicidio-san-javier-2027/15.jpg",
+    "2": "carruseles/fotos/2027-01-02-11/banco/femicidio-san-javier-2027/02.jpg",
+    "3": "carruseles/fotos/2027-01-02-11/banco/femicidio-san-javier-2027/06.jpg",
+    "4": "carruseles/fotos/2027-01-02-11/banco/femicidio-san-javier-2027/03.jpg",
+    "5": "carruseles/fotos/2027-01-02-11/banco/femicidio-san-javier-2027/01.jpg"
+   },
+   "copy": "Una adolescente de 17 años fue asesinada en San Javier, Santa Fe, en la madrugada del 1 de enero. El fiscal Alejandro Benítez, del Ministerio Público de la Acusación, investiga un femicidio seguido de suicidio. Es el primer femicidio de 2027 en la provincia. El observatorio de MuMaLá contó 308 femicidios en 2026 en todo el país, uno cada 29 horas, y ubicó a Santa Fe con la tasa más alta. Si sufrís violencia de género o conocés a alguien que la atraviesa, la Línea 144 atiende las 24 horas, gratis y de forma confidencial. Ante un peligro inmediato, llamá al 911.",
+   "fuentes": [
+    "https://www.perfil.com/sociedad/primer-femicidio-de-2027-en-santa-fe-un-joven-de-18-anos-mato-a-su-novia-de-17-y-luego-se-quito-la-vida-axi2S0c8KuVn (17 años; San Javier; fiscal Alejandro Benítez; femicidio seguido de suicidio; tasa de 2,6 cada 100.000 mujeres; 73%; Línea 144 las 24 horas)",
+    "https://www.infobae.com/sociedad/policiales/2027/01/01/investigan-en-santa-fe-el-primer-femicidio-de-2027-una-adolescente-de-17-anos-murio-baleada-en-la-cabeza/ (308 femicidios hasta el 30 de diciembre; un crimen cada 29 horas)",
+    "https://www.lacapital.com.ar/la-region/santa-fe-comenzo-2027-otro-femicidio-asesinaron-una-adolescente-17-anos-san-javier-n10300630.html (Ministerio Público de la Acusación (MPA); 2,6 casos cada 100 mil mujeres; 73%; Línea 144 y 911)",
+    "https://www.lacapital.com.ar/policiales/un-estudio-revelo-que-santa-fe-cerro-2026-la-tasa-femicidios-mas-alta-del-pais-n10300506/amp (informe de MuMaLá: 308 femicidios, tasa de Santa Fe de 2,6)",
+    "https://economis.com.ar/mumala-contabilizo-308-femicidios-en-2026/ (308 femicidios en 2026)"
+   ],
+   "respaldo": {
+    "2": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/primer-femicidio-de-2027-en-santa-fe-un-joven-de-18-anos-mato-a-su-novia-de-17-y-luego-se-quito-la-vida-axi2S0c8KuVn",
+      "cita": "Una adolescente de 17 años fue asesinada en la madrugada de este viernes en la ciudad santafesina de San Javier, en el primer femicidio de 2027 en la provincia."
+     },
+     {
+      "fuente": "https://www.lacapital.com.ar/la-region/santa-fe-comenzo-2027-otro-femicidio-asesinaron-una-adolescente-17-anos-san-javier-n10300630.html",
+      "cita": "La investigación quedó a cargo del fiscal Alejandro Benítez, del Ministerio Público de la Acusación (MPA), quien dio intervención a la Policía de Investigaciones (PDI) y caratuló provisoriamente la causa como femicidio seguido de suicidio."
+     }
+    ],
+    "3": [
+     {
+      "fuente": "https://www.infobae.com/sociedad/policiales/2027/01/01/investigan-en-santa-fe-el-primer-femicidio-de-2027-una-adolescente-de-17-anos-murio-baleada-en-la-cabeza/",
+      "cita": "El Observatorio Mujeres, Disidencias y Derechos de MuMaLá registró 308 femicidios desde el 1° de enero de 2026 hasta el 30 de diciembre. La cifra equivale a un crimen cada 29 horas"
+     }
+    ],
+    "4": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/primer-femicidio-de-2027-en-santa-fe-un-joven-de-18-anos-mato-a-su-novia-de-17-y-luego-se-quito-la-vida-axi2S0c8KuVn",
+      "cita": "Según el Observatorio Mujeres, Disidencias y Derechos de la organización Mujeres de la Matria Latinoamericana (MuMaLá), en 2026 hubo en la provincia 52 muertes vinculadas con la violencia de género y 102 intentos de femicidio , con una tasa de 2,6 casos cada 100.000 mujeres."
+     },
+     {
+      "fuente": "https://www.perfil.com/sociedad/primer-femicidio-de-2027-en-santa-fe-un-joven-de-18-anos-mato-a-su-novia-de-17-y-luego-se-quito-la-vida-axi2S0c8KuVn",
+      "cita": "Según el mismo relevamiento, en Santa Fe el 73% de las víctimas conocía a su agresor."
+     }
+    ],
+    "5": [
+     {
+      "fuente": "https://www.perfil.com/sociedad/primer-femicidio-de-2027-en-santa-fe-un-joven-de-18-anos-mato-a-su-novia-de-17-y-luego-se-quito-la-vida-axi2S0c8KuVn",
+      "cita": "podés comunicarte de forma gratuita y confidencial con la Línea 144 , que atiende las 24 horas, todos los días del año"
+     },
+     {
+      "fuente": "https://www.lacapital.com.ar/la-region/santa-fe-comenzo-2027-otro-femicidio-asesinaron-una-adolescente-17-anos-san-javier-n10300630.html",
+      "cita": "Ante una situación de peligro inmediato, se debe llamar al 911."
+     }
+    ]
+   },
+   "dudas": [
+    {
+     "placa": 2,
+     "dato": "Hora de la muerte distinta entre medios (5.30 y 6.32)",
+     "resuelta": true,
+     "como": "La placa dice solo «la madrugada del 1 de enero», en lo que coinciden todas las notas."
+    },
+    {
+     "placa": 4,
+     "dato": "Otro informe ubica primero a Santiago del Estero",
+     "resuelta": true,
+     "como": "La placa atribuye la tasa al informe de MuMaLá."
+    },
+    {
+     "placa": 5,
+     "dato": "Vigencia de la Línea 144 las 24 horas",
+     "resuelta": true,
+     "como": "Lo dicen Perfil y La Capital en notas del 1 de enero de 2027."
+    }
+   ]
+  }
+ }
+}
